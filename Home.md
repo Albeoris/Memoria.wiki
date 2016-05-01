@@ -3,3 +3,4 @@
 Knowledge base:
 ---
 [[Different identifiers in different languages]]
+[[Truncated names of locations]]
