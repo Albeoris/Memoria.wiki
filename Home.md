@@ -2,5 +2,5 @@
 
 Knowledge base:
 ---
-[[Different identifiers in different languages]]
-[[Truncated names of locations]]
+* [[Different identifiers in different languages]]
+* [[Truncated names of locations]]
