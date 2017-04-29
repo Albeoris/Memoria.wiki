@@ -1,0 +1,100 @@
+=Tetra Master=
+It's an in-game card game.
+<br/>To use these tweeks open the '''Memoria.ini''' file and add settings to the '''[TetraMaster]''' section.
+
+
+==General settings:==
+
+{| class="wikitable"
+|-
+! Name
+! Type
+| Default
+! Description
+|-
+| Enabled
+| Boolean
+| 0
+| Enable other tweaks.
+<br/>1 - to enable
+<br/>0 - to disable
+|-
+| ReduceRandom
+| Boolean
+| 1
+| Reduce a random when your card attack or be attacked in the Tetra Master game.
+Now chance is based at an arrow number. Less number of arrows - less variation.
+<br/>1 - new behaviour
+<br/>0 - original behaviour
+|}
+
+==Auto discard:==
+Now you can specify these settings to add a new "Auto" button to the discard card dialog. You can use it to discard many unnecessary cards by the one click.
+{| class="wikitable"
+|-
+! Name
+! Type
+| Default
+! Description
+|-
+| DiscardAutoButton
+| Boolean
+| 1
+| Will add "Auto" button to the discard card dialog.
+<br/>1 - to add the button
+<br/>0 - to not
+|-
+| DiscardAssaultCards 
+| Boolean
+| 0
+| Enable to auto discard Assault cards (?A??)
+<br/>1 - can discard Assault cards
+<br/>0 - cannot
+|-
+| DiscardFlexibleCards 
+| Boolean
+| 1
+| Enable to auto discard Flexible cards (?X??)
+<br/>1 - can discard Flexible cards
+<br/>0 - cannot
+|-
+| DiscardMaxAttack 
+| Int32
+| 224
+| Maximum attack power for auto discard (number on the card * 16).
+|-
+| DiscardMaxPDef 
+| Int32
+| 255
+| Maximum phisical defence for auto discard (number on the card * 16)
+|-
+| DiscardMaxMDef 
+| Int32
+| 255
+| Maximum magical defence for auto discard (number on the card * 16)
+|-
+| DiscardMaxSum 
+| Int32
+| 480
+| Maximum sum of attack power, phisical and magical defence for auto discard (numbers on the card * 16)
+|-
+| DiscardMinDeckSize 
+| Int32
+| 10
+| Minimum number of cards in the deck for auto discard
+|-
+| DiscardKeepSameType 
+| Int32
+| 1
+| Minimum number of cards with the same type in the deck for auto discard
+|-
+| DiscardKeepSameArrow 
+| Int32
+| 0
+| Minimum number of cards with the arrows in the deck for auto discard
+|-
+| DiscardExclusions 
+| Int32[]
+| 56, 75, 76, 77, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 98, 99, 100
+| Disable auto discard for these cards
+|}
