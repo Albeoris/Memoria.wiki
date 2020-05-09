@@ -30,3 +30,12 @@ This setting prevents your characters from automatically entering Trance when th
 Possible values:
 * 0 - The default system from the game. When a character's Trance bar is full, they enter Trance immediately, with the player unable to choose when to enter Trance.
 * 1 - The player is able to choose when the characters enter Trance. When a character's Trance bar is full, their "Change" command (the command to change from the front row to the back row, and vice versa) is replaced by a "Trance" command. Whenever the character has a turn, the player can use the "Trance" command for making the character go into Trance immediately. Entering Trance drains their ATB gauge, i.e. they won't be able to execute commands until their ATB has filled up again. If the player does not make the character enter Trance, they will remain with a filled Trance bar until the Trance command is selected, so it is possible to save Trance for future battles.
+
+
+## ViviAutoAttack
+
+This setting changes the normal Vivi attack to one of the available base black magic spells.
+
+Possible values:
+* 0 - The default attack.
+* 1 - The effectiveness of the spells against the selected enemy will be evaluated. If one of the base spells is effective, it will be applied instead of attack. Applying this spell doesn't waste MP. Against enemies reflecting spells, magic will only be applied if Vivi can ignore reflection. Magic is never used against allies.
