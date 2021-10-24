@@ -1,0 +1,221 @@
+=Dictionary Patch=
+
+Any mod folder can have a file <code>DictionaryPatch.txt</code>.
+The purpose of that file is to modify static datas, most of them being stored in C# dictionaries, hence the name.
+
+Each line starting with a keyword listed here is interpreted as an instruction to modify dictionary(ies).
+
+==IconSprite==
+
+<code>IconSprite ID NAMEID</code>
+
+Redefine the link between numerical identifier and name identifier of a sprite of the icon atlas, extracted from the texture <code>EmbeddedAsset/UI/Atlas/Icon Atlas</code> (in <code>sharedassets2.assets</code>).
+
+'''Example''':
+<code>IconSprite 19 arrow_down</code>
+
+
+==DebuffIcon==
+
+<code>DebuffIcon DEBUFFID ICONID</code>
+
+Change the icon of a negative buff.
+<code>ICONID</code> can be either numerical or name ID, but numerical is prefered.
+
+'''Examples''':
+<pre>DebuffIcon 0 188
+DebuffIcon 0 ability_stone</pre>
+
+
+==BuffIcon==
+
+<code>BuffIcon BUFFID ICONID</code>
+
+Same as above for a positive buff.
+
+'''Example''':
+<pre>BuffIcon 18 188
+BuffIcon 18 ability_stone</pre>
+
+
+==HalfTranceCommand==
+
+<pre>HalfTranceCommand Set COMMANDLIST
+HalfTranceCommand Add COMMANDLIST
+HalfTranceCommand Remove COMMANDLIST</pre>
+
+Change the list of the commands that consume only half of the trance gauge, typically for double-cast commands.
+The default list contains <code>DoubleWhiteMagic</code> and <code>DoubleBlackMagic</code>.
+The list of commands can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandId.cs]].
+
+'''Example''':
+<code>HalfTranceCommand Set DoubleWhiteMagic DoubleBlackMagic HolySword2</code>
+
+
+==MessageFile==
+
+<code>MessageFile ID NAME</code>
+
+Define a new batch of dialogs and texts to be imported as <code>EmbeddedAsset/Text/[LANG]/Field/[ID].mes</code> (in <code>resources.assets</code>)
+where <code>[LANG]</code> is one the different language codes of the game (US, UK, JP, GR, FR, IT, ES).
+
+'''Example''':
+<code>MessageFile 2000 MES_CUSTOM_PLACE</code>
+
+
+==BattleMapModel==
+
+<code>BattleMapModel BATLLEIDENTIFIER BACKGROUNDIDENTIFIER</code>
+
+Setup the battle background of a battle.
+The list of background identifier can be found [[there|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Resource.h#L32]] (add the prefix "BBG_").
+The default dictionary can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/ff9/Battle/FF9BattleDB.MapModel.cs]].
+In order to see which battle corresponds to which battle identifier, check the Battle Database spreadsheet.
+
+'''Example''':
+<code>BattleMapModel BSC_MS_E075 BBG_B065</code>
+
+
+==FieldScene==
+
+<code>FieldScene SCRIPTID AREAID FIELDMAPIDENTIFIER SCRIPTIDENTIFIER MESID</code>
+
+Setup field informations, possibly for custom fields.
+<code>SCRIPTID</code> is the numerical ID of the field (same as displayed by Hades Workshop when enabling "Show field ID").
+<code>MESID</code> is the numerical ID of the batch of texts and dialogs used for that field.
+
+The others are parts of the field's name identifiers:
+<br/>Field Map Identifier: <code>FBG_N[AREAID]_[FIELDMAPIDENTIFIER]</code>
+<br/>Script Identifier: <code>EVT_[SCRIPTIDENTIFIER]</code>
+
+The list of fields with their various IDs can be found [[there|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Steam.h#L232]].
+
+In order to create a custom field, the following assets should be given:
+Natively packed in p0data1X:
+<pre>  Assets/Resources/FieldMaps/[Field Map Identifier]/atlas.png
+  Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgi.bytes
+  Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgs.bytes
+  [Optional] Assets/Resources/FieldMaps/[Field Map Identifier]/spt.tcb.bytes
+  [Optional for each sps] Assets/Resources/FieldMaps/[Field Map Identifier]/[spsID].sps.bytes</pre>
+Natively packed in p0data7:
+<pre>  Assets/Resources/CommonAsset/EventEngine/EventBinary/Field/LANG/[Script Identifier].eb.bytes
+  [Optional] Assets/Resources/CommonAsset/EventEngine/EventAnimation/[Script Identifier].txt.bytes
+  [Optional] Assets/Resources/CommonAsset/MapConfigData/[Script Identifier].bytes
+  [Optional] Assets/Resources/CommonAsset/VibrationData/[Script Identifier].bytes</pre>
+
+'''Example''':
+<code>FieldScene 4000 57 CUSTOM_FIELD CUSTOM_FIELD 2000</code>
+
+
+==BattleScene==
+
+<code>BattleScene SCRIPTID BATTLEIDENTIFIER BACKGROUNDIDENTIFIER</code>
+
+Setup battle informations, possibly for custom battles.
+The battle identifier should not contain the prefix "BSC_" contrary to lines with the code <code>BattleMapModel</code>.
+
+In order to create a custom field, the following assets should be given:
+Natively packed in p0data2:
+<pre>  Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/[SCRIPTID].raw17.bytes
+  Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/dbfile0000.raw16.bytes</pre>
+Natively packed in p0data7:
+<pre>  Assets/Resources/CommonAsset/EventEngine/EventBinary/Battle/[LANG]/EVT_BATTLE_[BATTLEIDENTIFIER].eb.bytes
+Natively packed in resources:
+  EmbeddedAsset/Text/[LANG]/Battle/[SCRIPTID].mes</pre>
+
+where <code>LANG</code> is one of the game's language code (US, UK, JP, GR, FR, IT, ES).
+
+'''Example''':
+<code>BattleScene 5000 CUSTOM_BATTLE BBG_B065</code>
+
+
+==CharacterDefaultName==
+
+<code>CharacterDefaultName CHARACTERID LANG NAME</code>
+
+Redefine the default name of a character.
+<code>CHARACTERID</code> is one of the followings:
+<br/>0. Zidane
+<br/>1. Vivi
+<br/>2. Garnet
+<br/>3. Steiner
+<br/>4. Freya
+<br/>5. Quina
+<br/>6. Eiko
+<br/>7. Amarant
+
+'''Remark''': Character default names can also be changed with the option <code>[Import] Text = 1</code> although it would monopolise the whole machinery of text importing.
+<code>[Import] Text = 1</code> has the priority over Dictionary Patch.
+
+'''Example''':
+<code>CharacterDefaultName 0 US Zinedine</code>
+
+
+==3DModel==
+
+<code>3DModel LISTOFMODELID MODELNAME</code>
+
+Make all references to any of the given model ID point to the model given by <code>MODELNAME</code>.
+See the spreadsheet "FF9 Model Database.xls" to have a list of model IDs and model names, with their animations.
+
+'''Example''':
+<pre>3DModel 98 GEO_NPC_F0_RMF
+3DModelAnimation 200 ANH_NPC_F0_RMF_IDLE
+3DModelAnimation 25 ANH_NPC_F0_RMF_WALK
+3DModelAnimation 38 ANH_NPC_F0_RMF_RUN
+3DModelAnimation 40 ANH_NPC_F0_RMF_TURN_L
+3DModelAnimation 41 ANH_NPC_F0_RMF_TURN_R
+3DModelAnimation 54 55 56 57 59 ANH_NPC_F0_RMF_ANGRY_INN</pre>
+
+
+==3DModelAnimation==
+
+<code>3DModel LISTOFANIMATIONID ANIMATIONNAME</code>
+
+Make all references to any of the given animation ID point to the animation given by <code>ANIMATIONNAME</code>.
+See the spreadsheet "FF9 Model Database.xls" to have a list of model IDs and model names, with their animation IDs and names.
+
+'''Example''': see in <code>3DModel</code> above
+
+
+==PlayerBattleModel==
+
+<code>PlayerBattleModel BATTLECHARID MODELNAME TRANCEMODELNAME WEAPONBONEID LISTOF34ANIMATIONNAMES</code>
+
+Change the model and/or animations of the playable character in battle.
+<code>BATTLECHARID</code> must be one of the followings:
+<br/>0. Zidane with daggers
+<br/>1. Zidane with thief swords
+<br/>2. Vivi
+<br/>3. Garnet long hair with rods
+<br/>4. Garnet long hair with rackets
+<br/>5. Garnet short hair with rods
+<br/>6. Garnet short hair with rackets
+<br/>7. Steiner "outdoor"
+<br/>8. Steiner "indoor" (in practice, this slot is never used)
+<br/>9. Quina
+<br/>10. Eiko with flutes
+<br/>11. Eiko with rackets
+<br/>12. Freya
+<br/>13. Amarant
+<br/>14. Cinna
+<br/>15. Marcus
+<br/>16. Blank
+<br/>17. Blank in Pluto armor
+<br/>18. Beatrix
+
+The 34 animations should be written in the same order as in btl_mot.cs.
+That order as well as the default list of battle animations can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/btl_mot.cs]].
+
+'''Example''':
+<pre>PlayerBattleModel 0 GEO_SUB_F0_KJA GEO_SUB_F0_KJA 18
+  ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_MON_B3_125_003 ANH_MON_B3_125_040
+  ANH_SUB_F0_KJA_DOWN ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2
+  ANH_SUB_F0_KJA_DOWN ANH_SUB_F0_KJA_IDLE ANH_SUB_F0_KJA_ARMS_CROSS_2_3 ANH_SUB_F0_KJA_ARMS_CROSS_2_2
+  ANH_SUB_F0_KJA_SHOW_OFF_1_1 ANH_SUB_F0_KJA_SHOW_OFF_1_2 ANH_SUB_F0_KJA_SHOW_OFF_1_3
+  ANH_MON_B3_125_021 ANH_SUB_F0_KJA_LAUGH_2_2 ANH_SUB_F0_KJA_SHOW_OFF_2_2
+  ANH_SUB_F0_KJA_OJIGI_1 ANH_SUB_F0_KJA_OJIGI_2
+  ANH_SUB_F0_KJA_GET_HSK_1 ANH_SUB_F0_KJA_GET_HSK_2 ANH_SUB_F0_KJA_GET_HSK_2 ANH_SUB_F0_KJA_GET_HSK_3 ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2
+  ANH_MON_B3_125_020 ANH_MON_B3_125_021 ANH_MON_B3_125_022
+  ANH_SUB_F0_KJA_WALK ANH_SUB_F0_KJA_WALK ANH_SUB_F0_KJA_RAIN_1
+  ANH_SUB_F0_KJA_ARMS_CROSS_2_1 ANH_SUB_F0_KJA_ARMS_UP_KUBIFURI_2</pre>
