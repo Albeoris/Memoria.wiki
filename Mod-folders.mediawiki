@@ -34,9 +34,114 @@ In particular, 3D models may not be replaced by external files.
 They need to be Unity-serialized and packed in an archive in order to be usable by the game.
 
 <br/>
-On top of custom files and assets, a mod folder may (optionally) contain two additional files, to be placed directly in the mod folder: <code>Memoria.ini</code> and <code>DictionaryPatch.txt</code>. The first one may be used to override configuration settings of the main configuration file (the <code>Memoria.ini</code> that exists in the root directory of the game). The second one may be used to change several inner data lists of the game (see the section '''Dictionary Patch''' below).
-
-==Dictionary Patch==
+On top of custom files and assets, a mod folder may (optionally) contain two additional files, to be placed directly in the mod folder: <code>Memoria.ini</code> and <code>DictionaryPatch.txt</code>. The first one may be used to override configuration settings of the main configuration file (the <code>Memoria.ini</code> that exists in the root directory of the game). The second one may be used to change several inner data lists of the game (see [[Dictionary Patch]]).
 
 ==List of asset paths==
 
+===Field archive===
+
+The field archives are the <code>StreamingAssets/p0data1X.bin</code> (there are 9 of them).
+
+{| class="wikitable"
+|-
+! Path
+! Description
+|-
+| Assets/Resources/FieldMaps/[Field Map Identifier]/atlas.png
+| Atlas of the field, the single image file containing all the tiles of the field background in a mess.
+|-
+| Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgs.bytes
+| [[Tileset|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/BGSCENE_DEF.cs]] of the field, defining how to order the atlas.png puzzle into a multi-layer and animated background.
+|-
+| Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgi.bytes
+| [[Walkmesh|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/BGI_DEF.cs]] of the field, defining the paths on which characters can move as a set of linked triangles.
+|-
+| Assets/Resources/FieldMaps/[Field Map Identifier]/[spsID].sps.bytes
+| [[Field Special Effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Field/FieldSPS.cs]], a visual effect to be rendered in the field (eg. a ''Fire'' effect when Vivi or black mages use Fire out of battles).
+|-
+| Assets/Resources/FieldMaps/[Field Map Identifier]/spt.tcb.bytes
+| [[Texture|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Field/FieldSPSSystem.cs]] for the field SPS above.
+|}
+
+===Resources===
+
+The resource assets is <code>FF9_Data/resources.assets</code>.
+It contains many different assets, including almost all the texts of the game.
+
+{| class="wikitable"
+|-
+! Path
+! Description
+|-
+| EmbeddedAsset/Text/[LANG]/Field/[ID].mes
+| A batch of dialogs and texts used in fields. The file containing dialogs and texts for the World Map also has this path pattern, with ID 68.
+|-
+| EmbeddedAsset/Text/[LANG]/Battle/[ID].mes
+| The battle texts (enemy names, enemy attack names and other messages).
+|-
+| EmbeddedAsset/Text/Ability/aa_name.mes
+| Names of the party's Active Abilities.
+|-
+| EmbeddedAsset/Text/Ability/aa_help.mes
+| Helps of the party's Active Abilities.
+|-
+| EmbeddedAsset/Text/Ability/sa_name.mes
+| Names of the party's Supporting Abilities.
+|-
+| EmbeddedAsset/Text/Ability/sa_help.mes
+| Helps of the party's Supporting Abilities.
+|-
+| EmbeddedAsset/Text/Command/com_name.mes
+| Names of the party's Commands.
+|-
+| EmbeddedAsset/Text/Command/com_help.mes
+| Helps of the party's Commands.
+|-
+| EmbeddedAsset/Text/Item/itm_name.mes
+| Names of the regular items.
+|-
+| EmbeddedAsset/Text/Item/itm_help.mes
+| Helps of the regular items.
+|-
+| EmbeddedAsset/Text/Item/itm_btl.mes
+| Battle helps of the regular items.
+|-
+| EmbeddedAsset/Text/KeyItem/imp_name.mes
+| Names of the key items.
+|-
+| EmbeddedAsset/Text/KeyItem/imp_help.mes
+| Helps of the key items.
+|-
+| EmbeddedAsset/Text/KeyItem/imp_skin.mes
+| Descriptions of the key items.
+|-
+| EmbeddedAsset/Text/Location/loc_name.mes
+| Names of the different fields.
+|-
+| EmbeddedAsset/Text/Etc/follow.mes
+| UI texts of battle informations.
+|-
+| EmbeddedAsset/Text/Etc/libra.mes
+| UI texts of battle scan.
+|-
+| EmbeddedAsset/Text/Etc/cmdtitle.mes
+| UI texts for battle special casting names.
+|-
+| EmbeddedAsset/Text/Etc/ff9choco.mes
+| UI texts of the chocobo menu.
+|-
+| EmbeddedAsset/Text/Etc/card.mes
+| UI texts of the card menu.
+|-
+| EmbeddedAsset/Text/Etc/minigame.mes
+| UI texts of the Tetra Master games.
+|-
+| EmbeddedAsset/Text/Etc/minista.mes
+| Names of the Tetra Master cards.
+|-
+| EmbeddedAsset/Text/Etc/worldloc.mes
+| Names of the World Map locations.
+|-
+| SpecialEffects/efXXX
+| Binary archive used by the FF9SpecialEffectPlugin.dll containing battle SFX sequences, models, textures and cameras.
+|}
