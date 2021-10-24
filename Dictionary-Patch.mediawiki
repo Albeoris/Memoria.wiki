@@ -97,7 +97,7 @@ The others are parts of the field's name identifiers:
 The list of fields with their various IDs can be found [[there|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Steam.h#L232]].
 
 In order to create a custom field, the following assets should be given:
-Natively packed in p0data1X:
+<br/>Natively packed in p0data1X:
 <pre>  Assets/Resources/FieldMaps/[Field Map Identifier]/atlas.png
   Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgi.bytes
   Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgs.bytes
@@ -121,7 +121,7 @@ Setup battle informations, possibly for custom battles.
 The battle identifier should not contain the prefix "BSC_" contrary to lines with the code <code>BattleMapModel</code>.
 
 In order to create a custom field, the following assets should be given:
-Natively packed in p0data2:
+<br/>Natively packed in p0data2:
 <pre>  Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/[SCRIPTID].raw17.bytes
   Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/dbfile0000.raw16.bytes</pre>
 Natively packed in p0data7:
@@ -225,3 +225,4 @@ That order as well as the default list of battle animations can be found [[there
   ANH_MON_B3_125_020 ANH_MON_B3_125_021 ANH_MON_B3_125_022
   ANH_SUB_F0_KJA_WALK ANH_SUB_F0_KJA_WALK ANH_SUB_F0_KJA_RAIN_1
   ANH_SUB_F0_KJA_ARMS_CROSS_2_1 ANH_SUB_F0_KJA_ARMS_UP_KUBIFURI_2</pre>
+(written in a single line)
