@@ -1,0 +1,42 @@
+=Mod folders=
+
+This feature of Memoria allows to pack a mod into a folder to be placed in the main directory of ''Final Fantasy IX''.
+If a mod folder is installed and registered in <code>Memoria.ini</code>, the files and archives inside will be used rather than the default game's files and assets.
+It eases the installation and the compatibility of different mods.
+
+==Register the mod==
+
+Registering a mod is done by adding the name of its mod folder in <code>Memoria.ini</code>, section <code>[Mod]</code>, entry <code>FolderNames</code>.
+Enabled mods must be listed there inside quotes and as a comma-separated list.
+
+'''Example''':
+<br/><pre>[Mod]
+FolderNames = "MyCustomMod", "MoguriFiles", "MoguriSoundtrack"</pre>
+
+The order in which mod folders are written determines their priority.
+In the example above, files and assets taken into account are the ones present in the mod folder <code>MyCustomMod</code> in priority.
+If a file or asset doesn't exist in <code>MyCustomMod</code>, then it is searched in <code>MoguriFiles</code>, then in <code>MoguriSoundtrack</code> and if no mod folder contains the requested file or asset, the default game's files and assets are used.
+
+'''Example''': Suppose that the game request the asset <code>Assets/Resources/Sounds/Sounds01/BGM_/music002.akb.bytes</code>, which is the music of the Village of Dali. With the example above, the asset will be searched first in <code>MyCustomMod</code>, either:
+* <code>MyCustomMod/StreamingAssets/Assets/Resources/Sounds/Sounds01/BGM_/music002.akb.bytes</code>
+* or as an asset packed in the archive <code>MyCustomMod/StreamingAssets/p0data61.bin</code>
+If none of these exists, a similar search is done in <code>MoguriFiles</code>, then in <code>MoguriSoundtrack</code> (in which a file <code>MoguriSoundtrack/StreamingAssets/Assets/Resources/Sounds/Sounds01/BGM_/music002.akb.bytes</code> should exist).
+
+<br/>
+Note that assets normally bound to .assets archives should be placed in a sub-folder <code>FF9_Data</code> (eg.: <code>EmbeddedAsset/Manifest/Sounds/SoundEffectMetaData.txt</code> is natively an asset of the <code>resources.assets</code> archive and should thus have the path <code>FF9_Data/EmbeddedAsset/Manifest/Sounds/SoundEffectMetaData.txt</code> from the mod folder) while other files and assets should be placed in a sub-folder <code>StreamingAssets</code> (as in the example with the music above).
+
+Unfortunatly, not every asset can be used in mod folders as external files.
+For now, only assets of the following types can:
+* TextAsset (Default type that can be both text and binary files)
+* Texture2D and Texture (Can be read as PNG/JPG external files instead of the inner Unity format)
+* AnimationClip (Can be read in a .anim binary format or in a JSON format)
+In particular, 3D models may not be replaced by external files.
+They need to be Unity-serialized and packed in an archive in order to be usable by the game.
+
+<br/>
+On top of custom files and assets, a mod folder may (optionally) contain two additional files, to be placed directly in the mod folder: <code>Memoria.ini</code> and <code>DictionaryPatch.txt</code>. The first one may be used to override configuration settings of the main configuration file (the <code>Memoria.ini</code> that exists in the root directory of the game). The second one may be used to change several inner data lists of the game (see the section '''Dictionary Patch''' below).
+
+==Dictionary Patch==
+
+==List of asset paths==
+
