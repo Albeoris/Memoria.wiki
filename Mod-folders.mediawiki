@@ -142,6 +142,6 @@ It contains many different assets, including almost all the texts of the game.
 | EmbeddedAsset/Text/Etc/worldloc.mes
 | Names of the World Map locations.
 |-
-| SpecialEffects/efXXX
+| SpecialEffects/ef[ID]
 | Binary archive used by the FF9SpecialEffectPlugin.dll containing battle SFX sequences, models, textures and cameras.
 |}
