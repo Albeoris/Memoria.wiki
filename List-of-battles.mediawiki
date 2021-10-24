@@ -1,0 +1,2817 @@
+{| class="wikitable"
+|-
+! Enemies
+! Battle background
+! Battle name ID
+! Background name ID
+|-
+| Abadon
+| Pandemonium, Elevator
+| BSC_PD_R010
+| BBG_B103
+|-
+| Abadon
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_E068
+| BBG_B102
+|-
+| Abadon
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_R009
+| BBG_B102
+|-
+| Abadon
+| Pandemonium, Teleportation maze
+| BSC_PD_R011
+| BBG_B104
+|-
+| Abomination
+| Fossil Roo, Booby-Trapped road
+| BSC_FR_R013
+| BBG_B068
+|-
+| Abomination
+| Fossil Roo, Path of dirt with few scaffolding
+| BSC_FR_R017
+| BBG_B072
+|-
+| Abomination
+| Fossil Roo, Road accross water
+| BSC_FR_R014
+| BBG_B069
+|-
+| Abomination
+| Fossil Roo, Stone platform
+| BSC_FR_R015
+| BBG_B070
+|-
+| Abomination
+| Fossil Roo, Underground lake
+| BSC_FR_R016
+| BBG_B071
+|-
+| Abomination
+| Fossil Roo, Upper level
+| BSC_FR_R012
+| BBG_B067
+|-
+| Adamantoise
+| World Map, Forgotten Continent, Dirt (Evening)
+| BSC_WM_1551
+| BBG_B134
+|-
+| Adamantoise
+| World Map, Forgotten Continent, Dirt (Evening) + Mist
+| BSC_WM_1552
+| BBG_B159
+|-
+| Adamantoise
+| World Map, Marsh
+| BSC_WM_1548
+| BBG_B135
+|-
+| Adamantoise
+| World Map, Marsh + Mist
+| BSC_WM_1549
+| BBG_B126
+|-
+| Adamantoise
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_2404
+| BBG_B130
+|-
+| Adamantoise
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_2405
+| BBG_B121
+|-
+| Amdusias
+| Pandemonium, Hall (Metallic gates)
+| BSC_PD_E067
+| BBG_B101
+|-
+| Amdusias
+| Treno, Battle arena
+| BSC_TR_E074C
+| BBG_B028
+|-
+| Anemone
+| Qu Marsh
+| BSC_KM_R003
+| BBG_B011
+|-
+| Antlion
+| Cleyra, Antlion battle
+| BSC_CY_E018
+| BBG_B056
+|-
+| Antlion
+| World Map, Sand desert
+| BSC_WM_1427
+| BBG_B138
+|-
+| Antlion
+| World Map, Sand desert + Mist
+| BSC_WM_1428
+| BBG_B129
+|-
+| Ark
+| Oeilvert, Ark battle
+| BSC_UV_E052
+| BBG_B042
+|-
+| Armodullahan
+| Fossil Roo, Booby-Trapped road
+| BSC_FR_E081
+| BBG_B068
+|-
+| Armstrong
+| World Map, Brown forest
+| BSC_WM_1517
+| BBG_B142
+|-
+| Armstrong
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1520
+| BBG_B150
+|-
+| Armstrong
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1524
+| BBG_B158
+|-
+| Armstrong
+| World Map, Forgotten Continent, Dirt (Evening)
+| BSC_WM_1521
+| BBG_B134
+|-
+| Armstrong
+| World Map, Forgotten Continent, Grassland (Day)
+| BSC_WM_1518
+| BBG_B148
+|-
+| Armstrong
+| World Map, Forgotten Continent, Grassland (Evening)
+| BSC_WM_1519
+| BBG_B149
+|-
+| Armstrong
+| World Map, Forgotten Continent, Mountain (Day)
+| BSC_WM_1522
+| BBG_B139
+|-
+| Armstrong
+| World Map, Forgotten Continent, Mountain (Evening)
+| BSC_WM_1523
+| BBG_B151
+|-
+| Ash
+| Memoria, Familiar Past
+| BSC_CW_R019
+| BBG_B116
+|-
+| Ash
+| Memoria, Oblivion
+| BSC_CW_R006
+| BBG_B112
+|-
+| Ash
+| Memoria, Stairs of Time
+| BSC_CW_R002
+| BBG_B110
+|-
+| Axolotl
+| Qu Marsh
+| BSC_KM_R001
+| BBG_B011
+|-
+| Baku
+| Prima Vista, Cargo room in ruins
+| BSC_BR_E008
+| BBG_B012
+|-
+| Bandersnatch
+| Alexandria Castle, Queen's Chamber
+| BSC_AC_E028I
+| BBG_B066
+|-
+| Bandersnatch
+| World Map, Green forest
+| BSC_WM_0801
+| BBG_B136
+|-
+| Bandersnatch
+| World Map, Mist Continent, Mountain
+| BSC_WM_0800
+| BBG_B144
+|-
+| Bandersnatch
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0803
+| BBG_B125
+|-
+| Basilisk
+| Burmecia, Inside, House
+| BSC_BU_R012
+| BBG_B038
+|-
+| Basilisk
+| Burmecia, Inside, Uptown area
+| BSC_BU_R014
+| BBG_B040
+|-
+| Basilisk
+| Burmecia, Outside, Holy gate
+| BSC_BU_R013
+| BBG_B039
+|-
+| Basilisk
+| Burmecia, Outside, Street
+| BSC_BU_R010
+| BBG_B036
+|-
+| Basilisk
+| Burmecia, Outside, Uptown area
+| BSC_BU_R011
+| BBG_B037
+|-
+| Beatrix
+| Alexandria Castle, Queen's Chamber
+| BSC_AC_E077
+| BBG_B066
+|-
+| Beatrix
+| Burmecia, Outside, Beatrix battle
+| BSC_BU_E015
+| BBG_B041
+|-
+| Beatrix
+| Cleyra, Front of the Cathedral
+| BSC_CY_E022
+| BBG_B058
+|-
+| Behemoth
+| Memoria, Gaia's Birth
+| BSC_CW_R022
+| BBG_B166
+|-
+| Behemoth
+| Memoria, Hades & To the Origin
+| BSC_CW_R023
+| BBG_B168
+|-
+| Behemoth
+| Memoria, Portal
+| BSC_CW_R020
+| BBG_B118
+|-
+| Behemoth
+| Memoria, Stairs
+| BSC_CW_R032
+| BBG_B174
+|-
+| Behemoth
+| Memoria, Time Warp
+| BSC_CW_R021
+| BBG_B165
+|-
+| Behemoth
+| Treno, Battle arena
+| BSC_TR_E074D
+| BBG_B028
+|-
+| Black Waltz 2
+| Dali, Landing ground
+| BSC_AP_E012
+| BBG_B010
+|-
+| Black Waltz 3
+| Cargo Ship, Deck
+| BSC_CA_E013
+| BBG_B022
+|-
+| Black Waltz 3
+| Summit Station, Out of the Cable Car
+| BSC_SG_E016
+| BBG_B026
+|-
+| Blazer Beetle
+| World Map, Lost Continent, Dirt
+| BSC_WM_2214
+| BBG_B140
+|-
+| Blazer Beetle
+| World Map, Lost Continent, Snow
+| BSC_WM_2215
+| BBG_B141
+|-
+| Blazer Beetle ; Troll
+| World Map, Brown forest
+| BSC_WM_1202
+| BBG_B142
+|-
+| Blazer Beetle ; Troll
+| World Map, Outer Continent, Beach
+| BSC_WM_1203
+| BBG_B147
+|-
+| Blazer Beetle ; Troll
+| World Map, Outer Continent, Beach + Mist
+| BSC_WM_1207
+| BBG_B155
+|-
+| Blazer Beetle ; Troll
+| World Map, Outer Continent, Dirt
+| BSC_WM_1201
+| BBG_B146
+|-
+| Blazer Beetle ; Troll
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_1205
+| BBG_B153
+|-
+| Blazer Beetle ; Troll
+| World Map, Outer Continent, Grassland
+| BSC_WM_1200
+| BBG_B145
+|-
+| Bomb
+| World Map, Green forest
+| BSC_WM_0601
+| BBG_B136
+|-
+| Bomb ; Steiner
+| Prima Vista, Stage (Night)
+| BSC_TH_E005
+| BBG_B004
+|-
+| Cactuar
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1504
+| BBG_B150
+|-
+| Cactuar
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1512
+| BBG_B158
+|-
+| Cactuar
+| World Map, Forgotten Continent, Dirt (Evening)
+| BSC_WM_1505
+| BBG_B134
+|-
+| Cactuar
+| World Map, Forgotten Continent, Dirt (Evening) + Mist
+| BSC_WM_1513
+| BBG_B159
+|-
+| Cactuar
+| World Map, Outer Continent, Dirt
+| BSC_WM_1134
+| BBG_B146
+|-
+| Cactuar
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_1135
+| BBG_B153
+|-
+| Carrion Worm
+| Cleyra's Trunk, Inside, Sandfall
+| BSC_GT_R017
+| BBG_B052
+|-
+| Carrion Worm
+| Cleyra's Trunk, Inside, Trunk forest
+| BSC_GT_R018
+| BBG_B053
+|-
+| Carve Spider ; Axe Beak
+| World Map, Green forest
+| BSC_WM_0605
+| BBG_B136
+|-
+| Carve Spider ; Axe Beak
+| World Map, Mist Continent, Mountain
+| BSC_WM_0604
+| BBG_B144
+|-
+| Carve Spider ; Axe Beak
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0606
+| BBG_B125
+|-
+| Carve Spider ; Trick Sparrow
+| World Map, Green forest
+| BSC_WM_0403
+| BBG_B136
+|-
+| Carve Spider ; Trick Sparrow
+| World Map, Mist Continent, Grassland (Evening)
+| BSC_WM_0401
+| BBG_B132
+|-
+| Carve Spider ; Trick Sparrow
+| World Map, Mist Continent, Grassland (Night)
+| BSC_WM_0402
+| BBG_B131
+|-
+| Carve Spider ; Trick Sparrow
+| World Map, Mist Continent, Mountain
+| BSC_WM_0400
+| BBG_B144
+|-
+| Carve Spider ; Trick Sparrow
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0404
+| BBG_B125
+|-
+| Catoblepas
+| Treno, Battle arena
+| BSC_TR_E074B
+| BBG_B028
+|-
+| Catoblepas
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1528
+| BBG_B150
+|-
+| Catoblepas
+| World Map, Forgotten Continent, Dirt (Evening)
+| BSC_WM_1529
+| BBG_B134
+|-
+| Catoblepas
+| World Map, Forgotten Continent, Mountain (Day)
+| BSC_WM_1530
+| BBG_B139
+|-
+| Catoblepas
+| World Map, Forgotten Continent, Mountain (Evening)
+| BSC_WM_1531
+| BBG_B151
+|-
+| Cerberus
+| Ipsen's Castle, Hall
+| BSC_IP_R012
+| BBG_B106
+|-
+| Cerberus
+| Ipsen's Castle, Stairwell
+| BSC_IP_R013
+| BBG_B107
+|-
+| Chimera
+| Memoria, Entrance & Recollection
+| BSC_CW_R001
+| BBG_B109
+|-
+| Chimera
+| Memoria, Recollection (Rainy)
+| BSC_CW_R017
+| BBG_B113
+|-
+| Chimera
+| Memoria, Ruins
+| BSC_CW_R018
+| BBG_B115
+|-
+| Chimera
+| Memoria, World Fusion
+| BSC_CW_R010
+| BBG_B117
+|-
+| Clipper
+| World Map, Marsh
+| BSC_WM_0232
+| BBG_B135
+|-
+| Clipper
+| World Map, Marsh + Mist
+| BSC_WM_0233
+| BBG_B126
+|-
+| Crawler
+| Gargan Roo, Hall
+| BSC_GR_R000
+| BBG_B060
+|-
+| Crawler
+| Gargan Roo, Platform
+| BSC_GR_R001
+| BBG_B061
+|-
+| Deathguise
+| Crystal World, Deathguise battle
+| BSC_CW_E066
+| BBG_B170
+|-
+| Dendrobium
+| Evil Forest, Dark way
+| BSC_EF_R003
+| BBG_B014
+|-
+| Dendrobium
+| Evil Forest, Light clearing
+| BSC_EF_R002
+| BBG_B013
+|-
+| Dracozombie
+| Iifa Tree, Inside, Leaf elevator
+| BSC_IF_R004
+| BBG_B082
+|-
+| Dracozombie
+| Iifa Tree, Inside, Root
+| BSC_IF_R002
+| BBG_B080
+|-
+| Dracozombie
+| Iifa Tree, Outside, Root
+| BSC_IF_R003
+| BBG_B081
+|-
+| Dracozombie
+| World Map, Black forest
+| BSC_WM_1128
+| BBG_B154
+|-
+| Dracozombie
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1536
+| BBG_B158
+|-
+| Dracozombie
+| World Map, Forgotten Continent, Dirt (Evening) + Mist
+| BSC_WM_1537
+| BBG_B159
+|-
+| Dracozombie
+| World Map, Forgotten Continent, Grassland (Day) + Mist
+| BSC_WM_1534
+| BBG_B156
+|-
+| Dracozombie
+| World Map, Forgotten Continent, Grassland (Evening) + Mist
+| BSC_WM_1535
+| BBG_B157
+|-
+| Dracozombie
+| World Map, Forgotten Continent, Mountain (Day) + Mist
+| BSC_WM_1538
+| BBG_B160
+|-
+| Dracozombie
+| World Map, Forgotten Continent, Mountain (Evening) + Mist
+| BSC_WM_1539
+| BBG_B161
+|-
+| Dracozombie
+| World Map, Green forest + Mist
+| BSC_WM_1810
+| BBG_B127
+|-
+| Dracozombie
+| World Map, Lost Continent, Dirt + Mist
+| BSC_WM_1913
+| BBG_B162
+|-
+| Dracozombie
+| World Map, Marsh + Mist
+| BSC_WM_1125
+| BBG_B126
+|-
+| Dracozombie
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_1818
+| BBG_B125
+|-
+| Dracozombie
+| World Map, Outer Continent, Beach + Mist
+| BSC_WM_1129
+| BBG_B155
+|-
+| Dracozombie
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_1127
+| BBG_B153
+|-
+| Dracozombie
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1126
+| BBG_B152
+|-
+| Dragonfly
+| Cleyra's Trunk, Inside, Platform with less sand
+| BSC_GT_R010
+| BBG_B051
+|-
+| Dragonfly
+| Cleyra's Trunk, Inside, Sandfall
+| BSC_GT_R011
+| BBG_B052
+|-
+| Dragonfly
+| Cleyra's Trunk, Inside, Sand-full room
+| BSC_GT_R008
+| BBG_B049
+|-
+| Dragonfly
+| Cleyra's Trunk, Inside, Trunk forest
+| BSC_GT_R012
+| BBG_B053
+|-
+| Dragonfly
+| Cleyra's Trunk, Outside, Ladder (Clear sky)
+| BSC_GT_R014
+| BBG_B059
+|-
+| Dragonfly
+| Cleyra's Trunk, Outside, Ladder (Tempest)
+| BSC_GT_R013
+| BBG_B054
+|-
+| Dragonfly
+| Cleyra's Trunk, Outside, Rise (Tempest)
+| BSC_GT_R009
+| BBG_B050
+|-
+| Dragonfly
+| Gargan Roo, Platform
+| BSC_GR_R002
+| BBG_B061
+|-
+| Drakan
+| Desert Palace, Fire chamber
+| BSC_SP_R008
+| BBG_B094
+|-
+| Drakan
+| Desert Palace, Library
+| BSC_SP_R009
+| BBG_B095
+|-
+| Drakan
+| Desert Palace, Stairwell
+| BSC_SP_R007
+| BBG_B093
+|-
+| Earth Guardian
+| Earth Shrine
+| BSC_ES_E058
+| BBG_B100
+|-
+| Epitaph ; Amarant
+| Oeilvert, Grand Hall
+| BSC_UV_R012
+| BBG_B032
+|-
+| Epitaph ; Dagger
+| Oeilvert, Grand Hall
+| BSC_UV_R010
+| BBG_B032
+|-
+| Epitaph ; Eiko
+| Oeilvert, Hall
+| BSC_UV_R008
+| BBG_B031
+|-
+| Epitaph ; Freya
+| Oeilvert, Hall
+| BSC_UV_R009
+| BBG_B031
+|-
+| Epitaph ; Quina
+| Oeilvert, Star display
+| BSC_UV_R015
+| BBG_B033
+|-
+| Epitaph ; Steiner
+| Oeilvert, Hall
+| BSC_UV_R007
+| BBG_B031
+|-
+| Epitaph ; Vivi
+| Oeilvert, Grand Hall
+| BSC_UV_R011
+| BBG_B032
+|-
+| Epitaph ; Zidane
+| Oeilvert, Star display
+| BSC_UV_R013
+| BBG_B033
+|-
+| Fang
+| Lindblum, Business District
+| BSC_LB_E080H
+| BBG_B023
+|-
+| Fang
+| Lindblum, Industrial District
+| BSC_LB_E080J
+| BBG_B025
+|-
+| Fang
+| Lindblum, Theater District
+| BSC_LB_E080I
+| BBG_B024
+|-
+| Feather Circle
+| Fossil Roo, Road accross water
+| BSC_FR_R008
+| BBG_B069
+|-
+| Feather Circle
+| World Map, Lost Continent, Snow
+| BSC_WM_1411
+| BBG_B141
+|-
+| Feather Circle
+| World Map, Lost Continent, Snow
+| BSC_WM_1429
+| BBG_B141
+|-
+| Feather Circle
+| World Map, Lost Continent, Snow + Mist
+| BSC_WM_1416
+| BBG_B163
+|-
+| Feather Circle
+| World Map, Lost Continent, Snow + Mist
+| BSC_WM_1430
+| BBG_B163
+|-
+| Flan ; Cave Imp
+| Ice Cavern, First fields
+| BSC_IC_R000
+| BBG_B017
+|-
+| Flan ; Cave Imp
+| Ice Cavern, Icicle fields
+| BSC_IC_R001
+| BBG_B018
+|-
+| Flan ; Cave Imp
+| Ice Cavern, Road to waterfall
+| BSC_IC_R003
+| BBG_B020
+|-
+| Flan ; Cave Imp
+| Ice Cavern, Waterfall
+| BSC_IC_R002
+| BBG_B019
+|-
+| Gargoyle ; Agares
+| Ipsen's Castle, Hall
+| BSC_IP_R009
+| BBG_B106
+|-
+| Gargoyle ; Agares
+| Ipsen's Castle, Mirrors' room
+| BSC_IP_R011
+| BBG_B108
+|-
+| Gargoyle ; Agares
+| Ipsen's Castle, Stairwell
+| BSC_IP_R010
+| BBG_B107
+|-
+| Garland
+| Pandemonium, Top of Pandemonium
+| BSC_PD_E078
+| BBG_B105
+|-
+| Garuda
+| World Map, Green forest
+| BSC_WM_1604
+| BBG_B136
+|-
+| Garuda
+| World Map, Green forest
+| BSC_WM_1606
+| BBG_B136
+|-
+| Garuda ; Feather Circle
+| Esto Gaza, Entrance
+| BSC_EG_R000
+| BBG_B043
+|-
+| Garuda ; Feather Circle
+| Esto Gaza, Gulug's Gate
+| BSC_EG_R001
+| BBG_B044
+|-
+| Garuda ; Feather Circle
+| Oeilvert, Grand Hall
+| BSC_AC_E085B
+| BBG_B032
+|-
+| Ghost
+| Dali, Underground, Path
+| BSC_UF_R003
+| BBG_B046
+|-
+| Ghost
+| Dali, Underground, Production area
+| BSC_UF_R002
+| BBG_B045
+|-
+| Ghost
+| World Map, Green forest
+| BSC_WM_0411
+| BBG_B136
+|-
+| Ghost
+| World Map, Mist Continent, Grassland (Evening)
+| BSC_WM_0409
+| BBG_B132
+|-
+| Ghost
+| World Map, Mist Continent, Grassland (Night)
+| BSC_WM_0410
+| BBG_B131
+|-
+| Ghost
+| World Map, Mist Continent, Mountain
+| BSC_WM_0408
+| BBG_B144
+|-
+| Ghost
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0412
+| BBG_B125
+|-
+| Ghost ; Ladybug
+| World Map, Green forest + Mist
+| BSC_WM_0222
+| BBG_B127
+|-
+| Ghost ; Ladybug
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0220
+| BBG_B121
+|-
+| Ghost ; Ladybug
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0229
+| BBG_B125
+|-
+| Gigan Octopus
+| World Map, Lost Continent, Beach
+| BSC_WM_1920
+| BBG_B143
+|-
+| Gigan Octopus
+| World Map, Lost Continent, Beach + Mist
+| BSC_WM_1919
+| BBG_B164
+|-
+| Gigan Octopus
+| World Map, Mist Continent, Beach
+| BSC_WM_0900
+| BBG_B137
+|-
+| Gigan Octopus
+| World Map, Mist Continent, Beach + Mist
+| BSC_WM_0901
+| BBG_B128
+|-
+| Gigan Octopus
+| World Map, Outer Continent, Beach
+| BSC_WM_2116
+| BBG_B147
+|-
+| Gigan Octopus
+| World Map, Outer Continent, Beach + Mist
+| BSC_WM_2115
+| BBG_B155
+|-
+| Gigan Toad ; Gigan Toad
+| Qu Marsh
+| BSC_KM_R002
+| BBG_B011
+|-
+| Gimme Cat
+| World Map, Green forest
+| BSC_WM_1821
+| BBG_B136
+|-
+| Gimme Cat
+| World Map, Green forest + Mist
+| BSC_WM_1824
+| BBG_B127
+|-
+| Gimme Cat
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_1819
+| BBG_B130
+|-
+| Gimme Cat
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_1822
+| BBG_B121
+|-
+| Gimme Cat
+| World Map, Mist Continent, Mountain
+| BSC_WM_1820
+| BBG_B144
+|-
+| Gimme Cat
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_1823
+| BBG_B125
+|-
+| Gizamaluke
+| Gizamaluke's Grotto, Gizamaluke
+| BSC_GZ_E014
+| BBG_B030
+|-
+| Gnoll ; Dummy
+| Mountain Path, Bridge
+| BSC_CM_R005
+| BBG_B075
+|-
+| Gnoll ; Dummy
+| Mountain Path, Closed ground
+| BSC_CM_R003
+| BBG_B073
+|-
+| Gnoll ; Dummy
+| Mountain Path, Opened ground
+| BSC_CM_R004
+| BBG_B074
+|-
+| Goblin ; Fang
+| Evil Forest, Dark way
+| BSC_EF_R005
+| BBG_B014
+|-
+| Goblin ; Fang
+| Evil Forest, Light clearing
+| BSC_EF_R004
+| BBG_B013
+|-
+| Goblin ; Fang
+| Evil Forest, Light clearing
+| BSC_EF_R007
+| BBG_B013
+|-
+| Goblin Mage
+| World Map, Outer Continent, Dirt
+| BSC_WM_1131
+| BBG_B146
+|-
+| Goblin Mage
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_1133
+| BBG_B153
+|-
+| Goblin Mage
+| World Map, Outer Continent, Grassland
+| BSC_WM_1130
+| BBG_B145
+|-
+| Goblin Mage
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1132
+| BBG_B152
+|-
+| Grand Dragon
+| World Map, Black forest
+| BSC_WM_1408
+| BBG_B154
+|-
+| Grand Dragon
+| World Map, Brown forest
+| BSC_WM_1403
+| BBG_B142
+|-
+| Grand Dragon
+| World Map, Green forest
+| BSC_WM_1001
+| BBG_B136
+|-
+| Grand Dragon
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_1431
+| BBG_B130
+|-
+| Grand Dragon
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_1808
+| BBG_B121
+|-
+| Grand Dragon
+| World Map, Mist Continent, Mountain
+| BSC_WM_1000
+| BBG_B144
+|-
+| Grand Dragon
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_1002
+| BBG_B125
+|-
+| Grand Dragon
+| World Map, Outer Continent, Dirt
+| BSC_WM_1402
+| BBG_B146
+|-
+| Grand Dragon
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_1407
+| BBG_B153
+|-
+| Grand Dragon
+| World Map, Outer Continent, Grassland
+| BSC_WM_1401
+| BBG_B145
+|-
+| Grand Dragon
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1406
+| BBG_B152
+|-
+| Griffin
+| Fossil Roo, Booby-Trapped road
+| BSC_FR_R001
+| BBG_B068
+|-
+| Griffin
+| Fossil Roo, Path of dirt with few scaffolding
+| BSC_FR_R005
+| BBG_B072
+|-
+| Griffin
+| Fossil Roo, Stone platform
+| BSC_FR_R003
+| BBG_B070
+|-
+| Griffin
+| Fossil Roo, Underground lake
+| BSC_FR_R004
+| BBG_B071
+|-
+| Griffin
+| Fossil Roo, Upper level
+| BSC_FR_R000
+| BBG_B067
+|-
+| Griffin
+| Treno, Battle arena
+| BSC_TR_E074A
+| BBG_B028
+|-
+| Griffin
+| World Map, Black forest
+| BSC_WM_1108
+| BBG_B154
+|-
+| Griffin
+| World Map, Brown forest
+| BSC_WM_1103
+| BBG_B142
+|-
+| Griffin
+| World Map, Marsh
+| BSC_WM_1100
+| BBG_B135
+|-
+| Griffin
+| World Map, Marsh + Mist
+| BSC_WM_1105
+| BBG_B126
+|-
+| Griffin
+| World Map, Outer Continent, Beach
+| BSC_WM_1104
+| BBG_B147
+|-
+| Griffin
+| World Map, Outer Continent, Beach + Mist
+| BSC_WM_1109
+| BBG_B155
+|-
+| Griffin
+| World Map, Outer Continent, Dirt
+| BSC_WM_1102
+| BBG_B146
+|-
+| Griffin
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_1107
+| BBG_B153
+|-
+| Griffin
+| World Map, Outer Continent, Grassland
+| BSC_WM_1101
+| BBG_B145
+|-
+| Griffin
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1106
+| BBG_B152
+|-
+| Grimlock ; Grimlock
+| Desert Palace, Dock
+| BSC_SP_R016
+| BBG_B092
+|-
+| Grimlock ; Grimlock
+| Desert Palace, Sanctum
+| BSC_SP_R015
+| BBG_B091
+|-
+| Grimlock ; Grimlock
+| Desert Palace, Stairwell
+| BSC_SP_R017
+| BBG_B093
+|-
+| Grimlock ; Grimlock
+| World Map, Brown forest
+| BSC_WM_1710
+| BBG_B142
+|-
+| Grimlock ; Grimlock
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1713
+| BBG_B150
+|-
+| Grimlock ; Grimlock
+| World Map, Forgotten Continent, Dirt (Evening)
+| BSC_WM_1712
+| BBG_B134
+|-
+| Grimlock ; Grimlock
+| World Map, Forgotten Continent, Dirt (Evening) + Mist
+| BSC_WM_1717
+| BBG_B159
+|-
+| Grimlock ; Grimlock
+| World Map, Forgotten Continent, Grassland (Evening)
+| BSC_WM_1711
+| BBG_B149
+|-
+| Grimlock ; Grimlock
+| World Map, Forgotten Continent, Grassland (Evening) + Mist
+| BSC_WM_1716
+| BBG_B157
+|-
+| Grimlock ; Grimlock
+| World Map, Green forest
+| BSC_WM_1802
+| BBG_B136
+|-
+| Grimlock ; Grimlock
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_1800
+| BBG_B130
+|-
+| Grimlock ; Grimlock
+| World Map, Mist Continent, Mountain
+| BSC_WM_1816
+| BBG_B144
+|-
+| Hades
+| Memoria, Hades & To the Origin
+| BSC_CW_E0XX
+| BBG_B168
+|-
+| Hecteyes
+| Terra, Bran Bal's stairways
+| BSC_BB_R000
+| BBG_B048
+|-
+| Hecteyes
+| Terra, Bridge
+| BSC_TA_R001
+| BBG_B098
+|-
+| Hecteyes
+| Terra, Path
+| BSC_TA_R000
+| BBG_B097
+|-
+| Hecteyes
+| Terra, Tree
+| BSC_TA_R002
+| BBG_B099
+|-
+| Hecteyes
+| World Map, Black forest
+| BSC_WM_1916
+| BBG_B154
+|-
+| Hecteyes
+| World Map, Black forest
+| BSC_WM_2114
+| BBG_B154
+|-
+| Hecteyes
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1544
+| BBG_B158
+|-
+| Hecteyes
+| World Map, Forgotten Continent, Dirt (Evening) + Mist
+| BSC_WM_1545
+| BBG_B159
+|-
+| Hecteyes
+| World Map, Forgotten Continent, Mountain (Day) + Mist
+| BSC_WM_1546
+| BBG_B160
+|-
+| Hecteyes
+| World Map, Forgotten Continent, Mountain (Evening) + Mist
+| BSC_WM_1547
+| BBG_B161
+|-
+| Hecteyes
+| World Map, Lost Continent, Dirt + Mist
+| BSC_WM_1917
+| BBG_B162
+|-
+| Hecteyes
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_2113
+| BBG_B153
+|-
+| Hecteyes
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_2112
+| BBG_B152
+|-
+| Hedgehog Pie ; Abomination
+| World Map, Mist Continent, Grassland (Evening) + Mist
+| BSC_WM_0910
+| BBG_B123
+|-
+| Hedgehog Pie ; Abomination
+| World Map, Mist Continent, Grassland (Night) + Mist
+| BSC_WM_0911
+| BBG_B122
+|-
+| Hedgehog Pie ; Vice
+| World Map, Mist Continent, Grassland (Evening)
+| BSC_WM_0904
+| BBG_B132
+|-
+| Hedgehog Pie ; Vice
+| World Map, Mist Continent, Grassland (Night)
+| BSC_WM_0905
+| BBG_B131
+|-
+| Hilgigars
+| Mountain Path, Opened ground
+| BSC_CM_E051
+| BBG_B074
+|-
+| Hornet
+| Gizamaluke's Grotto, Hall
+| BSC_GZ_R000
+| BBG_B029
+|-
+| Iron Man
+| Memoria, Birth
+| BSC_CW_R009
+| BBG_B119
+|-
+| Iron Man
+| Memoria, Entrance & Recollection
+| BSC_CW_R000
+| BBG_B109
+|-
+| Iron Man
+| Memoria, Recollection (Rainy)
+| BSC_CW_R003
+| BBG_B113
+|-
+| Iron Man
+| Memoria, Ruins
+| BSC_CW_R007
+| BBG_B115
+|-
+| Iron Man
+| Memoria, World Fusion
+| BSC_CW_R008
+| BBG_B117
+|-
+| Ironite
+| Burmecia, Outside, Holy gate
+| BSC_BU_R008
+| BBG_B039
+|-
+| Ironite
+| Burmecia, Outside, Street
+| BSC_BU_R005
+| BBG_B036
+|-
+| Ironite
+| Burmecia, Outside, Uptown area
+| BSC_BU_R006
+| BBG_B037
+|-
+| Ironite
+| World Map, Mist Continent, Beach
+| BSC_WM_0704
+| BBG_B137
+|-
+| Ironite
+| World Map, Mist Continent, Beach + Mist
+| BSC_WM_0709
+| BBG_B128
+|-
+| Ironite
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0700
+| BBG_B130
+|-
+| Ironite
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0705
+| BBG_B121
+|-
+| Ironite
+| World Map, Mist Continent, Grassland (Evening)
+| BSC_WM_0701
+| BBG_B132
+|-
+| Ironite
+| World Map, Mist Continent, Grassland (Evening) + Mist
+| BSC_WM_0706
+| BBG_B123
+|-
+| Jabberwock
+| World Map, Black forest
+| BSC_WM_1509
+| BBG_B154
+|-
+| Jabberwock
+| World Map, Brown forest
+| BSC_WM_1501
+| BBG_B142
+|-
+| Jabberwock
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1502
+| BBG_B150
+|-
+| Jabberwock
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1550
+| BBG_B150
+|-
+| Jabberwock
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1510
+| BBG_B158
+|-
+| Jabberwock
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1903
+| BBG_B158
+|-
+| Jabberwock
+| World Map, Forgotten Continent, Grassland (Evening)
+| BSC_WM_1503
+| BBG_B149
+|-
+| Jabberwock
+| World Map, Forgotten Continent, Grassland (Evening) + Mist
+| BSC_WM_1511
+| BBG_B157
+|-
+| King Leo ; Zenero ; Benero
+| Prima Vista, Stage (Evening)
+| BSC_TH_E002
+| BBG_B003
+|-
+| Kraken
+| Crystal World, Blue battlefied
+| BSC_CW_R026
+| BBG_B169
+|-
+| Kraken
+| Crystal World, Red battlefield
+| BSC_CW_R030
+| BBG_B175
+|-
+| Kraken ; Right tentacle ; Left tentacle
+| Memoria, Ocean
+| BSC_CW_E063
+| BBG_B120
+|-
+| Kuja ; Trance Kuja
+| Pandemonium, Top of Pandemonium
+| BSC_PD_E079
+| BBG_B105
+|-
+| Ladybug
+| World Map, Black forest
+| BSC_WM_1118
+| BBG_B154
+|-
+| Ladybug
+| World Map, Brown forest
+| BSC_WM_1113
+| BBG_B142
+|-
+| Ladybug
+| World Map, Green forest
+| BSC_WM_0218
+| BBG_B136
+|-
+| Ladybug
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0216
+| BBG_B130
+|-
+| Ladybug
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0234
+| BBG_B121
+|-
+| Ladybug
+| World Map, Mist Continent, Mountain
+| BSC_WM_0228
+| BBG_B144
+|-
+| Ladybug
+| World Map, Outer Continent, Grassland
+| BSC_WM_1111
+| BBG_B145
+|-
+| Ladybug
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1116
+| BBG_B152
+|-
+| Lamia
+| Gizamaluke's Grotto, Hall
+| BSC_GZ_R001
+| BBG_B029
+|-
+| Land Worm
+| World Map, Sand desert
+| BSC_WM_1420
+| BBG_B138
+|-
+| Land Worm
+| World Map, Sand desert + Mist
+| BSC_WM_1421
+| BBG_B129
+|-
+| Lani
+| Fossil Roo, Upper level
+| BSC_FR_E033
+| BBG_B067
+|-
+| Lich
+| Crystal World, Blue battlefied
+| BSC_CW_R027
+| BBG_B169
+|-
+| Lich
+| Crystal World, Red battlefield
+| BSC_CW_R031
+| BBG_B175
+|-
+| Lich
+| Memoria, Gate to Space
+| BSC_CW_E061
+| BBG_B167
+|-
+| Lizard Man ; Axe Beak
+| World Map, Green forest
+| BSC_WM_0303
+| BBG_B136
+|-
+| Lizard Man ; Axe Beak
+| World Map, Mist Continent, Dirt
+| BSC_WM_0302
+| BBG_B133
+|-
+| Lizard Man ; Axe Beak
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0301
+| BBG_B130
+|-
+| Lizard Man ; Axe Beak
+| World Map, Mist Continent, Mountain
+| BSC_WM_0300
+| BBG_B144
+|-
+| Lizard Man ; Skeleton
+| World Map, Green forest + Mist
+| BSC_WM_0308
+| BBG_B127
+|-
+| Lizard Man ; Skeleton
+| World Map, Mist Continent, Dirt + Mist
+| BSC_WM_0307
+| BBG_B124
+|-
+| Lizard Man ; Skeleton
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0306
+| BBG_B121
+|-
+| Lizard Man ; Skeleton
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0305
+| BBG_B125
+|-
+| Magic Vice
+| Burmecia, Outside, Holy gate
+| BSC_BU_R017
+| BBG_B039
+|-
+| Magic Vice
+| Burmecia, Outside, Street
+| BSC_BU_R015
+| BBG_B036
+|-
+| Magic Vice
+| Burmecia, Outside, Uptown area
+| BSC_BU_R016
+| BBG_B037
+|-
+| Malboro
+| Pandemonium, Elevator
+| BSC_PD_R006
+| BBG_B103
+|-
+| Malboro
+| Pandemonium, Hall (Metallic gates)
+| BSC_PD_R004
+| BBG_B101
+|-
+| Malboro
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_R005
+| BBG_B102
+|-
+| Malboro
+| Pandemonium, Teleportation maze
+| BSC_PD_R007
+| BBG_B104
+|-
+| Malboro
+| World Map, Black forest
+| BSC_WM_1715
+| BBG_B154
+|-
+| Malboro
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_1825
+| BBG_B121
+|-
+| Maliris
+| Crystal World, Blue battlefied
+| BSC_CW_R024
+| BBG_B169
+|-
+| Maliris
+| Crystal World, Red battlefield
+| BSC_CW_R028
+| BBG_B175
+|-
+| Maliris
+| Memoria, Outer Path
+| BSC_CW_E062
+| BBG_B111
+|-
+| Mandragora
+| World Map, Green forest
+| BSC_WM_0230
+| BBG_B136
+|-
+| Mandragora
+| World Map, Green forest + Mist
+| BSC_WM_0231
+| BBG_B127
+|-
+| Masked Man ; Baku
+| Prima Vista, Cargo room
+| BSC_TH_E001
+| BBG_B001
+|-
+| Meltigemini
+| Mount Gulug, Extraction circle
+| BSC_GV_E054
+| BBG_B090
+|-
+| Mimic ; Magic Vice
+| Burmecia, Inside, House
+| BSC_BU_R002
+| BBG_B038
+|-
+| Mimic ; Magic Vice
+| Burmecia, Inside, Uptown area
+| BSC_BU_R004
+| BBG_B040
+|-
+| Mistodon
+| Alexandria, Main Street (Night)
+| BSC_AT_E040A
+| BBG_B005
+|-
+| Mistodon
+| Alexandria, Square (Night)
+| BSC_AT_E040B
+| BBG_B006
+|-
+| Mistodon
+| Iifa Tree, Outside, Slippery root
+| BSC_IF_E087
+| BBG_B079
+|-
+| Mistodon
+| Iifa Tree, Outside, Trunk
+| BSC_IF_E088
+| BBG_B078
+|-
+| Mistodon
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_9906
+| BBG_B158
+|-
+| Mistodon
+| World Map, Lost Continent, Snow + Mist
+| BSC_WM_9907
+| BBG_B163
+|-
+| Mistodon
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_9904
+| BBG_B121
+|-
+| Mistodon
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_9905
+| BBG_B153
+|-
+| Mover ; Mover ; Mover
+| Pandemonium, Hall (Metallic gates)
+| BSC_PD_R000
+| BBG_B101
+|-
+| Mover ; Mover ; Mover
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_R001
+| BBG_B102
+|-
+| Mover ; Mover ; Mover
+| Terra, Bridge
+| BSC_TA_R004
+| BBG_B098
+|-
+| Mover ; Mover ; Mover
+| Terra, Path
+| BSC_TA_R003
+| BBG_B097
+|-
+| Mover ; Mover ; Mover
+| Terra, Tree
+| BSC_TA_R005
+| BBG_B099
+|-
+| Mu
+| Lindblum, Business District
+| BSC_LB_E080B
+| BBG_B023
+|-
+| Mu
+| Lindblum, Industrial District
+| BSC_LB_E080D
+| BBG_B025
+|-
+| Mu
+| Lindblum, Theater District
+| BSC_LB_E080C
+| BBG_B024
+|-
+| Mu
+| World Map, Green forest
+| BSC_WM_0003
+| BBG_B136
+|-
+| Mu
+| World Map, Green forest + Mist
+| BSC_WM_0001
+| BBG_B127
+|-
+| Mu
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0002
+| BBG_B130
+|-
+| Mu
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0000
+| BBG_B121
+|-
+| Mu
+| World Map, Mist Continent, Mountain
+| BSC_WM_0011
+| BBG_B144
+|-
+| Mu
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0010
+| BBG_B125
+|-
+| Mu
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0102
+| BBG_B125
+|-
+| Myconid
+| Dead Forest
+| BSC_BV_R000
+| BBG_B047
+|-
+| Myconid
+| Iifa Tree, Inside, Stone elevator
+| BSC_IF_R001
+| BBG_B077
+|-
+| Myconid
+| Iifa Tree, Outside, Root with Mist
+| BSC_IF_R000
+| BBG_B076
+|-
+| Necron ; Dummy
+| Crystal World, Necron battle
+| BSC_CW_E086
+| BBG_B172
+|-
+| Nova Dragon
+| Memoria, Nova Dragon battle
+| BSC_CW_E060
+| BBG_B007
+|-
+| Nymph
+| World Map, Black forest
+| BSC_WM_1311
+| BBG_B154
+|-
+| Nymph
+| World Map, Brown forest
+| BSC_WM_1308
+| BBG_B142
+|-
+| Nymph
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0511
+| BBG_B130
+|-
+| Nymph
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0516
+| BBG_B121
+|-
+| Nymph
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0517
+| BBG_B121
+|-
+| Nymph
+| World Map, Mist Continent, Mountain
+| BSC_WM_0510
+| BBG_B144
+|-
+| Nymph
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0515
+| BBG_B125
+|-
+| Nymph
+| World Map, Outer Continent, Grassland
+| BSC_WM_1306
+| BBG_B145
+|-
+| Nymph
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1309
+| BBG_B152
+|-
+| Ochu ; Dummy
+| Mountain Path, Bridge
+| BSC_CM_R002
+| BBG_B075
+|-
+| Ochu ; Dummy
+| Mountain Path, Closed ground
+| BSC_CM_R000
+| BBG_B073
+|-
+| Ochu ; Dummy
+| Mountain Path, Opened ground
+| BSC_CM_R001
+| BBG_B074
+|-
+| Ogre
+| Desert Palace, Dock
+| BSC_SP_R018
+| BBG_B092
+|-
+| Ogre
+| Oeilvert, Hall
+| BSC_UV_R001
+| BBG_B031
+|-
+| Ogre
+| Oeilvert, Outside
+| BSC_UV_R000
+| BBG_B027
+|-
+| Ogre
+| Oeilvert, Star display
+| BSC_UV_R003
+| BBG_B033
+|-
+| Ogre
+| World Map, Outer Continent, Dirt
+| BSC_WM_2212
+| BBG_B146
+|-
+| Ogre
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_2213
+| BBG_B153
+|-
+| Ozma
+| Chocobo's Air Garden
+| BSC_CH_E093
+| BBG_B176
+|-
+| Ozma
+| Chocobo's Air Garden
+| BSC_CH_E093B
+| BBG_B176
+|-
+| Plant Brain
+| Evil Forest, Plant Brain battle
+| BSC_EF_E009
+| BBG_B015
+|-
+| Plant Spider
+| Evil Forest, Dark clearing
+| BSC_EF_E010
+| BBG_B016
+|-
+| Prison Cage ; Garnet
+| Evil Forest, Light clearing
+| BSC_EF_E006
+| BBG_B013
+|-
+| Prison Cage ; Vivi
+| Evil Forest, Light clearing
+| BSC_EF_E007
+| BBG_B013
+|-
+| Python ; Carve Spider
+| World Map, Green forest
+| BSC_WM_0105
+| BBG_B136
+|-
+| Python ; Carve Spider
+| World Map, Mist Continent, Mountain
+| BSC_WM_0104
+| BBG_B144
+|-
+| Python ; Carve Spider
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0106
+| BBG_B125
+|-
+| Python ; Goblin
+| World Map, Green forest
+| BSC_WM_0007
+| BBG_B136
+|-
+| Python ; Goblin
+| World Map, Green forest + Mist
+| BSC_WM_0005
+| BBG_B127
+|-
+| Python ; Goblin
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0006
+| BBG_B130
+|-
+| Python ; Goblin
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0004
+| BBG_B121
+|-
+| Python ; Goblin
+| World Map, Mist Continent, Mountain
+| BSC_WM_0008
+| BBG_B144
+|-
+| Python ; Goblin
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0009
+| BBG_B125
+|-
+| Quale
+| Qu Marsh
+| BSC_KM_E073
+| BBG_B011
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Black forest
+| BSC_WM_1914
+| BBG_B154
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Black forest
+| BSC_WM_9902
+| BBG_B154
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Brown forest
+| BSC_WM_1918
+| BBG_B142
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Brown forest
+| BSC_WM_9903
+| BBG_B142
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Green forest
+| BSC_WM_1418
+| BBG_B136
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Green forest
+| BSC_WM_9901
+| BBG_B136
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Green forest + Mist
+| BSC_WM_1413
+| BBG_B127
+|-
+| Ragtime Mouse ; True ; False
+| World Map, Green forest + Mist
+| BSC_WM_9900
+| BBG_B127
+|-
+| Ralvuimago
+| Gargan Roo, Gargan path
+| BSC_GR_E032
+| BBG_B062
+|-
+| Ralvurahva
+| Gargan Roo, Gargan path
+| BSC_GR_E017
+| BBG_B062
+|-
+| Red Dragon
+| Mount Gulug, Rectangular room
+| BSC_GV_E089A
+| BBG_B087
+|-
+| Red Dragon
+| Mount Gulug, Ruined room with stairways
+| BSC_GV_E089B
+| BBG_B088
+|-
+| Red Dragon
+| Mount Gulug, Well's bottom
+| BSC_GV_E089C
+| BBG_B089
+|-
+| Ring Leader
+| Terra, Bran Bal's stairways
+| BSC_BB_R001
+| BBG_B048
+|-
+| Ring Leader
+| Terra, Bridge
+| BSC_TA_R007
+| BBG_B098
+|-
+| Ring Leader
+| Terra, Path
+| BSC_TA_R006
+| BBG_B097
+|-
+| Ring Leader
+| Terra, Tree
+| BSC_TA_R008
+| BBG_B099
+|-
+| Sahagin
+| Qu Marsh
+| BSC_KM_R000
+| BBG_B011
+|-
+| Sand Golem ; Core
+| Cleyra's Trunk, Inside, Sandfall
+| BSC_GT_R006
+| BBG_B052
+|-
+| Sand Golem ; Core
+| Cleyra's Trunk, Inside, Sand-full room
+| BSC_GT_R004
+| BBG_B049
+|-
+| Sand Golem ; Core
+| Cleyra's Trunk, Inside, Trunk forest
+| BSC_GT_R007
+| BBG_B053
+|-
+| Sand Scorpion
+| Cleyra's Trunk, Inside, Trunk forest
+| BSC_GT_E082
+| BBG_B053
+|-
+| Sand Scorpion ; Axe Beak
+| World Map, Mist Continent, Beach
+| BSC_WM_0503
+| BBG_B137
+|-
+| Sand Scorpion ; Axe Beak
+| World Map, Sand desert
+| BSC_WM_0504
+| BBG_B138
+|-
+| Sand Scorpion ; Seeker Bat
+| Pinnacle Rocks
+| BSC_PR_R000
+| BBG_B084
+|-
+| Sand Scorpion ; Skeleton
+| World Map, Mist Continent, Beach + Mist
+| BSC_WM_0508
+| BBG_B128
+|-
+| Sand Scorpion ; Skeleton
+| World Map, Sand desert + Mist
+| BSC_WM_0509
+| BBG_B129
+|-
+| Scarlet Hair
+| Madain Sari, Eidolon wall
+| BSC_MS_E075
+| BBG_B021
+|-
+| Sealion ; Black Waltz 1
+| Ice Cavern, Waterfall
+| BSC_IC_E011
+| BBG_B019
+|-
+| Seeker Bat
+| Fossil Roo, Path of dirt with few scaffolding
+| BSC_FR_R020
+| BBG_B072
+|-
+| Seeker Bat
+| Fossil Roo, Stone platform
+| BSC_FR_R018
+| BBG_B070
+|-
+| Seeker Bat
+| Fossil Roo, Underground lake
+| BSC_FR_R019
+| BBG_B071
+|-
+| Serpion
+| World Map, Green forest
+| BSC_WM_0202
+| BBG_B136
+|-
+| Serpion
+| World Map, Green forest + Mist
+| BSC_WM_0206
+| BBG_B127
+|-
+| Serpion
+| World Map, Marsh
+| BSC_WM_0201
+| BBG_B135
+|-
+| Serpion
+| World Map, Marsh + Mist
+| BSC_WM_0205
+| BBG_B126
+|-
+| Serpion
+| World Map, Mist Continent, Beach
+| BSC_WM_0203
+| BBG_B137
+|-
+| Serpion
+| World Map, Mist Continent, Beach + Mist
+| BSC_WM_0207
+| BBG_B128
+|-
+| Serpion
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0200
+| BBG_B130
+|-
+| Serpion
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0204
+| BBG_B121
+|-
+| Serpion
+| World Map, Mist Continent, Grassland (Evening)
+| BSC_WM_0711
+| BBG_B132
+|-
+| Serpion
+| World Map, Mist Continent, Grassland (Evening) + Mist
+| BSC_WM_0716
+| BBG_B123
+|-
+| Shell Dragon
+| Pandemonium, Elevator
+| BSC_PD_R014
+| BBG_B103
+|-
+| Shell Dragon
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_E069
+| BBG_B102
+|-
+| Shell Dragon
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_R013
+| BBG_B102
+|-
+| Silver Dragon
+| Pandemonium, Top of Pandemonium
+| BSC_PD_E055
+| BBG_B105
+|-
+| Skeleton ; Hornet
+| Gizamaluke's Grotto, Hall
+| BSC_GZ_R002
+| BBG_B029
+|-
+| Skeleton ; Vice
+| Dali, Underground, Path
+| BSC_UF_R001
+| BBG_B046
+|-
+| Skeleton ; Vice
+| Dali, Underground, Production area
+| BSC_UF_R000
+| BBG_B045
+|-
+| Soldier
+| Alexandria Castle, Courtyard
+| BSC_AC_E076C
+| BBG_B063
+|-
+| Soldier
+| Alexandria Castle, Dungeon
+| BSC_AC_E076E
+| BBG_B064
+|-
+| Soldier
+| Alexandria Castle, Entrance Hall
+| BSC_AC_E076B
+| BBG_B035
+|-
+| Soldier
+| Alexandria Castle, Hallway
+| BSC_AC_E076A
+| BBG_B034
+|-
+| Soldier
+| Cleyra's Trunk, Inside, Trunk forest
+| BSC_GT_E019A
+| BBG_B053
+|-
+| Soldier ; Type B
+| Cleyra, Entrance
+| BSC_CY_E021A
+| BBG_B055
+|-
+| Soldier ; Type B
+| Cleyra, Observation post
+| BSC_CY_E021B
+| BBG_B057
+|-
+| Soulcage
+| Iifa Tree, Inside, Soulcage
+| BSC_IF_E034
+| BBG_B083
+|-
+| Steiner ; Blank
+| Prima Vista, Storage room
+| BSC_TH_E003
+| BBG_B002
+|-
+| Steiner ; Haagen ; Weimar
+| Prima Vista, Stage (Night)
+| BSC_TH_E004
+| BBG_B004
+|-
+| Stilva
+| Memoria, Birth
+| BSC_CW_R012
+| BBG_B119
+|-
+| Stilva
+| Memoria, Gaia's Birth
+| BSC_CW_R014
+| BBG_B166
+|-
+| Stilva
+| Memoria, Hades & To the Origin
+| BSC_CW_R015
+| BBG_B168
+|-
+| Stilva
+| Memoria, Portal
+| BSC_CW_R011
+| BBG_B118
+|-
+| Stilva
+| Memoria, Stairs
+| BSC_CW_R033
+| BBG_B174
+|-
+| Stilva
+| Memoria, Time Warp
+| BSC_CW_R013
+| BBG_B165
+|-
+| Stroper
+| Iifa Tree, Inside, Root
+| BSC_IF_R007
+| BBG_B080
+|-
+| Stroper
+| Iifa Tree, Inside, Stone elevator
+| BSC_IF_R006
+| BBG_B077
+|-
+| Stroper
+| Iifa Tree, Outside, Root
+| BSC_IF_R008
+| BBG_B081
+|-
+| Stroper
+| Iifa Tree, Outside, Root with Mist
+| BSC_IF_R005
+| BBG_B076
+|-
+| Taharka
+| Ipsen's Castle, Mirrors' room
+| BSC_IP_E070
+| BBG_B108
+|-
+| Tantarian
+| Alexandria Castle, Library
+| BSC_AC_E092
+| BBG_B173
+|-
+| Tiamat
+| Crystal World, Blue battlefied
+| BSC_CW_R025
+| BBG_B169
+|-
+| Tiamat
+| Crystal World, Red battlefield
+| BSC_CW_R029
+| BBG_B175
+|-
+| Tiamat
+| Memoria, Time Interval
+| BSC_CW_E064
+| BBG_B114
+|-
+| Tonberry
+| Ipsen's Castle, Hall
+| BSC_IP_R000
+| BBG_B106
+|-
+| Tonberry
+| Ipsen's Castle, Mirrors' room
+| BSC_IP_R002
+| BBG_B108
+|-
+| Tonberry
+| Ipsen's Castle, Stairwell
+| BSC_IP_R001
+| BBG_B107
+|-
+| Torama
+| Desert Palace, Fire chamber
+| BSC_SP_R013
+| BBG_B094
+|-
+| Torama
+| Desert Palace, Library
+| BSC_SP_R014
+| BBG_B095
+|-
+| Torama
+| Desert Palace, Sanctum
+| BSC_SP_R000
+| BBG_B091
+|-
+| Torama
+| Desert Palace, Stairwell
+| BSC_SP_R012
+| BBG_B093
+|-
+| Trance Kuja
+| Crystal World, Crystal
+| BSC_CW_E065
+| BBG_B171
+|-
+| Trick Sparrow
+| Lindblum, Business District
+| BSC_LB_E080E
+| BBG_B023
+|-
+| Trick Sparrow
+| Lindblum, Industrial District
+| BSC_LB_E080G
+| BBG_B025
+|-
+| Trick Sparrow
+| Lindblum, Theater District
+| BSC_LB_E080F
+| BBG_B024
+|-
+| Troll ; Dummy
+| Mountain Path, Bridge
+| BSC_CM_R008
+| BBG_B075
+|-
+| Troll ; Dummy
+| Mountain Path, Closed ground
+| BSC_CM_R006
+| BBG_B073
+|-
+| Troll ; Dummy
+| Mountain Path, Opened ground
+| BSC_CM_R007
+| BBG_B074
+|-
+| Type A
+| Burmecia, Outside, Street
+| BSC_BU_E072
+| BBG_B036
+|-
+| Type A
+| Gizamaluke's Grotto, Hall
+| BSC_GZ_E071
+| BBG_B029
+|-
+| Type B
+| Alexandria Castle, Hidden passage's lower level
+| BSC_AC_E076D
+| BBG_B065
+|-
+| Type C ; Bandersnatch
+| Alexandria Castle, Hidden passage's lower level
+| BSC_AC_E028F
+| BBG_B065
+|-
+| Type C ; Bandersnatch
+| Alexandria Castle, Hidden passage's lower level
+| BSC_AC_E085A
+| BBG_B065
+|-
+| Type C ; Bandersnatch
+| Alexandria Castle, Hidden passage's stairs
+| BSC_AC_E028H
+| BBG_B008
+|-
+| Valia Pira
+| Desert Palace, Top level
+| BSC_SP_E053
+| BBG_B096
+|-
+| Vepal
+| World Map, Brown forest
+| BSC_WM_1908
+| BBG_B142
+|-
+| Vepal
+| World Map, Lost Continent, Dirt
+| BSC_WM_1909
+| BBG_B140
+|-
+| Vepal
+| World Map, Lost Continent, Snow
+| BSC_WM_1910
+| BBG_B141
+|-
+| Vepal
+| World Map, Lost Continent, Snow + Mist
+| BSC_WM_1907
+| BBG_B163
+|-
+| Vepal ; Grenade
+| Mount Gulug, Extraction circle
+| BSC_GV_R017
+| BBG_B090
+|-
+| Vepal ; Grenade
+| Mount Gulug, Interior
+| BSC_GV_R012
+| BBG_B085
+|-
+| Vepal ; Grenade
+| Mount Gulug, Rectangular room
+| BSC_GV_R014
+| BBG_B087
+|-
+| Vepal ; Grenade
+| Mount Gulug, Room with a missing wall
+| BSC_GV_R013
+| BBG_B086
+|-
+| Vepal ; Grenade
+| Mount Gulug, Ruined room with stairways
+| BSC_GV_R015
+| BBG_B088
+|-
+| Vepal ; Grenade
+| Mount Gulug, Well's bottom
+| BSC_GV_R016
+| BBG_B089
+|-
+| Veteran
+| Ipsen's Castle, Hall
+| BSC_IP_R006
+| BBG_B106
+|-
+| Veteran
+| Ipsen's Castle, Mirrors' room
+| BSC_IP_R008
+| BBG_B108
+|-
+| Veteran
+| Ipsen's Castle, Stairwell
+| BSC_IP_R007
+| BBG_B107
+|-
+| Veteran
+| Memoria, Familiar Past
+| BSC_CW_R004
+| BBG_B116
+|-
+| Veteran
+| Memoria, Oblivion
+| BSC_CW_R016
+| BBG_B112
+|-
+| Veteran
+| Memoria, Stairs of Time
+| BSC_CW_R005
+| BBG_B110
+|-
+| Vice
+| World Map, Green forest
+| BSC_WM_0723
+| BBG_B136
+|-
+| Vice
+| World Map, Green forest + Mist
+| BSC_WM_0728
+| BBG_B127
+|-
+| Vice
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0720
+| BBG_B130
+|-
+| Vice
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0725
+| BBG_B121
+|-
+| Vice
+| World Map, Mist Continent, Grassland (Evening)
+| BSC_WM_0721
+| BBG_B132
+|-
+| Vice
+| World Map, Mist Continent, Grassland (Evening) + Mist
+| BSC_WM_0726
+| BBG_B123
+|-
+| Vice ; Hedgehog Pie
+| World Map, Green forest
+| BSC_WM_0210
+| BBG_B136
+|-
+| Vice ; Hedgehog Pie
+| World Map, Green forest + Mist
+| BSC_WM_0214
+| BBG_B127
+|-
+| Vice ; Hedgehog Pie
+| World Map, Mist Continent, Beach
+| BSC_WM_0219
+| BBG_B137
+|-
+| Vice ; Hedgehog Pie
+| World Map, Mist Continent, Beach + Mist
+| BSC_WM_0223
+| BBG_B128
+|-
+| Vice ; Hedgehog Pie
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0208
+| BBG_B130
+|-
+| Vice ; Hedgehog Pie
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0212
+| BBG_B121
+|-
+| Vice ; Hedgehog Pie
+| World Map, Mist Continent, Mountain
+| BSC_WM_0226
+| BBG_B144
+|-
+| Vice ; Hedgehog Pie
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0227
+| BBG_B125
+|-
+| Whale Zombie
+| World Map, Lost Continent, Beach
+| BSC_WM_1911
+| BBG_B143
+|-
+| Whale Zombie
+| World Map, Lost Continent, Beach + Mist
+| BSC_WM_1921
+| BBG_B164
+|-
+| Whale Zombie
+| World Map, Mist Continent, Beach
+| BSC_WM_0915
+| BBG_B137
+|-
+| Whale Zombie
+| World Map, Mist Continent, Beach + Mist
+| BSC_WM_0916
+| BBG_B128
+|-
+| Whale Zombie
+| World Map, Outer Continent, Beach
+| BSC_WM_2111
+| BBG_B147
+|-
+| Whale Zombie
+| World Map, Outer Continent, Beach + Mist
+| BSC_WM_2117
+| BBG_B155
+|-
+| Worm Hydra
+| Mount Gulug, Extraction circle
+| BSC_GV_R005
+| BBG_B090
+|-
+| Worm Hydra
+| Mount Gulug, Rectangular room
+| BSC_GV_R002
+| BBG_B087
+|-
+| Worm Hydra
+| Mount Gulug, Room with a missing wall
+| BSC_GV_R001
+| BBG_B086
+|-
+| Worm Hydra
+| Mount Gulug, Well's bottom
+| BSC_GV_R004
+| BBG_B089
+|-
+| Worm Hydra
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1718
+| BBG_B158
+|-
+| Worm Hydra
+| World Map, Green forest
+| BSC_WM_2400
+| BBG_B136
+|-
+| Worm Hydra
+| World Map, Green forest + Mist
+| BSC_WM_2401
+| BBG_B127
+|-
+| Wraith ; Wraith
+| Mount Gulug, Extraction circle
+| BSC_GV_R011
+| BBG_B090
+|-
+| Wraith ; Wraith
+| Mount Gulug, Interior
+| BSC_GV_R006
+| BBG_B085
+|-
+| Wyerd
+| Ice Cavern, First fields
+| BSC_IC_R004
+| BBG_B017
+|-
+| Wyerd
+| Ice Cavern, Icicle fields
+| BSC_IC_R005
+| BBG_B018
+|-
+| Yan
+| World Map, Black forest
+| BSC_WM_2303
+| BBG_B154
+|-
+| Yan
+| World Map, Black forest
+| BSC_WM_2305
+| BBG_B154
+|-
+| Yan
+| World Map, Brown forest
+| BSC_WM_2301
+| BBG_B142
+|-
+| Yan
+| World Map, Brown forest
+| BSC_WM_2304
+| BBG_B142
+|-
+| Yan
+| World Map, Outer Continent, Dirt
+| BSC_WM_2300
+| BBG_B146
+|-
+| Yan
+| World Map, Outer Continent, Dirt + Mist
+| BSC_WM_2302
+| BBG_B153
+|-
+| Yeti
+| World Map, Black forest
+| BSC_WM_1214
+| BBG_B154
+|-
+| Yeti
+| World Map, Brown forest
+| BSC_WM_1210
+| BBG_B142
+|-
+| Yeti
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0311
+| BBG_B130
+|-
+| Yeti
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0316
+| BBG_B121
+|-
+| Yeti
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_1902
+| BBG_B121
+|-
+| Yeti
+| World Map, Mist Continent, Mountain
+| BSC_WM_0310
+| BBG_B144
+|-
+| Yeti
+| World Map, Mist Continent, Mountain + Mist
+| BSC_WM_0315
+| BBG_B125
+|-
+| Yeti
+| World Map, Outer Continent, Grassland
+| BSC_WM_1208
+| BBG_B145
+|-
+| Yeti
+| World Map, Outer Continent, Grassland + Mist
+| BSC_WM_1212
+| BBG_B152
+|-
+| Zaghnol
+| Lindblum, Business District
+| BSC_LB_E080A
+| BBG_B023
+|-
+| Zaghnol
+| Pinnacle Rocks
+| BSC_PR_R001
+| BBG_B084
+|-
+| Zaghnol
+| World Map, Brown forest
+| BSC_WM_1123
+| BBG_B142
+|-
+| Zaghnol
+| World Map, Marsh
+| BSC_WM_1120
+| BBG_B135
+|-
+| Zaghnol
+| World Map, Outer Continent, Beach
+| BSC_WM_1124
+| BBG_B147
+|-
+| Zaghnol
+| World Map, Outer Continent, Dirt
+| BSC_WM_1122
+| BBG_B146
+|-
+| Zaghnol
+| World Map, Outer Continent, Grassland
+| BSC_WM_1121
+| BBG_B145
+|-
+| Zemzelett
+| Dead Forest
+| BSC_BV_R001
+| BBG_B047
+|-
+| Zombie ; Zombie
+| Iifa Tree, Inside, Leaf elevator
+| BSC_IF_R014
+| BBG_B082
+|-
+| Zombie ; Zombie
+| Iifa Tree, Inside, Root
+| BSC_IF_R012
+| BBG_B080
+|-
+| Zombie ; Zombie
+| Iifa Tree, Inside, Stone elevator
+| BSC_IF_R011
+| BBG_B077
+|-
+| Zombie ; Zombie
+| Iifa Tree, Outside, Root
+| BSC_IF_R013
+| BBG_B081
+|-
+| Zombie ; Zombie
+| Iifa Tree, Outside, Root with Mist
+| BSC_IF_R010
+| BBG_B076
+|-
+| Zombie ; Zombie
+| World Map, Green forest + Mist
+| BSC_WM_1600
+| BBG_B127
+|-
+| Zorn ; Thorn
+| Alexandria Castle, Extraction altar
+| BSC_AC_E031
+| BBG_B009
+|-
+| Zorn ; Thorn
+| Mount Gulug, Extraction circle
+| BSC_GV_E090
+| BBG_B090
+|-
+| Zorn ; Thorn
+| Mount Gulug, Extraction circle
+| BSC_GV_E091
+| BBG_B090
+|-
+| Zuu
+| Cleyra's Trunk, Outside, Ladder (Clear sky)
+| BSC_GT_R003
+| BBG_B059
+|-
+| Zuu
+| Cleyra's Trunk, Outside, Ladder (Tempest)
+| BSC_GT_R002
+| BBG_B054
+|-
+| Zuu
+| Cleyra's Trunk, Outside, Rise (Tempest)
+| BSC_GT_R000
+| BBG_B050
+|-
+| ヴァイス
+| World Map, Marsh
+| BSC_WM_0217
+| BBG_B135
+|-
+| ヴァイス
+| World Map, Marsh + Mist
+| BSC_WM_0221
+| BBG_B126
+|}
