@@ -76,7 +76,7 @@ where <code>[LANG]</code> is one the different language codes of the game (US, U
 Setup the battle background of a battle.
 The list of background identifier can be found [[there|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Resource.h#L32]] (add the prefix "BBG_").
 The default dictionary can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/ff9/Battle/FF9BattleDB.MapModel.cs]].
-In order to see which battle corresponds to which battle identifier, check the Battle Database spreadsheet.
+In order to see which battle corresponds to which battle identifier, check [[List of battles|this database]].
 
 '''Example''':
 <code>BattleMapModel BSC_MS_E075 BBG_B065</code>
