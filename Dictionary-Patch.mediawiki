@@ -11,6 +11,8 @@ Each line starting with a keyword listed here is interpreted as an instruction t
 
 Redefine the link between numerical identifier and name identifier of a sprite of the icon atlas, extracted from the texture <code>EmbeddedAsset/UI/Atlas/Icon Atlas</code> (in <code>sharedassets2.assets</code>).
 
+The default dictionary can be found [[Icon-Sprites#icon-sprite-id|here]].
+
 '''Example''':
 <code>IconSprite 19 arrow_down</code>
 
@@ -22,6 +24,8 @@ Redefine the link between numerical identifier and name identifier of a sprite o
 Change the icon of a negative buff.
 <code>ICONID</code> can be either numerical or name ID, but numerical is prefered.
 
+The default dictionary can be found [[Icon-Sprites#debuff-icons|here]].
+
 '''Examples''':
 <pre>DebuffIcon 0 188
 DebuffIcon 0 ability_stone</pre>
@@ -32,6 +36,8 @@ DebuffIcon 0 ability_stone</pre>
 <code>BuffIcon BUFFID ICONID</code>
 
 Same as above for a positive buff.
+
+The default dictionary can be found [[Icon-Sprites#buff-icons|here]].
 
 '''Example''':
 <pre>BuffIcon 18 188
