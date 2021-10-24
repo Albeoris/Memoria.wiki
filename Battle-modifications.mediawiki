@@ -1,0 +1,198 @@
+=Battle modifications=
+
+This is a list of the settings that can be adjusted under the '''[Battle]''' section in '''Memoria.ini'''. To enable these settings, you must set
+<code>Enabled = 1</code>
+under the '''[Battle]''' section.
+
+==Speed==
+
+This setting changes how the Active Time Battle (ATB) and the battle flow behaves in the game. Please note that this setting is '''not''' directly related to the speed of how quickly an ATB gauge charges from nothing to full.
+
+{| class="wikitable"
+|-
+! Value
+! Type
+! Description
+|-
+| 0
+| Default
+| The default system from the game.
+When the ATB gauge has finished charging up, the character gets a turn, and when the character has performed an action, the ATB gauge slowly charges up again.
+|-
+| 1
+| Fast
+| If none of your characters have a turn ready, the battle time instantly fast-forwards until one of your characters gets a turn.
+The effects happened during the ATB charging happen right after fast-forwarding as if you had waited for the ATB gauge to charge.
+<br/>
+<br/>'''Example:''' Zidane is the only character alive. He performs a move, and then he gets hit by a Doom countdown.
+With the setting <code>Speed = 0</code>, Zidane's ATB gauge takes, say, 5 seconds to charge up, and he has 5 seconds left in his Doom counter when he gets a turn.
+With the setting <code>Speed = 1</code>, Zidane's ATB gauge fills up instantly (since no-one else has a turn ready), and the Doom countdown lowers from 10 to 5, to simulate the effect of waiting for the ATB gauge to fill up.
+|-
+| 2
+| Turn-based
+| Same as Fast ATB (setting <code>Speed = 1</code>), except ATB is stopped when a character has a turn.
+Time remains stopped while characters have a turn ready, and when you have given them orders and nobody has a turn ready, time is instantly fast-forwarded until someone else has a turn ready, and similar to <code>Speed = 1</code>, each effect that should have happened during the fast-forwarding occur when the fast-forwarding is done.
+This effectively works similar to the Conditional Turn-Based (CTB) system from '''Final Fantasy X'''.
+<br/>
+<br/>'''N.b.''' You can press the ''L2'' button or its keyboard equivalent ("''F''" by default) to have a character remain on standby, and time is fast-forwarded until the next character gets a turn.
+This only works with the <code>Speed = 2</code> setting.
+|-
+| 3
+| Simultaneous type 1
+| The ATB gauges charge up as the default behaviour (setting <code>Speed = 0</code>) but characters and enemies can attack simultaneously.
+A character or an enemy performs a command as soon as it is given, except when:
+<br/>‣ it is currently using another command and that command has not reached its idling point,
+<br/>‣ it is currently targeted by another command,
+<br/>‣ the command has been queued after another command that is currently blocked.
+<br/>
+<br/>This setting automatically sets <code>SFXRework = 1</code>.
+|-
+| 4
+| Simultaneous type 2
+| The ATB gauges charge up as the default behaviour (setting <code>Speed = 0</code>) but characters and enemies can attack simultaneously.
+A character or an enemy performs a command as soon as it is given, except when:
+<br/>‣ it is currently using another command and that command has not reached its idling point,
+<br/>‣ it is currently targeted by another command.
+<br/>
+<br/>This setting automatically sets <code>SFXRework = 1</code>.
+|-
+| 5
+| Simultaneous type 3
+| The ATB gauges charge up as the default behaviour (setting <code>Speed = 0</code>) but characters and enemies can attack simultaneously.
+A character or an enemy performs a command as soon as it is given, except when:
+<br/>‣ it is currently using another command and that command has not reached its idling point.
+<br/>
+<br/>This setting automatically sets <code>SFXRework = 1</code>.
+<br/>This effectively works similar to the battle system from '''Final Fantasy X-2'''.
+|}
+
+
+==General settings==
+
+{| class="wikitable"
+|-
+! Name
+! Type
+| Default
+! Description
+|-
+| NoAutoTrance
+| Boolean
+| 0
+| When enabled, the player is able to choose when the characters enter Trance.
+When a character's Trance bar is full, their "Change" command (the command to change from the front row to the back row, and vice versa) is replaced by a "Trance" command.
+Whenever the character has a turn, the player can use the "Trance" command for making the character go into Trance immediately.
+Entering Trance drains their ATB gauge, i.e. they won't be able to execute commands until their ATB has filled up again.
+If the player does not make the character enter Trance, they will remain with a filled Trance bar until the Trance command is selected, so it is possible to save Trance for future battles.
+|-
+| ViviAutoAttack
+| Boolean
+| 0
+| When enabled and when the auto-attack booster is turned on, Vivi will likely use one of his basic spells instead of a physical attack.
+The effectiveness of the spells against the selected enemy will be evaluated.
+If one of the base spells is effective, it will be applied instead of attack.
+Applying this spell doesn't waste MP.
+Against enemies reflecting spells, magic will only be applied if Vivi can ignore reflection.
+Magic is never used against allies.
+|-
+| AutoPotionOverhealLimit
+| Integer
+| -1
+| Between 0 and 100, a Potion or Hi-Potion will not be used by the Auto-Potion supporting ability if it would overheal by that factor.
+For examples, using <code>AutoPotionOverhealLimit = 0</code> will prevent to use any Auto-Potion that would heal more than the missing HP.
+Using <code>AutoPotionOverhealLimit = 50</code>, a potion restoring 150 HP may only be used if at least 75 HP are missing.
+Using <code>AutoPotionOverhealLimit = 100</code>, Auto-Potion will always trigger but will use the best potion in priority instead of the worst potion (which is the default behaviour, <code>AutoPotionOverhealLimit = -1</code>).
+|-
+| GarnetConcentrate
+| Boolean
+| 0
+| When enabled, Garnet will never fail to execute a command because of her trauma.
+|-
+| SelectBestTarget
+| Boolean
+| 0
+| When enabled, the default target selection will point to the best target as computed with <code>IEstimateBattleScript</code>.
+|-
+| CountersBetterTarget
+| Boolean
+| 0
+| When enabled, Return Magic is multi-target if the original spell was multi-target and Counter's target gets re-targeted if the attacker gets untargetable.
+|-
+| SummonPriorityCount
+| Integer
+| 0
+| '''0''': Summons have no priority over other commands.
+<br/>'''-1''': Summon commands are queued with priority over usual commands.
+<br/>'''Positive number N''': The first N Summon commands used in each battle have priority over usual commands.
+|-
+| FloatEvadeBonus
+| Integer
+| 0
+| Give a bonus evasion with float against non-floating attacks.
+Also visually changes the ''Miss'' repositioning of enemies having Auto-Float (only when the bonus is positive).
+|-
+| CurseUseWeaponElement
+| Boolean
+| 0
+| When enabled, Curse weakens against the element of Amarant's weapon instead of weakening against a random element (it is still random if Amarant's weapon has no element).
+|-
+| SpareChangeGilSpentFormula
+| Formula
+| Power * CasterLevel
+| Formula for gil loss when using Spare Change.
+|-
+| StatusDurationFormula
+| Formula
+| See description
+| Formula for the duration of statuses that are not permanent.
+<br/>'''Default''': ContiCnt * (IsNegativeStatus ? 60 - 8 * TargetSpirit : 8 * TargetSpirit)
+|-
+| StatusTickFormula
+| Formula
+| See description
+| Formula for the delay between each tick of Poison, Venom and Regen.
+<br/>'''Default''': OprCnt * (IsNegativeStatus ? 60 - 4 * TargetSpirit : 4 * TargetSpirit)
+|-
+| SpeedStatFormula
+| Formula
+| See description
+| Formula for the progression of player character speed.
+<br/>'''Default''': Min(50, SpeedBase + Level / 10 + (SpeedBonus / 32))
+|-
+| StrengthStatFormula
+| Formula
+| See description
+| Formula for the progression of player character strength.
+<br/>'''Default''': Min(99, StrengthBase + Level * 3 / 10 + (StrengthBonus / 32))
+|-
+| MagicStatFormula
+| Formula
+| See description
+| Formula for the progression of player character magic.
+<br/>'''Default''': Min(99, MagicBase + Level * 3 / 10 + (MagicBonus / 32))
+|-
+| SpiritStatFormula
+| Formula
+| See description
+| Formula for the progression of player character spirit.
+<br/>'''Default''': Min(50, SpiritBase + Level * 3 / 20 + (SpiritBonus / 32))
+|-
+| MagicStoneStockFormula
+| Formula
+| See description
+| Formula for the progression of player character Magic Stones max capacity.
+<br/>'''Default''': Min(99, MagicStoneBase + Level * 4 / 10 + (MagicStoneBonus / 32))
+|-
+| SFXRework
+| Boolean
+| 1
+| When enabled, the spell sequence and resource files are used instead of the internal binary spell sequences.
+More globally, it uses the reworked spell effect system instead of the original system.
+|-
+| CustomBattleFlagsMeaning
+| Integer
+| 0
+| '''[[For modders]]'''
+<br/>0: Default, unused data flags are ignored.
+<br/>1: Alternate Fantasy usage (Abilities have "Contact attack", "Use weapon's properties" and "Can critical" flags ; enemies have a "10000 HP script trigger" flag).
+|}
