@@ -125,9 +125,9 @@ In order to create a custom field, the following assets should be given:
 <pre>  Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/[SCRIPTID].raw17.bytes
   Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/dbfile0000.raw16.bytes</pre>
 Natively packed in p0data7:
-<pre>  Assets/Resources/CommonAsset/EventEngine/EventBinary/Battle/[LANG]/EVT_BATTLE_[BATTLEIDENTIFIER].eb.bytes
+<pre>  Assets/Resources/CommonAsset/EventEngine/EventBinary/Battle/[LANG]/EVT_BATTLE_[BATTLEIDENTIFIER].eb.bytes</pre>
 Natively packed in resources:
-  EmbeddedAsset/Text/[LANG]/Battle/[SCRIPTID].mes</pre>
+<pre>  EmbeddedAsset/Text/[LANG]/Battle/[SCRIPTID].mes</pre>
 
 where <code>LANG</code> is one of the game's language code (US, UK, JP, GR, FR, IT, ES).
 
