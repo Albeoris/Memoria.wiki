@@ -120,7 +120,7 @@ Natively packed in p0data7:
 Setup battle informations, possibly for custom battles.
 The battle identifier should not contain the prefix "BSC_" contrary to lines with the code <code>BattleMapModel</code>.
 
-In order to create a custom field, the following assets should be given:
+In order to create a custom battle, the following assets should be given:
 <br/>Natively packed in p0data2:
 <pre>  Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/[SCRIPTID].raw17.bytes
   Assets/Resources/BattleMap/BattleScene/EVT_BATTLE_[BATTLEIDENTIFIER]/dbfile0000.raw16.bytes</pre>
