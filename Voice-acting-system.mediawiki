@@ -1,0 +1,29 @@
+=Voice Acting=
+
+This feature allows to play specific sounds when dialog windows show up.
+
+In order to create a voice acting mod, one must do the followings:
+
+# Export the dialogs. This can be done with [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]] (batch export texts) or by launching the game with the Memoria.ini option <code>[Export] Enabled=1 Text=1</code>.
+# For each line of dialog, export the voice acting as an OGG file.
+# Tidy OGG files in subfolders according to the following scheme: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/[ZONEID]/VA_[MESSAGEID].ogg</code>,
+#:where <code>[LANG]</code> is the language code among US, UK, JP, GR, FR, IT, ES,
+#:where <code>[ZONEID]</code> is the number related to the dialog zone (in HW exported dialogs, it can be read in lines <code>#HW fileid</code>; in Memoria exported dialogs, it can be read as the first number after <code>$</code> in each dialog),
+#:and where <code>[MESSAGEID]</code> is the number identifying the message (in HW, it's the line <code>#HW newtext</code> minus 1; in Memoria, it's the last number before the <code>=</code> sign).
+#:'''Example''' (Memoria): <code>"$0290_EVT_TERA_BB_CDR_0_0353" = "{W213H1}{UpperRightForce}You’re a bigger fool than I imagined{Speed 2}...{Speed -1}";</code>
+#:=> Have the voice file <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/290/VA_353.ogg</code> saying "You’re a bigger fool than I imagined" (Beatrix).
+# For dialogs with multiple choices (they have a <code>{Choice}</code> code in Memoria-exported files and a <code>[CHOO]</code> code in the HW versions), have a voice OGG for each choice with a <code>_[CHOICENUM]</code> appended to the dialog's file name.
+#:'''Example''': <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/290/VA_373.ogg</code> => "Cards!?  Right now?"
+#:<code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/290/VA_373_0.ogg</code> => "Yes"
+#:<code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/290/VA_373_1.ogg</code> => "No"
+# Move this <code>VoiceMod</code> folder in the main directory of Final Fantasy IX and register it in <code>Memoria.ini</code> (<code>[Mod] FolderNames = "VoiceMod", ...</code>).
+# Create another file <code>Memoria.ini</code> in the folder <code>VoiceMod</code> and add the lines:
+<pre>[Hacks]
+Enabled=1
+DisableNameChoice=1</pre>
+
+When voice files are played in-game, Memoria generates <code>.akb.bytes</code> files next to them (in the subfolder of the mod folder), containing the Final Fantasy IX formatted AKB header. When sharing the mod, share the mod folder with only the <code>.akb.bytes</code> files for optimizing the hard drive space use and loading time (although I didn't see any noticeable frame drop because of isolated sound loads and conversions).
+
+In-battle dialogs can't be dubbed yet.
+
+A big thanks to [[barkermn01|https://github.com/barkermn01/Memoria]] for coding this system.
