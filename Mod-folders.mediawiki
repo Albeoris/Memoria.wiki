@@ -38,6 +38,8 @@ On top of custom files and assets, a mod folder may (optionally) contain two add
 
 ==List of asset paths==
 
+One way to find an asset of the game and its related path is to browse the game's archives using [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]]'s embedded tool "Unity Assets Viewer".
+
 ===Field archive===
 
 The field archives are the <code>StreamingAssets/p0data1X.bin</code> (there are 9 of them).
@@ -47,25 +49,88 @@ The field archives are the <code>StreamingAssets/p0data1X.bin</code> (there are 
 ! Path
 ! Description
 |-
-| Assets/Resources/FieldMaps/[Field Map Identifier]/atlas.png
+| <code>Assets/Resources/FieldMaps/[Field Map Identifier]/atlas.png</code>
 | Atlas of the field, the single image file containing all the tiles of the field background in a mess.
 |-
-| Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgs.bytes
+| <code>Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgs.bytes</code>
 | [[Tileset|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/BGSCENE_DEF.cs]] of the field, defining how to order the atlas.png puzzle into a multi-layer and animated background.
 |-
-| Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgi.bytes
+| <code>Assets/Resources/FieldMaps/[Field Map Identifier]/[Field Map Identifier].bgi.bytes</code>
 | [[Walkmesh|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/BGI_DEF.cs]] of the field, defining the paths on which characters can move as a set of linked triangles.
 |-
-| Assets/Resources/FieldMaps/[Field Map Identifier]/[spsID].sps.bytes
+| <code>Assets/Resources/FieldMaps/[Field Map Identifier]/[spsID].sps.bytes</code>
 | [[Field Special Effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Field/FieldSPS.cs]], a visual effect to be rendered in the field (eg. a ''Fire'' effect when Vivi or black mages use Fire out of battles).
 |-
-| Assets/Resources/FieldMaps/[Field Map Identifier]/spt.tcb.bytes
+| <code>Assets/Resources/FieldMaps/[Field Map Identifier]/spt.tcb.bytes</code>
 | [[Texture|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Field/FieldSPSSystem.cs]] for the field SPS above.
 |}
 
+===Battle archive===
+
+The battle archive is <code>StreamingAssets/p0data2.bin</code>.
+
+{| class="wikitable"
+|-
+! Path
+! Description
+|-
+| <code>Assets/Resources/BattleMap/BattleInfo/INB_[BBG Identifier].inb.bytes</code>
+| [[Battle background infos|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/BBGINFO.cs]], containing datas about the background's animations and ambiant color.
+|-
+| <code>Assets/Resources/BattleMap/BattleModel/6/[Model ID]/[Model ID].fbx</code>
+| 3D model of a weapon.
+|-
+| <code>Assets/Resources/BattleMap/BattleModel/BattleMap_All/BBG_[BBG Identifier]/BBG_[BBG Identifier].fbx</code>
+| 3D model of the battle background.
+|-
+| <code>Assets/Resources/BattleMap/BattleScene/EVT_Battle_[Battle Name Identifier]/[Battle Numerical Identifier].raw17.bytes</code>
+| [[Battle sequence instance|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/btlseq.cs]], containing the enemy attack sequences and the battle-specific camera movements
+<br/>'''Note''': while enemy attack sequences are handled by btlseq.cs, the camera movements are passed on to FF9SpecialEffectPlugin.dll.
+|-
+| <code>Assets/Resources/BattleMap/BattleScene/EVT_Battle_[Battle Name Identifier]/dbfile0000.raw16.bytes</code>
+| [[Battle scene|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/BTL_SCENE.cs]], containing the enemy stats, attacks and formation patterns.
+|-
+| <code>Assets/Resources/BattleMap/BattleSPS/ST_[Status SPS Name].sps.bytes</code>
+| [[Battle Status Special Effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/battle/BattleSPS.cs]], the model and datas for status visual effects. Their textures are stored in <code>resources.assets</code> instead of being in that archive.
+<br/>'''doku''': Poison,
+'''mdoku''': Venom,
+'''slow''': Slow,
+'''heis''': Haste,
+'''nemu''': Sleep,
+'''heat''': Heat,
+'''friz''': Freeze,
+'''rif''': Reflect,
+'''moku''': Silence,
+'''moum''': Blind,
+'''meiwa''': Trouble,
+'''basak''': Berserk
+|}
+
+===World Map archive===
+
+The world map archive is <code>StreamingAssets/p0data3.bin</code>.
+
+===Model archive===
+
+The 3D model archive is <code>StreamingAssets/p0data4.bin</code>.
+
+===Animation archive===
+
+The 3D model animation archive is <code>StreamingAssets/p0data5.bin</code>.
+
+===Audio archive===
+
+The music archive is <code>StreamingAssets/p0data61.bin</code>. In terms of [[SoundProfileType|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Sound/Profile/SoundProfileType.cs]], it corresponds to <code>SoundProfileType.Music</code>.
+<br/>The sound archive is <code>StreamingAssets/p0data62.bin</code>. In terms of [[SoundProfileType|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Sound/Profile/SoundProfileType.cs]], it mainly corresponds to <code>SoundProfileType.SoundEffect</code>, <code>SoundProfileType.MovieAudio</code> and <code>SoundProfileType.Song</code>.
+<br/>The effect sound archive is <code>StreamingAssets/p0data63.bin</code>. In terms of [[SoundProfileType|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Sound/Profile/SoundProfileType.cs]], it mainly corresponds to <code>SoundProfileType.Sfx</code>.
+
+===Event script archive===
+
+The event script archive is <code>StreamingAssets/p0data7.bin</code>.
+
 ===Resources===
 
-The resource assets is <code>FF9_Data/resources.assets</code>.
+The resource archive is <code>FF9_Data/resources.assets</code>.
 It contains many different assets, including almost all the texts of the game.
 
 {| class="wikitable"
@@ -73,75 +138,149 @@ It contains many different assets, including almost all the texts of the game.
 ! Path
 ! Description
 |-
-| EmbeddedAsset/Text/[LANG]/Field/[ID].mes
+| <code>EmbeddedAsset/Text/[LANG]/Field/[ID].mes</code>
 | A batch of dialogs and texts used in fields. The file containing dialogs and texts for the World Map also has this path pattern, with ID 68.
 |-
-| EmbeddedAsset/Text/[LANG]/Battle/[ID].mes
+| <code>EmbeddedAsset/Text/[LANG]/Battle/[ID].mes</code>
 | The battle texts (enemy names, enemy attack names and other messages).
 |-
-| EmbeddedAsset/Text/Ability/aa_name.mes
+| <code>EmbeddedAsset/Text/Ability/aa_name.mes</code>
 | Names of the party's Active Abilities.
 |-
-| EmbeddedAsset/Text/Ability/aa_help.mes
+| <code>EmbeddedAsset/Text/Ability/aa_help.mes</code>
 | Helps of the party's Active Abilities.
 |-
-| EmbeddedAsset/Text/Ability/sa_name.mes
+| <code>EmbeddedAsset/Text/Ability/sa_name.mes</code>
 | Names of the party's Supporting Abilities.
 |-
-| EmbeddedAsset/Text/Ability/sa_help.mes
+| <code>EmbeddedAsset/Text/Ability/sa_help.mes</code>
 | Helps of the party's Supporting Abilities.
 |-
-| EmbeddedAsset/Text/Command/com_name.mes
+| <code>EmbeddedAsset/Text/Command/com_name.mes</code>
 | Names of the party's Commands.
 |-
-| EmbeddedAsset/Text/Command/com_help.mes
+| <code>EmbeddedAsset/Text/Command/com_help.mes</code>
 | Helps of the party's Commands.
 |-
-| EmbeddedAsset/Text/Item/itm_name.mes
+| <code>EmbeddedAsset/Text/Item/itm_name.mes</code>
 | Names of the regular items.
 |-
-| EmbeddedAsset/Text/Item/itm_help.mes
+| <code>EmbeddedAsset/Text/Item/itm_help.mes</code>
 | Helps of the regular items.
 |-
-| EmbeddedAsset/Text/Item/itm_btl.mes
+| <code>EmbeddedAsset/Text/Item/itm_btl.mes</code>
 | Battle helps of the regular items.
 |-
-| EmbeddedAsset/Text/KeyItem/imp_name.mes
+| <code>EmbeddedAsset/Text/KeyItem/imp_name.mes</code>
 | Names of the key items.
 |-
-| EmbeddedAsset/Text/KeyItem/imp_help.mes
+| <code>EmbeddedAsset/Text/KeyItem/imp_help.mes</code>
 | Helps of the key items.
 |-
-| EmbeddedAsset/Text/KeyItem/imp_skin.mes
+| <code>EmbeddedAsset/Text/KeyItem/imp_skin.mes</code>
 | Descriptions of the key items.
 |-
-| EmbeddedAsset/Text/Location/loc_name.mes
+| <code>EmbeddedAsset/Text/Location/loc_name.mes</code>
 | Names of the different fields.
 |-
-| EmbeddedAsset/Text/Etc/follow.mes
+| <code>EmbeddedAsset/Text/Etc/follow.mes</code>
 | UI texts of battle informations.
 |-
-| EmbeddedAsset/Text/Etc/libra.mes
+| <code>EmbeddedAsset/Text/Etc/libra.mes</code>
 | UI texts of battle scan.
 |-
-| EmbeddedAsset/Text/Etc/cmdtitle.mes
+| <code>EmbeddedAsset/Text/Etc/cmdtitle.mes</code>
 | UI texts for battle special casting names.
 |-
-| EmbeddedAsset/Text/Etc/ff9choco.mes
+| <code>EmbeddedAsset/Text/Etc/ff9choco.mes</code>
 | UI texts of the chocobo menu.
 |-
-| EmbeddedAsset/Text/Etc/card.mes
+| <code>EmbeddedAsset/Text/Etc/card.mes</code>
 | UI texts of the card menu.
 |-
-| EmbeddedAsset/Text/Etc/minigame.mes
+| <code>EmbeddedAsset/Text/Etc/minigame.mes</code>
 | UI texts of the Tetra Master games.
 |-
-| EmbeddedAsset/Text/Etc/minista.mes
+| <code>EmbeddedAsset/Text/Etc/minista.mes</code>
 | Names of the Tetra Master cards.
 |-
-| EmbeddedAsset/Text/Etc/worldloc.mes
+| <code>EmbeddedAsset/Text/Etc/worldloc.mes</code>
 | Names of the World Map locations.
+|-
+| <code>EmbeddedAsset/BattleMap/Status/[Status Name]</code>
+| The [[textures|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/battle/BattleSPSSystem.cs]] of statuses visual effects. Possibly there are several textures in which case the format is <code>EmbeddedAsset/BattleMap/Status/[Status Name]/[Status Name]_[Num]</code> instead.
+|-
+| <code>EmbeddedAsset/UI/Sprites/Name[Player Identifier]</code>
+| The screen background for the naming menu of each character (except Garnet's).
 |-
 | SpecialEffects/ef[ID]
 | Binary archive used by the FF9SpecialEffectPlugin.dll containing battle SFX sequences, models, textures and cameras.
+|}
+
+===User Interface atlas===
+
+The UI atlas archive is <code>FF9_Data/sharedassets2.assets</code>.
+It contains many important UI textures and sprites.
+
+{| class="wikitable"
+|-
+! Path
+! Description
+|-
+| <code>EmbeddedAsset/EndGame/card_image</code>
+| The atlas containing images of Blackjack cards.
+|-
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_image0</code>
+| The atlas containing images of Tetra Master generic UI elements.
+|-
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_image1</code>
+| The atlas containing images of all the Tetra Master cards.
+|-
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_it</code>
+| The atlas containing written messages appearing in Tetra Master in italian.
+|-
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_us</code>
+| The atlas containing written messages appearing in Tetra Master in english (used by most languages).
+|-
+| <code>EmbeddedAsset/UI/Atlas/Gray Atlas</code>
+| The atlas of the gray interface: dialog and menu windows...
+|-
+| <code>EmbeddedAsset/UI/Atlas/Blue Atlas</code>
+| The atlas of the blue interface: dialog and menu windows...
+|-
+| <code>EmbeddedAsset/UI/Atlas/Chocograph Atlas</code>
+| The atlas containing all the chocograph captions, plus a couple of chocograph-related UI elements.
+|-
+| <code>EmbeddedAsset/UI/Atlas/Ending Text US JP GR Atlas</code>
+| A couple of lines at the end of the game that are specially drawn.
+|-
+| <code>EmbeddedAsset/UI/Atlas/Face Atlas</code>
+| The atlas containing all the menu portrait of playable characters.
+|-
+| <code>EmbeddedAsset/UI/Atlas/General Atlas</code>
+| An atlas containing many UI elements, many of which being texts.
+|-
+| <code>EmbeddedAsset/UI/Atlas/Icon Atlas</code>
+| An atlas containing many UI elements, especially icons such as items, statuses or buttons.
+|-
+| <code>EmbeddedAsset/UI/Atlas/Screen Button Atlas</code>
+| An atlas containing several UI elements, including world minimaps, booster icons or icons for the portable version of the game.
+|-
+| <code>EmbeddedAsset/UI/Atlas/Movie Gallery Atlas</code>
+| The atlas containing all the previews of the game's cinematics.
+|-
+| <code>EmbeddedAsset/UI/Atlas/TutorialUI Atlas</code>
+| Images used by the battle tutorial and the Tetra Master tutorial.
+|-
+| <code>EmbeddedAsset/UI/Sprites/GameOver</code>
+| The Game Over screen background.
+|-
+| <code>EmbeddedAsset/UI/Sprites/Title_BG</code>
+| The title screen background.
+|-
+| <code>EmbeddedAsset/UI/Sprites/World_Map_Full_All</code>
+| The full-sized world map.
+|-
+| <code>EmbeddedAsset/UI/Sprites/Name02</code>
+| The screen background for Garnet's naming menu.
 |}
