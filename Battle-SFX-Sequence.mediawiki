@@ -13,6 +13,7 @@ However, it is possible to define custom sequence text files for enemies as well
 ==Format==
 
 A sequence text file may contain comments of the C++ style: everything on a line after <code>//</code> will be ignored.
+The file is case-sensitive.
 
 Each line corresponds to an instruction.
 An instruction starts with a code, possibly followed by <code>:</code> and a list of arguments.
