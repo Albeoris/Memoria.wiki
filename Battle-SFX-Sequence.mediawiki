@@ -1,0 +1,320 @@
+=Sequence File=
+
+The sequence of a battle special effect (SFX) controls various things related to that SFX: the frame when the damage applies, the movements and animations of the caster and the target, the fading of the background, etc.
+With the option <code>SFXRework = 1</code>, each SFX uses two sequence text files:
+- <code>StreamingAssets/Data/SpecialEffects/ef[SFX ID]/PlayerSequence.seq</code> that runs when a player character uses the SFX
+- <code>StreamingAssets/Data/SpecialEffects/ef[SFX ID]/Sequence.seq</code> that runs when a <code>PlaySFX</code> instruction is reached in another sequence file.
+
+Exceptionally, a SFX may have no <code>PlayerSequence.seq</code> (when the SFX cannot be used by a player character) or <code>Sequence.seq</code>.
+
+In addition, enemy binary sequences (contained in the assets with the extension <code>.raw17.bytes</code>) are automatically converted into text sequences.
+However, it is possible to define custom sequence text files for enemies as well in a mod.
+
+==Format==
+
+A sequence text file may contain comments of the C++ style: everything on a line after <code>//</code> will be ignored.
+
+Each line corresponds to an instruction.
+An instruction starts with a code, possibly followed by <code>:</code> and a list of arguments.
+The list of arguments is semi-colon-separated (<code>;</code>).
+Each argument is comprised of a key and a value, sometimes one of them being implicit.
+When both an argument key and value are explicit, they are separated by <code>=</code>.
+
+Thus, instruction lines may have one of the following formats:
+ CODE
+ CODE: ARG_KEY1=ARG_VALUE1 ; ARG_KEY2=ARG_VALUE2
+ CODE: ARG_VALUE1 ; ARG_VALUE2 ; ARG_KEY3 ; ARG_KEY4=ARG_VALUE4
+
+The value of an argument can be implicit if and only if it is a boolean type: the value is then implicitly set to <code>True</code>.
+The key of an argument can be implicit, in which case the keys are implicitly used in the order defined by the instruction table.
+
+==Threads==
+
+The only flow control is done by the special codes <code>StartThread</code> and <code>EndThread</code>.
+These may define a condition for the enclosed instructions to run, may let several instruction threads run in parallel or may loop the enclosed instructions several times.
+
+<pre>StartThread
+	// Enclosed instructions
+EndThread</pre>
+
+===Conditional thread===
+
+When the argument <code>Condition</code> is provided, the enclosed instructions will run only if the condition is satisfied.
+The condition must be a formula returning a boolean value and may use the following variables and functions:
+
+ Common:
+  GetRandom(min, max)              -> Return a random number between min and max-1
+  GetRandom()                      -> Same as GetRandom(0, 256)
+  GetAbilityUsageCount(ability ID) -> Return the number of times the player used an ability
+  GetItemCount(item ID)            -> Return the number of items owned by the player (works also on cards and key items)
+  CheckAnyStatus(list, condition)  -> Check if any status of the conditions is in the list
+  CheckAllStatus(list, condition)  -> Check if all the statuses of the conditions are in the list
+  CombineStatuses(list, addition)  -> Add all the additional statuses to the list
+  RemoveStatuses(list, removal)    -> Remove all the statuses from the list (do nothing for those that are not there)
+                                 Note that "condition", "addition" or "removal" above can be a comma-separated list
+  Gil                              -> The number of gil owned by the player
+  DragonCount                      -> The number of dragon-type enemies killed
+  FrogCount                        -> The number of frogs catched
+  StealCount                       -> The number of successful steals
+  EscapeCount                      -> The number of successful flees (either way)
+  TonberryCount                    -> The number of Tonberries killed
+  TetraMasterWinCount              -> The number of Tetra Master wins
+  TetraMasterLossCount             -> The number of Tetra Master losses
+  TetraMasterDrawCount             -> The number of Tetra Master draws
+  GameTime                         -> The total duration of the played game, in seconds
+  
+  SFXUseCamera, IsSingleTarget, AreCasterAndTargetsEnemies, AreCasterAndTargetsAllies,
+  IsSingleSelectedTarget, AreCasterAndSelectedTargetsEnemies, AreCasterAndSelectedTargetsAllies
+ 
+ For both the Caster and the Target (eg. CasterMaxHP):
+  MaxHP, MaxMP, MaxATB, HP, MP, ATB, Trance, InTrance, CurrentStatus, PermanentStatus,
+  ResistStatus, HalfElement, GuardElement, AbsorbElement, WeakElement, BonusElement, WeaponPower,
+  WeaponRate, WeaponElement, WeaponStatus, WeaponCategory, , WeaponId, HeadId, WristId, ArmorId,
+  AccessoryId, Row, Position, SummonCount, IsPlayer, IsSlave, IsOutOfReach, Level, Exp, Speed,
+  Strength, Magic, Spirit, Defence, Evade, MagicDefence, MagicEvade, PlayerCategory, Category,
+  CharacterIndex, IsStrengthModified, IsMagicModified, IsEvadeModified, IsDefenceModified,
+  IsMagicDefenceModified, IsMagicEvadeModified, CriticalRateBonus, CriticalRateWeakening,
+  HasSA(support ability ID)
+ 
+  CommandId, AbilityId, ItemUseId, WeaponThrowShape, SpecialEffectId, TargetType,
+  IsAbilityMultiTarget, IsSpellReflected, IsCovered, IsDodged, MPCost, CalcMainCounter,
+  Power, AbilityStatus, AbilityElement, AbilityElementForBonus, IsShortRanged, AbilityCategory,
+  AbilityFlags, IsReflectNull, IsMeteorMiss, IsShortSummon, TryCover, ScriptId, HitRate
+
+'''Example''':
+<pre>// The condition "CasterRow == 0 && AreCasterAndSelectedTargetsEnemies" checks that
+// 1) The caster is in back row
+// 2) The caster is an enemy of all of the targets selected by the command (ignoring the changes induced by Reflect or by target swap instructions)
+StartThread: Condition = CasterRow == 0 && AreCasterAndSelectedTargetsEnemies
+	MoveToPosition: Char=Caster ; RelativePosition=(0, 0, 400) ; Anim=MP_STEP_FORWARD
+EndThread</pre>
+
+===Synchronous and asynchronous threads===
+
+When a thread is run synchronously, the parent thread (the thread in which the <code>StartThread</code> instruction is in) waits for it to finish.
+Threads are asynchronous by default.
+
+'''Example''':
+<pre>// This thread is synchronous: the instructions below it will not run before it ends
+StartThread: Sync
+	MoveToPosition: Char = Caster ; RelativePosition = (0, 0, 400) ; Anim = MP_STEP_FORWARD
+	WaitMove: Char = Caster
+EndThread
+// The following instruction waits for the caster to have moved
+PlayAnimation: Char = Caster ; Anim = MP_IDLE_TO_CHANT
+// This thread is asynchronous: the instructions below it run simultaneously
+StartThread
+	WaitAnimation: Char = Caster
+	PlayAnimation: Char = Caster ; Anim = MP_CHANT
+	WaitAnimation: Char = Caster
+	PlayAnimation: Char = Caster ; Anim = MP_MAGIC
+EndThread
+// The following instruction runs as the caster starts playing its MP_IDLE_TO_CHANT animation
+Message: Text=Prepare yourself to taste my magic!</pre>
+
+===Target swap===
+
+It is possible to define a new target for the enclosed instructions of a thread.
+This can be done in two ways: either defining a new target with the <code>Target</code> argument or by looping over all the current targets by enabling the <code>TargetLoop</code> argument.
+
+'''Example''':
+<pre>StartThread: Target = AllPlayers
+	// In this thread, every reference to the targets will reference all the player characters instead
+	StartThread: TargetLoop
+		// This thread will repeat as many times as there are player characters
+		// "AllTargets" now references each one of them individually
+	EndThread
+	// Back to "AllTargets = AllPlayers"
+EndThread
+// Back to the original targets</pre>
+
+===Looping threads===
+
+It is possible for threads to loop, either by using the <code>TargetLoop</code> argument as explained above or by setting the <code>LoopCount</code> argument.
+<code>LoopCount</code> allows for instructions to apply a specified number of times.
+You can only use a constant number for now, not a variable looping count.
+
+Looping threads may loop using two different patterns: either they execute simultaneously or they execute one after the other.
+Enabling the <code>Chain</code> argument, each instance of a thread waits for the previous one to have finished.
+
+'''Example''':
+<pre>// All the targets are moved upward simultaneously
+StartThread: TargetLoop
+	MoveToPosition: Char = AllTargets ; RelativePosition = (0, 400, 0) ; UseHeight ; Time = 10
+EndThread
+Wait: 10
+// All the targets are now moved downward one after the other
+StartThread: TargetLoop ; Chain
+	MoveToPosition: Char = AllTargets ; RelativePosition = (0, -400, 0) ; UseHeight ; Time = 10
+	WaitMove: Char = AllTargets
+EndThread</pre>
+
+==List of instructions==
+
+{| class="wikitable"
+|-
+! Code
+! Arguments
+|-
+| Wait
+| <code>Time</code> (number): the frames to wait
+|-
+| <code>WaitAnimation</code>
+| <code>Char</code> (character): the character(s) to wait for the animation to end.
+|-
+| <code>WaitMove</code>
+| <code>Char</code> (character): the character(s) to wait for the movement to end.
+|-
+| <code>WaitTurn</code>
+| <code>Char</code> (character): the character(s) to wait for the turning movement to end.
+|-
+| <code>WaitSize</code>
+| <code>Char</code> (character): the character(s) to wait for the size change to end.
+|-
+| <code>WaitSFXLoaded</code>
+| <code>SFX</code> (SFX): the SFX to wait the loading for.
+<br/><code>Instance</code> (SFX instance): an ID in case several SFX of the same kind are used.
+|-
+| <code>WaitSFXDone</code>
+| <code>SFX</code> (SFX): the SFX to wait the execution for.
+<br/><code>Instance</code> (SFX instance): an ID in case several SFX of the same kind are used.
+|-
+| <code>WaitReflect</code>
+| No argument
+|-
+| <code>Channel</code>
+| <code>Type</code> (name): the name of the channel type.
+<br/><code>Char</code> (character): the channeling character.
+|-
+| <code>StopChannel</code>
+| <code>Char</code> (character): the channeling character.
+|-
+| <code>LoadSFX</code>
+| <code>SFX</code> (SFX): the SFX to load.
+<br/><code>Char</code> (character): the caster of the visual effect.
+<br/><code>Target</code> (character): the target(s) of the visual effect.
+<br/><code>TargetPosition</code> (position): a custom position for visual effects allowing it.
+<br/><code>UseCamera</code> (boolean): force the usage or not of camera movements.
+<br/><code>FirstBone</code> (number): bone ID of the caster, for the visual effect usage.
+<br/><code>SecondBone</code> (number): bone ID of the caster, for the visual effect usage.
+<br/><code>Args</code> (number): unknown.
+<br/><code>MagicCaster</code> (character): the magic caster of the visual effect for Magic Sword-like effects.
+|-
+| <code>PlaySFX</code>
+| <code>SFX</code> (SFX): the SFX to play.
+<br/><code>Instance</code> (SFX instance): an ID in case several SFX of the same kind are used.
+<br/><code>JumpToFrame</code> (number): add a delay to the SFX execution when negative; skip the start of the effect when positive.
+<br/><code>HideMeshes</code> (SFX mesh list): prevent the rendering of SFX meshes.
+<br/><code>SkipSequence</code> (boolean): do not run the corresponding <code>Sequence.seq</code> file.
+|-
+| <code>Turn</code>
+| <code>Char</code> (character): the character(s) to turn.
+<br/><code>BaseAngle</code> (base angle): the base angle to turn to.
+<br/><code>Angle</code> (number): the offset to the base angle.
+<br/><code>Time</code> (number): the duration of the turning movement.
+<br/><code>UsePitch</code> (boolean): interpret the angle offset as a pitch instead of an orientation.
+|-
+| <code>PlayAnimation</code>
+| <code>Char</code> (character): the character(s) to play the animation of.
+<br/><code>Anim</code> (animation): the animation to play.
+<br/><code>Speed</code> (decimal): the speed ratio of the animation.
+<br/><code>Loop</code> (boolean): make the animation loop.
+<br/><code>Palindrome</code> (boolean): make the animation play back and forth.
+<br/><code>Frame</code> (number): the frame to start the animation at.
+|-
+| <code>PlayTextureAnimation</code>
+| <code>Char</code> (character): the character(s) to play the texture animation of.
+<br/><code>Anim</code> (number): the ID of the texture animation to play.
+<br/><code>Once</code> (boolean): play it once.
+<br/><code>Stop</code> (boolean): stop it instead of playing it.
+|-
+| <code>ToggleStandAnimation</code>
+| <code>Char</code> (character): the character(s) to change the default animations of (it should be an enemy).
+<br/><code>Alternate</code> (boolean): use the alternate animations.
+|-
+| <code>MoveToTarget</code>
+| <code>Char</code> (character): the character(s) to move.
+<br/><code>Target</code> (character): the character(s) to move to.
+<br/><code>Offset</code> (position): the offset to the target position.
+<br/><code>Distance</code> (decimal): the distance offset toward the target.
+<br/><code>Time</code> (number): the duration of the movement.
+<br/><code>Anim</code> (animation): the animation to play during the movement (setup the duration).
+<br/><code>MoveHeight</code> (boolean): also move the height of the character.
+<br/><code>UseCollisionRadius</code> (boolean): add the target's radius to the distance (single-target only).
+<br/><code>IsRelativeDistance</code> (boolean): use the moving character's position as a basis instead of the target's position.
+|-
+| <code>MoveToPosition</code>
+| <code>Char</code> (character): the character(s) to move.
+<br/><code>AbsolutePosition</code> (position): the position to move to.
+<br/><code>RelativePosition</code> (position): the offset added to the absolute position.
+<br/><code>Time</code> (number): the duration of the movement.
+<br/><code>Anim</code> (animation): the animation to play during the movement (setup the duration).
+<br/><code>MoveHeight</code> (boolean): also move the height of the character.
+|-
+| <code>ChangeSize</code>
+| <code>Char</code> (character): the character(s) to rescale.
+<br/><code>Size</code> (size): the new size.
+<br/><code>Time</code> (number): the duration of the rescale.
+<br/><code>ScaleShadow</code> (boolean): also rescale the shadow.
+<br/><code>IsRelative</code> (boolean): the new size is relative to the current size.
+|-
+| <code>ShowMesh</code>
+| <code>Char</code> (character): the character(s) to show/hide.
+<br/><code>Enable</code> (boolean): either show or hide.
+<br/><code>Mesh</code> (mesh list): the meshes to show/hide.
+<br/><code>Time</code> (number): the fading duration.
+<br/><code>IsDisappear</code> (boolean): make the character completly disappear.
+|-
+| <code>ShowShadow</code>
+| <code>Char</code> (character): the character(s) to show/hide the shadow of.
+<br/><code>Enable</code> (boolean): either show or hide.
+|-
+| <code>ChangeCharacterProperty</code>
+| <code>Char</code> (character): the character(s) to change the property of.
+<br/><code>Property</code> (property type): the property to change.
+<br/><code>Value</code> (property value): the updated value.
+|-
+| <code>PlaySound</code>
+| <code>Sound</code> (sound): the sound ID or name.
+<br/><code>SoundType</code> (sound type): the sound type.
+<br/><code>Volume</code> (decimal): the sound's volume.
+<br/><code>Pitch</code> (decimal): the sound's pitch.
+<br/><code>Panning</code> (decimal): the sound's panning.
+|-
+| <code>StopSound</code>
+| <code>Sound</code> (sound): the sound ID or name.
+<br/><code>SoundType</code> (sound type): the sound type.
+|-
+| <code>EffectPoint</code>
+| <code>Char</code> (character): the character(s) to apply the ability's effect on.
+<br/><code>Type</code> (effect type): either the damage point, the figure point or both.
+|-
+| <code>Message</code>
+| <code>Text</code> (message): the text to display. The arguments <code>TextUS</code>, <code>TextJP</code> etc. can be used for language-dependant messages.
+<br/><code>Title</code> (boolean): whether the message is a title or a dialog (influences the message box's appearance).
+<br/><code>Priority</code> (number): the priority of the message over other messages.
+|-
+| <code>SetBackgroundIntensity</code>
+| <code>Intensity</code> (decimal): the intensity ratio.
+<br/><code>Time</code> (number): the fading time.
+<br/><code>HoldDuration</code> (number): the duration of the intensity drop.
+|-
+| <code>SetVariable</code>
+| <code>Variable</code> (variable type): the variable to change.
+<br/><code>Value</code> (variable value): the updated value.
+<br/><code>Index</code> (number): the index for array variables.
+|-
+| <code>SetupReflect</code>
+| <code>Delay</code> (reflect delay): the delay to wait before the reflect visual effect gets displayed.
+|-
+| <code>ActivateReflect</code>
+| No argument
+|-
+| <code>StartThread</code>
+| <code>Condition</code>
+<br/><code>LoopCount</code>
+<br/><code>Target</code>
+<br/><code>TargetLoop</code>
+<br/><code>Chain</code>
+<br/><code>Sync</code>
+|}
