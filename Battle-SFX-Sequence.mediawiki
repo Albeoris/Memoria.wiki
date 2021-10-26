@@ -311,12 +311,12 @@ EndThread</pre>
 | No argument
 |-
 | <code>StartThread</code>
-| <code>Condition</code> (formula): see [[Conditional threads|Battle-SFX-Sequence#conditional-threads]].
-<br/><code>LoopCount</code> (number): see [[Looping threads|Battle-SFX-Sequence#looping-threads]].
-<br/><code>Target</code> (character): see [[Target swap|Battle-SFX-Sequence#target-swap]].
-<br/><code>TargetLoop</code> (boolean): see [[Target swap|Battle-SFX-Sequence#target-swap]].
-<br/><code>Chain</code> (boolean): see [[Looping threads|Battle-SFX-Sequence#looping-threads]].
-<br/><code>Sync</code> (boolean): see [[Sync and async threads|Battle-SFX-Sequence#synchronous-and-asynchronous-threads]].
+| <code>Condition</code> (formula): see [[Battle-SFX-Sequence#conditional-threads|Conditional threads]].
+<br/><code>LoopCount</code> (number): see [[Battle-SFX-Sequence#looping-threads|Looping threads]].
+<br/><code>Target</code> (character): see [[Battle-SFX-Sequence#target-swap|Target swap]].
+<br/><code>TargetLoop</code> (boolean): see [[Battle-SFX-Sequence#target-swap|Target swap]].
+<br/><code>Chain</code> (boolean): see [[Battle-SFX-Sequence#looping-threads|Looping threads]].
+<br/><code>Sync</code> (boolean): see [[Battle-SFX-Sequence#synchronous-and-asynchronous-threads|Sync and async threads]].
 |-
 | <code>EndThread</code>
 | No argument
