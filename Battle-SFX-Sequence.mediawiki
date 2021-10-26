@@ -26,7 +26,7 @@ Thus, instruction lines may have one of the following formats:
  CODE: ARG_VALUE1 ; ARG_VALUE2 ; ARG_KEY3 ; ARG_KEY4=ARG_VALUE4
 
 The value of an argument can be implicit if and only if it is a boolean type: the value is then implicitly set to <code>True</code>.
-The key of an argument can be implicit, in which case the keys are implicitly used in the order defined by the instruction table.
+The key of an argument can be implicit, in which case the keys are implicitly used in the order defined by the [[Battle-SFX-Sequence#list-of-instructions|instruction table]].
 
 ==Threads==
 
@@ -156,7 +156,7 @@ EndThread</pre>
 ! Code
 ! Arguments
 |-
-| Wait
+| <code>Wait</code>
 | <code>Time</code> (number): the frames to wait
 |-
 | <code>WaitAnimation</code>
