@@ -152,6 +152,9 @@ EndThread</pre>
 
 ==List of instructions==
 
+A special argument, <code>Reflect</code>, can be used by any instruction: when enabled, the instruction will also run during the potential second cast of Reflect.
+This second cast triggers when a multi-target spell is reflected by some but not all of its targets: for the normal cast, the sequence's targets are the non-reflecting original targets, for the second cast, the sequence's targets are the characters or enemies on which the spell was reflected.
+
 {| class="wikitable"
 |-
 ! Code
@@ -184,7 +187,7 @@ EndThread</pre>
 | No argument
 |-
 | <code>Channel</code>
-| <code>Type</code> (name): the name of the channel type.
+| <code>Type</code> (channel name): the name of the channel type.
 <br/><code>Char</code> (character): the channeling character.
 |-
 | <code>StopChannel</code>
@@ -211,7 +214,7 @@ EndThread</pre>
 | <code>Turn</code>
 | <code>Char</code> (character): the character(s) to turn.
 <br/><code>BaseAngle</code> (base angle): the base angle to turn to.
-<br/><code>Angle</code> (number): the offset to the base angle.
+<br/><code>Angle</code> (angle): the offset to the base angle.
 <br/><code>Time</code> (number): the duration of the turning movement.
 <br/><code>UsePitch</code> (boolean): interpret the angle offset as a pitch instead of an orientation.
 |-
@@ -321,4 +324,117 @@ EndThread</pre>
 |-
 | <code>EndThread</code>
 | No argument
+|}
+
+==Argument types==
+
+{| class="wikitable"
+|-
+! Type
+! Possible values
+|-
+| character
+| <code>AllTargets</code>: the targets of the thread, subject to target swap or reflect bounce.
+<br/><code>RandomTarget</code>: a random target amongst <code>AllTargets</code>.
+<br/><code>Caster</code>: the user of the command.
+<br/><code>AllPlayers</code>: the player's team.
+<br/><code>AllEnemies</code>: the enemy team.
+<br/><code>Everyone</code>: both teams.
+<br/><code>Zidane</code>, <code>Vivi</code>, <code>Dagger</code>, <code>Steiner</code>, <code>Freya</code>, <code>Quina</code>, <code>Eiko</code>, <code>Amarant</code>, <code>Cinna</code>, <code>Marcus</code>, <code>Blank</code>, <code>Beatrix</code>: the corresponding player character if present.
+<br/><code>FirstTarget</code>, <code>SecondTarget</code> etc.: the corresponding target amongst <code>AllTargets</code> if there are at least that many.
+<br/>A number: the character(s) as a bit flag.
+|-
+| SFX
+| <code>Weapon</code>: for player characters, the SFX corresponding to the character's attack.
+<br/>A SFX name: see [[the list|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]].
+<br/>A SFX numerical ID: see [[the list|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]].
+<br/><code>All</code> (doesn't apply to <code>LoadSFX</code>): all the SFX loaded.
+|-
+| SFX instance
+| A number: the SFX row in the list of loaded SFX, starting from 1; when the SFX type is also provided, only count the SFX of the same type.
+<br/>'''Note''' that not providing this argument will make the instruction refer to the latest SFX that was loaded by the thread.
+|-
+| SFX mesh list
+| A comma-separated list of numbers: the list of SFX parts to hide, in their appearing order; hexadecimal numbers may also be provided to refer to specific mesh codes.
+|-
+| channel name
+| A channel name: a name amongst available channel types (Spell, Black, Summon and Enemy).
+<br/>One may use a custom channel name by providing an asset <code>StreamingAssets/Data/SpecialEffects/Common/Channel[Name].sfxmodel</code>.
+<br/>When unspecified, the channel is defaulted to "Enemy" for the Blue Magic command or enemy spells, "Black" for Black, Double Black and Magic Sword commands, "Summon" for summoning commands and "Spell" by default.
+|-
+| animation
+| <code>Current</code>: the current character's animation.
+<br/><code>Idle</code>: the default character's idling animation. When using it with the instruction <code>PlayAnimation</code> for the command's caster or magic caster, it also triggers the "idling point" of the command at which the character is allowed to use another command.
+<br/>A motion code: the corresponding battle animation (see [[the list|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/btl_mot.cs]]).
+<br/>An animation name: the name of the animation asset.
+|-
+| position
+| A vector in <code>(x, height, y)</code> format: the vector position or offset.
+<br/>A vector in <code>(x, y)</code> format: the vector position or offset with a 0 height.
+<br/><code>Default</code> (for the <code>AbsolutePosition</code> argument only): the base position of the character.
+|-
+| base angle
+| <code>Current</code>: the current character's angle.
+<br/><code>Default</code>: the default character's angle.
+<br/>A character: the angle toward specified character(s).
+|-
+| angle
+| A decimal: the angle value in degrees.
+<br/>A vector in <code>(pitch, orientation, roll)</code> format: the complete [[Euler angles|https://docs.unity3d.com/ScriptReference/Transform-eulerAngles.html]].
+|-
+| size
+| <code>Reset</code>: the default size <code>(1, 1, 1)</code>.
+<br/>A vector in <code>(x, h, y)</code> format: the size in each direction.
+<br/>A decimal: the size in all directions.
+|-
+| mesh list
+| <code>All</code>: all the meshes, including the weapon meshes and the shadow.
+<br/><code>Weapon</code>: the weapon meshes.
+<br/><code>Shadow</code>: the shadow mesh.
+<br/><code>Vanish</code>: the meshes hidden under the status Vanish.
+<br/><code>Main</code>: all the meshes except the weapon meshes and the shadow.
+<br/>A number: the list of meshes as bit flags.
+|-
+| sound
+| <code>WeaponAttack</code>: for player characters, the sound effect of swinging the weapon.
+<br/><code>WeaponHit</code>: for player characters, the sound effect of hitting with the weapon.
+<br/>A number (for <code>SoundEffect</code>, <code>Music</code> and <code>Song</code>): the sound numerical ID.
+<br/>A FMV name (for <code>MovieAudio</code>): the name of the corresponding FMV.
+<br/>A sound path (for <code>Default</code>): the short path to the sound (the format is usually something like <code>Sounds[Archive number]/SE[00]/se[000000]</code>).
+|-
+| sound type
+| A sound type: see [[SoundProfileType|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Sound/Profile/SoundProfileType.cs]] (default is <code>SoundEffect</code>).
+|-
+| effect type
+| <code>Effect</code>: run the battle script to apply damage, statuses or other effects.
+<br/><code>Figure</code>: show the damage number(s) and/or effect messages.
+<br/><code>Both</code>: apply the effect point then the figure point.
+|-
+| reflect delay
+| <code>SFXLoaded</code>: wait for any SFX to have loaded (NYI).
+<br/><code>SFXPlay</code>: wait for any SFX to have started playing (NYI).
+<br/><code>SFXDone</code>: wait for any SFX to have finished playing (NYI).
+<br/>A number: the time to wait.
+|-
+| property type
+| <code>base_pos</code>: the base position of the character.
+<br/><code>tar_bone</code>: the target bone ID of the character.
+|-
+| property value
+| <code>Original</code> (for <code>base_pos</code>): the original battle position.
+<br/><code>Current</code> (for <code>base_pos</code>): the current position.
+<br/>A vector (for <code>base_pos</code>): the absolute position to use.
+<br/>A value (for <code>tar_bone</code>): the new value.
+|-
+| variable type
+| <code>btl_seq</code>: the battle sub-phase (see [[battle phases|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase.cs]] and battle sub-phases [[close|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_close.cs]], [[defeat|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_defeat.cs]], [[menu off|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_menu_off.cs]] and [[victory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_victory.cs]]).
+<br/><code>cmd_status</code>: the battle command status (see [[command system statuses|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/Command.cs]]).
+<br/><code>gEventGlobal</code>: the array of "general" event script variables (see [[Hades Workshop's list|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Script.h#L718]]); their modification here is done bytewise.
+<br/><code>_ZWrite</code>: the battle background's ground opacity value (<code>1</code> to make it opaque).
+|-
+| variable value
+| A number: the new value.
+<br/>A number in the format <code>+N</code>: the offset to add to the current value.
+<br/>A number in the format <code>&N</code>: the bit flags to keep from the current value.
+<br/>A number in the format <code>|N</code>: the bit flags to add to the current value.
 |}
