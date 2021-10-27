@@ -359,7 +359,7 @@ This second cast triggers when a multi-target spell is reflected by some but not
 |-
 | channel name
 | A channel name: a name amongst available channel types (Spell, Black, Summon and Enemy).
-<br/>One may use a custom channel name by providing an asset <code>StreamingAssets/Data/SpecialEffects/Common/Channel[Name].sfxmodel</code>.
+<br/>'''Notes''': One may use a custom channel name by providing an asset <code>StreamingAssets/Data/SpecialEffects/Common/Channel[Name].sfxmodel</code>.
 <br/>When unspecified, the channel is defaulted to "Enemy" for the Blue Magic command or enemy spells, "Black" for Black, Double Black and Magic Sword commands, "Summon" for summoning commands and "Spell" by default.
 |-
 | animation
