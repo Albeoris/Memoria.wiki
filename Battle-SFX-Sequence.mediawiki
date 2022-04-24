@@ -65,7 +65,11 @@ The condition must be a formula returning a boolean value and may use the follow
   GameTime                         -> The total duration of the played game, in seconds
   
   SFXUseCamera, IsSingleTarget, AreCasterAndTargetsEnemies, AreCasterAndTargetsAllies,
-  IsSingleSelectedTarget, AreCasterAndSelectedTargetsEnemies, AreCasterAndSelectedTargetsAllies
+  IsSingleSelectedTarget, AreCasterAndSelectedTargetsEnemies, AreCasterAndSelectedTargetsAllies,
+ 
+ The followings can be used after an effect point has been triggered:
+  IsAttackHeal, IsAttackCritical, IsAttackMiss, IsAttackKill, IsAttackGuard
+  AttackDamage, AttackMPDamage
  
  For both the Caster and the Target (eg. CasterMaxHP):
   MaxHP, MaxMP, MaxATB, HP, MP, ATB, Trance, InTrance, CurrentStatus, PermanentStatus,
@@ -189,6 +193,7 @@ This second cast triggers when a multi-target spell is reflected by some but not
 | <code>Channel</code>
 | <code>Type</code> (channel name): the name of the channel type.
 <br/><code>Char</code> (character): the channeling character.
+<br/><code>SkipFlute</code> (boolean): by default, the flute sounds (<code>1501</code>, <code>1507</code> and <code>1508</code>) are played when Eiko channels wearing a flute; this behaviour can be deactivated.
 |-
 | <code>StopChannel</code>
 | <code>Char</code> (character): the channeling character.
@@ -324,6 +329,11 @@ This second cast triggers when a multi-target spell is reflected by some but not
 |-
 | <code>EndThread</code>
 | No argument
+|-
+| <code>MOVE_WATER</code>
+| <code>Char</code> (character): the character(s) to move.
+<br/><code>Type</code> (Single/Multi/Sword): the type of Water-spell movement.
+<br/><code>Time</code> (number): the duration of the movement.
 |}
 
 ==Argument types==
