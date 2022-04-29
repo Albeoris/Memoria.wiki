@@ -58,6 +58,20 @@ The list of commands can be found [[there|https://github.com/Albeoris/Memoria/bl
 <code>HalfTranceCommand Set DoubleWhiteMagic DoubleBlackMagic HolySword2</code>
 
 
+==DoubleCastCommand==
+
+<pre>DoubleCastCommand Set COMMANDLIST
+DoubleCastCommand Add COMMANDLIST
+DoubleCastCommand Remove COMMANDLIST</pre>
+
+Change the list of the commands that allow two casts per turn.
+The default list contains <code>DoubleWhiteMagic</code> and <code>DoubleBlackMagic</code>.
+The list of commands can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandId.cs]].
+
+'''Example''':
+<code>DoubleCastCommand Add BlueMagic</code>
+
+
 ==MessageFile==
 
 <code>MessageFile ID NAME</code>
