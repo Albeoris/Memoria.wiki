@@ -39,4 +39,5 @@ IT:
 As you can see in the Italian version number of **[ENDN]** tags more than in US.
 (But same count of **[STRT]**).
 
-**I really do not know how the game resolves this inconsistency.**
+**This inconsistency comes from the way the game was ported to Unity:**
+parts of the game's datas are carbon copies of the datas as they were in the PSX version... but there are several PSX versions (each official translation used slightly different datas). In particular, the event engine scripts are language-dependant (a side-effect is that the gil reward for the Blank sword mini-game is not the same depending on whether you play in japanese or in any other language). Each language uses its own text database and also its own event scripts. When a cutscene in US english would use Steiner's internal monologue which has ID 310, the italian version would execute the corresponding cutscene using its own script, in which that corresponding monologue's ID is 311.
