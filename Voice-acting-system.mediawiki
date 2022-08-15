@@ -28,6 +28,9 @@ When voice files are played in-game, Memoria generates <code>.akb.bytes</code> f
 Following the same pathing structure as above other than the battles do not operate within a zone so we replace the zone with battle E.G
 <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/battle/VA_[MESSAGEID].ogg</code>
 
+== Audio Format ==
+for the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 441000Hz, Single Channel (Mono), and using 32-bit float.
+
 == Debugging ==
 If your having problems with a line and are unable to work out the correct location you can enable VA Support Debugging to do this add the following to your <code>memoria.ini</code>
 
