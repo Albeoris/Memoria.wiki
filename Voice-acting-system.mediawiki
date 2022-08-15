@@ -24,6 +24,19 @@ DisableNameChoice=1</pre>
 
 When voice files are played in-game, Memoria generates <code>.akb.bytes</code> files next to them (in the subfolder of the mod folder), containing the Final Fantasy IX formatted AKB header. When sharing the mod, share the mod folder with only the <code>.akb.bytes</code> files for optimizing the hard drive space use and loading time (although I didn't see any noticeable frame drop because of isolated sound loads and conversions).
 
-In-battle dialogs can't be dubbed yet.
+==In-Battle dialogs==
+Following the same pathing structure as above other than the battles do not operate within a zone so we replace the zone with battle E.G
+<code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/battle/VA_[MESSAGEID].ogg</code>
+
+== Debugging ==
+If your having problems with a line and are unable to work out the correct location you can enable VA Support Debugging to do this add the following to your <code>memoria.ini</code>
+
+<pre>
+[Audio]
+LogVoiceActing = 1
+</pre>
+
+With this enabled your Memoria.log file will start getting entires output all the information you need to create your .ogg file E.G
+<code>[VoiceActing] field:2, msg:35, text:[C8C8C8]Guess nobody’s here yet..., path:Voices/US/2/va_35</code> should the File then be missing this will be followed by a Missing Asset notification from the Asset Manager E.G <code>[AssetManager] Asset not found: Voices/US/2/va_35</code>
 
 A big thanks to [[barkermn01|https://github.com/barkermn01/Memoria]] for coding this system.
