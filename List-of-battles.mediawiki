@@ -866,26 +866,26 @@
 |-
 | Feather Circle
 | World Map, Lost Continent, Snow
-| BSC_WM_1411
-| 632
-| BBG_B141
-|-
-| Feather Circle
-| World Map, Lost Continent, Snow
 | BSC_WM_1429
 | 257
 | BBG_B141
 |-
 | Feather Circle
 | World Map, Lost Continent, Snow + Mist
-| BSC_WM_1416
-| 631
-| BBG_B163
-|-
-| Feather Circle
-| World Map, Lost Continent, Snow + Mist
 | BSC_WM_1430
 | 260
+| BBG_B163
+|-
+| Feather Circle (Friendly)
+| World Map, Lost Continent, Snow
+| BSC_WM_1411
+| 632
+| BBG_B141
+|-
+| Feather Circle (Friendly)
+| World Map, Lost Continent, Snow + Mist
+| BSC_WM_1416
+| 631
 | BBG_B163
 |-
 | Flan ; Cave Imp
@@ -938,14 +938,14 @@
 |-
 | Garuda
 | World Map, Green forest
-| BSC_WM_1604
-| 723
-| BBG_B136
-|-
-| Garuda
-| World Map, Green forest
 | BSC_WM_1606
 | 265
+| BBG_B136
+|-
+| Garuda (Friendly)
+| World Map, Green forest
+| BSC_WM_1604
+| 723
 | BBG_B136
 |-
 | Garuda ; Feather Circle
@@ -978,31 +978,31 @@
 | 6
 | BBG_B045
 |-
-| Ghost
+| Ghost (Friendly)
 | World Map, Green forest
 | BSC_WM_0411
 | 196
 | BBG_B136
 |-
-| Ghost
+| Ghost (Friendly)
 | World Map, Mist Continent, Grassland (Evening)
 | BSC_WM_0409
 | 192
 | BBG_B132
 |-
-| Ghost
+| Ghost (Friendly)
 | World Map, Mist Continent, Grassland (Night)
 | BSC_WM_0410
 | 197
 | BBG_B131
 |-
-| Ghost
+| Ghost (Friendly)
 | World Map, Mist Continent, Mountain
 | BSC_WM_0408
 | 193
 | BBG_B144
 |-
-| Ghost
+| Ghost (Friendly)
 | World Map, Mist Continent, Mountain + Mist
 | BSC_WM_0412
 | 199
@@ -1609,24 +1609,6 @@
 | BBG_B123
 |-
 | Jabberwock
-| World Map, Black forest
-| BSC_WM_1509
-| 595
-| BBG_B154
-|-
-| Jabberwock
-| World Map, Brown forest
-| BSC_WM_1501
-| 365
-| BBG_B142
-|-
-| Jabberwock
-| World Map, Forgotten Continent, Dirt (Day)
-| BSC_WM_1502
-| 368
-| BBG_B150
-|-
-| Jabberwock
 | World Map, Forgotten Continent, Dirt (Day)
 | BSC_WM_1550
 | 172
@@ -1634,23 +1616,41 @@
 |-
 | Jabberwock
 | World Map, Forgotten Continent, Dirt (Day) + Mist
-| BSC_WM_1510
-| 606
-| BBG_B158
-|-
-| Jabberwock
-| World Map, Forgotten Continent, Dirt (Day) + Mist
 | BSC_WM_1903
 | 25
 | BBG_B158
 |-
-| Jabberwock
+| Jabberwock (Friendly)
+| World Map, Black forest
+| BSC_WM_1509
+| 595
+| BBG_B154
+|-
+| Jabberwock (Friendly)
+| World Map, Brown forest
+| BSC_WM_1501
+| 365
+| BBG_B142
+|-
+| Jabberwock (Friendly)
+| World Map, Forgotten Continent, Dirt (Day)
+| BSC_WM_1502
+| 368
+| BBG_B150
+|-
+| Jabberwock (Friendly)
+| World Map, Forgotten Continent, Dirt (Day) + Mist
+| BSC_WM_1510
+| 606
+| BBG_B158
+|-
+| Jabberwock (Friendly)
 | World Map, Forgotten Continent, Grassland (Evening)
 | BSC_WM_1503
 | 367
 | BBG_B149
 |-
-| Jabberwock
+| Jabberwock (Friendly)
 | World Map, Forgotten Continent, Grassland (Evening) + Mist
 | BSC_WM_1511
 | 605
@@ -1686,49 +1686,49 @@
 | 891
 | BBG_B105
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Black forest
 | BSC_WM_1118
 | 682
 | BBG_B154
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Brown forest
 | BSC_WM_1113
 | 689
 | BBG_B142
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Green forest
 | BSC_WM_0218
 | 235
 | BBG_B136
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Mist Continent, Grassland (Day)
 | BSC_WM_0216
 | 239
 | BBG_B130
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Mist Continent, Grassland (Day) + Mist
 | BSC_WM_0234
 | 270
 | BBG_B121
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Mist Continent, Mountain
 | BSC_WM_0228
 | 841
 | BBG_B144
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Outer Continent, Grassland
 | BSC_WM_1111
 | 687
 | BBG_B145
 |-
-| Ladybug
+| Ladybug (Friendly)
 | World Map, Outer Continent, Grassland + Mist
 | BSC_WM_1116
 | 686
@@ -2029,22 +2029,10 @@
 | BBG_B024
 |-
 | Mu
-| World Map, Green forest
-| BSC_WM_0003
-| 363
-| BBG_B136
-|-
-| Mu
 | World Map, Green forest + Mist
 | BSC_WM_0001
 | 361
 | BBG_B127
-|-
-| Mu
-| World Map, Mist Continent, Grassland (Day)
-| BSC_WM_0002
-| 364
-| BBG_B130
 |-
 | Mu
 | World Map, Mist Continent, Grassland (Day) + Mist
@@ -2053,18 +2041,30 @@
 | BBG_B121
 |-
 | Mu
-| World Map, Mist Continent, Mountain
-| BSC_WM_0011
-| 838
-| BBG_B144
-|-
-| Mu
 | World Map, Mist Continent, Mountain + Mist
 | BSC_WM_0010
 | 839
 | BBG_B125
 |-
-| Mu
+| Mu (Friendly)
+| World Map, Green forest
+| BSC_WM_0003
+| 363
+| BBG_B136
+|-
+| Mu (Friendly)
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0002
+| 364
+| BBG_B130
+|-
+| Mu (Friendly)
+| World Map, Mist Continent, Mountain
+| BSC_WM_0011
+| 838
+| BBG_B144
+|-
+| Mu (Friendly)
 | World Map, Mist Continent, Mountain + Mist
 | BSC_WM_0102
 | 251
@@ -2101,40 +2101,10 @@
 | BBG_B007
 |-
 | Nymph
-| World Map, Black forest
-| BSC_WM_1311
-| 647
-| BBG_B154
-|-
-| Nymph
-| World Map, Brown forest
-| BSC_WM_1308
-| 637
-| BBG_B142
-|-
-| Nymph
-| World Map, Mist Continent, Grassland (Day)
-| BSC_WM_0511
-| 188
-| BBG_B130
-|-
-| Nymph
 | World Map, Mist Continent, Grassland (Day) + Mist
 | BSC_WM_0516
 | 187
 | BBG_B121
-|-
-| Nymph
-| World Map, Mist Continent, Grassland (Day) + Mist
-| BSC_WM_0517
-| 268
-| BBG_B121
-|-
-| Nymph
-| World Map, Mist Continent, Mountain
-| BSC_WM_0510
-| 189
-| BBG_B144
 |-
 | Nymph
 | World Map, Mist Continent, Mountain + Mist
@@ -2142,13 +2112,43 @@
 | 184
 | BBG_B125
 |-
-| Nymph
+| Nymph (Friendly)
+| World Map, Black forest
+| BSC_WM_1311
+| 647
+| BBG_B154
+|-
+| Nymph (Friendly)
+| World Map, Brown forest
+| BSC_WM_1308
+| 637
+| BBG_B142
+|-
+| Nymph (Friendly)
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0511
+| 188
+| BBG_B130
+|-
+| Nymph (Friendly)
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_0517
+| 268
+| BBG_B121
+|-
+| Nymph (Friendly)
+| World Map, Mist Continent, Mountain
+| BSC_WM_0510
+| 189
+| BBG_B144
+|-
+| Nymph (Friendly)
 | World Map, Outer Continent, Grassland
 | BSC_WM_1306
 | 641
 | BBG_B145
 |-
-| Nymph
+| Nymph (Friendly)
 | World Map, Outer Continent, Grassland + Mist
 | BSC_WM_1309
 | 636
@@ -3163,21 +3163,9 @@
 | BBG_B154
 |-
 | Yan
-| World Map, Black forest
-| BSC_WM_2305
-| 921
-| BBG_B154
-|-
-| Yan
 | World Map, Brown forest
 | BSC_WM_2301
 | 783
-| BBG_B142
-|-
-| Yan
-| World Map, Brown forest
-| BSC_WM_2304
-| 920
 | BBG_B142
 |-
 | Yan
@@ -3192,23 +3180,17 @@
 | 786
 | BBG_B153
 |-
-| Yeti
+| Yan (Friendly)
 | World Map, Black forest
-| BSC_WM_1214
-| 664
+| BSC_WM_2305
+| 921
 | BBG_B154
 |-
-| Yeti
+| Yan (Friendly)
 | World Map, Brown forest
-| BSC_WM_1210
-| 668
+| BSC_WM_2304
+| 920
 | BBG_B142
-|-
-| Yeti
-| World Map, Mist Continent, Grassland (Day)
-| BSC_WM_0311
-| 216
-| BBG_B130
 |-
 | Yeti
 | World Map, Mist Continent, Grassland (Day) + Mist
@@ -3217,30 +3199,48 @@
 | BBG_B121
 |-
 | Yeti
-| World Map, Mist Continent, Grassland (Day) + Mist
-| BSC_WM_1902
-| 751
-| BBG_B121
-|-
-| Yeti
-| World Map, Mist Continent, Mountain
-| BSC_WM_0310
-| 217
-| BBG_B144
-|-
-| Yeti
 | World Map, Mist Continent, Mountain + Mist
 | BSC_WM_0315
 | 212
 | BBG_B125
 |-
-| Yeti
+| Yeti (Friendly)
+| World Map, Black forest
+| BSC_WM_1214
+| 664
+| BBG_B154
+|-
+| Yeti (Friendly)
+| World Map, Brown forest
+| BSC_WM_1210
+| 668
+| BBG_B142
+|-
+| Yeti (Friendly)
+| World Map, Mist Continent, Grassland (Day)
+| BSC_WM_0311
+| 216
+| BBG_B130
+|-
+| Yeti (Friendly)
+| World Map, Mist Continent, Grassland (Day) + Mist
+| BSC_WM_1902
+| 751
+| BBG_B121
+|-
+| Yeti (Friendly)
+| World Map, Mist Continent, Mountain
+| BSC_WM_0310
+| 217
+| BBG_B144
+|-
+| Yeti (Friendly)
 | World Map, Outer Continent, Grassland
 | BSC_WM_1208
 | 652
 | BBG_B145
 |-
-| Yeti
+| Yeti (Friendly)
 | World Map, Outer Continent, Grassland + Mist
 | BSC_WM_1212
 | 670
