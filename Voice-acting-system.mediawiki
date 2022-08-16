@@ -1,5 +1,6 @@
 =Voice Acting=
 
+==In-Field dialogs==
 This feature allows to play specific sounds when dialog windows show up.
 
 In order to create a voice acting mod, one must do the followings:
@@ -24,14 +25,34 @@ DisableNameChoice=1</pre>
 
 When voice files are played in-game, Memoria generates <code>.akb.bytes</code> files next to them (in the subfolder of the mod folder), containing the Final Fantasy IX formatted AKB header. When sharing the mod, share the mod folder with only the <code>.akb.bytes</code> files for optimizing the hard drive space use and loading time (although I didn't see any noticeable frame drop because of isolated sound loads and conversions).
 
-==In-Battle dialogs==
-Following the same pathing structure as above other than the battles do not operate within a zone so we replace the zone with battle E.G
-<code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/battle/VA_[MESSAGEID].ogg</code>
+==In-World dialogs==
+They work exactly the same as above using the special <code>ZONEID = 68</code>.
 
-== Audio Format ==
+'''Example''': <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/68/VA_52.ogg</code> => "I’m sharpening my knife, kupo."
+
+==In-Battle dialogs==
+Following the same pathing structure as above except that battles do not operate within a zone so we replace the zone with <code>battle/[BATTLEID]</code>, i.e.
+<br><code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/battle/[BATTLEID]/VA_[MESSAGEINDEX].ogg</code>
+<br>The message index is the position of the text in that battle's texts, taking the enemy names and attack names into account.
+
+'''Example''': the first fight against Beatrix has ID 4. That battle's texts are the followings:
+<ol start="0">
+<li>Beatrix</li>
+<li>Attack</li>
+<li>''continuing other attack names...''</li>
+<li value="10">You’re no match for me!</li>
+<li>Ignorant fools.</li>
+<li>Stock Break</li>
+<li>Annihilated...</li>
+<li>Back attack!</li>
+<li>Gained more Attack Pwr!</li>
+</ol>
+Thus: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/battle/4/VA_10.ogg</code> => "You’re no match for me!"
+
+==Audio Format==
 for the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 441000Hz, Single Channel (Mono), and using 32-bit float.
 
-== Debugging ==
+==Debugging==
 If your having problems with a line and are unable to work out the correct location you can enable VA Support Debugging to do this add the following to your <code>memoria.ini</code>
 
 <pre>
