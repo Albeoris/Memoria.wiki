@@ -39,7 +39,7 @@ They can be selected only if a battle was previously selected.
 '''Examples:'''
  // Select the battle against Garuda(s) on the World map's forest and make its 2nd pattern (the one in which 2 Garudas are fought) give 4 AP
  == Battle: BSC_WM_1606 ==
- = Pattern: 1 ==
+ = Pattern: 1 =
  AP: 4
 
 
@@ -53,11 +53,11 @@ The last keyword will select all the enemies with the given name across all the 
  
  // Select the enemy Beatrix when fought in Burmecia and increase her max HP
  == Battle: BSC_BU_E015 ==
- = EnemyByName: Beatrix ==
+ = EnemyByName: Beatrix =
  MaxHP: 20000
  
  // Decrease the speed of Beatrix for all 3 of the battles against her
- = AnyEnemyByName: Beatrix ==
+ = AnyEnemyByName: Beatrix =
  Speed: 20
 
 
@@ -71,11 +71,11 @@ The last keyword will select all the attacks with the given name across all the 
  
  // Select the enemy's spell Fire used by Black Waltz 1 and increase its power
  == Battle: BSC_IC_E011 ==
- = AttackByName: Fire ==
+ = AttackByName: Fire =
  Power: 20
  
  // Select all the spells Silence used by any enemy and set their base accuracy to 50%
- = AnyAttackByName: Silence ==
+ = AnyAttackByName: Silence =
  Rate: 50
 
 
@@ -388,7 +388,7 @@ The following fields can be modified after one or several attacks are selected:
 |-
 | Target
 | [[TargetType|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/TargetType.cs]]
-| The attack's target type
+| Unused for enemy attacks
 |-
 | DefaultAlly
 | Boolean (true/false)
@@ -404,7 +404,7 @@ The following fields can be modified after one or several attacks are selected:
 |-
 | DefaultCamera
 | Boolean (true/false)
-| Whether the alternative camera should always used or randomly used
+| Whether the alternative camera should be always used or randomly used
 |-
 | DefaultOnDead
 | Boolean (true/false)
