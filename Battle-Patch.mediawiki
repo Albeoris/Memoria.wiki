@@ -7,7 +7,7 @@ The format of <code>BattlePatch.txt</code> is line-based.
 Each line can be either a selector (select a battle, a battle pattern, an enemy or an attack) or a field modifier.
 For each line, the leading and trailing spaces and symbols <code>=</code> are ignored, so selectors can be enclosed within that symbol for readability.
 
-This file is also the only way to exceed some of integral native limits (such as Max HP being caped at 65,535) or use Memoria features that are not present in the battle binary format.
+This file is also the only way to exceed some of integral native limits (such as Max HP being capped at 65,535) or use Memoria features that are not present in the battle binary format.
 
 For example, the following lines increases Necron's Max HP to 100,000:
  == Battle: 938 ==
