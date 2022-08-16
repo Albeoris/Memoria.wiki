@@ -85,15 +85,20 @@ Whenever the character has a turn, the player can use the "Trance" command for m
 Entering Trance drains their ATB gauge, i.e. they won't be able to execute commands until their ATB has filled up again.
 If the player does not make the character enter Trance, they will remain with a filled Trance bar until the Trance command is selected, so it is possible to save Trance for future battles.
 |-
-| ViviAutoAttack
+| EncounterInterval
+| Integer
+| 960
+| Change the rate of random encounter checks: the higher this value is, the longer it takes for random encounter checks to trigger and the fewer there are random encounters.
+|-
+| EncounterInitial
+| Integer
+| -1440
+| A negative number gives a couple of seconds of safe movement when entering a field during which there cannot be any random encounter triggered. A positive number activates the first random encounter check sooner than usual.
+|-
+| PersistentDangerValue
 | Boolean
 | 0
-| When enabled and when the auto-attack booster is turned on, Vivi will likely use one of his basic spells instead of a physical attack.
-The effectiveness of the spells against the selected enemy will be evaluated.
-If one of the base spells is effective, it will be applied instead of attack.
-Applying this spell doesn't waste MP.
-Against enemies reflecting spells, magic will only be applied if Vivi can ignore reflection.
-Magic is never used against allies.
+| When enabled, the "danger value" for random encounters doesn't reset between fields. The higher the danger value is, the higher is the probability to trigger a random encounter. Danger value can be visualised in [[Lil Gecko's|https://www.youtube.com/watch?v=52ymbY8CQkc&t=50m7s]] commented Tool-Assisted Speedruns. When this option is enabled, the "EncounterInitial" value is only ever used once when starting the game.
 |-
 | AutoPotionOverhealLimit
 | Integer
@@ -113,10 +118,27 @@ Using <code>AutoPotionOverhealLimit = 100</code>, Auto-Potion will always trigge
 | 0
 | When enabled, the default target selection will point to the best target as computed with <code>IEstimateBattleScript</code>.
 |-
+| ViviAutoAttack
+| Boolean
+| 0
+| When enabled and when the auto-attack booster is turned on, Vivi will likely use one of his basic spells instead of a physical attack.
+The effectiveness of the spells against the selected enemy will be evaluated.
+If one of the base spells is effective, it will be applied instead of attack.
+Applying this spell doesn't waste MP.
+Against enemies reflecting spells, magic will only be applied if Vivi can ignore reflection.
+Magic is never used against allies.
+|-
 | CountersBetterTarget
 | Boolean
 | 0
 | When enabled, Return Magic is multi-target if the original spell was multi-target and Counter's target gets re-targeted if the attacker gets untargetable.
+|-
+| LockEquippedAbilities
+| Integer
+| 0
+| '''1''': Supporting abilities cannot be enabled or disabled by the player: they are locked to be enabled when they are taught by a weapon or armor that is currently equipped by characters.
+<br/>'''2''': Active abilities cannot be learnt: they are available only when they are taught by a weapon or armor that is currently equipped by characters.
+<br/>'''3''': Lock both supporting and active abilities.
 |-
 | SummonPriorityCount
 | Integer
@@ -125,16 +147,16 @@ Using <code>AutoPotionOverhealLimit = 100</code>, Auto-Potion will always trigge
 <br/>'''-1''': Summon commands are queued with priority over usual commands.
 <br/>'''Positive number N''': The first N Summon commands used in each battle have priority over usual commands.
 |-
+| CurseUseWeaponElement
+| Boolean
+| 0
+| When enabled, Curse weakens against the element of Amarant's weapon instead of weakening against a random element (it is still random if Amarant's weapon has no element).
+|-
 | FloatEvadeBonus
 | Integer
 | 0
 | Give a bonus evasion with float against non-floating attacks.
 Also visually changes the ''Miss'' repositioning of enemies having Auto-Float (only when the bonus is positive).
-|-
-| CurseUseWeaponElement
-| Boolean
-| 0
-| When enabled, Curse weakens against the element of Amarant's weapon instead of weakening against a random element (it is still random if Amarant's weapon has no element).
 |-
 | SpareChangeGilSpentFormula
 | Formula
