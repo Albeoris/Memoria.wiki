@@ -198,7 +198,7 @@ Redefine the default name of a character.
 <code>3DModel LISTOFMODELID MODELNAME</code>
 
 Make all references to any of the given model ID point to the model given by <code>MODELNAME</code>.
-See the [[Database/ModelsAndAnimations.xls|Model Database spreadsheet]] to have a list of model IDs and model names, with their animations.
+See the [[Model Database spreadsheet|Database/ModelsAndAnimations.xls]] to have a list of model IDs and model names, with their animations.
 
 '''Example''':
 <pre>3DModel 98 GEO_NPC_F0_RMF
@@ -215,7 +215,7 @@ See the [[Database/ModelsAndAnimations.xls|Model Database spreadsheet]] to have 
 <code>3DModel LISTOFANIMATIONID ANIMATIONNAME</code>
 
 Make all references to any of the given animation ID point to the animation given by <code>ANIMATIONNAME</code>.
-See the [[Database/ModelsAndAnimations.xls|Model Database spreadsheet]] to have a list of model IDs and model names, with their animation IDs and names.
+See the [[Model Database spreadsheet|Database/ModelsAndAnimations.xls]] to have a list of model IDs and model names, with their animation IDs and names.
 
 '''Example''': see in <code>3DModel</code> above
 
