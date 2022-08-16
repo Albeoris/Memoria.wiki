@@ -50,7 +50,7 @@ Following the same pathing structure as above except that battles do not operate
 Thus: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/battle/4/VA_10.ogg</code> => "You’re no match for me!"
 
 ==Audio Format==
-for the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 441000Hz, Single Channel (Mono), and using 32-bit float.
+for the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44100Hz, Single Channel (Mono), and using 32-bit float.
 
 ==Debugging==
 If your having problems with a line and are unable to work out the correct location you can enable VA Support Debugging to do this add the following to your <code>memoria.ini</code>
