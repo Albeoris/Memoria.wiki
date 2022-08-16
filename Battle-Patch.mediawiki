@@ -1,0 +1,412 @@
+=Battle Patch=
+
+Any mod folder can have a file <code>BattlePatch.txt</code>.
+The purpose of that file is to modify battle, enemies and their attacks outside of the binary format of the battle datas (dbfile0000.raw16.bytes).
+
+The format of <code>BattlePatch.txt</code> is line-based.
+Each line can be either a selector (select a battle, a battle pattern, an enemy or an attack) or a field modifier.
+For each line, the leading and trailing spaces and symbols <code>=</code> are ignored, so selectors can be enclosed within that symbol for readability.
+
+This file is also the only way to exceed some of integral native limits (such as Max HP being caped at 65,535) or use Memoria features that are not present in the battle binary format.
+
+For example, the following lines increases Necron's Max HP to 100,000:
+ == Battle: 938 ==
+ = Enemy: 0 =
+ MaxHP: 100000
+
+
+==Selectors==
+
+===Battle selector===
+
+Battles can be selected either by their numerical ID or by their name ID using the <code>Battle</code> keyword.
+The list of battles with their IDs can be found [[List-of-battles|here]].
+
+'''Examples:'''
+ // Select Necron's battle using its numerical ID (but don't do anything with it)
+ == Battle: 938 ==
+ // Select Necron's battle using its name ID instead
+ == Battle: BSC_CW_E086 ==
+
+
+===Pattern selector===
+
+A pattern ("Group" in the tool Hades Workshop) is a disposition of the enemies, mainly used to define different possible number of enemies.
+The AP reward is defined per pattern.
+Patterns can be selected by their index (starting with <code>0</code>) using the <code>Pattern</code> keyword.
+They can be selected only if a battle was previously selected.
+
+'''Examples:'''
+ // Select the battle against Garuda(s) on the World map's forest and make its 2nd pattern (the one in which 2 Garudas are fought) give 4 AP
+ == Battle: BSC_WM_1606 ==
+ = Pattern: 1 ==
+ AP: 4
+
+
+===Enemy selectors===
+
+Enemies can be selected either by their index (starting with <code>0</code>) or by their name using one of the keywords <code>Enemy</code>, <code>EnemyByName</code> or <code>AnyEnemyByName</code>.
+The two first keywords can be used only if a battle was previously selected.
+The last keyword will select all the enemies with the given name across all the battles.
+
+'''Examples:'''
+ 
+ // Select the enemy Beatrix when fought in Burmecia and increase her max HP
+ == Battle: BSC_BU_E015 ==
+ = EnemyByName: Beatrix ==
+ MaxHP: 20000
+ 
+ // Decrease the speed of Beatrix for all 3 of the battles against her
+ = AnyEnemyByName: Beatrix ==
+ Speed: 20
+
+
+===Attack selectors===
+
+As for enemies, enemy attacks can be selected either by their index (starting with <code>0</code>) or by their name using one of the keywords <code>Attack</code>, <code>AttackByName</code> or <code>AnyAttackByName</code>.
+The two first keywords can be used only if a battle was previously selected.
+The last keyword will select all the attacks with the given name across all the battles.
+
+'''Examples:'''
+ 
+ // Select the enemy's spell Fire used by Black Waltz 1 and increase its power
+ == Battle: BSC_IC_E011 ==
+ = AttackByName: Fire ==
+ Power: 20
+ 
+ // Select all the spells Silence used by any enemy and set their base accuracy to 50%
+ = AnyAttackByName: Silence ==
+ Rate: 50
+
+
+==Patchable fields==
+
+===Battle fields===
+
+The following fields can be modified once a battle is selected:
+{| class="wikitable"
+|-
+! Keyword
+! Field type
+! Description
+|-
+| SpecialStart
+| Boolean (true/false)
+| Define whether a battle's start should be handled by its event script
+|-
+| BackAttack
+| Boolean (true/false)
+| When enabled, the battle is always a back attack
+|-
+| NoGameOver
+| Boolean (true/false)
+| When enabled, a loss ends the battle without triggering a game over
+|-
+| NoExp
+| Boolean (true/false)
+| Unused/dummied; use <code>AfterEvent false</code> to disable battle rewards
+|-
+| NoGameOver
+| Boolean (true/false)
+| When enabled, a loss ends the battle without triggering a game over
+|-
+| WinPose
+| Boolean (true/false)
+| When disabled, the victory fanfare doesn't play nor the characters' winning pose
+|-
+| Runaway
+| Boolean (true/false)
+| When disabled, the player cannot run away
+|-
+| NoNeighboring
+| Boolean (true/false)
+| When enabled, all the enemies are out of reach
+|-
+| NoMagical
+| Boolean (true/false)
+| When enabled, magic spells cannot be used
+|-
+| ReverseAttack
+| Boolean (true/false)
+| When enabled, the Ipsen curse is applied on weapon attacks
+|-
+| FixedCamera1
+| Boolean (true/false)
+| When enabled, prevent a couple of camera movements
+|-
+| FixedCamera2
+| Boolean (true/false)
+| When enabled, prevent a couple of camera movements
+|-
+| AfterEvent
+| Boolean (true/false)
+| When disabled, the reward screens are not displayed and no reward is given
+|-
+| FieldBGM
+| Boolean (true/false)
+| When enabled, the music background is assumed to be handled by the field
+|-
+| Preemptive
+| Boolean (true/false)
+| When enabled, the battle is always preemptive in favor of the player
+|-
+| BattleBackground
+| [[List-of-battles|BBG name]]
+| When enabled, magic spells cannot be used
+|}
+
+
+===Pattern fields===
+
+The following fields can be modified once a pattern is selected.
+The number of enemies and their type cannot be modified yet.
+{| class="wikitable"
+|-
+! Keyword
+! Field type
+! Description
+|-
+| Rate
+| Integer
+| Percentage of getting this pattern rather than others (assuming the sum of the rates of the patterns before it is less than 100)
+|-
+| Camera
+| Integer
+| The index of the camera movements opening the battle and the default camera point of view
+|-
+| AP
+| Integer
+| The number of AP given as a reward
+|}
+
+
+===Enemy fields===
+
+The following fields can be modified after one or several enemies are selected:
+{| class="wikitable"
+|-
+! Keyword
+! Field type
+! Description
+|-
+| ResistStatus
+| [[Status|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]]
+| Comma-separated list of status(es) against which the enemy is immune
+|-
+| AutoStatus
+| [[Status|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]]
+| Comma-separated list of status(es) that the enemy keeps during the whole fight
+|-
+| InitialStatus
+| [[Status|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]]
+| Comma-separated list of status(es) that the enemy gets at the start of the battle
+|-
+| MaxHP
+| Integer
+| The enemy's max HP
+|-
+| MaxMP
+| Integer
+| The enemy's max MP
+|-
+| WinGil
+| Integer
+| The gil rewarded when defeating the enemy
+|-
+| WinExp
+| Integer
+| The experience rewarded when defeating the enemy
+|-
+| WinItems
+| 4x Integer (item ID)
+| The 4 items rewarded when defeating the enemy (use 255 for empty slots)
+|-
+| WinItemRates
+| 4x Integer
+| The 4 item drop rates (256 means 100%; the default rates are <code>WinItemRates: 256 96 32 1</code>)
+|-
+| StealItems
+| 4x Integer (item ID)
+| The 4 items that can be stolen to the enemy (use 255 for empty slots)
+|-
+| StealItemRates
+| 4x Integer
+| The 4 item steal rates (256 means 100%; the default rates are <code>WinItemRates: 256 64 16 1</code>)
+|-
+| GuardElement
+| Bit flags (element)
+| The enemy's elemental immunities (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+|-
+| AbsorbElement
+| Bit flags (element)
+| The enemy's elemental absorptions (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+|-
+| HalfElement
+| Bit flags (element)
+| The enemy's elemental resistances (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+|-
+| WeakElement
+| Bit flags (element)
+| The enemy's elemental weaknesses (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+|-
+| BonusElement
+| Bit flags (element)
+| The enemy's elemental boosts (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+|-
+| Level
+| Integer
+| The enemy's level (max is 255)
+|-
+| Category
+| [[Bit flags (category)|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]]
+| The enemy's category (eg. <code>3</code> for both Humanoid and Beast)
+|-
+| HitRate
+| Integer
+| Unused field
+|-
+| Speed
+| Integer
+| The enemy's speed (max is 255)
+|-
+| Strength
+| Integer
+| The enemy's strength (max is 255)
+|-
+| Magic
+| Integer
+| The enemy's magic (max is 255)
+|-
+| Spirit
+| Integer
+| The enemy's spirit (max is 255)
+|-
+| PhysicalDefence
+| Integer
+| The enemy's defence (max is 255)
+|-
+| PhysicalEvade
+| Integer
+| The enemy's evade (max is 255)
+|-
+| MagicalDefence
+| Integer
+| The enemy's magic defence (max is 255)
+|-
+| MagicalEvade
+| Integer
+| The enemy's magic evade (max is 255)
+|-
+| BlueMagic
+| Integer (spell ID)
+| The Blue magic learned when eating the enemy
+|-
+| WinCard
+| Integer (card ID)
+| The enemy's card drop
+|-
+| WinCardRate
+| Integer
+| The enemy's card drop rate (256 means 100%)
+|-
+| OutOfReach
+| Boolean (true/false)
+| Whether the enemy is out or reach
+|-
+| TextureFiles
+| List of file paths
+| List of custom texture files or assets
+<br>'''Example:''' <code>TextureFiles: CustomTextures/Dragon_0.png CustomTextures/Dragon_1.png</code>
+<br>will seek the files <code>FF9_Data/CustomTextures/Dragon_X.png</code> in the mod folder and use them for re-texturing the enemy
+|-
+| WeaponModel
+| Model name ID
+| A (weapon) model attached to the enemy's main model, eg. <code>WeaponModel GEO_WEP_B1_041</code>
+|-
+| WeaponAttachment
+| Integer (bone ID)
+| The bone to which the weapon model is attached
+<br>The default weapon attachments when the enemy uses a player character model are:
+<br>19 (Zidane), 17 (Vivi), 15 (Dagger), 16 (Steiner), 6 (Freya), 14 (Quina), 15 (Eiko), 16 (Amarant), 14 (Blank), 16 (Beatrix)
+|}
+
+
+===Attack fields===
+
+The following fields can be modified after one or several attacks are selected:
+{| class="wikitable"
+|-
+! Keyword
+! Field type
+! Description
+|-
+| ScriptId
+| Integer
+| The ID of the attack script, defined by the scripts in <code>StreamingAssets/Scripts/Sources/Battle/</code>
+|-
+| Power
+| Boolean (true/false)
+| The attack's power (max is 255)
+|-
+| Elements
+| Bit flags (element)
+| The attack's element (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+|-
+| Rate
+| Integer
+| The attack's rate/accuracy (max is 255)
+|-
+| Category
+| [[Bit flags (category)|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/Ability.cs]]
+| The attack's category/flags
+|-
+| AddStatusNo
+| Integer
+| The status set (as defined in <code>StatusSets.csv</code>) for scripts allowing it
+|-
+| MP
+| Integer
+| The MP cost
+|-
+| Type
+| [[Bit flags (type)|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/Ability.cs]]
+| The attack's type/flags
+|-
+| VfxIndex
+| [[Special effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]]
+| The attack's main SFX ID (for enemies, it only affects the SFX of Return Magic)
+|-
+| Vfx2
+| [[Special effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]]
+| The attack's secondary SFX ID
+|-
+| SequenceFile
+| File path
+| A path to a custom [[Battle-SFX-Sequence|attack sequence]]
+<br>'''Example:''' <code>SequenceFile: CustomSequences/Dragon_Magic.seq</code>
+<br>will seek the files <code>FF9_Data/CustomSequences/Dragon_Magic.seq</code> in the mod folder and use it as a custom attack sequence
+|-
+| Target
+| [[TargetType|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/TargetType.cs]]
+| The attack's target type
+|-
+| DefaultAlly
+| Boolean (true/false)
+| Unused for enemy attacks
+|-
+| DisplayStats
+| [[TargetDisplay|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/TargetDisplay.cs]]
+| Unused for enemy attacks
+|-
+| ForDead
+| Boolean (true/false)
+| Whether the attack targets KO characters
+|-
+| DefaultCamera
+| Boolean (true/false)
+| Whether the alternative camera should always used or randomly used
+|-
+| DefaultOnDead
+| Boolean (true/false)
+| Unused for enemy attacks
+|}
