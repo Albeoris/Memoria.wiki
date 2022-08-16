@@ -72,6 +72,28 @@ The list of commands can be found [[there|https://github.com/Albeoris/Memoria/bl
 <code>DoubleCastCommand Add BlueMagic</code>
 
 
+==WorldMusicList==
+
+<code>WorldMusicList LISTOFMUSICIDS</code>
+
+Change the musics played in the World Maps.
+The list must comprise at least 7 music IDs (possibly repeated) that correspond by default to the musics played in these situations:
+<br/>1st ID: Music played when walking by foot or sailing on the Blue Narciss in discs 1-3 (69 by default)
+<br/>2nd ID: Music played when riding a chocobo (100 by default)
+<br/>3rd ID: Music played when riding the Hilda Garde III (112 by default)
+<br/>4th ID: Music played when walking by foot or riding the Invincible in disc 4 (45 by default)
+<br/>5th ID: Music played during the trip to Oeilvert (95 by default)
+<br/>6th ID: Music played during the chase after the Desert Palace events (96 by default)
+<br/>7th ID: ''Faerie Battle'' (61), not triggered like that by default
+<br/>8th ID: ''Steiner's Delusion'' (62), not triggered like that by default
+
+One can define as many music IDs as wanted and refer to them in the Transport Control spreadsheet <code>TransportControls.csv</code>.
+The list of musics and their IDs can be found [[List-of-musics|here]].
+
+'''Example''':
+<code>WorldMusicList 69 22 112 45 95 96 61 62 75</code>
+
+
 ==MessageFile==
 
 <code>MessageFile ID NAME</code>
@@ -88,9 +110,7 @@ where <code>[LANG]</code> is one the different language codes of the game (US, U
 <code>BattleMapModel BATLLEIDENTIFIER BACKGROUNDIDENTIFIER</code>
 
 Setup the battle background of a battle.
-The list of background identifier can be found [[there|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Resource.h#L32]] (add the prefix "BBG_").
-The default dictionary can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/ff9/Battle/FF9BattleDB.MapModel.cs]].
-In order to see which battle corresponds to which battle identifier, check [[List of battles|this database]].
+The list of battle name identifiers and background identifiers can be found [[List of battles|here]].
 
 '''Example''':
 <code>BattleMapModel BSC_MS_E075 BBG_B065</code>
@@ -178,7 +198,7 @@ Redefine the default name of a character.
 <code>3DModel LISTOFMODELID MODELNAME</code>
 
 Make all references to any of the given model ID point to the model given by <code>MODELNAME</code>.
-See the spreadsheet "FF9 Model Database.xls" to have a list of model IDs and model names, with their animations.
+See the [[Database/ModelsAndAnimations.xls|Model Database spreadsheet]] to have a list of model IDs and model names, with their animations.
 
 '''Example''':
 <pre>3DModel 98 GEO_NPC_F0_RMF
@@ -195,7 +215,7 @@ See the spreadsheet "FF9 Model Database.xls" to have a list of model IDs and mod
 <code>3DModel LISTOFANIMATIONID ANIMATIONNAME</code>
 
 Make all references to any of the given animation ID point to the animation given by <code>ANIMATIONNAME</code>.
-See the spreadsheet "FF9 Model Database.xls" to have a list of model IDs and model names, with their animation IDs and names.
+See the [[Database/ModelsAndAnimations.xls|Model Database spreadsheet]] to have a list of model IDs and model names, with their animation IDs and names.
 
 '''Example''': see in <code>3DModel</code> above
 
