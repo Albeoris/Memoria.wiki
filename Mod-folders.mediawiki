@@ -4,6 +4,8 @@ This feature of Memoria allows to pack a mod into a folder to be placed in the m
 If a mod folder is installed and registered in <code>Memoria.ini</code>, the files and archives inside will be used rather than the default game's files and assets.
 It eases the installation and the compatibility of different mods.
 
+Since the release [[v2022.04.29|https://github.com/Albeoris/Memoria/releases/tag/v2022.04.29]], the Mod Manager provides a graphical interface to download, install and activate mod folders.
+
 ==Register the mod==
 
 Registering a mod is done by adding the name of its mod folder in <code>Memoria.ini</code>, section <code>[Mod]</code>, entry <code>FolderNames</code>.
@@ -28,13 +30,16 @@ Note that assets normally bound to .assets archives should be placed in a sub-fo
 Unfortunatly, not every asset can be used in mod folders as external files.
 For now, only assets of the following types can:
 * TextAsset (Default type that can be both text and binary files)
-* Texture2D and Texture (Can be read as PNG/JPG external files instead of the inner Unity format)
+* Textures (Can be read as PNG/JPG usual file formats or as Unity's texture asset format)
 * AnimationClip (Can be read in a .anim binary format or in a JSON format)
 In particular, 3D models may not be replaced by external files.
 They need to be Unity-serialized and packed in an archive in order to be usable by the game.
 
 <br/>
-On top of custom files and assets, a mod folder may (optionally) contain two additional files, to be placed directly in the mod folder: <code>Memoria.ini</code> and <code>DictionaryPatch.txt</code>. The first one may be used to override configuration settings of the main configuration file (the <code>Memoria.ini</code> that exists in the root directory of the game). The second one may be used to change several inner data lists of the game (see [[Dictionary Patch]]).
+On top of custom files and assets, a mod folder may (optionally) contain three additional files, to be placed directly in the mod folder:
+* <code>Memoria.ini</code> may be used to override configuration settings of the main configuration file (the <code>Memoria.ini</code> that exists in the root directory of the game).
+* <code>DictionaryPatch.txt</code> may be used to change several inner data lists of the game (see [[Dictionary Patch]]).
+* <code>BattlePatch.txt</code> may be used to mod battles and enemies using textual commands (see [[Battle Patch]]).
 
 ==List of asset paths==
 
