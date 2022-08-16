@@ -43,6 +43,7 @@ EndThread</pre>
 When the argument <code>Condition</code> is provided, the enclosed instructions will run only if the condition is satisfied.
 The condition must be a formula returning a boolean value and may use the following variables and functions:
 
+ 
  Common:
   GetRandom(min, max)              -> Return a random number between min and max-1
   GetRandom()                      -> Same as GetRandom(0, 256)
