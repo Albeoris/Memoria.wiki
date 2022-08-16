@@ -1,0 +1,442 @@
+{| class="wikitable"
+|-
+! Music
+! Music numerical ID
+! Music asset sub-path
+|-
+| Battle
+| 0
+| Sounds01/BGM_/music006
+|-
+| Unforgettable Sorrow
+| 1
+| Sounds01/BGM_/music004
+|-
+| Amarant's Theme
+| 2
+| Sounds01/BGM_/music005
+|-
+| Village of Dali
+| 3
+| Sounds01/BGM_/music002
+|-
+| Danger in the Forest
+| 4
+| Sounds01/BGM_/music003
+|-
+| Victory Fanfare
+| 5
+| Sounds01/BGM_/music000
+|-
+| Game Over
+| 6
+| Sounds01/BGM_/music001
+|-
+| The Extraction
+| 7
+| Sounds01/BGM_/music108
+|-
+| Vivi's Theme
+| 9
+| Sounds01/BGM_/music008
+|-
+| Steiner's Theme
+| 10
+| Sounds01/BGM_/music007
+|-
+| The Meeting
+| 12
+| Sounds01/BGM_/music018
+|-
+| Quina's Theme
+| 15
+| Sounds01/BGM_/music009
+|-
+| The Fateful Hour
+| 17
+| Sounds01/BGM_/music016
+|-
+| Swords of Fury
+| 18
+| Sounds01/BGM_/music017
+|-
+| Eye to Eye
+| 20
+| Sounds01/BGM_/music014
+|-
+| Vamo Alla Flamenco
+| 22
+| Sounds01/BGM_/music015
+|-
+| Aloha De Chocobo
+| 24
+| Sounds01/BGM_/music012
+|-
+| Tragic Love
+| 25
+| Sounds01/BGM_/music022
+|-
+| Find the Princess
+| 27
+| Sounds01/BGM_/music013
+|-
+| Garnet's Theme
+| 29
+| Sounds01/BGM_/music010
+|-
+| The Evil Within
+| 30
+| Sounds01/BGM_/music020
+|-
+| Freya's Theme
+| 32
+| Sounds01/BGM_/music011
+|-
+| Thy Warmth
+| 33
+| Sounds01/BGM_/music021
+|-
+| Zidane's Theme
+| 34
+| Sounds01/BGM_/music023
+|-
+| Boss Battle
+| 35
+| Sounds01/BGM_/music024
+|-
+| Oeilvert
+| 36
+| Sounds01/BGM_/music025
+|-
+| Kiss of Betrayal
+| 41
+| Sounds01/BGM_/music115
+|-
+| Outlaws
+| 44
+| Sounds01/BGM_/music026
+|-
+| Another Nightmare
+| 45
+| Sounds01/BGM_/music117
+|-
+| You're Not Alone
+| 48
+| Sounds01/BGM_/music028
+|-
+| Out of the Frying Pan
+| 49
+| Sounds01/BGM_/music027
+|-
+| Unforgettable Silhouette
+| 50
+| Sounds01/BGM_/music029
+|-
+| RUN!
+| 52
+| Sounds01/BGM_/music036
+|-
+| Court Jesters
+| 53
+| Sounds01/BGM_/music037
+|-
+| Qu's Marsh
+| 57
+| Sounds01/BGM_/music032
+|-
+| A Place to Call Home
+| 58
+| Sounds01/BGM_/music033
+|-
+| Distant Memory
+| 59
+| Sounds01/BGM_/music030
+|-
+| Ice Cavern
+| 60
+| Sounds01/BGM_/music031
+|-
+| Faerie Battle
+| 61
+| Sounds01/BGM_/music038
+|-
+| Steiner's Delusion
+| 62
+| Sounds01/BGM_/music039
+|-
+| Prima Vista Orchestra
+| 65
+| Sounds01/BGM_/music041
+|-
+| Tetra Master
+| 66
+| Sounds01/BGM_/music042
+|-
+| Beyond the Twilight
+| 67
+| Sounds01/BGM_/music043
+|-
+| Burmecia
+| 68
+| Sounds01/BGM_/music044
+|-
+| Over the Hill
+| 69
+| Sounds01/BGM_/music045
+|-
+| Unrequited Love
+| 70
+| Sounds01/BGM_/music051
+|-
+| Final Battle
+| 71
+| Sounds01/BGM_/music101
+|-
+| Guardians
+| 72
+| Sounds01/BGM_/music118
+|-
+| Moogle's Theme
+| 73
+| Sounds01/BGM_/music046
+|-
+| Lindblum
+| 74
+| Sounds01/BGM_/music047
+|-
+| Rufus' Welcoming Ceremony
+| 75
+| Sounds01/BGM_/music052
+|-
+| Fleeting Life
+| 76
+| Sounds01/BGM_/music053
+|-
+| Awaking Song
+| 77
+| Sounds01/BGM_/music102
+|-
+| Fossil Roo
+| 79
+| Sounds01/BGM_/music048
+|-
+| Cleyra Settlement
+| 80
+| Sounds01/BGM_/music049
+|-
+| Eidolon Wall
+| 81
+| Sounds01/BGM_/music050
+|-
+| Black Mage Village
+| 82
+| Sounds01/BGM_/music054
+|-
+| Eternal Harvest
+| 83
+| Sounds01/BGM_/music055
+|-
+| Pandemonium
+| 84
+| Sounds01/BGM_/music056
+|-
+| Dark City Treno
+| 85
+| Sounds01/BGM_/music057
+|-
+| Look Back, See the Frog!
+| 86
+| Sounds01/BGM_/music058
+|-
+| Bran Bal, the Soulless Village
+| 87
+| Sounds01/BGM_/music059
+|-
+| Eiko's Theme
+| 88
+| Sounds01/BGM_/music060
+|-
+| Mourning in the Sky
+| 89
+| Sounds01/BGM_/music061
+|-
+| Conde Petie
+| 90
+| Sounds01/BGM_/music062
+|-
+| Gargan Roo
+| 91
+| Sounds01/BGM_/music063
+|-
+| Cleyra's Trunk
+| 92
+| Sounds01/BGM_/music064
+|-
+| Wicked Melody
+| 94
+| Sounds01/BGM_/music068
+|-
+| Kuja's Theme
+| 95
+| Sounds01/BGM_/music066
+|-
+| Desert Palace
+| 96
+| Sounds01/BGM_/music067
+|-
+| Devil's Ambition
+| 97
+| Sounds01/BGM_/music069
+|-
+| Bahamut is Summoned
+| 98
+| Sounds01/BGM_/music070
+|-
+| Before the Altar
+| 99
+| Sounds01/BGM_/music071
+|-
+| Ukulele de Chocobo
+| 100
+| Sounds01/BGM_/music072
+|-
+| The Four Mirrors
+| 101
+| Sounds01/BGM_/music073
+|-
+| Ipsen's Castle
+| 103
+| Sounds01/BGM_/music075
+|-
+| Chamber of a Thousand Faces
+| 105
+| Sounds01/BGM_/music077
+|-
+| A Song from Her Memory
+| 106
+| Sounds01/BGM_/music078
+|-
+| South Gate
+| 108
+| Sounds01/BGM_/music079
+|-
+| Iifa, the Ancient Tree of Life
+| 109
+| Sounds01/BGM_/music080
+|-
+| Mount Gulug
+| 110
+| Sounds01/BGM_/music081
+|-
+| Hunter's Chance
+| 111
+| Sounds01/BGM_/music082
+|-
+| Aboard the Hilda Garde
+| 112
+| Sounds01/BGM_/music083
+|-
+| Melodies of Life
+| 113
+| Sounds01/BGM_/music084
+|-
+| Zidane and Dagger's Song
+| 115
+| Sounds01/BGM_/music085
+|-
+| Roses of May
+| 116
+| Sounds01/BGM_/music090
+|-
+| The Wavering Blade
+| 117
+| Sounds01/BGM_/music091
+|-
+| Master of Time
+| 118
+| Sounds01/BGM_/music092
+|-
+| Crystal World
+| 121
+| Sounds01/BGM_/music087
+|-
+| Light of Destiny
+| 124
+| Sounds01/BGM_/music088
+|-
+| Protecting My Devotion
+| 125
+| Sounds01/BGM_/music089
+|-
+| Daguerreo, the Hermit's Library
+| 129
+| Sounds01/BGM_/music093
+|-
+| Ruins of Madain Sari
+| 130
+| Sounds01/BGM_/music094
+|-
+| Terra
+| 131
+| Sounds01/BGM_/music095
+|-
+| Memoria
+| 132
+| Sounds01/BGM_/music096
+|-
+| Cid's Theme
+| 133
+| Sounds01/BGM_/music097
+|-
+| Dark Messenger
+| 134
+| Sounds01/BGM_/music098
+|-
+| Peaceful City
+| 138
+| Sounds01/BGM_/music106
+|-
+| Girl of Madain Sari
+| 139
+| Sounds01/BGM_/music105
+|-
+| The Black Waltz
+| 140
+| Sounds01/BGM_/music109
+|-
+| Foolproof Love Letter Scheme
+| 141
+| Sounds01/BGM_/music116
+|-
+| Inseparable Hearts
+| 142
+| Sounds01/BGM_/music112
+|-
+| Star-Crossed Lovers
+| 143
+| Sounds01/BGM_/music110
+|-
+| Esto Gaza
+| 144
+| Sounds01/BGM_/music113
+|-
+| I Want to be Your Canary
+| 145
+| Sounds01/BGM_/music111
+|-
+| Broken Spell, Healed Hearts
+| 146
+| Sounds01/BGM_/music114
+|-
+| Assault of the Silver Dragons
+| 147
+| Sounds01/BGM_/music122
+|-
+| Doga and Une
+| 148
+| Sounds01/BGM_/music121
+|-
+| Prelude
+| 156
+| Sounds01/BGM_/music120
+|}
