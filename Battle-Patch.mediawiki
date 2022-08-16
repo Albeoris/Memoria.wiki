@@ -1,7 +1,7 @@
 =Battle Patch=
 
 Any mod folder can have a file <code>BattlePatch.txt</code>.
-The purpose of that file is to modify battle, enemies and their attacks outside of the binary format of the battle datas (dbfile0000.raw16.bytes).
+The purpose of that file is to modify battles, enemies and their attacks outside of the binary format of the battle datas (dbfile0000.raw16.bytes).
 
 The format of <code>BattlePatch.txt</code> is line-based.
 Each line can be either a selector (select a battle, a battle pattern, an enemy or an attack) or a field modifier.
