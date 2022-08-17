@@ -61,6 +61,6 @@ LogVoiceActing = 1
 </pre>
 
 With this enabled your Memoria.log file will start getting entires output all the information you need to create your .ogg file E.G
-<code>[VoiceActing] field:2, msg:35, text:[C8C8C8]Guess nobody’s here yet..., path:Voices/US/2/va_35</code> should the File then be missing this will be followed by a Missing Asset notification from the Asset Manager E.G <code>[AssetManager] Asset not found: Voices/US/2/va_35</code>
+<code>17.08.2022 10:14:24 |M| [VoiceActing] field:2, msg:44, text:[C8C8C8]Cinna “Ain’t here yet.”, path:Voices/US/2/va_44)</code> should the File then be missing this will be followed by a not found notice E.G <code>(not found)</code>
 
 A big thanks to [[barkermn01|https://github.com/barkermn01/Memoria]] for coding this system.
