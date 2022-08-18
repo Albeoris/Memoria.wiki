@@ -152,7 +152,7 @@ The following fields can be modified once a battle is selected:
 |-
 | BattleBackground
 | [[List-of-battles|BBG name]]
-| When enabled, magic spells cannot be used
+| The battleground in which the battle takes place
 |}
 
 
