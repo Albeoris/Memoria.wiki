@@ -94,6 +94,19 @@ The list of musics and their IDs can be found [[List-of-musics|here]].
 <code>WorldMusicList 69 22 112 45 95 96 61 62 75</code>
 
 
+==MoogleFieldList==
+
+<pre>MoogleFieldList Set FIELDIDLIST
+MoogleFieldList Add FIELDIDLIST
+MoogleFieldList Remove FIELDIDLIST</pre>
+
+Change the list of fields that are considered to contain a save point.
+This list is used only for the <code>Memoria.ini</code> option <code>[SaveFile] AutoSaveOnlyAtMoogle</code>.
+
+'''Example''':
+<code>MoogleFieldList Remove 2905 2909 2916 2919</code>
+
+
 ==MessageFile==
 
 <code>MessageFile ID NAME</code>
