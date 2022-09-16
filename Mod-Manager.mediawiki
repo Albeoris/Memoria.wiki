@@ -1,0 +1,87 @@
+=Mod Manager=
+
+''Sections to be written''
+
+==Mod description==
+
+Each mod folder contains a file <code>ModDescription.xml</code> providing various informations about the mod to the Mod Manager.
+If it doesn't exist yet, the Mod Manager generates a default one with minimal informations.
+A typical description file looks like this:
+
+ <Mod>
+ 	<Name>My Mod</Name>
+ 	<Version>1.0</Version>
+ 	<InstallationPath>MyModFolder</InstallationPath>
+ 	<Author>My Name</Author>
+ 	<Description>This mod enhances the game to a point never attained before.
+ Be sure to try it.</Description>
+ 	<Category>Various</Category>
+ 	<Website>https://www.example.com</Website>
+ 	<DownloadUrl>https://www.example.com/file.zip?optionA=1&amp;optionB=2</DownloadUrl>
+ </Mod>
+
+The fields <code>Name</code> and <code>InstallationPath</code> are required while the others are optional, although some of them are strongly recommended.
+Here are the possible fields that can provide informations to the tool:
+{| class="wikitable"
+|-
+! Field
+! Description
+|-
+| Name
+| '''Required''' The name of the mod
+|-
+| CurrentVersion
+| '''Recommended''' The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.b</code>
+|-
+| ReleaseDate
+| '''Not yet implemented''' The date at which the mod was released first
+|-
+| Author
+| '''Recommended''' The author(s) of the mod
+|-
+| Description
+| '''Recommended''' A description of the mod that can be multi-lined
+<br>Make sure to [[escape special characters|https://docs.microsoft.com/dotnet/api/system.security.securityelement.escape]] with the equivalent valid XML codes
+|-
+| PatchNotes
+| '''Not yet implemented''' A description of the latest patch's changes
+|-
+| Category
+| '''Recommended''' The category of the mod
+<br>It is better to use one of the followings: <code>Gameplay</code>, <code>Visual</code>, <code>Audio</code>, <code>Story</code>, <code>Translation</code> or <code>Various</code>
+|-
+| Website
+| '''Recommended''' The URL of the mod's front page, typically giving more detailed informations about it
+|-
+| DescriptionUrl
+| '''Not yet implemented''' The URL of a remote version of this file, <code>ModDescription.xml</code>, in order to use an up-to-date description in the catalog
+|-
+| DownloadUrl
+| '''Recommended''' A download URL to the mod
+<br>It has to be a permanent direct download link (most likely of a ZIP file) with no extra step
+|-
+| InstallationPath
+| '''Required''' The name of the [[Mod-folders|mod folder]]
+|-
+| DownloadFormat
+| '''Recommended (or default)''' The expected format of the file downloaded
+<br>Currently, it can be either <code>Zip</code> (the default) or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
+|-
+| FileContent
+| '''Not yet implemented''' The list of mod files and assets contained in the mod folder (surely, this information will be automatically generated in the future)
+|-
+| DownloadSize
+| '''Not yet implemented''' The size of the file to download (taking the eventual compression into account)
+|-
+| FullSize
+| '''Not yet implemented''' The size of the mod folder once installed
+|-
+| PreviewFile
+| '''Not yet implemented''' The relative path to a preview file (typically a texture) inside the mod folder
+|-
+| PreviewFileUrl
+| '''Not yet implemented''' The direct URL to a remote preview file (typically a texture)
+|-
+| SubMod
+| '''Not yet implemented''' There will surely be a way to describe optional parts of a mod
+|}
