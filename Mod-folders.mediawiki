@@ -4,7 +4,7 @@ This feature of Memoria allows to pack a mod into a folder to be placed in the m
 If a mod folder is installed and registered in <code>Memoria.ini</code>, the files and archives inside will be used rather than the default game's files and assets.
 It eases the installation and the compatibility of different mods.
 
-Since the release [[v2022.04.29|https://github.com/Albeoris/Memoria/releases/tag/v2022.04.29]], the Mod Manager provides a graphical interface to download, install and activate mod folders.
+Since the release [[v2022.04.29|https://github.com/Albeoris/Memoria/releases/tag/v2022.04.29]], the [[Mod-Manager|Mod Manager]] provides a graphical interface to download, install and activate mod folders.
 
 ==Register the mod==
 
