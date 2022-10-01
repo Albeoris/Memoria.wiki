@@ -4,6 +4,7 @@ Configuration options:
 ---
 * [[Tetra Master]]
 * [[Battle modifications]]
+* [[Mod Manager]]
 
 Modding capacities:
 ---
