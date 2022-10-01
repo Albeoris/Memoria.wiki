@@ -18,6 +18,7 @@ A typical description file looks like this:
  	<Category>Various</Category>
  	<Website>https://www.example.com</Website>
  	<DownloadUrl>https://www.example.com/file.zip?optionA=1&amp;optionB=2</DownloadUrl>
+ 	<PreviewFileUrl>https://www.example.com/image.png</PreviewFileUrl>
  </Mod>
 
 The fields <code>Name</code> and <code>InstallationPath</code> are required while the others are optional, although some of them are strongly recommended.
@@ -64,7 +65,7 @@ Here are the possible fields that can provide informations to the tool:
 | '''Required''' The name of the [[Mod-folders|mod folder]]
 |-
 | DownloadFormat
-| '''Recommended (or default)''' The expected format of the file downloaded
+| The expected format of the file downloaded
 <br>Currently, it can be either <code>Zip</code> (the default) or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
 |-
 | FileContent
@@ -77,11 +78,26 @@ Here are the possible fields that can provide informations to the tool:
 | '''Not yet implemented''' The size of the mod folder once installed
 |-
 | PreviewFile
-| '''Not yet implemented''' The relative path to a preview file (typically a texture) inside the mod folder
+| The relative path to a preview file (typically a texture) inside the mod folder
 |-
 | PreviewFileUrl
-| '''Not yet implemented''' The direct URL to a remote preview file (typically a texture)
+| The direct URL to a remote preview file (typically a texture)
 |-
 | SubMod
-| '''Not yet implemented''' There will surely be a way to describe optional parts of a mod
+| A list of optional features
+<br>From players' perspective: each option can be toggled on/off depending on their preference
+<br>From modders' perspective: a sub-mod is a mod folder contained in the main mod folder. The assets related to the optional feature of the mod must be placed in that sub-mod folder and the sub-mod must be registered with the relevant informations, typically:
+<pre>
+<Mod>
+	<Name>My Mod</Name>
+	<InstallationPath>MyMod</InstallationPath>
+	<SubMod>
+		<Name>Optional music</Name>
+		<InstallationPath>MusicSubMod</InstallationPath>
+		<Description>Use the optional musics of the mod.</Description>
+	</SubMod>
+</Mod>
+</pre>
+In this example, the main mod folder is <code>MyMod</code> and the music sub-mod folder is <code>MyMod/MusicSubMod</code>.
+Sub-mod informations can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
 |}
