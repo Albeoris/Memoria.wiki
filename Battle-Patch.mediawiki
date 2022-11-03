@@ -316,8 +316,10 @@ The following fields can be modified after one or several enemies are selected:
 | TextureFiles
 | List of file paths
 | List of custom texture files or assets
-<br>'''Example:''' <code>TextureFiles: CustomTextures/Dragon_0.png CustomTextures/Dragon_1.png</code>
+<br>'''Examples:''' <code>TextureFiles: CustomTextures/Dragon_0.png CustomTextures/Dragon_1.png</code>
 <br>will seek the files <code>FF9_Data/CustomTextures/Dragon_X.png</code> in the mod folder and use them for re-texturing the enemy
+<br>or <code>TextureFiles: models/4/20/20_0 models/4/20/20_1</code>
+<br>will seek the assets <code>Assets/Resources/Models/4/20/20_X.png</code> in the <code>p0data4.bin</code> archive and use them for re-texturing the enemy
 |-
 | WeaponModel
 | Model name ID
