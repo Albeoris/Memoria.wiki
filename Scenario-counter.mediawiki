@@ -1,0 +1,1513 @@
+This page lists the different possible values of the event variable <code>ScenarioCounter</code>, which tracks the player's progression in the story.
+
+This variable is known as <code>General_ScenarioCounter</code> is event scripts as displayed by Hades Workshop.
+It is known as <code>ScenarioCounter</code> in NCalc formulas, which are the formulas you can use for [[Supporting-ability-features|supporting]] or [[Active-ability-features|active]] ability features, or for changing a player character's portrait and battle parameters in <code>CharacterParameters.csv</code> or in thread conditions of [[Battle-SFX-Sequence|SFX sequences]], etc...
+It consists of the two first bytes of <code>FF9StateSystem.EventState.gEventGlobal</code> in the game's C# source code.
+
+{| class="wikitable"
+|-
+! Counter
+! Field
+! Information
+|-
+| 1000
+| Prima Vista/Cargo Room (50)
+| The player gains control of Zidane
+|-
+| 1150
+| Alexandria/Shop (104)
+| 
+|-
+| 1151
+| Alexandria/Alley (105)
+| 
+|-
+| 1152
+| Alexandria/Alley (105)
+| 
+|-
+| 1153
+| Alexandria/By the Steeple (106)
+| 
+|-
+| 1154
+| Alexandria/Steeple (115)
+| 
+|-
+| 1155
+| Alexandria/Steeple (115)
+| 
+|-
+| 1190
+| A. Castle/Guardhouse (150)
+| 
+|-
+| 1400
+| Prima Vista/Music Room (55)
+| 
+|-
+| 1410
+| Prima Vista/Hallway (54)
+| 
+|-
+| 1420
+| Prima Vista/Hallway (54)
+| 
+|-
+| 1500
+| Prima Vista/Cargo Room (51)
+| Blank wears Pluto armor
+|-
+| 1600
+| Prima Vista/Storage (58)
+| Blank wears off Pluto armor
+|-
+| 1900
+| A. Castle/Throne (69)
+<br>Prima Vista/Event (209)
+| 
+|-
+| 2005
+| Prima Vista/Crash Site (206)
+| 
+|-
+| 2010
+| Prima Vista/Crash Site (206)
+| 
+|-
+| 2020
+| Evil Forest/Trail (251)
+| 
+|-
+| 2030
+| Evil Forest/Trail (251)
+| 
+|-
+| 2040
+| Prima Vista/Cabin (207)
+| 
+|-
+| 2050
+| Prima Vista/Storage (208)
+| 
+|-
+| 2055
+| Prima Vista/Bridge (201)
+| 
+|-
+| 2060
+| Prima Vista/Cabin (207)
+| 
+|-
+| 2070
+| Prima Vista/Hallway (204)
+| 
+|-
+| 2080
+| Prima Vista/Bridge (201)
+| 
+|-
+| 2090
+| Prima Vista/Bridge (201)
+| 
+|-
+| 2090
+| Prima Vista/Cabin (207)
+| 
+|-
+| 2095
+| Prima Vista/Hallway (204)
+| 
+|-
+| 2100
+| Prima Vista/Meeting Room (203)
+| 
+|-
+| 2200
+| Prima Vista/Cargo Room (202)
+| 
+|-
+| 2225
+| Prima Vista/Storage (208)
+| 
+|-
+| 2250
+| Prima Vista/Cabin (207)
+| 
+|-
+| 2260
+| Prima Vista/Hallway (200)
+| 
+|-
+| 2270
+| Prima Vista/Cargo Room (202)
+| 
+|-
+| 2270
+| Evil Forest/Trail (252)
+| 
+|-
+| 2280
+| Prima Vista/Hallway (204)
+| 
+|-
+| 2300
+| Evil Forest/Nest (257)
+<br>Evil Forest/Exit (261)
+| 
+|-
+| 2350
+| Evil Forest/Exit (262)
+| 
+|-
+| 2375
+| Evil Forest/Exit (261)
+| 
+|-
+| 2400
+| Evil Forest/Exit (262)
+| Evil Forest exited
+|-
+| 2411
+| World Map (9000)
+| -Normal Navigation- indication panel displayed
+|-
+| 2500
+| Ice Cavern/Entrance (300)
+| 
+|-
+| 2505
+| Ice Cavern/Ice Path (301)
+| 
+|-
+| 2510
+| Ice Cavern/Ice Path (307)
+| 
+|-
+| 2520
+| Ice Cavern/Waterfall (309)
+| 
+|-
+| 2525
+| Ice Cavern/Ice Path (307)
+| 
+|-
+| 2530
+| Ice Cavern/Outside (312)
+| 
+|-
+| 2540
+| Ice Cavern/Outside (312)
+| 
+|-
+| 2600
+| Dali/Inn (352)
+| 
+|-
+| 2610
+| Dali/Wpn. Shop (354)
+| 
+|-
+| 2640
+| Dali/Pub (355)
+| 
+|-
+| 2650
+| Dali/Inn (352)
+| 
+|-
+| 2660
+| Dali/Windmill (358)
+| 
+|-
+| 2680
+| Dali/Mayor’s House (353)
+<br>Dali/Windmill 1F (356)
+| 
+|-
+| 2700
+| Dali/Entrance (404)
+| 
+|-
+| 2710
+| Dali/Underground (406)
+| 
+|-
+| 2730
+| Dali/Production Area (403)
+| 
+|-
+| 2740
+| Dali/Underground (400)
+| 
+|-
+| 2790
+| Dali/Underground (401)
+| 
+|-
+| 2800
+| Mountain/Summit (456)
+| 
+|-
+| 2805
+| Mountain/Base (455)
+<br>Mountain/Shack (457)
+| 
+|-
+| 2810
+| Dali/Field (452)
+<br>Mountain/Shack (457)
+| 
+|-
+| 2840
+| Dali/Field (451)
+| 
+|-
+| 2900
+| Dali/Field (454)
+| 
+|-
+| 2910
+| Cargo Ship/Engine Room (504)
+| 
+|-
+| 2915
+| Cargo Ship/Deck (507)
+| 
+|-
+| 2940
+| Cargo Ship/Deck (500)
+| 
+|-
+| 2970
+| Cargo Ship/Deck (506)
+| 
+|-
+| 2980
+| Cargo Ship/Bridge (503)
+| 
+|-
+| 2990
+| Cargo Ship/Bridge (503)
+| South Gate destroyed
+|-
+| 3000
+| L. Castle/Airship Dock (614)
+| 
+|-
+| 3050
+| L. Castle/Royal Chamber (600)
+| 
+|-
+| 3100
+| Lindblum/The Doom Pub (571)
+| 
+|-
+| 3105
+| L. Castle/Hangar (607)
+| 
+|-
+| 3110
+| Lindblum/Inn (554)
+| 
+|-
+| 3115
+| Lindblum/Hideout (565)
+| 
+|-
+| 3118
+| Lindblum/Hideout (565)
+<br>L. Castle/Telescope (1365)
+| 
+|-
+| 3120
+| L. Castle/Guest Room (611)
+| 
+|-
+| 3125
+| L. Castle/Hallway (613)
+| 
+|-
+| 3130
+| L. Castle/Hallway (613)
+| 
+|-
+| 3140
+| L. Castle/Hallway (612)
+| 
+|-
+| 3155
+| L. Castle/Telescope (615)
+| 
+|-
+| 3160
+| Lindblum/Festival (575)
+| 
+|-
+| 3165
+| L. Castle/Guest Room (611)
+| 
+|-
+| 3170
+| Lindblum/Festival (575)
+| 
+|-
+| 3175
+| Lindblum/T.D. Station (563)
+| 
+|-
+| 3180
+| Lindblum (many)
+| 
+|-
+| 3190
+| L. Castle/Royal Chamber (600)
+| 
+|-
+| 3700
+| L. Castle/Conf. Room (618)
+| 
+|-
+| 3710
+| Gizamaluke/Entrance (701)
+| 
+|-
+| 3720
+| Gizamaluke/Cavern (703)
+| 
+|-
+| 3730
+| Gizamaluke/Bell Room (705)
+| 
+|-
+| 3740
+| Gizamaluke/Sacred Room (707)
+| 
+|-
+| 3750
+| S. Gate/Bohden Gate (800)
+| 
+|-
+| 3760
+| S. Gate/Bohden Gate (800)
+| 
+|-
+| 3800
+| Burmecia/Gate (750)
+| 
+|-
+| 3820
+| Burmecia/Suburb (752)
+| 
+|-
+| 3830
+| Burmecia/Residence (755)
+| 
+|-
+| 3840
+| Burmecia/Residence (757)
+| 
+|-
+| 3850
+| Burmecia/Residence (757)
+| 
+|-
+| 3860
+| Burmecia/Suburb (753)
+| 
+|-
+| 3870
+| Burmecia/Pathway (758)
+| 
+|-
+| 3880
+| Burmecia/Uptown Area (760)
+| 
+|-
+| 3900
+| Burmecia/Palace (768)
+| Start of Disc 2
+|-
+| 4150
+| S. Gate/Summit Station (812)
+| 
+|-
+| 4160
+| S. Gate/Rest Stop (810)
+| 
+|-
+| 4170
+| S. Gate/Rest Stop (810)
+| 
+|-
+| 4180
+| S. Gate/Summit Station (809)
+| 
+|-
+| 4190
+| S. Gate/Rest Stop (810)
+| 
+|-
+| 4200
+| S. Gate/Rest Stop (810)
+| 
+|-
+| 4210
+| S. Gate/Rest Stop (810)
+| 
+|-
+| 4220
+| S. Gate/Summit Station (809)
+| 
+|-
+| 4230
+| S. Gate/Summit Station (809)
+| 
+|-
+| 4390
+| S. Gate/Treno Gate (807)
+| 
+|-
+| 4400
+| Treno/Gate (908)
+| 
+|-
+| 4420
+| Treno/Knight’s House (904)
+| 
+|-
+| 4430
+| Treno/Auction Site (909)
+| 
+|-
+| 4435
+| Treno/Auction Site (909)
+| 
+|-
+| 4440
+| Treno/Pub (900)
+| 
+|-
+| 4442
+| Treno/Pub (900)
+| 
+|-
+| 4445
+| Treno/Dock (916)
+| 
+|-
+| 4450
+| Treno/Pub (900)
+| 
+|-
+| 4455
+| Treno/Tot Residence (913)
+| 
+|-
+| 4460
+| Treno/Tot Residence (914)
+| 
+|-
+| 4470
+| Treno/Tot Residence (914)
+| 
+|-
+| 4500
+| Gargan Roo/Entrance (950)
+| 
+|-
+| 4510
+| Gargan Roo/Passage (951)
+| 
+|-
+| 4515
+| Gargan Roo/Switch Pt. (953)
+| 
+|-
+| 4520
+| Gargan Roo/Switch Pt. (953)
+| 
+|-
+| 4530
+| Gargan Roo/Platform (952)
+| 
+|-
+| 4600
+| A. Castle/Underground (1201)
+| 
+|-
+| 4650
+| Cleyra/Tree Roots (1000)
+| 
+|-
+| 4660
+| Cleyra/Tree Roots (1001)
+| 
+|-
+| 4700
+| Cleyra/Entrance (1051)
+| 
+|-
+| 4720
+| Cleyra/Cathedral (1059)
+| 
+|-
+| 4725
+| Cleyra/Town Area (1055)
+| 
+|-
+| 4727
+| Cleyra/Entrance (1051)
+| 
+|-
+| 4730
+| Cleyra/Sandpit (1052)
+| 
+|-
+| 4800
+| Cleyra/Cathedral (1060)
+| 
+|-
+| 4860
+| Cleyra/Observation Poi (1107)
+| 
+|-
+| 4888
+| Cleyra/Entrance (1101)
+| 
+|-
+| 4900
+| Cleyra/Bridge (1010)
+| 
+|-
+| 4910
+| Cleyra/Entrance (1101)
+| 
+|-
+| 4980
+| Cleyra/Cathedral (1110)
+| 
+|-
+| 4990
+| Red Rose/Bridge (1153)
+| Cleyra destroyed
+|-
+| 5000
+| Red Rose/Deck (1150)
+| 
+|-
+| 5020
+| Red Rose/Bridge (1153)
+| 
+|-
+| 5030
+| A. Castle/Dungeon (1208)
+| 
+|-
+| 5050
+| A. Castle/East Tower (1211)
+| 
+|-
+| 5070
+| A. Castle/Queen’s Cham (1206)
+| 
+|-
+| 5075
+| A. Castle/Queen’s Cham (1206)
+| 
+|-
+| 5080
+| A. Castle/Chapel (1205)
+| 
+|-
+| 5090
+| A. Castle/Chapel (1205)
+| 
+|-
+| 5100
+| A. Castle/Chapel (1205)
+| 
+|-
+| 5120
+| A. Castle/Queen’s Cham (1225)
+| 
+|-
+| 5140
+| A. Castle/Staircase (1203)
+| 
+|-
+| 5160
+| A. Castle/Underground (1204)
+| 
+|-
+| 5200
+| A. Castle/Underground (1201)
+<br>A. Castle/Underground (1201)
+| 
+|-
+| 5300
+| Gargan Roo/Tunnel (955)
+| 
+|-
+| 5400
+| A. Castle/Event (1250)
+| 
+|-
+| 5510
+| Pinnacle Rocks/Hole (1251)
+| 
+|-
+| 5580
+| Pinnacle Rocks/Path (1254)
+| 
+|-
+| 5590
+| Pinnacle Rocks/Entry (1255)
+| 
+|-
+| 5598
+| Pinnacle Rocks/Entry (1255)
+| Lindblum destroyed
+|-
+| 5600
+| Lindblum/Hunter’s Gate (1300)
+| 
+|-
+| 5660
+| Lindblum/Square (1307)
+| 
+|-
+| 5670
+| Lindblum/Town Walls (1315)
+| 
+|-
+| 5680
+| Lindblum/Square (1307)
+| 
+|-
+| 5690
+| L. Castle/Dragon’s Gat (1352)
+| 
+|-
+| 5900
+| Fossil Roo/Entrance (1422)
+| 
+|-
+| 5990
+| Fossil Roo/Exit (1425)
+<br>Mognet Central (3100)
+| Exterior Continent reached
+|-
+| 6100
+| Conde Petie/Corridor (1501)
+| 
+|-
+| 6110
+| Conde Petie/Shrine (1505)
+| 
+|-
+| 6130
+| Conde Petie/Corridor (1501)
+| 
+|-
+| 6170
+| Dead Forest/Grove (1463)
+| 
+|-
+| 6207
+| Mage Village/Pond (1451)
+<br>Mage Village/Pond (1451)
+| Black Mage Village entered
+|-
+| 6208
+| Mage Village/Pond (1451)
+<br>Mage Village/Pond (1451)
+| 
+|-
+| 6210
+| Mage Village/Inn (1454)
+| 
+|-
+| 6212
+| Mage Village/Entrance (1450)
+| 
+|-
+| 6240
+| Conde Petie/Entrance (1500)
+| 
+|-
+| 6250
+| Conde Petie/Shrine (1505)
+<br>Conde Petie/Wpn. Stall (1503)
+| 
+|-
+| 6260
+| Conde Petie/Shrine (1505)
+| 
+|-
+| 6270
+| Conde Petie/Exit (1504)
+| 
+|-
+| 6300
+| Mountain Path/Trail (1550)
+| 
+|-
+| 6305
+| Mountain Path/Roots (1554)
+| 
+|-
+| 6310
+| Mountain Path/Roots (1555)
+| 
+|-
+| 6600
+| Mdn. Sari/Entrance (1600)
+| 
+|-
+| 6610
+| Mdn. Sari/Open Area (1601)
+| 
+|-
+| 6615
+| Mdn. Sari/Kitchen (1607)
+| 
+|-
+| 6620
+| Mdn. Sari/Path (1602)
+| 
+|-
+| 6622
+| Mdn. Sari/Entrance (1600)
+| 
+|-
+| 6625
+| Mdn. Sari/Eidolon Wall (1605)
+| 
+|-
+| 6630
+| Mdn. Sari/Path (1602)
+| 
+|-
+| 6640
+| Mdn. Sari/Resting Room (1606)
+| 
+|-
+| 6645
+| Mdn. Sari/Kitchen (1607)
+| 
+|-
+| 6650
+| Mdn. Sari/Path (1602)
+| 
+|-
+| 6690
+| Mdn. Sari/Entrance (1600)
+| 
+|-
+| 6700
+| Iifa Tree/Outer Seal (1650)
+| 
+|-
+| 6710
+| Iifa Tree/Roots (1652)
+| 
+|-
+| 6720
+| Iifa Tree/Leaves (1754)
+| 
+|-
+| 6730
+| Iifa Tree/Bottom (1755)
+| 
+|-
+| 6740
+| Iifa Tree/Bottom (1756)
+| 
+|-
+| 6790
+| Iifa Tree/Outer Seal (1757)
+| 
+|-
+| 6795
+| Iifa Tree/Outer Seal (1757)
+| 
+|-
+| 6800
+| Mdn. Sari/Entrance (1600)
+| 
+|-
+| 6810
+| Mdn. Sari/Secret Room (1608)
+| 
+|-
+| 6820
+| Mdn. Sari/Eidolon Wall (1605)
+| 
+|-
+| 6840
+| Mdn. Sari/Eidolon Wall (1605)
+| 
+|-
+| 6850
+| Mdn. Sari/Secret Room (1608)
+| 
+|-
+| 6860
+| Mdn. Sari/Cove (1610)
+| 
+|-
+| 6870
+| Mdn. Sari/Resting Room (1606)
+| 
+|-
+| 6880
+| Mdn. Sari/Entrance (1600)
+| Amarant joined
+|-
+| 6890
+| Mdn. Sari/Entrance (1600)
+| 
+|-
+| 6900
+| Iifa Tree/Outer Seal (1757)
+| 
+|-
+| 6910
+| Iifa Tree/Silver Drago (1658)
+| 
+|-
+| 6920
+| Iifa Tree/Tree Roots (1657)
+| 
+|-
+| 6930
+| Iifa Tree/Tree Trunk (1654)
+| 
+|-
+| 6950
+| Brahne’s Fleet/Event (1661)
+| 
+|-
+| 6955
+| Iifa Tree/Silver Drago (1658)
+| 
+|-
+| 6960
+| Iifa Tree/Tree Trunk (1663)
+| 
+|-
+| 6970
+| Brahne’s Fleet/Event (1662)
+| 
+|-
+| 6980
+| Iifa Tree/Silver Drago (1658)
+| 
+|-
+| 6990
+| Iifa Tree/Seashore (1659)
+| Start of Disc 3, South Gate recovered
+|-
+| 7010
+| Alexandria/Pub (1861)
+| Tantalus members run out of the Pub
+|-
+| 7020
+| Alexandria/Alley (1854)
+| 
+|-
+| 7030
+| Alexandria/Mini-Theate (1864)
+| 
+|-
+| 7040
+| A. Castle/Port (1819)
+| 
+|-
+| 7060
+| A. Castle/Guardhouse (1803)
+| 
+|-
+| 7070
+| A. Castle/Hallway (1807)
+| 
+|-
+| 7100
+| Alexandria/Pub (1861)
+| 
+|-
+| 7200
+| Alexandria/Dock (1866)
+| 
+|-
+| 7300
+| A. Castle/Courtyard (1816)
+| 
+|-
+| 7550
+| Treno/Walkway (1905)
+| 
+|-
+| 7600
+| Treno/Card Stadium (1903)
+| 
+|-
+| 7650
+| Treno/Card Stadium (1903)
+| 
+|-
+| 7700
+| Treno/Card Stadium (1903)
+| 
+|-
+| 7750
+| Treno/Card Stadium (1903)
+| 
+|-
+| 8000
+| Alexandria/Main Street (2054)
+| 
+|-
+| 8340
+| Alexandria/Main Street (2050)
+| 
+|-
+| 8400
+| A. Castle/Altar (2007)
+| 
+|-
+| 8500
+| Hilda Garde 2/Deck (2000)
+| 
+|-
+| 8600
+| A. Castle/Hallway (1807)
+| 
+|-
+| 8710
+| A. Castle/Altar (2006)
+| 
+|-
+| 8800
+| A. Castle/Altar (2007)
+<br>Invincible/Garland (2055)
+| Alexandria destroyed
+|-
+| 9000
+| Lindblum/Shopping Area (2105)
+| 
+|-
+| 9025
+| L. Castle/Guest Room (2161)
+| 
+|-
+| 9050
+| L. Castle/Guest Room (2161)
+| 
+|-
+| 9100
+| L. Castle/Royal Cham. (2150)
+| 
+|-
+| 9150
+| L. Castle/Telescope (2172)
+| 
+|-
+| 9200
+| L. Castle/Conf. Room (2169)
+| 
+|-
+| 9250
+| Palace/Dock (2211)
+| 
+|-
+| 9300
+| L. Castle/Conf. Room (2169)
+| 
+|-
+| 9310
+| L. Castle/Guest Room (2161)
+| 
+|-
+| 9320
+| L. Castle/Royal Cham. (2150)
+| 
+|-
+| 9330
+| Lindblum/Square (2107)
+<br>Lindblum/Studio (2111)
+<br>Lindblum/Theater Ave. (2114)
+| 
+|-
+| 9350
+| L. Castle/Royal Cham. (2150)
+| 
+|-
+| 9370
+| L. Castle/Conf. Room (2169)
+| 
+|-
+| 9400
+<br>Blue Narciss/Bridge (2856)
+| 
+|-
+| 9410
+| Mage Village/Entrance (1450)
+| 
+|-
+| 9420
+| Mage Village/Cemetery (1452)
+| 
+|-
+| 9430
+| Mage Village/Water Mil (1458)
+| 
+|-
+| 9450
+| Mage Village/Entrance (1450)
+| Desert Palace becomes accessible through sand pit
+|-
+| 9510
+| Palace/Dungeon (2200)
+| 
+|-
+| 9515
+| Palace/Dungeon (2202)
+| 
+|-
+| 9520
+| Palace/Dungeon (2201)
+| 
+|-
+| 9530
+| Palace/Dungeon (2200)
+| 
+|-
+| 9540
+| Palace/Dungeon (2201)
+| 
+|-
+| 9550
+| Palace/Sanctum (2209)
+| 
+|-
+| 9600
+| Palace/Dock (2211)
+| Hilda Garde I boarded
+|-
+| 9605
+| Oeilvert/Bridge (2261)
+| 
+|-
+| 9700
+| Oeilvert/Outside (2250)
+| 
+|-
+| 9705
+| Oeilvert/Entrance (2251)
+| 
+|-
+| 9710
+| Oeilvert/Planetarium (2253)
+| 
+|-
+| 9715
+| Oeilvert/Planetarium (2253)
+| 
+|-
+| 9720
+| Oeilvert/Ship Display (2254)
+| 
+|-
+| 9725
+| Oeilvert/Ship Display (2254)
+| 
+|-
+| 9730
+| Oeilvert/Ship Display (2254)
+| 
+|-
+| 9735
+| Oeilvert/Ship Display (2254)
+| 
+|-
+| 9740
+| Oeilvert/Display (2257)
+| 
+|-
+| 9745
+| Oeilvert/Narration (2258)
+| 
+|-
+| 9750
+| Oeilvert/Star Display (2259)
+| 
+|-
+| 9760
+| Oeilvert/Tombstone (2260)
+| 
+|-
+| 9790
+| Oeilvert/Tombstone (2260)
+| 
+|-
+| 9800
+| Palace/Dungeon (2200)
+| 
+|-
+| 9805
+| Palace/Dungeon (2202)
+| 
+|-
+| 9810
+| Palace/Dungeon (2201)
+| 
+|-
+| 9812
+| Palace/Odyssey (2204)
+| 
+|-
+| 9815
+| Palace/Odyssey (2205)
+| 
+|-
+| 9820
+| Palace/Dungeon (2201)
+| 
+|-
+| 9825
+| Palace/Lobby (2213)
+| 
+|-
+| 9830
+| Palace/Top Level (2222)
+| 
+|-
+| 9835
+| Palace/Dock (2211)
+| 
+|-
+| 9840
+| Palace/Hall (2207)
+| 
+|-
+| 9845
+| Palace/Sanctum (2209)
+| 
+|-
+| 9850
+| Palace/Hall (2207)
+| 
+|-
+| 9860
+| Palace/Sanctum (2209)
+| 
+|-
+| 9890
+| Palace/Entrance (2212)
+| Desert Palace done
+|-
+| 9910
+| Blue Narciss/Bridge (2856)
+| 
+|-
+| 9950
+| Esto Gaza/Altar (2301)
+| 
+|-
+| 9990
+| Gulug/Room (2357)
+| 
+|-
+| 10000
+| L. Castle/Royal Cham. (2150)
+| 
+|-
+| 10010
+| L. Castle/Guest Room (2161)
+| 
+|-
+| 10030
+| Lindblum/Theater Ave. (2114)
+| 
+|-
+| 10050
+| L. Castle/Hangar (2157)
+| 
+|-
+| 10100
+| L. Castle/Conf. Room (2169)
+| 
+|-
+| 10400
+| A. Castle/Tomb (1800)
+<br>Daguerreo/Entrance (2800)
+<br>Hilda Garde 3/Bridge (2850)
+<br>Hilda Garde 3/Bridge (2854)
+| Hilda Garde III obtained
+|-
+| 10500
+| I. Castle/Entrance (2500)
+| Ipsen Castle entered
+|-
+| 10510
+| I. Castle/Hall (2502)
+| 
+|-
+| 10520
+| I. Castle/Mural Room (2512)
+| 
+|-
+| 10530
+| I. Castle/Mural Room (2510)
+| 
+|-
+| 10540
+| I. Castle/Mural Room (2510)
+| 
+|-
+| 10550
+| I. Castle/Small Room (2504)
+| 
+|-
+| 10560
+| I. Castle/Hall (2502)
+<br>I. Castle/Hall (2502)
+| 
+|-
+| 10570
+| I. Castle/Entrance (2500)
+| 
+|-
+| 10575
+| I. Castle/Inverted Roo (2505)
+| 
+|-
+| 10580
+| I. Castle/Inverted Roo (2505)
+| 
+|-
+| 10590
+| I. Castle/Hall (2502)
+<br>I. Castle/Hall (2502)
+| 
+|-
+| 10595
+| I. Castle/Mural Room (2510)
+| 
+|-
+| 10600
+| Hilda Garde 3/Bridge (2850)
+| Ipsen Castle done
+|-
+| 10620
+| Water Shrine/Entrance (2551)
+| Eiko and Dagger gone to Shrine
+|-
+| 10640
+| Hilda Garde 3/Engine (2851)
+| Amarant and Freya gone to Shrine
+|-
+| 10660
+| Hilda Garde 3/Deck (2852)
+| Steiner and Vivi gone to Shrine
+|-
+| 10670
+| Earth Shrine/Entrance (2550)
+| 
+|-
+| 10700
+| Hilda Garde 3/Deck (2853)
+<br>Water Shrine/Entrance (2551)
+| Shrines done
+|-
+| 10830
+| Terra/Downhill Path (2601)
+| Mikoto sighted
+|-
+| 10840
+| Terra/Path by the Pond (2603)
+| 
+|-
+| 10850
+| Terra/Bridge (2604)
+| 
+|-
+| 10860
+| Terra/Treetop (2605)
+| 
+|-
+| 10880
+| Terra/Tree base (2606)
+| 
+|-
+| 10890
+| Terra/Bridge (2607)
+| 
+|-
+| 10900
+| Bran Bal/Entrance (2651)
+| 
+|-
+| 10902
+| Bran Bal/Pond (2653)
+<br>Bran Bal/Pond (2654)
+| 
+|-
+| 10903
+| Bran Bal/Storage (2657)
+| 
+|-
+| 10905
+| Bran Bal/Laboratory (2658)
+<br>Bran Bal/Meeting Hall (2656)
+| 
+|-
+| 10910
+| Bran Bal/Storage (2657)
+| 
+|-
+| 10915
+| Bran Bal/Meeting Hall (2656)
+| 
+|-
+| 10920
+| Bran Bal/Pond (2653)
+| 
+|-
+| 10925
+| Bran Bal/Gate (2652)
+| 
+|-
+| 10930
+| Pand./Gate (2700)
+| 
+|-
+| 10940
+| Pand./Path (2701)
+| 
+|-
+| 10950
+| Pand./Path (2701)
+| 
+|-
+| 10960
+| Pand./Hall (2706)
+| 
+|-
+| 10970
+| Pand./Bridge (2710)
+| 
+|-
+| 10980
+| Pand./Control Room (2711)
+| 
+|-
+| 10985
+| Pand./Outer Path (2717)
+| 
+|-
+| 10990
+| Pand./Exit (2719)
+| 
+|-
+| 10995
+| Bran Bal/Hilltop (2660)
+| 
+|-
+| 11100
+| Invincible/Bridge (2750)
+<br>Invincible/Bridge (2751)
+<br>Mage Village/Entrance (3050)
+| Start of Disc 4
+|-
+| 11200
+| Invincible/Core (2753)
+<br>Red Rose/Bridge (2756)
+| 
+|-
+| 11610
+| Memoria/Outside (2900)
+| 
+|-
+| 11615
+| Memoria/Outside (2900)
+| 
+|-
+| 11620
+| Memoria/Outer Path (2904)
+| 
+|-
+| 11630
+| Memoria/The Past (2905)
+| 
+|-
+| 11640
+| Memoria/Recollection (2907)
+| 
+|-
+| 11645
+| Memoria/Recollection (2907)
+| 
+|-
+| 11650
+| Memoria/Time Interval (2908)
+| 
+|-
+| 11660
+| Memoria/Time Interval (2908)
+| 
+|-
+| 11670
+| Memoria/World Fusion (2912)
+| 
+|-
+| 11680
+| Memoria/Birth (2914)
+| 
+|-
+| 11690
+| Memoria/Ocean (2915)
+| 
+|-
+| 11700
+| Memoria/Ocean (2915)
+| 
+|-
+| 11710
+| Memoria/Gaia’s Birth (2917)
+| 
+|-
+| 11720
+| Memoria/Stairs (2918)
+| 
+|-
+| 11730
+| Memoria/Gate to Space (2919)
+| 
+|-
+| 11740
+| Memoria/Gate to Space (2919)
+| 
+|-
+| 11750
+| Memoria/Emptiness (2920)
+| 
+|-
+| 11760
+| Memoria/To the Origin (2921)
+| Crystal World reached
+|-
+| 11765
+| Crystal World (2922)
+| 
+|-
+| 11770
+| Crystal World (2926)
+| 
+|-
+| 12000
+| Ending (many)
+| Kuja dies, end of the game
+|}
