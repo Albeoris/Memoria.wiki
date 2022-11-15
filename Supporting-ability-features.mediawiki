@@ -153,8 +153,10 @@ Common:
   CurrentEnemyCount                -> The number of fighting enemies
   IsBattlePreemptive               -> Whether the current battle is a preemptive strike
   IsBattleBackAttack               -> Whether the current battle is a back attack
-  ScenarioCounter                  -> The scenario counter, see [[Scenario-Counter|the default scenario pivot points]]
+  ScenarioCounter                  -> The scenario counter, see below
   UseSFXRework                     -> Whether the option "SFXRework" is enabled from "Memoria.ini"
+
+The scenario counter pivot points are listed [[Scenario-counter|here]].
 
 <code>Permanent</code>:
   Level, Exp, CharacterIndex, WeaponId, HeadId, WristId, ArmorId, AccessoryId,
