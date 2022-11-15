@@ -3,6 +3,7 @@
 Memoria allows to have supporting abilities trigger complex effects.
 The effects of supporting abilities are stored in the file <code>StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt</code> and can be modified using a simple text editor such as a Notepad.
 Note that, contrary to the usual behaviour, a custom <code>AbilityFeatures.txt</code> placed in the correct subfolder of a mod folder doesn't completly replace the default file: only supporting abilities re-defined in that custom <code>AbilityFeatures.txt</code> are modified while the supporting abilities missing from it use the effect defined in the default file.
+In the same file, [[Active-ability-features|active ability features]] can also be defined.
 
 =Documentation=
 
@@ -123,6 +124,8 @@ The formulas can include these variables and functions
 Common:
   GetRandom(min, max)              -> Return a random number between min and max-1
   GetRandom()                      -> Same as GetRandom(0, 256)
+  GetRandomBit(binary number)      -> Return a binary number that only has 1 bit set amongst the bits of the input
+  GetEventGlobalByte(index)        -> Return the value of an event general variable, which is the main pool of variables shared with the event system
   GetAbilityUsageCount(ability ID) -> Return the number of times the player used an ability
   GetItemCount(item ID)            -> Return the number of items owned by the player (works also on cards and key items)
   CheckAnyStatus(list, condition)  -> Check if any status of the conditions is in the list
@@ -135,11 +138,23 @@ Common:
   FrogCount                        -> The number of frogs catched
   StealCount                       -> The number of successful steals
   EscapeCount                      -> The number of successful flees (either way)
+  StepCount                        -> The number of steps the player has walked
   TonberryCount                    -> The number of Tonberries killed
   TetraMasterWinCount              -> The number of Tetra Master wins
   TetraMasterLossCount             -> The number of Tetra Master losses
   TetraMasterDrawCount             -> The number of Tetra Master draws
   GameTime                         -> The total duration of the played game, in seconds
+  BattleId                         -> The ID of the current battle
+  FieldId                          -> The ID of the current field
+  IsRandomBattle                   -> Whether the current battle was triggered randomly, excluding friendly and Ragtime Mouse encounters
+  IsFriendlyBattle                 -> Whether the current battle is a friendly monster battle, excluding the Ragtime Mouse
+  IsRagtimeBattle                  -> Whether the current battle is a Ragtime Mouse battle
+  CurrentPartyCount                -> The number of fighting party members
+  CurrentEnemyCount                -> The number of fighting enemies
+  IsBattlePreemptive               -> Whether the current battle is a preemptive strike
+  IsBattleBackAttack               -> Whether the current battle is a back attack
+  ScenarioCounter                  -> The scenario counter, see [[Scenario-Counter|the default scenario pivot points]]
+  UseSFXRework                     -> Whether the option "SFXRework" is enabled from "Memoria.ini"
 
 <code>Permanent</code>:
   Level, Exp, CharacterIndex, WeaponId, HeadId, WristId, ArmorId, AccessoryId,
