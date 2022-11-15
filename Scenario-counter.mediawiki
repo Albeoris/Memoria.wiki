@@ -1,8 +1,8 @@
 This page lists the different possible values of the event variable <code>ScenarioCounter</code>, which tracks the player's progression in the story.
 
-This variable is known as <code>General_ScenarioCounter</code> is event scripts as displayed by Hades Workshop.
-It is known as <code>ScenarioCounter</code> in NCalc formulas, which are the formulas you can use for [[Supporting-ability-features|supporting]] or [[Active-ability-features|active]] ability features, or for changing a player character's portrait and battle parameters in <code>CharacterParameters.csv</code> or in thread conditions of [[Battle-SFX-Sequence|SFX sequences]], etc...
-It consists of the two first bytes of <code>FF9StateSystem.EventState.gEventGlobal</code> in the game's C# source code.
+This variable is known as <code>General_ScenarioCounter</code> in event scripts as displayed by Hades Workshop.
+<br>It is known as <code>ScenarioCounter</code> in NCalc formulas, which are the formulas you can use for [[Supporting-ability-features|supporting]] or [[Active-ability-features|active]] ability features, or for changing a player character's portrait and battle parameters in <code>CharacterParameters.csv</code> or in thread conditions of [[Battle-SFX-Sequence|SFX sequences]], etc...
+<br>It consists of the two first bytes of <code>FF9StateSystem.EventState.gEventGlobal</code> in the game's C# source code.
 
 {| class="wikitable"
 |-
