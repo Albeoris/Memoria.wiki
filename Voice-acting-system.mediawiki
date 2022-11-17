@@ -1,4 +1,5 @@
 =Voice Acting=
+On this page, the name of the voice acting mod is assumed to be <code>VoiceMod</code> but it can be anything else.
 
 ==In-Field dialogs==
 This feature allows to play specific sounds when dialog windows show up.
@@ -18,10 +19,6 @@ In order to create a voice acting mod, one must do the followings:
 #:<code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/290/VA_373_0.ogg</code> => "Yes"
 #:<code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/290/VA_373_1.ogg</code> => "No"
 # Move this <code>VoiceMod</code> folder in the main directory of Final Fantasy IX and register it in <code>Memoria.ini</code> (<code>[Mod] FolderNames = "VoiceMod", ...</code>).
-# Create another file <code>Memoria.ini</code> in the folder <code>VoiceMod</code> and add the lines:
-<pre>[Hacks]
-Enabled=1
-DisableNameChoice=1</pre>
 
 When voice files are played in-game, Memoria generates <code>.akb.bytes</code> files next to them (in the subfolder of the mod folder), containing the Final Fantasy IX formatted AKB header. When sharing the mod, share the mod folder with only the <code>.akb.bytes</code> files for optimizing the hard drive space use and loading time (although I didn't see any noticeable frame drop because of isolated sound loads and conversions).
 
@@ -31,7 +28,12 @@ They work exactly the same as above using the special <code>ZONEID = 68</code>.
 '''Example''': <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/68/VA_52.ogg</code> => "I’m sharpening my knife, kupo."
 
 ==In-Battle dialogs==
-Following the same pathing structure as above except that battles do not operate within a zone so we replace the zone with <code>battle/[BATTLEID]</code>, i.e.
+There are two different kinds of battle dialogs: the message dialogs and the ambiant dialogs.
+<br>The message dialogs are tied to written messages, mostly enemy messages (like Masked Man's talk when defeating him) or enemy attacks said at loud (like Masked Man's "Gwahaha!" attack).
+<br>The ambiant dialogs are extra voice sounds that can be played in various situations like at the start of the fight or when reacting to something happening (like getting killed), mostly by player characters.
+
+===Message dialogs===
+They follow the same pathing structure as field dialogs except that battles do not operate within a zone so we replace the zone with <code>battle/[BATTLEID]</code>, i.e.
 <br><code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/battle/[BATTLEID]/VA_[MESSAGEINDEX].ogg</code>
 <br>The message index is the position of the text in that battle's texts, taking the enemy names and attack names into account.
 
@@ -49,14 +51,113 @@ Following the same pathing structure as above except that battles do not operate
 </ol>
 Thus: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/battle/4/VA_10.ogg</code> => "You’re no match for me!"
 
+===Ambiant dialogs===
+Ambiant dialogs are setup in a text file <code>BattleVoiceEffects.txt</code> that must be created in the folder <code>VoiceMod</code>.
+
+Each different ambiant dialog must be setup with a block of text describing the situation in which it is played.
+These definition blocks look like this:
+
+<pre>
+>BattleInOut Zidane
+WhenBattleStart
+VoicePath:Battle/Zidane/Intro
+Priority:0
+[Condition] IsRandomBattle [/Condition]
+</pre>
+
+The order of the lines doesn't matter, except for the first one.
+The first line of a block must contain one of the keywords below, followed by a space-separated list of the different characters who speak.
+
+<pre>
+>BattleInOut
+>Act
+>Hitted
+>StatusChange
+</pre>
+
+Also, except for <code>>Hitted</code>, the defining block should contain a <code>When</code> keyword.
+These two keywords are the outline of the situation in which an ambiant dialog is played.
+
+{| class="wikitable"
+|-
+! Type of dialog
+! Possible moments
+|-
+| <code>>BattleInOut</code>
+| <code>WhenBattleStart</code>: triggers at the start of the battle, right after the fighters are placed
+<br><code>WhenGameOver</code>: triggers at the end of the battle if it is a Game Over
+<br><code>WhenDefeated</code>: triggers at the end of the battle if it is a non-critical defeat
+<br><code>WhenBattleInterrupted</code>: triggers at the end of the battle if it has been interrupted by the script
+<br><code>WhenEnemyEscape</code>: triggers at the end of the battle if all the enemies flew
+<br><code>WhenFlee</code>: triggers at the end of the battle if the party flew
+<br><code>WhenVictory</code>: triggers at the end of the battle if it is a victory without the fanfare
+<br><code>WhenVictoryPose</code>: triggers at the end of the battle if it is victory with the fanfare
+|-
+| <code>>Act</code>
+| <code>WhenCommandInput</code>: triggers when the first speaker is issued a command by the player
+<br><code>WhenCommandPerform</code>: triggers when the first speaker starts performing an action
+<br><code>WhenHitEffect</code>: triggers when the first speaker applies the effect of his/her action (typically when damage is dealt)
+<br><code>WhenCover</code>: triggers when the first speaker covers an ally against an enemy attack
+|-
+| <code>>Hitted</code>
+| There is no different moment: the trigger is when the first speaker gets hitted by any attack or ability (at the same time as <code>WhenHitEffect</code>)
+|-
+| <code>>StatusChange</code>
+| <code>WhenAdded</code>: triggers when the first speaker gets affected by a status ailment
+<br><code>WhenRemoved</code>: triggers when the first speaker has a status ailment removed from him/her
+<br><code>WhenUsed</code>: triggers when a status takes effect on the first speaker, which depends on the status:
+<br> • For Auto-Life, it triggers when the character revives thanks to it
+<br> • For Reflect, it triggers when a spell gets reflected
+<br> • For Silence, it triggers when the character tries to cast but fails because of it
+<br> • For Venom, Poison and Regen, it triggers on the periodic damage/heal
+<br> • For Confuse and Berserk, it triggers when the character auto-attacks
+<br> • For Trouble, it triggers when trouble damage is spread
+<br> • For Heat, it triggers when the character tries to act and dies because of it
+<br> • For Freeze, it triggers when the character dies because of it
+<br> • For Doom and Gradual Petrify, it triggers when the countdown reaches 0
+|}
+
+When using <code>>StatusChange</code>, the related status(es) must be specified on a different line in the defining block.
+The list of statuses can be found [[here|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]], eg.:
+
+<pre>
+Status:Death
+</pre>
+
+The line <code>VoicePath</code> says which audio file should be played.
+In the example <code>VoicePath:Battle/Zidane/Intro</code>, the dialog file is meant to have the path <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/Battle/Zidane/Intro.ogg</code> (or <code>Intro.akb.bytes</code>).
+
+The line <code>Priority</code> rates the importance of the dialog: a dialog can be interrupted by another dialog that has a strictly higher priority but it cannot be interrupted by one that has the same priority or lower.
+
+Finally, the line that encloses the code tag <code>[Condition][/Condition]</code> can be used to have precise triggering conditions.
+The kind of code that can be used in this condition is the same as for the [[Supporting-ability-features|ability features]].
+
+''To be completed''
+
 ==Audio Format==
-for the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44100Hz, Single Channel (Mono), and using 32-bit float.
+For the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44100Hz, Single Channel (Mono), and using 32-bit float.
+
+==INI options==
+A voice mod needs to setup a couple of INI options.
+Create a file <code>Memoria.ini</code> in the folder <code>VoiceMod</code> and add the following lines:
+
+<pre>
+[Hacks]
+Enabled = 1
+DisableNameChoice = 1 ; This option prevents the naming menu to pop, so the player cannot rename the different characters
+
+[VoiceActing]
+Enabled = 1
+LogVoiceActing = 1 ; This option writes debugging messages in the log (see below)
+StopVoiceWhenDialogDismissed = 1 ; When this option is enabled, most of voice sounds get stopped when the related dialog box is skipped by the player
+AutoDismissDialogAfterCompletion = 1 ; When this option is enabled, dialog boxes are automatically closed once the related voice sound has finished playing
+</pre>
 
 ==Debugging==
 If your having problems with a line and are unable to work out the correct location you can enable VA Support Debugging to do this add the following to your <code>memoria.ini</code>
 
 <pre>
-[Audio]
+[VoiceActing]
 LogVoiceActing = 1
 </pre>
 
