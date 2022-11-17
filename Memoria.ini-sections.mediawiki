@@ -1,0 +1,270 @@
+=[Font]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>Names</code>
+| A list of font names: the first font is used if available, otherwise the next one is used, etc.
+<br>In order for a font to correctly work in-game, it has to be installed in <code>C:\Windows\Fonts\</code> on Windows
+|-
+| <code>Size</code>
+| The font size used for in-game texts and dialogs
+|}
+
+=[Audio]=
+This sections is enabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>MusicVolume</code>
+| The pourcent-based volume of the in-game musics
+|-
+| <code>SoundVolume</code>
+| The pourcent-based volume of the in-game sounds
+|-
+| <code>PriorityToOGG</code>
+| '''[0/1]''' When enabled, the sound and music asset paths are first searched with the <code>.ogg</code> extension, and only uses <code>.akb.bytes</code> assets if the former doesn't exist
+|}
+
+=[Graphics]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>BattleFPS</code>/<code>FieldFPS</code>/<code>WorldFPS</code>/<code>MenuFPS</code>
+| The target FPS (frame per second), which is the frequency at which the game visually updates, in the different modules
+|-
+| <code>BattleTPS</code>/<code>FieldTPS</code>/<code>WorldTPS</code>/<code>MenuTPS</code>
+| The target TPS (tick per second), which is the frequency at which the game logically updates, in the different modules
+|-
+| <code>BattleSwirlFrames</code>
+| The time allocated to the battle swirl
+|-
+| <code>WidescreenSupport</code>
+| '''[0/1]''' When enabled, the game uses the widescreen 16:9 mode
+|-
+| <code>TileSize</code>
+| The size of field background tiles:
+<br>in the PSX version of the game, they were 16x16
+<br>in the base PC remaster, they are 32x32
+<br>all the existing background upscaler mods opted for 64x64
+|-
+| <code>SkipIntros</code>
+| '''[0/1/2/3]''' Skip (parts of) the introductions before getting to the title screen
+|-
+| <code>GarnetHair</code>
+| '''[0/1/2]''' Have Garnet always have long hair [1] or always have short hair [2]
+|}
+
+=[AnalogControl]=
+This sections is enabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>StickThreshold</code>
+| The pourcent-based stick position under which the input is ignored
+|-
+| <code>MinimumSpeed</code>
+| The walking speed when the stick's position is just at its minimum threshold
+|-
+| <code>UseAbsoluteOrientation</code>
+| '''[0/1/2/3]''' Have the movement orientation adapted to the walkpath (WO) or use the absolute orientation (AO)
+<br>[0] WO for all kinds of movements (default behaviour of the PC version)
+<br>[1] AO for all kinds of movements
+<br>[2] WO for analog movement, AO for directional keys and pad
+<br>[3] AO for analog movement, WO for directional keys and pad (default behaviour of the PSX version)
+|}
+
+=[Battle]=
+This sections is disabled by default.
+
+See its [[Battle-modifications|own page]].
+
+=[Icons]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>HideCursor</code>
+| '''[0/1]''' Hide the "Here" cursor
+|-
+| <code>HideExclamation</code>
+| '''[0/1]''' Hide the exclamation mark icon
+|-
+| <code>HideQuestion</code>
+| '''[0/1]''' Hide the question mark icon
+|-
+| <code>HideCards</code>
+| '''[0/1]''' Hide the Tetra Master card icon (it didn't exist in the PSX version)
+|-
+| <code>HideBeach</code>
+| '''[0/1]''' Hide the beach icon (it didn't exist in the PSX version)
+|-
+| <code>HideSteam</code>
+| '''[0/1]''' Hide the exclamation and question marks that were added for the PC version of the game
+|}
+
+=[Cheats]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>Rotation</code>
+| '''[0/1]''' No effect
+|-
+| <code>Perspective</code>
+| '''[0/1]''' No effect
+|-
+| <code>SpeedMode</code>
+| '''[0/1]''' When disabled, the speed cheat (F1) cannot be used
+|-
+| <code>SpeedFactor</code>
+| The factor by which the speed cheat speeds up the game
+|-
+| <code>BattleAssistance</code>
+| '''[0/1]''' When disabled, the battle assistance cheat (F2) cannot be used
+|-
+| <code>Attack9999</code>
+| '''[0/1]''' When disabled, the 9999 damage cheat (F3) cannot be used
+|-
+| <code>NoRandomEncounter</code>
+| '''[0/1]''' When disabled, the no random encounter cheat (F4) cannot be used
+|-
+| <code>MasterSkill</code>
+| '''[0/1]''' When disabled, the master skill cheat (F5) cannot be used
+|-
+| <code>LvMax</code>
+| '''[0/1]''' When disabled, the level max cheat (F6) cannot be used
+|-
+| <code>GilMax</code>
+| '''[0/1]''' When disabled, the gil max cheat (F7) cannot be used
+|}
+
+=[Hacks]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>BattleSpeed</code>
+| A duplicate of the [[Battle-modifications#speed|[Battle] Speed]] option
+|-
+| <code>AllCharactersAvailable</code>
+| '''[0/1/2]''' When enabled, all the characters are unlocked at any time in the party selection menu
+<br>On top of that, the party members cannot be removed by scripted events when the option [2] is used
+|-
+| <code>RopeJumpingIncrement</code>
+| The score increase for each jump rope in the related mini-game
+|-
+| <code>FrogCatchingIncrement</code>
+| The score increase for each frog caught in the related mini-game
+|-
+| <code>HippaulRacingViviSpeed</code>
+| The base running speed in the race mini-game
+|-
+| <code>StealingAlwaysWorks</code>
+| '''[0/1/2]''' Natively, there are two random checks when stealing an item to an enemy
+<br>Enabling this option bypasses the item slot random check [1] or both random checks [2]
+|-
+| <code>DisableNameChoice</code>
+| '''[0/1]''' When enabled, the player can never rename the characters
+|}
+
+=[TetraMaster]=
+This sections is enabled by default.
+
+See its [[Tetra-Master|own page]].
+
+=[Fixes]=
+This sections is enabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>KeepRestTimeInBattle</code>
+| '''[0/1]''' When enabled, the overflow of the ATB is kept from a character turn to the next one
+|}
+
+=[Debug]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>SigningEventObjects</code>
+| '''[0/1]''' Unknown effect
+|-
+| <code>StartModelViewer</code>
+| '''[0/1]''' Open a 3D model and animation viewer instead of launching the game
+|}
+
+=[SaveFile]=
+This sections is enabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>DisableAutoSave</code>
+| '''[0/1]''' When enabled, no auto-save is ever done and thus the "Continue" button on the title screen will always load to the same place
+|-
+| <code>AutoSaveOnlyAtMoogle</code>
+| '''[0/1]''' When enabled, auto-saves can only be done when entering a world map or a field that has a save point
+|-
+| <code>SaveOnCloud</code>
+| '''[0/1]''' When enabled, the player saves are automatically uploaded in the player's cloud data
+|}
+
+=[Export]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>Path</code>
+| The base export path
+|-
+| <code>Languages</code>
+| The list of languages that should be exported for language-dependant datas
+|-
+| <code>Text</code>/<code>Graphics</code>/<code>Audio</code>/<code>Field</code>/<code>Battle</code>
+| '''[0/1]''' When enabled, the datas of the related section(s) are exported instead of launching the game
+|}
+
+=[Import]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>Path</code>
+| The base import path
+|-
+| <code>Text</code>/<code>Graphics</code>/<code>Audio</code>/<code>Field</code>
+| '''[0/1]''' When enabled, the datas of the related section(s) are imported when launching the game
+|}
+
+=[Mod]=
+This sections is enabled by default.
+
+It enables [[Mod-folders|mod folders]] for easing the use of external mods.
+In most situations, it is better to let the [[Mod-Manager|Mod Manager]] handles the section and not modify it manually.
+
+Note that this section is ignored in the <code>Memoria.ini</code> of mod folders; its options cannot be overwritten by external mods.
