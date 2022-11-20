@@ -235,43 +235,4 @@ See the [[Model Database spreadsheet|Database/ModelsAndAnimations.xls]] to have 
 
 ==PlayerBattleModel==
 
-<code>PlayerBattleModel BATTLECHARID MODELNAME TRANCEMODELNAME WEAPONBONEID LISTOF34ANIMATIONNAMES</code>
-
-Change the model and/or animations of the playable character in battle.
-<code>BATTLECHARID</code> must be one of the followings:
-<br/>0. Zidane with daggers
-<br/>1. Zidane with thief swords
-<br/>2. Vivi
-<br/>3. Garnet long hair with rods
-<br/>4. Garnet long hair with rackets
-<br/>5. Garnet short hair with rods
-<br/>6. Garnet short hair with rackets
-<br/>7. Steiner "outdoor"
-<br/>8. Steiner "indoor" (in practice, this slot is never used)
-<br/>9. Quina
-<br/>10. Eiko with flutes
-<br/>11. Eiko with rackets
-<br/>12. Freya
-<br/>13. Amarant
-<br/>14. Cinna
-<br/>15. Marcus
-<br/>16. Blank
-<br/>17. Blank in Pluto armor
-<br/>18. Beatrix
-
-The 34 animations should be written in the same order as in btl_mot.cs.
-That order as well as the default list of battle animations can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/btl_mot.cs]].
-
-'''Example''':
-<pre>PlayerBattleModel 0 GEO_SUB_F0_KJA GEO_SUB_F0_KJA 18
-  ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_MON_B3_125_003 ANH_MON_B3_125_040
-  ANH_SUB_F0_KJA_DOWN ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2
-  ANH_SUB_F0_KJA_DOWN ANH_SUB_F0_KJA_IDLE ANH_SUB_F0_KJA_ARMS_CROSS_2_3 ANH_SUB_F0_KJA_ARMS_CROSS_2_2
-  ANH_SUB_F0_KJA_SHOW_OFF_1_1 ANH_SUB_F0_KJA_SHOW_OFF_1_2 ANH_SUB_F0_KJA_SHOW_OFF_1_3
-  ANH_MON_B3_125_021 ANH_SUB_F0_KJA_LAUGH_2_2 ANH_SUB_F0_KJA_SHOW_OFF_2_2
-  ANH_SUB_F0_KJA_OJIGI_1 ANH_SUB_F0_KJA_OJIGI_2
-  ANH_SUB_F0_KJA_GET_HSK_1 ANH_SUB_F0_KJA_GET_HSK_2 ANH_SUB_F0_KJA_GET_HSK_2 ANH_SUB_F0_KJA_GET_HSK_3 ANH_SUB_F0_KJA_ARMS_CROSS_2_2 ANH_SUB_F0_KJA_ARMS_CROSS_2_2
-  ANH_MON_B3_125_020 ANH_MON_B3_125_021 ANH_MON_B3_125_022
-  ANH_SUB_F0_KJA_WALK ANH_SUB_F0_KJA_WALK ANH_SUB_F0_KJA_RAIN_1
-  ANH_SUB_F0_KJA_ARMS_CROSS_2_1 ANH_SUB_F0_KJA_ARMS_UP_KUBIFURI_2</pre>
-(written in a single line)
+This instruction is not used anymore, because player character battle model datas are now externalised in the file <code>StreamingAssets/Data/Characters/BattleParameters.csv</code>.
