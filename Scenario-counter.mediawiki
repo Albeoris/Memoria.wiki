@@ -10,53 +10,58 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 ! Field
 ! Information
 |-
+| 0
+| Initial value
+| The scenario counter value before it's modified by anything
+|-
 | 1000
 | Prima Vista/Cargo Room (50)
 | The player gains control of Zidane
 |-
 | 1150
 | Alexandria/Shop (104)
-| 
+| Vivi learns that his ticket is false
 |-
 | 1151
 | Alexandria/Alley (105)
-| 
+| Puck offers Vivi to become his slave
 |-
 | 1152
 | Alexandria/Alley (105)
-| 
+| Puck runs with the ladder
 |-
 | 1153
 | Alexandria/By the Steeple (106)
-| 
+| Puck says "Don't fall behind!"
 |-
 | 1154
 | Alexandria/Steeple (115)
-| 
+| Puck asked Vivi to climb first
 |-
 | 1155
 | Alexandria/Steeple (115)
-| 
+| Puck awaits Vivi at the top of the ladder
 |-
 | 1190
 | A. Castle/Guardhouse (150)
-| 
+| Zidane and Blank leave the Guardhouse after disguising themselves
 |-
 | 1400
 | Prima Vista/Music Room (55)
-| 
+| Garnet rushes through the orchestra
 |-
 | 1410
 | Prima Vista/Hallway (54)
-| 
+| Ruby scolds Garnet
 |-
 | 1420
 | Prima Vista/Hallway (54)
-| 
+| Zidane leaves Ruby
 |-
 | 1500
 | Prima Vista/Cargo Room (51)
-| Blank wears Pluto armor
+| Zidane, Cinna and Garnet flee to the Meeting Room
+<br>Blank wears Pluto armor in battles
 |-
 | 1600
 | Prima Vista/Storage (58)
@@ -65,104 +70,100 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | 1900
 | A. Castle/Throne (69)
 <br>Prima Vista/Event (209)
-| 
+| Queen Brahne orders Zorn & Thorn to bring Garnet back
 |-
 | 2005
 | Prima Vista/Crash Site (206)
-| 
+| ATE "The Forest Keeper" starts
 |-
 | 2010
 | Prima Vista/Crash Site (206)
-| 
+| Zidane goes to Trail for the first time
+<br>The first random encounters can be met
 |-
 | 2020
 | Evil Forest/Trail (251)
-| 
+| First Prison Cage battle starts
 |-
 | 2030
 | Evil Forest/Trail (251)
-| 
+| Second Prison Cage battle starts
 |-
 | 2040
 | Prima Vista/Cabin (207)
-| 
+| Vivi drinks Blank's Medecine
 |-
 | 2050
 | Prima Vista/Storage (208)
-| 
+| Steiner drinks Blank's Medecine
 |-
 | 2055
 | Prima Vista/Bridge (201)
-| 
+| Baku refuses to save Garnet, Zidane is frustrated
 |-
 | 2060
 | Prima Vista/Cabin (207)
-| 
+| Zidane and Vivi talked
 |-
 | 2070
 | Prima Vista/Hallway (204)
-| 
+| Zidane remembers: Castle's Hallway scene
 |-
 | 2080
 | Prima Vista/Bridge (201)
-| 
+| Zidane remembers: Cargo Room scene
 |-
 | 2090
 | Prima Vista/Bridge (201)
-| 
-|-
-| 2090
-| Prima Vista/Cabin (207)
-| 
+<br>Prima Vista/Cabin (207)
+| Zidane decides to save Garnet
 |-
 | 2095
 | Prima Vista/Hallway (204)
-| 
+| Blank told Zidane to go see Baku
 |-
 | 2100
 | Prima Vista/Meeting Room (203)
-| 
+| Baku awaits Zidane in the Cargo Room to fight
 |-
 | 2200
 | Prima Vista/Cargo Room (202)
-| 
+| Zidane defeats Baku
 |-
 | 2225
 | Prima Vista/Storage (208)
-| 
+| Zidane and Steiner leave the Storage Room
 |-
 | 2250
 | Prima Vista/Cabin (207)
-| 
+| Zidane, Vivi and Steiner leave the Cabin
 |-
 | 2260
 | Prima Vista/Hallway (200)
-| 
+| Zidane received Blank's Medecine
 |-
 | 2270
 | Prima Vista/Cargo Room (202)
-| 
-|-
-| 2270
-| Evil Forest/Trail (252)
-| 
+<br>Evil Forest/Trail (252)
+| ATE "Orchestra in the Forest" ended
+<br>or the party goes to the Spring
 |-
 | 2280
 | Prima Vista/Hallway (204)
-| 
+| ATE "Do As I Say, Not As I Do" ended
 |-
 | 2300
 | Evil Forest/Nest (257)
 <br>Evil Forest/Exit (261)
-| 
+| Plant Brain defeated
 |-
 | 2350
 | Evil Forest/Exit (262)
-| 
+| Zidane, Vivi and Garnet rest at the camp fire while Steiner stays up
 |-
 | 2375
 | Evil Forest/Exit (261)
-| 
+| Zidane and Garnet return to the camp fire in the morning
 |-
 | 2400
 | Evil Forest/Exit (262)
@@ -907,7 +908,8 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 6990
 | Iifa Tree/Seashore (1659)
-| Start of Disc 3, South Gate recovered
+| Start of Disc 3
+<br>South Gate recovered
 |-
 | 7010
 | Alexandria/Pub (1861)
