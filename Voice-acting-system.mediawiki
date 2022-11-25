@@ -96,7 +96,7 @@ These two keywords are the outline of the situation in which an ambiant dialog i
 | <code>>Act</code>
 | <code>WhenCommandInput</code>: triggers when the first speaker is issued a command by the player
 <br><code>WhenCommandPerform</code>: triggers when the first speaker starts performing an action
-<br><code>WhenHitEffect</code>: triggers when the first speaker applies the effect of his/her action (typically when damage is dealt)
+<br><code>WhenHitEffect</code>: triggers when the first speaker applies the effect of his/her action (eg.: right after the attack's damage is dealt, the attack misses, the spell's status is applied, an item is stolen, etc)
 <br><code>WhenCover</code>: triggers when the first speaker covers an ally against an enemy attack
 |-
 | <code>>Hitted</code>
