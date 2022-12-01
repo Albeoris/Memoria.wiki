@@ -151,6 +151,7 @@ Enabled = 1
 LogVoiceActing = 1 ; This option writes debugging messages in the log (see below)
 StopVoiceWhenDialogDismissed = 1 ; When this option is enabled, most of voice sounds get stopped when the related dialog box is skipped by the player
 AutoDismissDialogAfterCompletion = 1 ; When this option is enabled, dialog boxes are automatically closed once the related voice sound has finished playing
+Volume = 80; base volume at 800% please lower or rise to be correct for your recording not having balanced audio with this could clipping.
 </pre>
 
 ==Debugging==
