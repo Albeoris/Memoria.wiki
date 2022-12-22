@@ -106,10 +106,6 @@ The following fields can be modified once a battle is selected:
 | Boolean (true/false)
 | Unused/dummied; use <code>AfterEvent: false</code> to disable battle rewards
 |-
-| NoGameOver
-| Boolean (true/false)
-| When enabled, a loss ends the battle without triggering a game over
-|-
 | WinPose
 | Boolean (true/false)
 | When disabled, the victory fanfare doesn't play nor the characters' winning pose
