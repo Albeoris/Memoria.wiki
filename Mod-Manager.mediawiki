@@ -38,7 +38,7 @@ Here are the possible fields that can provide informations to the tool:
 | '''Required''' The name of the mod
 |-
 | CurrentVersion
-| '''Recommended''' The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.b</code>
+| '''Recommended''' The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
 |-
 | ReleaseDate
 | '''Not yet implemented''' The date at which the mod was released first
