@@ -169,6 +169,10 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | Evil Forest/Exit (262)
 | Evil Forest exited
 |-
+| 2410
+| World Map (Any)
+| "Mist Continent" place title fades in
+|-
 | 2411
 | World Map (9000)
 | -Normal Navigation- indication panel displayed
@@ -697,7 +701,11 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | 5990
 | Fossil Roo/Exit (1425)
 <br>Mognet Central (3100)
-| Exterior Continent reached
+| Outer Continent reached
+|-
+| 6000
+| World Map (Any)
+| "Outer Continent" place title fades in
 |-
 | 6100
 | Conde Petie/Corridor (1501)
@@ -1102,6 +1110,10 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | Oeilvert/Bridge (2261)
 | 
 |-
+| 9615
+| World Map (Any)
+| "Forgotten Continent" place title fades in
+|-
 | 9700
 | Oeilvert/Outside (2250)
 | 
@@ -1209,6 +1221,10 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | 9890
 | Palace/Entrance (2212)
 | Desert Palace done
+|-
+| 9900
+| World Map (Any)
+| "Lost Continent" place title fades in
 |-
 | 9910
 | Blue Narciss/Bridge (2856)
