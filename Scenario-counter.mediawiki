@@ -1059,7 +1059,7 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | 
 |-
 | 9400
-<br>Blue Narciss/Bridge (2856)
+| Blue Narciss/Bridge (2856)
 | 
 |-
 | 9410
