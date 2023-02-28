@@ -213,12 +213,12 @@ It contains many different assets, including almost all the texts of the game.
 | Names of the World Map locations.
 |-
 | <code>EmbeddedAsset/BattleMap/Status/[Status Name]</code>
-| The [[textures|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/battle/BattleSPSSystem.cs]] of statuses visual effects. Possibly there are several textures in which case the format is <code>EmbeddedAsset/BattleMap/Status/[Status Name]/[Status Name]_[Num]</code> instead.
+| The [[textures|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/battle/BattleSPSSystem.cs]] of statuses visual effects. Possibly there are several textures in which case the name's format is <code>[Status Name]_[Num]</code> instead.
 |-
 | <code>EmbeddedAsset/UI/Sprites/Name[Player Identifier]</code>
 | The screen background for the naming menu of each character (except Garnet's).
 |-
-| SpecialEffects/ef[ID]
+| <code>SpecialEffects/ef[ID]</code>
 | Binary archive used by the FF9SpecialEffectPlugin.dll containing battle SFX sequences, models, textures and cameras.
 |}
 
