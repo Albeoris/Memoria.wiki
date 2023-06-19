@@ -8,7 +8,11 @@ With the option <code>SFXRework = 1</code>, each SFX uses two sequence text file
 Exceptionally, a SFX may have no <code>PlayerSequence.seq</code> (when the SFX cannot be used by a player character) or <code>Sequence.seq</code>.
 
 In addition, enemy binary sequences (contained in the assets with the extension <code>.raw17.bytes</code>) are automatically converted into text sequences.
-However, it is possible to define custom sequence text files for enemies as well in a mod.
+However, it is possible to define custom sequence text files for enemies as well in a mod folder with the use of [[Battle Patch]].
+For that, create a <code>.seq</code> file in your mod folder, say <code>[ModFolder]/FF9_Data/CustomEnemySequences/MaskedMan_TornadoPunch.seq</code> and specify by which enemy(ies) and for which attack(s) it should be used with the attack entry <code>SequenceFile</code>. In the example of a custom attack of the Masked Man, that would be:
+ == Battle: 336 ==
+ = Attack: 0 =
+ SequenceFile: CustomEnemySequences/MaskedMan_TornadoPunch.seq
 
 ==Format==
 
@@ -122,6 +126,7 @@ Message: Text=Prepare yourself to taste my magic!</pre>
 
 It is possible to define a new target for the enclosed instructions of a thread.
 This can be done in two ways: either defining a new target with the <code>Target</code> argument or by looping over all the current targets by enabling the <code>TargetLoop</code> argument.
+Note that a thread will never run if the <code>Target</code> defined for it is empty.
 
 '''Example''':
 <pre>StartThread: Target = AllPlayers
@@ -214,8 +219,9 @@ This second cast triggers when a multi-target spell is reflected by some but not
 | <code>SFX</code> (SFX): the SFX to play.
 <br/><code>Instance</code> (SFX instance): an ID in case several SFX of the same kind are used.
 <br/><code>JumpToFrame</code> (number): add a delay to the SFX execution when negative; skip the start of the effect when positive.
-<br/><code>HideMeshes</code> (SFX mesh list): prevent the rendering of SFX meshes.
 <br/><code>SkipSequence</code> (boolean): do not run the corresponding <code>Sequence.seq</code> file.
+<br/><code>HideMeshes</code> (SFX mesh list): prevent the rendering of SFX meshes.
+<br/><code>MeshColors</code> (SFX mesh colors): multiply SFX mesh RGB color channels with a custom color.
 |-
 | <code>Turn</code>
 | <code>Char</code> (character): the character(s) to turn.
@@ -354,6 +360,7 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/><code>Zidane</code>, <code>Vivi</code>, <code>Dagger</code>, <code>Steiner</code>, <code>Freya</code>, <code>Quina</code>, <code>Eiko</code>, <code>Amarant</code>, <code>Cinna</code>, <code>Marcus</code>, <code>Blank</code>, <code>Beatrix</code>: the corresponding player character if present.
 <br/><code>FirstTarget</code>, <code>SecondTarget</code> etc.: the corresponding target amongst <code>AllTargets</code> if there are at least that many.
 <br/>A number: the character(s) as a bit flag.
+<br/><code>MatchingCondition({Condition})</code>: a [[NCalc formula]] specifying a custom condition, eg. <code>MatchingCondition(IsPlayer != CasterIsPlayer && Level < CasterLevel)</code> for picking all the caster's enemies that are of a lower level.
 |-
 | SFX
 | <code>Weapon</code>: for player characters, the SFX corresponding to the character's attack.
@@ -367,6 +374,11 @@ This second cast triggers when a multi-target spell is reflected by some but not
 |-
 | SFX mesh list
 | A comma-separated list of numbers: the list of SFX parts to hide, in their appearing order; hexadecimal numbers may also be provided to refer to specific mesh codes.
+|-
+| SFX mesh colors
+| A color <code>(R, G, B)</code>: a color multiplier for all the SFX meshes.
+<br/>A comma-separated list of <code>N:(R, G, B)</code>: a color multiplier for the N-th SFX mesh, in their appearing order.
+<br/>A comma-separated list of <code>0xN:(R, G, B)</code>: a color multiplier for the SFX meshes identified by their mesh code.
 |-
 | channel name
 | A channel name: a name amongst available channel types (Spell, Black, Summon and Enemy).
