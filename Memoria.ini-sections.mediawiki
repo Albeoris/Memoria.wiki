@@ -62,6 +62,35 @@ This sections is disabled by default.
 | '''[0/1/2]''' Have Garnet always have long hair [1] or always have short hair [2]
 |}
 
+=[Control]=
+This sections is enabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>DisableMouse</code>
+| Prevent the mouse inputs to have any effect.
+<br>'''[0]''' Mouse inputs are enabled
+<br>'''[1], [3] or [5]''' Disable mouse inputs in menu navigation
+<br>'''[2], [3] or [6]''' Disable mouse inputs for field movements and dialogs
+<br>'''[4], [5] or [6]''' Disable mouse inputs in battle menu navigation
+<br>'''[7]''' Disable mouse inputs entirely
+|-
+| <code>DialogProgressButtons</code>
+| The different buttons that can be pressed to progress in dialogs. By default, only the <code>"Confirm"</code> button is used for dialog progression in the Steam version, but both <code>"Confirm", "Special"</code> are used in the PSX version.
+|-
+| <code>WrapSomeMenus</code>
+| Wrap a couple of menus, ie. the cursor loops in the top/bottom direction when navigating in some menus (eg. when picking the target of an attack in battles).
+|-
+| <code>PSXScrollingMethod</code>
+| '''[0]''' When scrolling top/down in tables, the cursor selects the last item of the page that is scrolled to.
+<br>'''[1] (default)''' When scrolling top/down in tables, the page changes but the cursor stays at the same coordinates.
+|-
+| <code>PSXMovementMethod</code>
+| '''[0/1]''' When enabled, the movement algorithm is adjusted to fit more the PSX behaviour, which is slower than the Steam version on sloping paths.
+|}
+
 =[AnalogControl]=
 This sections is enabled by default.
 {| class="wikitable"
@@ -77,10 +106,10 @@ This sections is enabled by default.
 |-
 | <code>UseAbsoluteOrientation</code>
 | '''[0/1/2/3]''' Have the movement orientation adapted to the walkpath (WO) or use the absolute orientation (AO)
-<br>[0] WO for all kinds of movements (default behaviour of the PC version)
-<br>[1] AO for all kinds of movements
-<br>[2] WO for analog movement, AO for directional keys and pad
-<br>[3] AO for analog movement, WO for directional keys and pad (default behaviour of the PSX version)
+<br>'''[0]''' WO for all kinds of movements (default behaviour of the PC version)
+<br>'''[1]''' AO for all kinds of movements
+<br>'''[2]''' WO for analog movement, AO for directional keys and pad
+<br>'''[3]''' AO for analog movement, WO for directional keys and pad (default behaviour of the PSX version)
 |}
 
 =[Battle]=
@@ -132,6 +161,9 @@ This sections is disabled by default.
 |-
 | <code>SpeedFactor</code>
 | The factor by which the speed cheat speeds up the game
+|-
+| <code>SpeedTimer</code>
+| When enabled, the mini-game timers are sped up by the speed cheat as well
 |-
 | <code>BattleAssistance</code>
 | '''[0/1]''' When disabled, the battle assistance cheat (F2) cannot be used
@@ -188,6 +220,40 @@ This sections is enabled by default.
 
 See its [[Tetra-Master|own page]].
 
+=[Interface]=
+This sections is enabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>Battle[Row/Column]Count</code>
+| The number of rows and columns in a page of a sub-command in battles, like in "Black Magic" or "Items" menus
+|-
+| <code>PSXBattleMenu</code>
+| '''[0/1]''' When enabled, the main battle commands are disposed like they are in the PSX version, with "Change" and "Defend" being accessible by holding left/right
+|-
+| <code>ScanDisplay</code>
+| '''[0/1]''' When enabled (default), the informations of enemies targeted by the spell "Scan" are displayed in a convenient window
+|-
+| <code>BattleMenu[PosX/PosY/Width/Height]</code>
+| The coordinates of the battle menus; they are best adjusted by opening an in-game control panel that is accessed by pressing <code>Alt+F1</code> in battles
+|-
+| <code>BattleDetail[PosX/PosY/Width/Height]</code>
+| The coordinates of the battle character details; they are best adjusted by opening an in-game control panel that is accessed by pressing <code>Alt+F1</code> in battles
+|-
+| <code>BattleCommandTitleFormat</code>
+| A custom format for the command casting titles
+<br>An empty format (default) is the same as using only <code>CommandTitle</code>
+<br>Using the format <code>CommandTitle + ' ([FFCC00]' + CasterName + '[FFFFFF])'</code> shows the caster of each ability in yellow (the <code>[FFCC00]</code> hexadecimal code) and in parentheses
+|-
+| <code>Battle[Damage/Restore/MPDamage/MPRestore]TextFormat</code>
+| A custom format different kinds of damage figures
+<br>An empty format (default) is the same as using only <code>BaseText</code>
+<br><code>DamageValue</code> or <code>HealValue</code> can be used to discriminate behaviours according to the damage
+<br> Eg. <code>(DamageValue >= 1000) ? ('[b]' + BaseText + '![/b]') : BaseText</code> will display damage above 1000 in bold and with an exclamation mark
+|}
+
 =[Fixes]=
 This sections is enabled by default.
 {| class="wikitable"
@@ -228,6 +294,20 @@ This sections is enabled by default.
 |-
 | <code>SaveOnCloud</code>
 | '''[0/1]''' When enabled, the player saves are automatically uploaded in the player's cloud data
+|}
+
+=[Speedrun]=
+This sections is disabled by default.
+{| class="wikitable"
+|-
+! Option
+! Description
+|-
+| <code>SplitSettingsPath</code>
+| The path of an existing text file that contains formatted informations about LiveSplit splits. An example of such file can be downloaded [[here|https://github.com/Albeoris/Memoria/files/10513097/MemoriaSplits.txt]].
+|-
+| <code>LogGameTimePath</code>
+| The path of a text file in which the in-game time is updated on every frame. The file's content may look like <code>11:59:59.99</code> when it gets updated.
 |}
 
 =[Export]=
