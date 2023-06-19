@@ -9,15 +9,20 @@ To some extent, they also work similarly to supporting ability features.
 =Documentation=
 
 Each ability can optionnally have special modifiers that change their behaviour depending on the context.
-There are 7 possible different modifiers, triggered by 7 different tags:
-  [code=Patch] {Formula} [/code]          -> Swap the ability with another one
-                                         This affects the ability in battles but also in the menu
-  [code=Priority] {Formula} [/code]       -> Change the command's priority, to make it trigger as soon as inputted
-  [code=GilCost] {Formula} [/code]        -> Add a gil cost to the cast of the ability
-  [code=Element] {Formula} [/code]        -> Dynamically change the ability's element
-  [code=Status] {Formula} [/code]         -> Dynamically change the ability's status
-  [code=Target] {Formula} [/code]         -> Redefine the command's target(s)
-  [code=SpecialEffect] {Formula} [/code]  -> Dynamically change the ability's special effect
+There are 10 possible different modifiers, triggered by 10 different tags:
+  [code=Patch] {Formula} [/code]              -> Swap the ability with another one
+                                             This affects the ability in battles but also in the menu
+  [code=Priority] {Formula} [/code]           -> Change the command's priority, to make it trigger as soon as inputted
+  [code=GilCost] {Formula} [/code]            -> Add a gil cost to the cast of the ability
+  [code=ItemRequirement] {Formulas} [/code]   -> Add item requirement(s) to the cast of the ability, without using it (them) directly
+                                             There can be several formulas separated by a semi-colon ;
+                                             Formulas go 2 by 2, with the 1st one defining the item ID and the 2nd one defining the item amount (default: 1)
+  [code=Power] {Formula} [/code]              -> Dynamically change the ability's power
+  [code=HitRate] {Formula} [/code]            -> Dynamically change the ability's hit rate
+  [code=Element] {Formula} [/code]            -> Dynamically change the ability's element
+  [code=Status] {Formula} [/code]             -> Dynamically change the ability's status
+  [code=Target] {Formula} [/code]             -> Redefine the command's target(s)
+  [code=SpecialEffect] {Formula} [/code]      -> Dynamically change the ability's special effect
 
 Most of the time, formulas should use the format <code>{condition} ? {formula 1} : {formula 2}</code> in order to be efficient.
 
@@ -87,11 +92,18 @@ Both of these formulas are valid for picking a random element.
 '''Concentrate improves Shell''': Have Shell upgrade to Mighty Guard if Concentrate is equipped.
 Note that returning the value -1 will not apply any change.
   >AA 11 Shell
-  [code=Patch] HasSA(33) ? 84 : -1 [/code]
+  [code=Patch] HasSA(33) ? BattleAbilityId_MightyGuard : -1 [/code]
 
 
 '''Concentrate improves Haste''': Have Haste upgrade to a party-wide spell if Concentrate is equipped.
 Note that the SFX Rework system allows to use the special effect Haste (89) on multiple targets but it has to be switched to Carbuncle's Emerald effect (506) if that system is deactivated.
   >AA 13 Haste
-  [code=Target] HasSA(33) ? BattleFilter(255, 1, 1, CombineStatuses(256, 1 << 30)) : -1 [/code]
+  [code=Target] HasSA(33) ? BattleFilter(255, 1, 1, BattleStatus_Death | BattleStatus_Jump) : -1 [/code]
   [code=SpecialEffect] HasSA(33) ? (UseSFXRework ? 89 : 506) : -1 [/code]
+
+
+'''Jewel Mix''': Have a custom Mix ability requiring 2 Ores + 1 other random jewel
+The actual ability effect has to be coded in a custom battle script (see [[External Battle scripts]])
+  >AA 200 Mix Jewels
+  [code=Power] RegularItem_Garnet + GetRandom(0, 12) [/code]
+  [code=ItemRequirement] RegularItem_Ore ; 2 ; Power ; 1 [/code]
