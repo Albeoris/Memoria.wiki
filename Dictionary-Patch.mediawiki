@@ -39,9 +39,45 @@ Same as above for a positive buff.
 
 The default dictionary can be found [[Icon-Sprites#buff-icons|here]].
 
-'''Example''':
+'''Examples''':
 <pre>BuffIcon 18 188
 BuffIcon 18 ability_stone</pre>
+
+
+==BoostedAbilityColor==
+
+<code>BoostedAbilityColor LEVEL R G B</code>
+
+Change the magic stone sprite's color for the multiple levels of [[boosted supporting abilities]].
+
+The default colors are:
+<br>'''Base level (0)''': 1.0 1.0 1.0
+<br>'''Level 1''': 0.7 1.0 0.7
+<br>'''Level 2''': 1.0 0.2 0.5
+<br>'''Level 3''': 0.6 0.6 1.0
+<br>'''Level 4''': 1.0 1.0 0.4
+<br>'''Level 5''': 1.0 0.5 0.2
+
+'''Examples''':
+<pre>BoostedAbilityColor 3 0.2 1.0 0.8
+BoostedAbilityColor 6 0.8 0.8 0.5</pre>
+
+
+==BattleStatus==
+
+<pre>BattleStatus LOGICALSTATUS Set NATIVESTATUSLIST
+BattleStatus LOGICALSTATUS Add NATIVESTATUSLIST
+BattleStatus LOGICALSTATUS Remove NATIVESTATUSLIST</pre>
+
+Modify the alteration statuses that are parts of status logical groups.
+For example, some statuses prevent the characters suffering from them to act at all: those are the status logical group <code>CannotAct</code>.
+One may change this group to remove eg. <code>Venom</code> from it or on the contrary to add eg. <code>Zombie</code> to it.
+Both the native statuses and the status logical groups can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]].
+
+'''Examples''':
+<pre>BattleStatus BattleEnd Set Petrify Venom Stop Zombie
+BattleStatus ATBGrey Add Petrify
+BattleStatus DisableRewards Remove Zombie</pre>
 
 
 ==HalfTranceCommand==
@@ -92,6 +128,17 @@ The list of musics and their IDs can be found [[List-of-musics|here]].
 
 '''Example''':
 <code>WorldMusicList 69 22 112 45 95 96 61 62 75</code>
+
+
+==TetraMasterSound==
+
+<pre>TetraMasterSound TETRAMASTERSOUND SOUNDID</pre>
+
+Change one of the sounds used by the Tetra Master interface.
+The list of sound type can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/Quad/Mist/QuadMistSoundID.cs]].
+
+'''Example''':
+<code>TetraMasterSound CANCEL 101</code>
 
 
 ==MoogleFieldList==
