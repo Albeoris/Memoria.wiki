@@ -4,6 +4,7 @@ Any mod folder can have a file <code>BattlePatch.txt</code>.
 The purpose of that file is to modify battles, enemies and their attacks outside of the binary format of the battle datas (dbfile0000.raw16.bytes).
 
 The format of <code>BattlePatch.txt</code> is line-based.
+If a line starts with <code>//</code>, it is considered to be a comment and is ignored.
 Each line can be either a selector (select a battle, a battle pattern, an enemy or an attack) or a field modifier.
 For each line, the leading and trailing spaces and symbols <code>=</code> are ignored, so selectors can be enclosed within that symbol for readability.
 
@@ -214,16 +215,16 @@ The following fields can be modified after one or several enemies are selected:
 | The experience rewarded when defeating the enemy
 |-
 | WinItems
-| 4x Integer (item ID)
-| The 4 items rewarded when defeating the enemy (use 255 for empty slots)
+| 4x [[Item|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
+| The 4 items rewarded when defeating the enemy (use <code>255</code> or <code>NoItem</code> for empty slots)
 |-
 | WinItemRates
 | 4x Integer
 | The 4 item drop rates (256 means 100%; the default rates are <code>WinItemRates: 256 96 32 1</code>)
 |-
 | StealItems
-| 4x Integer (item ID)
-| The 4 items that can be stolen to the enemy (use 255 for empty slots)
+| 4x [[Item|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
+| The 4 items that can be stolen to the enemy (use <code>255</code> or <code>NoItem</code> for empty slots)
 |-
 | StealItemRates
 | 4x Integer
@@ -317,6 +318,10 @@ The following fields can be modified after one or several enemies are selected:
 <br>or <code>TextureFiles: models/4/20/20_0 models/4/20/20_1</code>
 <br>will seek the assets <code>Assets/Resources/Models/4/20/20_X.png</code> in the <code>p0data4.bin</code> archive and use them for re-texturing the enemy
 |-
+| SupportingAbilityFile
+| File path
+| The path to a text file containing [[Supporting ability features]] used by the enemy or by player characters when they transform into that enemy
+|-
 | WeaponModel
 | Model name ID
 | A (weapon) model attached to the enemy's main model, eg. <code>WeaponModel: GEO_WEP_B1_041</code>
@@ -326,6 +331,19 @@ The following fields can be modified after one or several enemies are selected:
 | The bone to which the weapon model is attached
 <br>The default weapon attachments when the enemy uses a player character model are:
 <br>19 (Zidane), 17 (Vivi), 15 (Dagger), 16 (Steiner), 6 (Freya), 14 (Quina), 15 (Eiko), 16 (Amarant), 14 (Blank), 16 (Beatrix)
+|-
+| TranceGlowingColor
+| 3x Integer
+| The glowing RGB color for the enemy's trance, when the enemy has access to trance
+<br>The default color is <code>TranceGlowingColor: 255 96 96</code>
+|-
+| MaxDamageLimit
+| Integer
+| The damage/heals limit for the attacks used by the enemy (default is <code>9999</code>)
+|-
+| MaxMpDamageLimit
+| Integer
+| The MP damage/heals limit for the attacks used by the enemy (default is <code>999</code>)
 |}
 
 
@@ -406,5 +424,17 @@ The following fields can be modified after one or several attacks are selected:
 |-
 | DefaultOnDead
 | Boolean (true/false)
-| Unused for enemy attacks
+| Whether KO'ed characters should be targeted in priority
+|-
+| MorphForceAccess
+| Boolean (true/false)
+| For player characters transforming into the enemy: make sure that the attack is added to the command's attack list (by default, an enemy attack is added if its <code>ScriptId</code> is everything but <code>64</code>)
+|-
+| MorphDisableAccess
+| Boolean (true/false)
+| For player characters transforming into the enemy: make sure that the attack is not added to the command's attack list and is not added as the default Attack command
+|-
+| AlternateIdleAccess
+| Boolean (true/false)
+| For player characters transforming into the enemy: make sure that the attack is only accessible in the alternate stance
 |}
