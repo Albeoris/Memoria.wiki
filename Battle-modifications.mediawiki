@@ -100,6 +100,11 @@ If the player does not make the character enter Trance, they will remain with a 
 | 0
 | When enabled, the "danger value" for random encounters doesn't reset between fields. The higher the danger value is, the higher is the probability to trigger a random encounter. Danger value can be visualised in [[Lil Gecko's|https://www.youtube.com/watch?v=52ymbY8CQkc&t=50m7s]] commented Tool-Assisted Speedruns. When this option is enabled, the "EncounterInitial" value is only ever used once when starting the game.
 |-
+| PSXEncounterMethod
+| Boolean
+| 0
+| When disabled, the "danger value" for random encounters increases the same whether the character is running or walking, which reduces a lot the encounter rate compared to the PSX version of the game. Enabling this option fixes this bug, effectively increasing the random encounter rate back.
+|-
 | AutoPotionOverhealLimit
 | Integer
 | -1
@@ -117,6 +122,11 @@ Using <code>AutoPotionOverhealLimit = 100</code>, Auto-Potion will always trigge
 | Boolean
 | 0
 | When enabled, the default target selection will point to the best target as computed with <code>IEstimateBattleScript</code>.
+|-
+| BreakDamageLimit
+| Boolean
+| 0
+| When enabled, damage/heals can exceed the <code>9999</code> limit, and MP damage/heals can exceed the <code>999</code> limit.
 |-
 | ViviAutoAttack
 | Boolean
@@ -158,10 +168,20 @@ Magic is never used against allies.
 | Give a bonus evasion with float against non-floating attacks.
 Also visually changes the ''Miss'' repositioning of enemies having Auto-Float (only when the bonus is positive).
 |-
-| SpareChangeGilSpentFormula
-| Formula
-| Power * CasterLevel
-| Formula for gil loss when using Spare Change.
+| AccessMenus
+| Integer
+| 0
+| '''0''': The player cannot access to the menu when in battle.
+<br/>'''1''': It is possible to access to individual menus on each character's turn in battles. Doing something in menus uses up the character's turn.
+<br/>'''2''': It is possible to access to individual menus on each character's turn in battles.
+<br/>'''3''': It is possible to access a party-wide menu at any point in battles.
+|-
+| AvailableMenus
+| Menu List
+| "Equip", "SupportingAbility"
+| The list of sub-menus that can be accessed in battles. Sub-menus should be amongst these:
+<br>"Item", "ActiveAbility", "SupportingAbility", "Ability", "Equip", "Status", "Order", "Card", "Config"
+<br>Keeping the option empty will enable all of them.
 |-
 | StatusDurationFormula
 | Formula
@@ -205,6 +225,13 @@ Also visually changes the ''Miss'' repositioning of enemies having Auto-Float (o
 | Formula for the progression of player character Magic Stones max capacity.
 <br/>'''Default''': Min(99, MagicStoneBase + Level * 4 / 10 + (MagicStoneBonus / 32))
 |-
+| TranceDecreaseFormula
+| Formula
+| See description
+| Formula for the decrease of the trance gauge when spending a turn in Trance.
+<br/>'''Default''': (300 - Level) / Spirit * 10
+<br/>'''Note''': the original formula was rather <code>((300 - Level) / Spirit * 10) % 256</code>, which leads to a [[bug|https://gamefaqs.gamespot.com/boards/197338-final-fantasy-ix/64320031]] in which Quina can legitimately stay up to 64 turns in trance in low levels. This bug is fixed now unless the "modulus 256" operation is put back in the formula.
+|-
 | SFXRework
 | Boolean
 | 1
@@ -215,6 +242,6 @@ More globally, it uses the reworked spell effect system instead of the original 
 | Integer
 | 0
 | '''[[For modders]]'''
-<br/>0: Default, unused data flags are ignored.
-<br/>1: Alternate Fantasy usage (Abilities have "Contact attack", "Use weapon's properties" and "Can critical" flags ; enemies have a "10000 HP script trigger" flag).
+<br/>'''0''': Default, unused data flags are ignored.
+<br/>'''1''': Alternate Fantasy usage (Abilities have "Contact attack", "Use weapon's properties" and "Can critical" flags ; enemies have a "10000 HP script trigger" flag).
 |}
