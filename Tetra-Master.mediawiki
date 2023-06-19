@@ -19,13 +19,27 @@ It's an in-game card game.
 <br/>1 - to enable
 <br/>0 - to disable
 |-
+| TripleTriad
+| Int32
+| 0
+| Change the card game rules.
+<br/>0 - Tetra Master rules
+<br/>1 - Tetra Triad rules: cards have arrows and directional powers (with diagonal powers being the average of adjacent powers) and card battles are not random
+<br/>2 - Triple Triad rules: the board is 3×3 without blocks, there is no combo and cards have powers for their up/down/left/right directions
+|-
 | ReduceRandom
-| Boolean
+| Int32
 | 1
 | Reduce a random when your card attack or be attacked in the Tetra Master game.
 Now chance is based at an arrow number. Less number of arrows - less variation.
-<br/>1 - new behaviour
 <br/>0 - original behaviour
+<br/>1 - new behaviour
+<br/>2 - cheating all the card battles
+|-
+| MaxCardCount
+| Int32
+| 100
+| The maximum number of cards the player can hold.
 |}
 
 ==Auto discard:==
