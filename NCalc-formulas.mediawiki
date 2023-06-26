@@ -27,108 +27,15 @@ Additionally, you can use the [[bitwise operations|https://en.wikipedia.org/wiki
 When using bitwise operations, the underlying type of the operands is 'unsigned integer on 32 bits'.
 
 Finally, you can use string operations, in specific situations.
-Constant strings must be enclosed with single quotes <code>'</code> (eg. <code>'My message'</code>) and NOT double quotes <code>"</code>.
+Constant strings must be enclosed within single quotes <code>'</code> (eg. <code>'My message'</code>) and NOT double quotes <code>"</code>.
 Strings can be compared with the operations <code>==</code> (equals) and <code>!=</code> (not equal to) and they can be concatenated with the operation <code>+</code>.
 
 
 =Accessible variables and functions=
 
-==In any formula==
+==Math functions==
 
-The followings can be used in any NCalc formula, whatever the context or the formula's purpose.
-
-{| class="wikitable"
-|-
-! Keyword
-! Description
-|-
-| Gil
-| 
-|-
-| FrogCount
-| 
-|-
-| StealCount
-| 
-|-
-| EscapeCount
-| 
-|-
-| BattleCount
-| 
-|-
-| StepCount
-| 
-|-
-| TonberryCount
-| 
-|-
-| TetraMasterWinCount
-| 
-|-
-| TetraMasterLossCount
-| 
-|-
-| TetraMasterDrawCount
-| 
-|-
-| TetraMasterCardCount
-| 
-|-
-| TetraMasterPlayerPoints
-| 
-|-
-| GameTime
-| 
-|-
-| BattleId
-| 
-|-
-| FieldId
-| 
-|-
-| IsRandomBattle
-| 
-|-
-| IsFriendlyBattle
-| 
-|-
-| IsRagtimeBattle
-| 
-|-
-| CurrentPartyCount
-| 
-|-
-| CurrentEnemyCount
-| 
-|-
-| CurrentPartyAverageLevel
-| 
-|-
-| CurrentTargetablePartyCount
-| 
-|-
-| CurrentTargetableEnemyCount
-| 
-|-
-| IsBattlePreemptive
-| 
-|-
-| IsBattleBackAttack
-| 
-|-
-| [[Scenario Counter|ScenarioCounter]]
-| 
-|-
-| IsGarnetDepressed
-| 
-|-
-| BattleBonusAP
-| 
-|-
-| UseSFXRework
-| 
-|}
+These can be used in any NCalc formula.
 
 {| class="wikitable"
 |-
@@ -136,61 +43,192 @@ The followings can be used in any NCalc formula, whatever the context or the for
 ! Description
 |-
 | Min(x, y)
-| 
-|-
-| Max(x, y)
-| 
+<br>Max(x, y)
+| The minimum or maximum between two numbers
 |-
 | Abs(x)
-| 
+<br>Sign(x)
+<br>Round(x)
+<br>Floor(x)
+<br>Ceiling(x)
+| The absolute, sign (either -1, +1 or 0), rounded, rounded down or rounded up values
+|-
+| Pow(base, x)
+<br>Exp(x)
+<br>Log(x, base)
+<br>Log10(x)
+<br>Sqrt(x)
+| Analytic functions
+|-
+| Cos(x)
+<br>Sin(x)
+<br>Tan(x)
+<br>Acos(x)
+<br>Asin(x)
+<br>Atan(x)
+| Trigonometric functions
 |-
 | GetRandom(x, y)
-| 
+<br>GetRandom()
+| A random number between <code>x</code> (inclusive) and <code>y</code> (exclusive)
+<br>Without arguments, it returns a random byte, that is the same as <code>GetRandom(0, 256)</code>
 |-
 | GetRandomBit(x)
-| 
+| A random bit picked in a binary number
+|}
+
+==In any formula==
+
+These can be used in any NCalc formula.
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| Gil
+<br>GameTime
+<br>[[Scenario Counter|ScenarioCounter]]
+| Self-explanatory
+|-
+| FrogCount
+| The number of frogs Quina caught
+|-
+| StealCount
+| The number of successful steals (whoever player character performed the steal)
+|-
+| EscapeCount
+| The number of successful flees (either way)
+|-
+| BattleCount
+| The number of battles started
+|-
+| StepCount
+| Unused / dummied
+|-
+| TonberryCount
+| The number of Tonberries killed
+|-
+| TetraMasterWinCount
+<br>TetraMasterLossCount
+<br>TetraMasterDrawCount
+<br>TetraMasterCardCount
+<br>TetraMasterPlayerPoints
+| The different Tetra Master related stats
+|-
+| BattleId
+| The numerical ID of the current battle
+<br>Out of battles, this value is not expected to be any meaningful
+|-
+| FieldId
+| The numerical ID of the current field or the latest visited field
+|-
+| CurrentPartyAverageLevel
+| The average level of the fighting party members
+<br>It can equally be used in or out of battles
+<br>It is a floating-point number
+|-
+| CurrentPartyCount
+| The total number of player characters in the battle
+<br>Out of battles, this value is not expected to be any meaningful
+|-
+| CurrentEnemyCount
+| The total number of enemies in the battle
+<br>Out of battles, this value is not expected to be any meaningful
+|-
+| CurrentTargetablePartyCount
+| The number of targetable player characters in the battle
+<br>It rules out Freya when she's in the air or hidden characters before they show up (like Blank against Plant Brain)
+|-
+| CurrentTargetableEnemyCount
+| The number of targetable enemies in the battle
+|-
+| IsRandomBattle
+| Whether the current battle is a random battle (excluding friendly and Ragtime encounters)
+|-
+| IsFriendlyBattle
+| Whether the current battle is a friendly battle
+|-
+| IsRagtimeBattle
+| Whether the current battle is a Ragtime encounter
+|-
+| IsBattlePreemptive
+<br>IsBattleBackAttack
+| Whether the current battle started as a preemptive or a back attack
+<br>Out of battles, this value is not expected to be any meaningful
+|-
+| IsGarnetDepressed
+| Whether Garnet is in a depression state
+|-
+| BattleBonusAP
+| The AP given by the current battle
+<br>Out of battles, this value is not expected to be any meaningful
+|-
+| UseSFXRework
+| Whether the [[Battle-SFX-Sequence|SFX Rework]] system is activated or not
+|}
+
+{| class="wikitable"
+|-
+! Function
+! Description
 |-
 | GetAbilityUsageCount(n)
-| 
+| The number of times an [[ability|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleAbilityId.cs]] has been used by a player character (eg. <code>GetAbilityUsageCount(BattleAbilityId_Cure)</code>)
 |-
 | GetItemCount(n)
-| 
+| The number of [[items|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] in the player's inventory (eg. <code>GetItemCount(RegularItem_Ore)</code>)
 |-
 | GetPartyMemberLevel(n)
-| 
+| The level of the n-th party member, with <code>n</code> between <code>0</code> and <code>3</code> inclusively
 |-
 | GetPartyMemberIndex(n)
-| 
+| The [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]] of the n-th party member
+<br>'''Note:''' not currently working correctly
 |-
 | GetCategoryKillCount(n)
-| 
+| The number of defeated enemies of a given category
+<br>Categories are Humanoid (0), Beast (1), Devil (2), Dragon (3), Undead (4), Stone (5), Soul (6) and Flight (7)
+<br>Since an enemy can be of multiple categories or of no category at all, the sum of these kill count does not represent the total number of enemies defeated
 |-
 | GetModelKillCount(n)
-| 
+| The number of defeated enemies of a given model ID
+<br>Best used with arguments like <code>TargetModelID</code> or <code>CasterModelID</code>
 |-
 | GetEventGlobalByte(n)
-| 
+| The value of a <code>gEventGlobal</code> entry (called "general variables" in Hades Workshop), which may correspond to a whole lot of different things
 |-
 | CheckAnyStatus(x, y)
-| 
+| Check if two status sets share a status in common
+<br>Same as <code>(x & y) != 0</code>
 |-
 | CheckAllStatus(x, y)
-| 
+| Check if the first status set contains all the statuses of the second status set
+<br>Same as <code>(x & y) == y</code>
 |-
 | CombineStatuses(x, y)
-| 
+| Combine multiple status sets
+<br>Same as <code>x | y</code>
 |-
 | RemoveStatuses(x, y)
-| 
+| Remove the second status set from the first one
+<br>Same as <code>x & ~y</code>
 |-
 | HasKilledCharacter(killer, character)
-| 
+| Whether the battle unit is has KO'ed the character
+<br>The killer is identified by its battle ID
+<br>The character is identified by its [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]]
+<br>Eg. <code>HasKilledCharacter(CommandTargetId, CharacterId_Vivi)</code>
+<br>Cannot be used out of battles
 |-
 | BattleFilter(basis, playerFilter, targetableFilter, statusFilter)
-| 
+| The list of battle units identified with <code>basis</code>, filtered out with different filters
+<br>Eg. <code>BattleFilter(CommandTargetId, 1, 1, BattleStatus_Zombie)</code> represents the targets of the context's command that are targetable player characters under the status Zombie
 |}
 
 ==Player character informations==
+
+These can be used in NCalc formulas concerning a player character, not necessarily in battles.
 
 {| class="wikitable"
 |-
@@ -198,7 +236,9 @@ The followings can be used in any NCalc formula, whatever the context or the for
 ! Description
 |-
 | Name
-| 
+| The character's name, as a string
+<br>Beware that it is language-dependant (besides it can be modified by the player): it should only be used if really the name is the relevant information
+<br>Most of the time, better use <code>CharacterIndex</code>
 |-
 | HP
 <br>MP
@@ -212,29 +252,185 @@ The followings can be used in any NCalc formula, whatever the context or the for
 <br>Spirit
 <br>Defence
 <br>Evade
-<br>PlayerStatus
-<br>PlayerPermanentStatus
 <br>MagicDefence
 <br>MagicEvade
+<br>PlayerStatus
+<br>PlayerPermanentStatus
 | Self-explanatory
 |-
-| MaxHPLimit
-<br>MaxMPLimit
-<br>MaxDamageLimit
-<br>MaxMPDamageLimit
-<br>PlayerCategory
-<br>MPCostFactor
-<br>CharacterIndex
-<br>SerialNumber
-<br>WeaponShape
-| 
+| PlayerCategory
+| The character's [[player category|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/CharacterCategory.cs]]
+|-
+| MPCostFactor
+| The percentage-based multiplier for the character's MP cost, which is 100 by default and eg. 50 with "Half MP"
+|-
+| CharacterIndex
+| The [[character's ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]]
+|-
+| SerialNumber
+| The character's [[serial number|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterSerialNumber.cs]], which is a more precise information than the character's ID
+|-
+| WeaponShape
+| The icon shape of the equipped weapon
 |-
 | WeaponId
 <br>HeadId
 <br>WristId
 <br>ArmorId
 <br>AccessoryId
-| 
+| The [[item ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] of the character's current equipment
+|-
+| MaxHPLimit
+<br>MaxMPLimit
+<br>MaxDamageLimit
+<br>MaxMPDamageLimit
+| The HP / MP / damage limits
+|-
+| HasSA(n)
+| Whether the character as a supporting ability enabled or not
 |}
 
+==Battle unit informations==
+
+These can be used in NCalc formulas concerning one or multiple units in battles.
+In several cases, these keywords should be prefixed in order to precise which unit exactly is concerned.
+For example, in the context of an ability usage, one should use <code>CasterHP</code> to refer to the caster's current HP and <code>TargetHP</code> for the target's.
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| Name
+<br>HP
+<br>MP
+<br>MaxHP
+<br>MaxMP
+<br>Level
+<br>Exp
+<br>Speed
+<br>Strength
+<br>Magic
+<br>Spirit
+<br>Defence
+<br>Evade
+<br>MagicDefence
+<br>MagicEvade
+<br>PlayerCategory
+<br>MPCostFactor
+<br>CharacterIndex
+<br>SerialNumber
+<br>WeaponShape
+<br>WeaponId
+<br>HeadId
+<br>WristId
+<br>ArmorId
+<br>AccessoryId
+<br>MaxDamageLimit
+<br>MaxMPDamageLimit
+<br>HasSA(n)
+| Same as in the [[NCalc formulas#Player character informations|player character]] section
+|-
+| ATB
+<br>MaxATB
+<br>CurrentStatus
+<br>PermanentStatus
+<br>ResistStatus
+<br>HalfElement
+<br>GuardElement
+<br>AbsorbElement
+<br>WeakElement
+<br>BonusElement
+<br>WeaponPower
+<br>WeaponRate
+<br>WeaponElement
+<br>WeaponStatus
+<br>WeaponCategory
+<br>IsPlayer
+<br>InTrance
+| Self-explanatory
+|-
+| Trance
+| The trance gauge's progress, between 0 and 255
+|-
+| Row
+| It is 0 for player characters in back row, 1 front row and 2 for the enemies
+|-
+| Position
+| Player characters have a position between 0 and 3 from right to left, while enemies have a position between 4 and 7 (usually but not always sorted from right to left)
+|-
+| SummonCount
+| The number of times the unit used a summoning command in the current battle
+|-
+| IsSlave
+| For special enemies attached to a "master" enemy
+<br>By default, it only concerns the Sand Golem's core, Kraken's tentacles and the duplicated Movers.
+|-
+| IsOutOfReach
+| Whether an enemy is out of reach
+<br>By default, it only concerns Ozma when the friendly monster sidequest has not been done
+|-
+| Category
+| The [[enemy categories|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]]
+<br>Player characters are flagged as "Humanoid" only
+|-
+| IsStrengthModified
+<br>IsMagicModified
+<br>IsDefenceModified
+<br>IsEvadeModified
+<br>IsMagicDefenceModified
+<br>IsMagicEvadeModified
+| These flags are set on by multiple abilities (eg. Power Break)
+|-
+| IsAlternateStand
+| Enemies and morphed player characters may have two battle stances
+<br>For example, Black Waltz 3 can either be on the ground or flying in the air; other bosses like Taharka or Ralvuimago have a defensive stance
+|-
+| CriticalRateBonus
+| A special percentage bonus that increases the critical rate by the unit
+|-
+| CriticalRateWeakening
+| A special percentage bonus that increases the critical rate for the attacks targeting the unit
+|-
+| ModelId
+| The unit's [[model numerical ID|https://github.com/Albeoris/Memoria/wiki/Database/ModelsAndAnimations.xls]]
+|-
+| BonusExp
+<br>BonusGil
+<br>[[BonusCard|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/TetraMaster/TetraMasterCardId.cs]]
+| The rewards given by the enemy when defeated
+|-
+| CanUseAbility(n)
+| Check if the player ability could be used by the player in the command menu, ie. it appears in some of their menu and it is not greyed (because of Silence or of its MP cost, etc...)
+|}
+
+==Battle bonus informations==
+
+These can be used in NCalc formulas concerning battle rewards.
+
 ''To be completed''
+
+==Ability cast informations==
+
+These can be used in NCalc formulas concerning the effect of an ability at the moment its effect is applied to each of its targets.
+
+''To be completed''
+
+==Command informations==
+
+These can be used in NCalc formulas concerning an unit command in battles, either queued or currently performing.
+
+''To be completed''
+
+==World Map informations==
+
+These can be used in NCalc formulas used in the context of a World Map, which are only the formulas in <code>StreamingAssets/Data/World/Environment.txt</code>.
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| WorldDisc
+| Either 1 or 4 depending on the current World Map's prototype (<code>WorldDisc</code> is normally 1 until the end of the Terra events, after which it is 4)
+|}
