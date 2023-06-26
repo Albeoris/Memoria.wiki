@@ -4,7 +4,7 @@ Any mod folder can have a file <code>BattlePatch.txt</code>.
 The purpose of that file is to modify battles, enemies and their attacks outside of the binary format of the battle datas (dbfile0000.raw16.bytes).
 
 The format of <code>BattlePatch.txt</code> is line-based.
-If a line starts with <code>//</code>, it is considered to be a comment and is ignored.
+Lines starting with <code>//</code> are comment lines and are ignored.
 Each line can be either a selector (select a battle, a battle pattern, an enemy or an attack) or a field modifier.
 For each line, the leading and trailing spaces and symbols <code>=</code> are ignored, so selectors can be enclosed within that symbol for readability.
 
@@ -208,15 +208,15 @@ The following fields can be modified after one or several enemies are selected:
 |-
 | WinGil
 | Integer
-| The gil rewarded when defeating the enemy
+| The gil reward when defeating the enemy
 |-
 | WinExp
 | Integer
-| The experience rewarded when defeating the enemy
+| The experience reward when defeating the enemy
 |-
 | WinItems
 | 4x [[Item|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
-| The 4 items rewarded when defeating the enemy (use <code>255</code> or <code>NoItem</code> for empty slots)
+| The 4 items reward when defeating the enemy (use <code>255</code> or <code>NoItem</code> for empty slots)
 |-
 | WinItemRates
 | 4x Integer
