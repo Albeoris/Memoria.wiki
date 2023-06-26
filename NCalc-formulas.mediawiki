@@ -5,7 +5,7 @@ With Memoria, NCalc formulas can be used in various situations, for mods but als
 =Basic operations=
 
 People used to programming should find their bearings.
-Here are a couple of basic informations for the others.
+Here are a couple of basic informations so that even people without programming knowledge can use them.
 
 The usual arithmetical operations <code>+</code>, <code>-</code>, <code>*</code> (multiplication) and <code>/</code> can be used.
 The later one can be either the floating-point division or the integral division when both operands are integers (the result of the division is rounded down in order to keep it as an integer).
@@ -77,7 +77,7 @@ These can be used in any NCalc formula.
 | A random bit picked in a binary number
 |}
 
-==In any formula==
+==Shared informations==
 
 These can be used in any NCalc formula.
 
@@ -184,7 +184,7 @@ These can be used in any NCalc formula.
 |-
 | GetPartyMemberIndex(n)
 | The [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]] of the n-th party member
-<br>'''Note:''' not currently working correctly
+<br>'''Note:''' not currently working correctly but you can use <code>Abs(GetPartyMemberIndex(n))</code> instead to avoid a bug
 |-
 | GetCategoryKillCount(n)
 | The number of defeated enemies of a given category
@@ -404,23 +404,154 @@ For example, in the context of an ability usage, one should use <code>CasterHP</
 | Check if the player ability could be used by the player in the command menu, ie. it appears in some of their menu and it is not greyed (because of Silence or of its MP cost, etc...)
 |}
 
-==Battle bonus informations==
-
-These can be used in NCalc formulas concerning battle rewards.
-
-''To be completed''
-
-==Ability cast informations==
-
-These can be used in NCalc formulas concerning the effect of an ability at the moment its effect is applied to each of its targets.
-
-''To be completed''
-
 ==Command informations==
 
 These can be used in NCalc formulas concerning an unit command in battles, either queued or currently performing.
 
-''To be completed''
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| CommandId
+| The [[command ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandId.cs]]
+|-
+| AbilityId
+| The [[ability ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleAbilityId.cs]]
+|-
+| [[External-Battle-scripts|ScriptId]]
+<br>Power
+<br>AbilityStatus
+<br>AbilityElement
+<br>[[SpecialEffectId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]]
+<br>TargetType
+<br>AbilityCategory
+<br>AbilityFlags
+<br>MPCost
+| The ability's stats
+|-
+| AbilityElementForBonus
+| Mostly the same as <code>AbilityElement</code>, but the ability's elemental affinity on the target can be changed independantly from the bonus it gets from caster's elemental bonuses (eg. "Mag Elem Null" removes spell elements but keeps the elemental bonus they may get)
+|-
+| ItemUseId
+| The [[item|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] used by the commands Items, Throw or AutoPotion (no item for the other commands)
+|-
+| WeaponThrowShape
+| The icon shape of the item used by a Throw command (otherwise defaults to <code>-1</code>)
+|-
+| IsATBCommand
+| Whether the command is the caster's ATB command and not a counter or any other specially triggered command
+|-
+| IsAbilityMultiTarget
+| Whether the ability can be single-multi targets and is indeed casted in multi-target mode (and thus is susceptible to damage or hit rate reduction)
+|-
+| IsShortSummon
+| Whether the ability is a summon and has been decided to be casted as its short version
+|-
+| IsSpellReflected
+| Whether the command is currently in a reflect state, that is all its current targets are the targets on which the spell was reflected to
+|-
+| IsCovered
+| Whether the attack is deflected to a party member covering their ally
+|-
+| IsDodged
+| Whether the ability has been dodged (which can be known only after the ability hitted)
+|-
+| IsShortRanged
+| By default, it concerns all the enemy abilities and the Attack command of player characters when they use short-ranged weapons
+<br>When using the INI option <code>[Battle] CustomBattleFlagsMeaning = 1</code>, it concerns abilities that are flagged as "Contact attack"
+|-
+| IsReflectNull
+| Whether the command ignores Reflect
+|-
+| IsMeteorMiss
+| A special flag for Vivi's Meteor that can be enabled randomly and make Meteor miss
+|-
+| IsCounterableCommand
+| Whether the command is counterable by the game's default standards, ie. when the command ID is out of the "boundary check" commands: it corresponds to the commands that are declared in <code>Commands.csv</code>
+|-
+| CommandTargetId
+| The command's targets as a bit-flags
+|-
+| CommandTargetCount
+| The command's number of targets
+|-
+| CalcMainCounter
+| The number of time the ability applied its effect already, for custom multi-hit abilities
+|}
+
+==Ability effect informations==
+
+These can be used in NCalc formulas concerning an ability at the moment its effect is applied to each of its targets.
+Formulas that can use these informations can also automatically access to [[NCalc formulas#Command informations|command informations]].
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| HPDamage
+<br>MPDamage
+<br>[[EffectTargetFlags|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/CalcFlag.cs]]
+<br>CasterHPDamage
+<br>CasterMPDamage
+<br>[[EffectCasterFlags|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/CalcFlag.cs]]
+| The effect's damage and damaging flags
+|-
+| Attack
+<br>AttackPower
+<br>DefencePower
+<br>StatusRate
+<br>HitRate
+<br>Evade
+| The effect's intermediate variables, usually computed at the start of battle scripts and used at the end in the formulas of the final <code>HPDamage</code> and such
+|-
+| [[EffectFlags|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/BattleCalcFlags.cs]]
+| The effect's special flags
+|-
+| [[FigureInfo|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/Param.cs]]
+| The target's figure infos, which determines what kind of message will appear at the "figure point" (some kind of damage number and/or other messages)
+|-
+| IsDrain
+| Whether the effect is flagged as a drain, and thus will transfer the HP/MP to the caster (or from the caster if the effect actually heals the target)
+|-
+| ReflectFactor
+| The number of reflecting occurrences on the current target, when a spell was reflected by multiple characters on the same unit (0 if the current target was part of the initial target group)
+|-
+| DamageModifierCount
+| The counter of damage modifiers applied to the effect, for scripts that use damage modifiers
+<br>It is a positive number when there are more bonuses than penalties; it is a negative number when there are more penalties than bonuses
+|-
+| StatusesInflicted
+| The statuses inflicted by the effect so far
+|-
+| TranceIncrease
+| The increase of target's trance ifever it is applicable (when it is not - because the target doesn't have trance, or it is blocked or the caster is an ally of the target... -, this value may still be positive but it is ignored anyway)
+|-
+| ItemSteal
+| The [[item|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] that has been stolen
+|}
+
+==Battle bonus informations==
+
+These can be used in NCalc formulas concerning battle rewards.
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| BonusAP
+<br>[[BonusCard|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/TetraMaster/TetraMasterCardId.cs]]
+<br>BonusExp
+<br>BonusGil
+<br>BonusItem1
+<br>BonusItemCount1
+<br>BonusItem2
+<br>BonusItemCount2
+<br>... up to 6 [[items|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
+| The different battle rewards
+|}
 
 ==World Map informations==
 
