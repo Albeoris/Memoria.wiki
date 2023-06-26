@@ -1,0 +1,240 @@
+The [[NCalc C# library|https://github.com/pitermarx/NCalc-Edge]] provides a way to use flexible formulas for some options instead of constant values.
+With Memoria, NCalc formulas can be used in various situations, for mods but also as options for regular players.
+
+
+=Basic operations=
+
+People used to programming should find their bearings.
+Here are a couple of basic informations for the others.
+
+The usual arithmetical operations <code>+</code>, <code>-</code>, <code>*</code> (multiplication) and <code>/</code> can be used.
+The later one can be either the floating-point division or the integral division when both operands are integers (the result of the division is rounded down in order to keep it as an integer).
+For example, <code>5.0 / 2</code> evaluates to <code>2.5</code>, in contrast with <code>5 / 2</code> that evaluates to <code>2</code>.
+
+The less-known [[modulo operation|https://en.wikipedia.org/wiki/Modulo]] <code>%</code> can also be used.
+It is basically the remainder of a division.
+
+Comparisons are done with the operations <code><</code> (strictly less than), <code><=</code> (less than or equal to), <code>></code> (strictly greater than), <code>>=</code> (greater than or equal to), <code>==</code> (equals) and <code>!=</code> (not equal to).
+The result of these operations are booleans (true or false).
+
+Boolean operations are <code>!</code> (unary negation), <code>&&</code> (and) and <code>||</code> (or).
+Booleans can be used even for purely numerical purposes for creating discriminating formulas with the use of the conditional statement <code>{condition} ? {formula 1} : {formula 2}</code> that first checks the boolean condition and uses the formula 1 if the condition is satisfied or the formula 2 otherwise.
+<br>For example, the default INI option <code>[Battle] StatusTickFormula</code> uses a conditional statement:
+<br><code>StatusTickFormula = OprCnt * (IsNegativeStatus ? 4 * TargetSpirit : 4 * (60 - TargetSpirit))</code>
+<br>For negative statuses (Poison and Venom), the tick formula is thus <code>OprCnt * 4 * TargetSpirit</code> while it is <code>OprCnt * 4 * (60 - TargetSpirit)</code> for the concerned positive status (Regen).
+
+Additionally, you can use the [[bitwise operations|https://en.wikipedia.org/wiki/Bitwise_operation]] <code>~</code> (bitwise negate), <code>&</code> (bitwise and), <code>|</code> (bitwise or), <code>^</code> (bitwise xor), <code><<</code> (left shift) and <code>>></code> (right shift).
+When using bitwise operations, the underlying type of the operands is 'unsigned integer on 32 bits'.
+
+Finally, you can use string operations, in specific situations.
+Constant strings must be enclosed with single quotes <code>'</code> (eg. <code>'My message'</code>) and NOT double quotes <code>"</code>.
+Strings can be compared with the operations <code>==</code> (equals) and <code>!=</code> (not equal to) and they can be concatenated with the operation <code>+</code>.
+
+
+=Accessible variables and functions=
+
+==In any formula==
+
+The followings can be used in any NCalc formula, whatever the context or the formula's purpose.
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| Gil
+| 
+|-
+| FrogCount
+| 
+|-
+| StealCount
+| 
+|-
+| EscapeCount
+| 
+|-
+| BattleCount
+| 
+|-
+| StepCount
+| 
+|-
+| TonberryCount
+| 
+|-
+| TetraMasterWinCount
+| 
+|-
+| TetraMasterLossCount
+| 
+|-
+| TetraMasterDrawCount
+| 
+|-
+| TetraMasterCardCount
+| 
+|-
+| TetraMasterPlayerPoints
+| 
+|-
+| GameTime
+| 
+|-
+| BattleId
+| 
+|-
+| FieldId
+| 
+|-
+| IsRandomBattle
+| 
+|-
+| IsFriendlyBattle
+| 
+|-
+| IsRagtimeBattle
+| 
+|-
+| CurrentPartyCount
+| 
+|-
+| CurrentEnemyCount
+| 
+|-
+| CurrentPartyAverageLevel
+| 
+|-
+| CurrentTargetablePartyCount
+| 
+|-
+| CurrentTargetableEnemyCount
+| 
+|-
+| IsBattlePreemptive
+| 
+|-
+| IsBattleBackAttack
+| 
+|-
+| [[Scenario Counter|ScenarioCounter]]
+| 
+|-
+| IsGarnetDepressed
+| 
+|-
+| BattleBonusAP
+| 
+|-
+| UseSFXRework
+| 
+|}
+
+{| class="wikitable"
+|-
+! Function
+! Description
+|-
+| Min(x, y)
+| 
+|-
+| Max(x, y)
+| 
+|-
+| Abs(x)
+| 
+|-
+| GetRandom(x, y)
+| 
+|-
+| GetRandomBit(x)
+| 
+|-
+| GetAbilityUsageCount(n)
+| 
+|-
+| GetItemCount(n)
+| 
+|-
+| GetPartyMemberLevel(n)
+| 
+|-
+| GetPartyMemberIndex(n)
+| 
+|-
+| GetCategoryKillCount(n)
+| 
+|-
+| GetModelKillCount(n)
+| 
+|-
+| GetEventGlobalByte(n)
+| 
+|-
+| CheckAnyStatus(x, y)
+| 
+|-
+| CheckAllStatus(x, y)
+| 
+|-
+| CombineStatuses(x, y)
+| 
+|-
+| RemoveStatuses(x, y)
+| 
+|-
+| HasKilledCharacter(killer, character)
+| 
+|-
+| BattleFilter(basis, playerFilter, targetableFilter, statusFilter)
+| 
+|}
+
+==Player character informations==
+
+{| class="wikitable"
+|-
+! Keyword
+! Description
+|-
+| Name
+| 
+|-
+| HP
+<br>MP
+<br>MaxHP
+<br>MaxMP
+<br>Level
+<br>Exp
+<br>Speed
+<br>Strength
+<br>Magic
+<br>Spirit
+<br>Defence
+<br>Evade
+<br>PlayerStatus
+<br>PlayerPermanentStatus
+<br>MagicDefence
+<br>MagicEvade
+| Self-explanatory
+|-
+| MaxHPLimit
+<br>MaxMPLimit
+<br>MaxDamageLimit
+<br>MaxMPDamageLimit
+<br>PlayerCategory
+<br>MPCostFactor
+<br>CharacterIndex
+<br>SerialNumber
+<br>WeaponShape
+| 
+|-
+| WeaponId
+<br>HeadId
+<br>WristId
+<br>ArmorId
+<br>AccessoryId
+| 
+|}
+
+''To be completed''
