@@ -4,12 +4,18 @@ Memoria externalises the C# code of battle spell effects.
 It allows to define custom effects, damage formulas, hit rate formulas, hitting conditions, etc... within an external DLL, the ``StreamingAssets/Scripts/Memoria.Scripts.dll``.
 A [[Mod folder|Mod-folders]] can contain a modded version of that DLL, allowing tweaks in existing spell effects or coding of brand new effects.
 
-A drawback of this system is that if the ``Memoria.Scripts.dll`` and the ``Assembly-CSharp.dll`` are incompatible, some attacks or spells have no effect in battles (no damage is dealt, no "Miss" message is displayed...).
+A drawback of this system is that if the ``Memoria.Scripts.dll`` and the ``Assembly-CSharp.dll`` are incompatible, some attacks or spells have no effect in battles.
+In this situation, an error message will be shown in place of damage and error informations will be printed in ``Memoria.log``.
 This happens when the ``Memoria.Scripts.dll`` was compiled with a version of the ``Assembly-CSharp.dll`` that has a different API.
 Recompiling ``Memoria.Scripts.dll`` normally fixes the issue, provided that the source code of that DLL is available.
 
-In order to compile ``Memoria.Scripts.dll``, one needs to place its source code in the folder ``StreamingAssets/Scripts/Sources/`` (out of any mod folder) and then run ``StreamingAssets/Scripts/Compiler/Memoria.Compiler.exe``.
-<br>**Warning**: the newly compiled DLL will replace the existing ``StreamingAssets/Scripts/Memoria.Scripts.dll``.
+In order to compile custom scripts for a Mod folder:
+1. Create a folder ``{ModFolder}/StreamingAssets/Scripts/Sources/``
+2. Place C# files ``.cs`` inside containing the code for your custom scripts (their filenames don't matter)
+3. Run the compiler ``StreamingAssets/Scripts/Compiler/Memoria.Compiler.exe``: it should automatically recognise that your Mod folder has custom scripts and allow to compile them (navigate with the arrow keys and press ``C``, or press ``A`` to re-compile the base scripts and all the custom scripts in Mod folders)
+4. Hopefully, it will print a success message: your custom scripts are compiled in the DLL ``{ModFolder}/StreamingAssets/Scripts/Memoria.Scripts.{ModFolder}.dll`` and are ready to be used in-game.
+
+![MemoriaCompiler.png](https://github.com/Albeoris/Memoria/wiki/Images/Guides/MemoriaCompiler.png)
 
 # Application Programming Interface (API)
 
