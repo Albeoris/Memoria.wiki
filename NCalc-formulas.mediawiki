@@ -22,6 +22,7 @@ Booleans can be used even for purely numerical purposes for creating discriminat
 <br>For example, the default INI option <code>[Battle] StatusTickFormula</code> uses a conditional statement:
 <br><code>StatusTickFormula = OprCnt * (IsNegativeStatus ? 4 * TargetSpirit : 4 * (60 - TargetSpirit))</code>
 <br>For negative statuses (Poison and Venom), the tick formula is thus <code>OprCnt * 4 * TargetSpirit</code> while it is <code>OprCnt * 4 * (60 - TargetSpirit)</code> for the concerned positive status (Regen).
+<br>The syntax <code>if({condition}, {formula 1}, {formula 2})</code> can also be used with the same effect.
 
 Additionally, you can use the [[bitwise operations|https://en.wikipedia.org/wiki/Bitwise_operation]] <code>~</code> (bitwise negate), <code>&</code> (bitwise and), <code>|</code> (bitwise or), <code>^</code> (bitwise xor), <code><<</code> (left shift) and <code>>></code> (right shift).
 When using bitwise operations, the underlying type of the operands is 'unsigned integer on 32 bits'.
@@ -80,6 +81,46 @@ These can be used in any NCalc formula.
 ==Shared informations==
 
 These can be used in any NCalc formula.
+
+===Constants===
+
+{| class="wikitable"
+|-
+! Type
+! Examples
+|-
+| [[CharacterId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]]
+| <code>CharacterId_Zidane</code>, <code>CharacterId_Vivi</code>, <code>CharacterId_Garnet</code>, <code>CharacterId_Steiner</code>, <code>CharacterId_Freya</code>, <code>CharacterId_Quina</code>, <code>CharacterId_Eiko</code>, <code>CharacterId_Amarant</code>, <code>CharacterId_Cinna</code>, <code>CharacterId_Marcus</code>, <code>CharacterId_Blank</code>, <code>CharacterId_Beatrix</code>
+|-
+| [[BattleCommandId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandId.cs]]
+| <code>BattleCommandId_Attack</code>, <code>BattleCommandId_Steal</code>, <code>BattleCommandId_Item</code>, <code>BattleCommandId_SummonGarnet</code>...
+|-
+| [[BattleAbilityId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleAbilityId.cs]]
+| <code>BattleAbilityId_Void</code>, <code>BattleAbilityId_Cure</code>, <code>BattleAbilityId_Cura</code>, <code>BattleAbilityId_Curaga</code>...
+|-
+| [[RegularItem|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
+| <code>RegularItem_Hammer</code>, <code>RegularItem_Dagger</code>, <code>RegularItem_MageMasher</code>, <code>RegularItem_MythrilDagger</code>...
+|-
+| [[TetraMasterCardId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/TetraMaster/TetraMasterCardId.cs]]
+| <code>TetraMasterCardId_Goblin</code>, <code>TetraMasterCardId_Fang</code>, <code>TetraMasterCardId_Skeleton</code>, <code>TetraMasterCardId_Flan</code>...
+|-
+| [[EffectElement|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| <code>EffectElement_Fire</code>, <code>EffectElement_Cold</code>, <code>EffectElement_Thunder</code>, <code>EffectElement_Earth</code>, <code>EffectElement_Aqua</code>, <code>EffectElement_Wind</code>, <code>EffectElement_Holy</code>, <code>EffectElement_Darkness</code>
+|-
+| [[CharacterCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/CharacterCategory.cs]]
+| <code>CharacterCategory_Male</code>, <code>CharacterCategory_Female</code>, <code>CharacterCategory_Terra</code>, <code>CharacterCategory_Gaia</code>, <code>CharacterCategory_Subpc</code>
+|-
+| [[EnemyCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]]
+| <code>EnemyCategory_Humanoid</code>, <code>EnemyCategory_Beast</code>, <code>EnemyCategory_Devil</code>, <code>EnemyCategory_Dragon</code>, <code>EnemyCategory_Undead</code>, <code>EnemyCategory_Stone</code>, <code>EnemyCategory_Soul</code>, <code>EnemyCategory_Flight</code>
+|-
+| [[BattleCalcFlags|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/BattleCalcFlags.cs]]
+| <code>BattleCalcFlags_Miss</code>, <code>BattleCalcFlags_Dodge</code>, <code>BattleCalcFlags_MpAttack</code>, <code>BattleCalcFlags_Absorb</code>, <code>BattleCalcFlags_TrueFB</code>, <code>BattleCalcFlags_FalseFB</code>, <code>BattleCalcFlags_Guard</code>, <code>BattleCalcFlags_DirectHP</code>, <code>BattleCalcFlags_AddStat</code>
+|-
+| [[CalcFlag|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/CalcFlag.cs]]
+| <code>CalcFlag_HpAlteration</code>, <code>CalcFlag_HpRecovery</code>, <code>CalcFlag_Critical</code>, <code>CalcFlag_MpAlteration</code>, <code>CalcFlag_MpRecovery</code>, <code>CalcFlag_HpDamageOrHeal</code>, <code>CalcFlag_MpDamageOrHeal</code>
+|}
+
+===Variables and properties===
 
 {| class="wikitable"
 |-
@@ -167,6 +208,8 @@ These can be used in any NCalc formula.
 | UseSFXRework
 | Whether the [[Battle-SFX-Sequence|SFX Rework]] system is activated or not
 |}
+
+===Functions===
 
 {| class="wikitable"
 |-
@@ -564,4 +607,166 @@ These can be used in NCalc formulas used in the context of a World Map, which ar
 |-
 | WorldDisc
 | Either 1 or 4 depending on the current World Map's prototype (<code>WorldDisc</code> is normally 1 until the end of the Terra events, after which it is 4)
+|}
+
+=Specific usage=
+
+==INI options==
+
+NCalc formulas can be used for stat progressions, some status effect formulas and custom battle message formatting in [[Memoria.ini-sections|Memoria.ini]].
+
+{| class="wikitable"
+|-
+! Section
+! Options
+! Accessible informations
+|-
+| [Battle]
+| SpeedStatFormula
+| [[NCalc formulas#Player character informations|Player character informations]], <code>SpeedBonus</code> and <code>SpeedBase</code>
+|-
+| [Battle]
+| StrengthStatFormula
+| [[NCalc formulas#Player character informations|Player character informations]], <code>StrengthBonus</code> and <code>StrengthBase</code>
+|-
+| [Battle]
+| MagicStatFormula
+| [[NCalc formulas#Player character informations|Player character informations]], <code>MagicBonus</code> and <code>MagicBase</code>
+|-
+| [Battle]
+| SpiritStatFormula
+| [[NCalc formulas#Player character informations|Player character informations]], <code>SpiritBonus</code> and <code>SpiritBase</code>
+|-
+| [Battle]
+| MagicStoneStockFormula
+| [[NCalc formulas#Player character informations|Player character informations]], <code>MagicStoneBonus</code> and <code>MagicStoneBase</code>
+|-
+| [Battle]
+| StatusDurationFormula
+<br>StatusTickFormula
+| [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Target</code> or <code>Inflicter</code>), <code>StatusIndex</code>, <code>IsPositiveStatus</code>, <code>IsNegativeStatus</code>, <code>ContiCnt</code> and <code>OprCnt</code>
+|-
+| [Battle]
+| TranceDecreaseFormula
+| [[NCalc formulas#Command informations|Command informations]] and [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix)
+|-
+| [Interface]
+| BattleCommandTitleFormat
+| [[NCalc formulas#Command informations|Command informations]], [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Caster</code>) and <code>CommandTitle</code>
+|-
+| [Interface]
+| BattleDamageTextFormat
+<br>BattleRestoreTextFormat
+<br>BattleMPDamageTextFormat
+<br>BattleMPRestoreTextFormat
+| [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Target</code>), <code>BaseText</code>, <code>DamageValue</code> and <code>HealValue</code>
+|}
+
+==Ability features==
+
+NCalc formulas are the basis of [[supporting ability features]] and [[active ability features]] in <code>StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt</code>.
+
+{| class="wikitable"
+|-
+! Section
+! Type
+! Accessible informations
+|-
+| SA
+| Permanent
+| [[NCalc formulas#Player character informations|Player character informations]]
+|-
+| SA
+| BattleStart
+| Only shared informations
+|-
+| SA
+| BattleResult
+| [[NCalc formulas#Player character informations|Player character informations]], [[NCalc formulas#Battle bonus informations|Battle bonus informations]], <code>Status</code>, <code>IsFlee</code>, <code>IsFleeByLuck</code> and <code>FleeGil</code>
+|-
+| SA
+| StatusInit
+| [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix)
+|-
+| SA
+| Command
+| [[NCalc formulas#Command informations|Command informations]], [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix),
+<br>Possibly [[NCalc formulas#Battle unit informations|Battle unit informations]] with prefix <code>Caster</code> but not in conditions and only if <code>IsCasterWellDefined</code> is true,
+<br>possibly [[NCalc formulas#Battle unit informations|Battle unit informations]] with prefix <code>Target</code> but not in conditions and only if <code>IsSingleTarget</code> is true,
+<br><code>IsCasterWellDefined</code>, <code>IsSingleTarget</code>, <code>IsTargeted</code>, <code>IsTheCaster</code>, <code>IsSelfTarget</code>, <code>IsAllyOfTarget</code>, <code>IsAllyOfCaster</code>, <code>IsEnemyOfTarget</code>, <code>IsEnemyOfCaster</code>, <code>AreCasterAndTargetEnemies</code> and <code>AreCasterAndTargetAllies</code>
+|-
+| SA
+| Ability
+| [[NCalc formulas#Ability effect informations|Ability effect informations]], [[NCalc formulas#Command informations|Command informations]] and [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Caster</code> or <code>Target</code>)
+|-
+| AA
+| Patch
+| [[NCalc formulas#Player character informations|Player character informations]]
+|-
+| AA
+| Priority
+<br>GilCost
+<br>ItemRequirement
+<br>Power
+<br>HitRate
+<br>Element
+<br>Status
+<br>Target
+<br>SpecialEffect
+| [[NCalc formulas#Command informations|Command informations]], [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Caster</code>), <code>IsSingleTarget</code>, <code>IsSelfTarget</code>, <code>AreCasterAndTargetEnemies</code> and <code>AreCasterAndTargetAllies</code>
+|}
+
+==SFX Sequence==
+
+NCalc formulas can be used in different arguments of custom [[Battle-SFX-Sequence|battle SFX sequences]] in <code>.seq</code> files.
+
+{| class="wikitable"
+|-
+! Context
+! Accessible informations
+|-
+| Condition of <code>RunThread</code>
+| [[NCalc formulas#Command informations|Command informations]], [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Caster</code> or <code>Target</code>), <code>IsSingleTarget</code>, <code>AreCasterAndTargetsEnemies</code>, <code>AreCasterAndTargetsAllies</code>, <code>IsSingleSelectedTarget</code>, <code>AreCasterAndSelectedTargetsEnemies</code>, <code>AreCasterAndSelectedTargetsAllies</code>, <code>SFXUseCamera</code>, <code>IsAttackHeal</code>, <code>IsAttackCritical</code>, <code>IsAttackMiss</code>, <code>IsAttackKill</code>, <code>IsAttackGuard</code>, <code>AttackDamage</code> and <code>AttackMPDamage</code>
+|-
+| <code>MatchingCondition({formula})</code> of a character argument
+| [[NCalc formulas#Battle unit informations|Battle unit informations]] (with prefix <code>Caster</code> or with no prefix), <code>IsTargeted</code> and <code>IsTheCaster</code>
+|}
+
+==Battle voice==
+
+NCalc formulas can be used for [[Voice-acting-system#user-content-Ambiant_dialogs|ambiant voice acting]] in <code>BattleVoiceEffects.txt</code>.
+
+{| class="wikitable"
+|-
+! Type
+! Accessible informations
+|-
+| BattleInOut
+| [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix)
+|-
+| Act
+| [[NCalc formulas#Command informations|Command informations]], [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix) and possibly [[NCalc formulas#Ability effect informations|Ability effect informations]] (only in <code>WhenHitEffect</code> moment)
+|-
+| Hitted
+| [[NCalc formulas#Command informations|Command informations]], [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix) and [[NCalc formulas#Ability effect informations|Ability effect informations]]
+|-
+| StatusChange
+| [[NCalc formulas#Battle unit informations|Battle unit informations]] (with no prefix)
+|}
+
+==Other usage==
+
+{| class="wikitable"
+|-
+! Context
+! Accessible informations
+|-
+| Entry <code>BattleParameterFormula</code> of <code>CharacterParameters.csv</code>
+| [[NCalc formulas#Player character informations|Player character informations]]
+|-
+| Activation condition of a World Map effect in <code>Environment.txt</code>
+| [[NCalc formulas#World Map informations|World Map informations]]
+|-
+| In parametric movements of custom SFX models <code>.sfxmodel</code>
+| Coordinates <code>CasterPositionX</code>, <code>CasterRootX</code>, <code>CasterMainX</code>, <code>CasterWeaponX</code>, <code>CasterAngleX</code> (+ the same for the coordinates <code>Y</code> and <code>Z</code>), <code>CasterRadius</code>, <code>CasterIsPlayer</code> (+ the same for <code>Target</code>), <code>TargetAveragePositionX</code>, <code>TargetAveragePositionY</code>, <code>TargetAveragePositionZ</code> and <code>Parameter0</code>, <code>Parameter1</code>... (depending on the configured emission parameters)
 |}
