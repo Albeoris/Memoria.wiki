@@ -360,7 +360,7 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/><code>Zidane</code>, <code>Vivi</code>, <code>Dagger</code>, <code>Steiner</code>, <code>Freya</code>, <code>Quina</code>, <code>Eiko</code>, <code>Amarant</code>, <code>Cinna</code>, <code>Marcus</code>, <code>Blank</code>, <code>Beatrix</code>: the corresponding player character if present.
 <br/><code>FirstTarget</code>, <code>SecondTarget</code> etc.: the corresponding target amongst <code>AllTargets</code> if there are at least that many.
 <br/>A number: the character(s) as a bit flag.
-<br/><code>MatchingCondition({Condition})</code>: a [[NCalc formula]] specifying a custom condition, eg. <code>MatchingCondition(IsPlayer != CasterIsPlayer && Level < CasterLevel)</code> for picking all the caster's enemies that are of a lower level.
+<br/><code>MatchingCondition({Condition})</code>: a [[NCalc formulas#user-content-SFX_Sequence|NCalc formula]] specifying a custom condition, eg. <code>MatchingCondition(IsPlayer != CasterIsPlayer && Level < CasterLevel)</code> for picking all the caster's enemies that are of a lower level.
 |-
 | SFX
 | <code>Weapon</code>: for player characters, the SFX corresponding to the character's attack.
