@@ -1,0 +1,4168 @@
+=Fields=
+
+{| class="wikitable"
+|-
+! Field
+! Field numerical ID
+! Field Map ID
+! Script ID
+|-
+| Prima Vista/Cargo Room
+| 50
+| FBG_N00_TSHP_MAP002_TH_CGR_1
+| EVT_ALEX1_TS_CARGO_0
+|-
+| Prima Vista/Cargo Room
+| 51
+| FBG_N00_TSHP_MAP001_TH_CGR_0
+| EVT_ALEX1_TS_CARGO_3
+|-
+| Prima Vista/Meeting Room
+| 52
+| FBG_N00_TSHP_MAP005_TH_MET_0
+| EVT_ALEX1_TS_MEET_0
+|-
+| Prima Vista/Meeting Room
+| 53
+| FBG_N00_TSHP_MAP006C_TH_MET_4
+| EVT_ALEX1_TS_MEET_1
+|-
+| Prima Vista/Hallway
+| 54
+| FBG_N00_TSHP_MAP008_TH_UPR_0
+| EVT_ALEX1_TS_UPPER
+|-
+| Prima Vista/Music Room
+| 55
+| FBG_N00_TSHP_MAP007_TH_ORC_0
+| EVT_ALEX1_TS_ORCHE
+|-
+| Prima Vista/Engine Room
+| 56
+| FBG_N00_TSHP_MAP012A_TH_EGR_1
+| EVT_ALEX1_TS_ENGIN_UP
+|-
+| Prima Vista/Engine Room
+| 57
+| FBG_N00_TSHP_MAP012_TH_EGR_0
+| EVT_ALEX1_TS_ENGIN
+|-
+| Prima Vista/Storage
+| 58
+| FBG_N00_TSHP_MAP013_TH_BSU_0
+| EVT_ALEX1_TS_STORAGE
+|-
+| Prima Vista/Interior
+| 59
+| FBG_N00_TSHP_MAP014_TH_UST_0
+| EVT_ALEX1_TS_UNDER
+|-
+| Prima Vista/Interior
+| 60
+| FBG_N00_TSHP_MAP015_TH_CPT_0
+| EVT_ALEX1_TS_COCKPIT
+|-
+| Prima Vista/Interior
+| 61
+| FBG_N00_TSHP_MAP009_TH_BST_0
+| EVT_ALEX1_TS_STAGE_BK
+|-
+| Prima Vista/Interior
+| 62
+| FBG_N00_TSHP_MAP011_TH_STG_0
+| EVT_ALEX1_TS_STAGE_1A
+|-
+| Prima Vista/Interior
+| 63
+| FBG_N00_TSHP_MAP011C_TH_STG_3
+| EVT_ALEX1_TS_STAGE_1B
+|-
+| Alexandria Castle/Public Seats
+| 64
+| FBG_N02_ALXC_MAP038A_AC_AST_1
+| EVT_ALEX1_TS_SWD_BTL
+|-
+| Prima Vista/Interior
+| 65
+| FBG_N00_TSHP_MAP011F_TH_STG_6
+| EVT_ALEX1_TS_STAGE_2A
+|-
+| Prima Vista/Interior
+| 66
+| FBG_N00_TSHP_MAP011J_TH_STG_A
+| EVT_ALEX1_TS_STAGE_2B
+|-
+| Prima Vista/Interior
+| 67
+| FBG_N00_TSHP_MAP011M_TH_STG_D
+| EVT_ALEX1_TS_STAGE_2C
+|-
+| Alexandria Castle/Throne
+| 68
+| FBG_N02_ALXC_MAP039A_AC_RST_1
+| EVT_ALEX1_TS_ROYAL_1
+|-
+| Alexandria Castle/Throne
+| 69
+| FBG_N02_ALXC_MAP853A_AC_RST_A
+| EVT_ALEX1_TS_ROYAL_2
+|-
+| Opening
+| 70
+| invalidFieldMapID
+| EVT_ALEX1_TS_OPENING
+|-
+| Alexandria/Main Street
+| 100
+| FBG_N01_ALXT_MAP016_AT_MSA_0
+| EVT_ALEX1_AT_STREET_A
+|-
+| Alexandria/Main Street
+| 101
+| FBG_N01_ALXT_MAP017_AT_MSB_0
+| EVT_ALEX1_AT_STREET_B
+|-
+| Alexandria/Main Street
+| 102
+| FBG_N01_ALXT_MAP018_AT_MSC_0
+| EVT_ALEX1_AT_STREET_C
+|-
+| Alexandria/Square
+| 103
+| FBG_N01_ALXT_MAP019N_AT_CNT_N
+| EVT_ALEX1_AT_CENTER
+|-
+| Alexandria/Shop
+| 104
+| FBG_N01_ALXT_MAP020_AT_CNT_1
+| EVT_ALEX1_AT_TICKET
+|-
+| Alexandria/Alley
+| 105
+| FBG_N01_ALXT_MAP021_AT_BST_0
+| EVT_ALEX1_AT_BACK_STR
+|-
+| Alexandria/By the Steeple
+| 106
+| FBG_N01_ALXT_MAP022_AT_TSS_0
+| EVT_ALEX1_AT_TSS
+|-
+| Alexandria/Main Street
+| 107
+| FBG_N01_ALXT_MAP025_AT_GAT_0
+| EVT_ALEX1_AT_GATE
+|-
+| Alexandria/Item Shop
+| 108
+| FBG_N01_ALXT_MAP032_AT_ITM_0
+| EVT_ALEX1_AT_ITEM
+|-
+| Alexandria/Weapon Shop
+| 109
+| FBG_N01_ALXT_MAP031_AT_WPN_0
+| EVT_ALEX1_AT_WEAPON
+|-
+| Alexandria/Synthesist
+| 110
+| FBG_N01_ALXT_MAP033_AT_MGC_0
+| EVT_ALEX1_AT_MAGIC
+|-
+| Alexandria/Inn
+| 111
+| FBG_N01_ALXT_MAP028_AT_INN_0
+| EVT_ALEX1_AT_INN
+|-
+| Alexandria/Pub
+| 112
+| FBG_N01_ALXT_MAP027_AT_SLN_0
+| EVT_ALEX1_AT_PUB
+|-
+| Alexandria/Residence
+| 113
+| FBG_N01_ALXT_MAP030_AT_HOM_0
+| EVT_ALEX1_AT_HOUSE_1
+|-
+| Alexandria/Residence
+| 114
+| FBG_N01_ALXT_MAP029A_AT_HOM_A
+| EVT_ALEX1_AT_HOUSE_2
+|-
+| Alexandria/Steeple
+| 115
+| FBG_N01_ALXT_MAP026_AT_SIN_0
+| EVT_ALEX1_AT_SENTOU
+|-
+| Alexandria/Rooftop
+| 116
+| FBG_N01_ALXT_MAP023_AT_ROF_0
+| EVT_ALEX1_AT_ROOF
+|-
+| Alexandria/Mini-Theater
+| 117
+| FBG_N01_ALXT_MAP029_AT_STH_0
+| EVT_ALEX1_AT_RUBY
+|-
+| Alexandria Castle/Guardhouse
+| 150
+| FBG_N02_ALXC_MAP042_AC_GDR_0
+| EVT_ALEX1_AC_GUARD
+|-
+| Alexandria Castle/Throne
+| 151
+| FBG_N02_ALXC_MAP039_AC_RST_0
+| EVT_ALEX1_AC_SEAT_R
+|-
+| Alexandria Castle/Hallway
+| 153
+| FBG_N02_ALXC_MAP041A_AC_H2F_1
+| EVT_ALEX1_AC_H2F
+|-
+| Alexandria Castle/Hallway
+| 154
+| FBG_N02_ALXC_MAP046_AC_FTI_0
+| EVT_ALEX1_AC_ENT_2F
+|-
+| Alexandria Castle/Library
+| 155
+| FBG_N02_ALXC_MAP045_AC_LBR_0
+| EVT_ALEX1_AC_LIB
+|-
+| Alexandria Castle/Guest Room
+| 156
+| FBG_N02_ALXC_MAP043_AC_PTR_0
+| EVT_ALEX1_AC_PARTY
+|-
+| Alexandria Castle/Kitchen
+| 157
+| FBG_N02_ALXC_MAP044_AC_KTN_0
+| EVT_ALEX1_AC_KITCHEN
+|-
+| Alexandria Castle/Courtyard
+| 158
+| FBG_N02_ALXC_MAP034_AC_FGO_0
+| EVT_ALEX1_AC_OUT_E
+|-
+| Alexandria Castle/Courtyard
+| 159
+| FBG_N02_ALXC_MAP034A_AC_GTO_0
+| EVT_ALEX1_AC_OUT_C
+|-
+| Alexandria Castle/Courtyard
+| 160
+| FBG_N02_ALXC_MAP036_AC_LTW_0
+| EVT_ALEX1_AC_OUT_L
+|-
+| Alexandria Castle/Courtyard
+| 161
+| FBG_N02_ALXC_MAP035_AC_RTW_0
+| EVT_ALEX1_AC_OUT_R
+|-
+| Alexandria Castle/West Tower
+| 162
+| FBG_N02_ALXC_MAP061A_AC_LTH_0
+| EVT_ALEX1_AC_TOWER_L1
+|-
+| Alexandria Castle/West Tower
+| 163
+| FBG_N02_ALXC_MAP056A_AC_LTI_1
+| EVT_ALEX1_AC_TOWER_L2
+|-
+| Alexandria Castle/West Tower
+| 164
+| FBG_N02_ALXC_MAP056B_AC_LTI_2
+| EVT_ALEX1_AC_TOWER_L3
+|-
+| Alexandria Castle/West Tower
+| 165
+| FBG_N02_ALXC_MAP056_AC_LTI_0
+| EVT_ALEX1_AC_TOWER_L4
+|-
+| Alexandria Castle/West Tower
+| 166
+| FBG_N02_ALXC_MAP057_AC_LTT_0
+| EVT_ALEX1_AC_TOWER_L5
+|-
+| Alexandria Castle/Library
+| 167
+| FBG_N02_ALXC_MAP045A_AC_LBR_1
+| EVT_ALEX1_AC_LIB_2
+|-
+| Prima Vista/Hallway
+| 200
+| FBG_N03_BSHP_MAP065_BT_CCD_0
+| EVT_DOWNSHIP_BT_CCD_0
+|-
+| Prima Vista/Bridge
+| 201
+| FBG_N03_BSHP_MAP071_BT_CCP_0
+| EVT_DOWNSHIP_BT_CCP_0
+|-
+| Prima Vista/Cargo Room
+| 202
+| FBG_N03_BSHP_MAP066_BT_CCR_0
+| EVT_DOWNSHIP_BT_CCR_0
+|-
+| Prima Vista/Meeting Room
+| 203
+| FBG_N03_BSHP_MAP067_BT_CMR_0
+| EVT_DOWNSHIP_BT_CMR_0
+|-
+| Prima Vista/Hallway
+| 204
+| FBG_N03_BSHP_MAP069_BT_CNR_0
+| EVT_DOWNSHIP_BT_CNR_0
+|-
+| Prima Vista/Hallway
+| 205
+| FBG_N03_BSHP_MAP068_BT_CUS_0
+| EVT_DOWNSHIP_BT_CUS_0
+|-
+| Prima Vista/Crash Site
+| 206
+| FBG_N03_BSHP_MAP062_BT_FRT_0
+| EVT_DOWNSHIP_BT_FRT_0
+|-
+| Prima Vista/Cabin
+| 207
+| FBG_N03_BSHP_MAP070_BT_GTR_0
+| EVT_DOWNSHIP_BT_GTR_0
+|-
+| Prima Vista/Storage
+| 208
+| FBG_N03_BSHP_MAP068A_BT_STR_0
+| EVT_DOWNSHIP_BT_STR_0
+|-
+| Prima Vista/Event
+| 209
+| FBG_N03_BSHP_MAP063_BT_CF1_0
+| EVT_DOWNSHIP_BT_CF1_0
+|-
+| Evil Forest/Trail
+| 250
+| FBG_N04_EVFT_MAP072_EF_ENT_0
+| EVT_EFOREST1_EF_ENT_0
+|-
+| Evil Forest/Trail
+| 251
+| FBG_N04_EVFT_MAP073_EF_FR1_0
+| EVT_EFOREST1_EF_FR1_0
+|-
+| Evil Forest/Trail
+| 252
+| FBG_N04_EVFT_MAP074_EF_FR2_0
+| EVT_EFOREST1_EF_FR2_0
+|-
+| Evil Forest/Spring
+| 253
+| FBG_N04_EVFT_MAP076_EF_HEL_0
+| EVT_EFOREST1_EF_HEL_0
+|-
+| Evil Forest/Swamp
+| 254
+| FBG_N04_EVFT_MAP077_EF_NSP_0
+| EVT_EFOREST1_EF_NSP_0
+|-
+| Evil Forest/Riverbank
+| 255
+| FBG_N04_EVFT_MAP075_EF_NRV_0
+| EVT_EFOREST1_EF_NRV_0
+|-
+| Evil Forest/Trail
+| 256
+| FBG_N04_EVFT_MAP078_EF_FR3_0
+| EVT_EFOREST1_EF_FR3_0
+|-
+| Evil Forest/Nest
+| 257
+| FBG_N04_EVFT_MAP079_EF_DEP_0
+| EVT_EFOREST1_EF_DEP_0
+|-
+| Evil Forest/Trail
+| 258
+| FBG_N04_EVFT_MAP080_EF_FR4_0
+| EVT_EFOREST1_EF_FR4_0
+|-
+| Evil Forest/Trail
+| 259
+| FBG_N04_EVFT_MAP081_EF_FR5_0
+| EVT_EFOREST1_EF_FR5_0
+|-
+| Evil Forest/Trail
+| 260
+| FBG_N04_EVFT_MAP082_EF_FR6_0
+| EVT_EFOREST1_EF_FR6_0
+|-
+| Evil Forest/Exit
+| 261
+| FBG_N04_EVFT_MAP083_EF_EXT_0
+| EVT_EFOREST1_EF_EXT_0
+|-
+| Evil Forest/Exit
+| 262
+| FBG_N04_EVFT_MAP084_EF_TNT_0
+| EVT_EFOREST1_EF_TNT_0
+|-
+| Ice Cavern/Entrance
+| 300
+| FBG_N05_ICCV_MAP085_IC_ENT_0
+| EVT_ICE_IC_ENT_0
+|-
+| Ice Cavern/Ice Path
+| 301
+| FBG_N05_ICCV_MAP086_IC_STP_0
+| EVT_ICE_IC_STP_0
+|-
+| Ice Cavern/Ice Path
+| 302
+| FBG_N05_ICCV_MAP087_IC_TER_0
+| EVT_ICE_IC_TER_0
+|-
+| Ice Cavern/Icicle Field
+| 303
+| FBG_N05_ICCV_MAP088_IC_JMP_0
+| EVT_ICE_IC_JMP_0
+|-
+| Ice Cavern/Ice Path
+| 304
+| FBG_N05_ICCV_MAP089_IC_BRI_0
+| EVT_ICE_IC_BRI_0
+|-
+| Ice Cavern/Ice Path
+| 305
+| FBG_N05_ICCV_MAP090_IC_MEN_0
+| EVT_ICE_IC_MEN_0
+|-
+| Ice Cavern/Cave
+| 306
+| FBG_N05_ICCV_MAP091_IC_MRM_0
+| EVT_ICE_IC_MRM_0
+|-
+| Ice Cavern/Ice Path
+| 307
+| FBG_N05_ICCV_MAP092_IC_STA_0
+| EVT_ICE_IC_STA_0
+|-
+| Ice Cavern/Waterfall
+| 308
+| FBG_N05_ICCV_MAP094_IC_WAF_0
+| EVT_ICE_IC_WBF_0
+|-
+| Ice Cavern/Waterfall
+| 309
+| FBG_N05_ICCV_MAP093_IC_WBF_0
+| EVT_ICE_IC_WAF_0
+|-
+| Ice Cavern/Waterfall
+| 310
+| FBG_N05_ICCV_MAP095_IC_CAF_0
+| EVT_ICE_IC_CAF_0
+|-
+| Ice Cavern/Exit
+| 311
+| FBG_N05_ICCV_MAP096_IC_XIT_0
+| EVT_ICE_IC_XIT_0
+|-
+| Ice Cavern/Outside
+| 312
+| FBG_N06_VGDL_MAP097_DL_VIW_0
+| EVT_ICE_DL_VIW_0
+|-
+| Dali/Village Road
+| 350
+| FBG_N06_VGDL_MAP099_DL_WHL_0
+| EVT_DALI_V_DL_WHL
+|-
+| Dali/Inn
+| 351
+| FBG_N06_VGDL_MAP101_DL_INN_0
+| EVT_DALI_V_DL_INN0
+|-
+| Dali/Inn
+| 352
+| FBG_N06_VGDL_MAP102_DL_INN_1
+| EVT_DALI_V_DL_INN1
+|-
+| Dali/Mayor's House
+| 353
+| FBG_N06_VGDL_MAP104_DL_MYR_0
+| EVT_DALI_V_DL_MYR
+|-
+| Dali/Weapon Shop
+| 354
+| FBG_N06_VGDL_MAP103_DL_SHP_0
+| EVT_DALI_V_DL_SHP
+|-
+| Dali/Pub
+| 355
+| FBG_N06_VGDL_MAP105_DL_BAR_0
+| EVT_DALI_V_DL_BAR
+|-
+| Dali/Windmill 1F
+| 356
+| FBG_N06_VGDL_MAP106_DL_WMS_0
+| EVT_DALI_V_DL_WMS0
+|-
+| Dali/Windmill 2F
+| 357
+| FBG_N06_VGDL_MAP107_DL_WMS_1
+| EVT_DALI_V_DL_WMS1
+|-
+| Dali/Windmill
+| 358
+| FBG_N06_VGDL_MAP100_DL_FWM_0
+| EVT_DALI_V_DL_FWM
+|-
+| Dali/???
+| 359
+| FBG_N06_VGDL_MAP098_DL_ENT_0
+| EVT_DALI_V_DL_ENT
+|-
+| Dali/Underground
+| 400
+| FBG_N08_UDFT_MAP127_UF_BLK_0
+| EVT_DALI_F_UF_BLK_0
+|-
+| Dali/Underground
+| 401
+| FBG_N08_UDFT_MAP128_UF_BLK_1
+| EVT_DALI_F_UF_BLK_1
+|-
+| Dali/Production Area
+| 402
+| FBG_N08_UDFT_MAP125_UF_DEV_0
+| EVT_DALI_F_UF_DEV_0
+|-
+| Dali/Production Area
+| 403
+| FBG_N08_UDFT_MAP124_UF_EGG_0
+| EVT_DALI_F_UF_EGG_0
+|-
+| Dali/Entrance
+| 404
+| FBG_N08_UDFT_MAP120_UF_ENT_0
+| EVT_DALI_F_UF_ENT_0
+|-
+| Dali/Underground
+| 405
+| FBG_N08_UDFT_MAP126_UF_MST_0
+| EVT_DALI_F_UF_MST_0
+|-
+| Dali/Underground
+| 406
+| FBG_N08_UDFT_MAP121_UF_RST_0
+| EVT_DALI_F_UF_RST_0
+|-
+| Dali/Storage Area
+| 407
+| FBG_N08_UDFT_MAP122_UF_STO_0
+| EVT_DALI_F_UF_STO_0
+|-
+| Dali/Storage Area
+| 408
+| FBG_N08_UDFT_MAP123_UF_STO_1
+| EVT_DALI_F_UF_STO_1
+|-
+| Dali/Field
+| 450
+| FBG_N07_AIRP_MAP108_AP_FID_0
+| EVT_DALI_A_AP_FID_0
+|-
+| Dali/Field
+| 451
+| FBG_N07_AIRP_MAP109_AP_AIR_0
+| EVT_DALI_A_AP_AIR_0
+|-
+| Dali/Field
+| 452
+| FBG_N07_AIRP_MAP109A_AP_AIR_1
+| EVT_DALI_A_AP_AIR_1
+|-
+| Dali/Field
+| 453
+| FBG_N07_AIRP_MAP109B_AP_AIR_2
+| EVT_DALI_A_AP_AIR_2
+|-
+| Dali/Field
+| 454
+| FBG_N07_AIRP_MAP109C_AP_AIR_3
+| EVT_DALI_A_AP_AIR_3
+|-
+| Mountain/Base
+| 455
+| FBG_N07_AIRP_MAP110_AP_WTE_0
+| EVT_DALI_A_AP_WTE_0
+|-
+| Mountain/Summit
+| 456
+| FBG_N07_AIRP_MAP110A_AP_WTE_1
+| EVT_DALI_A_AP_WTE_1
+|-
+| Mountain/Shack
+| 457
+| FBG_N07_AIRP_MAP111_AP_WTI_0
+| EVT_DALI_A_AP_WTI_0
+|-
+| Cargo Ship/Deck
+| 500
+| FBG_N09_CSHP_MAP141_CA_DCK_1
+| EVT_CARGO_CA_DCK_1
+|-
+| Cargo Ship/Deck
+| 501
+| FBG_N09_CSHP_MAP140A_CA_DCK_W
+| EVT_CARGO_CA_DCK_W
+|-
+| Cargo Ship/Bridge
+| 502
+| FBG_N09_CSHP_MAP143_CA_COP_0
+| EVT_CARGO_CA_COP_0
+|-
+| Cargo Ship/Bridge
+| 503
+| FBG_N09_CSHP_MAP144_CA_COP_1
+| EVT_CARGO_CA_COP_1
+|-
+| Cargo Ship/Engine Room
+| 504
+| FBG_N09_CSHP_MAP142_CA_ERM_0
+| EVT_CARGO_CA_ERM_0
+|-
+| Cargo Ship/Rear Deck
+| 505
+| FBG_N09_CSHP_MAP145_CA_RDK_0
+| EVT_CARGO_CA_RDK_0
+|-
+| Cargo Ship/Deck
+| 506
+| FBG_N10_FNRL_MAP150_FN_DCK_0
+| EVT_CARGO_FN_DCK_0
+|-
+| Cargo Ship/Deck
+| 507
+| FBG_N09_CSHP_MAP140_CA_DCK_0
+| EVT_CARGO_CA_DCK_0
+|-
+| Lindblum/Hunter's Gate
+| 550
+| FBG_N11_LDBM_MAP159_LB_GAT_0
+| EVT_LIND1_TN_LB_GAT_0
+|-
+| Lindblum/Business Station
+| 551
+| FBG_N11_LDBM_MAP162_LB_MTM_0
+| EVT_LIND1_TN_LB_MTM_0
+|-
+| Lindblum/Main Street
+| 552
+| FBG_N11_LDBM_MAP155_LB_MST_0
+| EVT_LIND1_TN_LB_MST_0
+|-
+| Lindblum/Inn
+| 553
+| FBG_N11_LDBM_MAP160_LB_IN1_0
+| EVT_LIND1_TN_LB_IN1_0
+|-
+| Lindblum/Inn
+| 554
+| FBG_N11_LDBM_MAP161_LB_IN2_0
+| EVT_LIND1_TN_LB_IN2_0
+|-
+| Lindblum/Shopping Area
+| 555
+| FBG_N11_LDBM_MAP156_LB_BAZ_0
+| EVT_LIND1_TN_LB_BAZ_0
+|-
+| Lindblum/Church Street
+| 556
+| FBG_N11_LDBM_MAP157_LB_ALY_0
+| EVT_LIND1_TN_LB_ALY_0
+|-
+| Lindblum/Church
+| 557
+| FBG_N11_LDBM_MAP164_LB_TMP_0
+| EVT_LIND1_TN_LB_TMP_0
+|-
+| Lindblum/Residence
+| 558
+| FBG_N11_LDBM_MAP163_LB_HUS_0
+| EVT_LIND1_TN_LB_HUS_0
+|-
+| Lindblum/Square
+| 559
+| FBG_N11_LDBM_MAP158_LB_PLZ_0
+| EVT_LIND1_TN_LB_PLZ_0
+|-
+| Lindblum/Synthesist
+| 560
+| FBG_N11_LDBM_MAP167_LB_ECH_0
+| EVT_LIND1_TN_LB_ECH_0
+|-
+| Lindblum/Item Shop
+| 561
+| FBG_N11_LDBM_MAP165_LB_ITM_0
+| EVT_LIND1_TN_LB_ITM_0
+|-
+| Lindblum/Weapon Shop
+| 562
+| FBG_N11_LDBM_MAP166_LB_WPN_0
+| EVT_LIND1_TN_LB_WPN_0
+|-
+| Lindblum/Theater Station
+| 563
+| FBG_N11_LDBM_MAP171_LB_STN_0
+| EVT_LIND1_TN_LB_STN_0
+|-
+| Lindblum/Studio
+| 564
+| FBG_N11_LDBM_MAP172_LB_ATL_0
+| EVT_LIND1_TN_LB_ATL_0
+|-
+| Lindblum/Hideout
+| 565
+| FBG_N11_LDBM_MAP173_LB_TTL_0
+| EVT_LIND1_TN_LB_TTL_0
+|-
+| Lindblum/Station Area
+| 566
+| FBG_N11_LDBM_MAP168_LB_RFS_0
+| EVT_LIND1_TN_LB_RFS_0
+|-
+| Lindblum/Theater Avenue
+| 567
+| FBG_N11_LDBM_MAP169_LB_HIG_0
+| EVT_LIND1_TN_LB_HIG_0
+|-
+| Lindblum/Theater
+| 568
+| FBG_N11_LDBM_MAP170_LB_FTH_0
+| EVT_LIND1_TN_LB_FTH_0
+|-
+| Lindblum/Square
+| 569
+| FBG_N11_LDBM_MAP174_LB_AET_0
+| EVT_LIND1_TN_LB_AET_0
+|-
+| Lindblum/Industrial Way
+| 570
+| FBG_N11_LDBM_MAP175_LB_ROD_0
+| EVT_LIND1_TN_LB_ROD_0
+|-
+| Lindblum/The Doom Pub
+| 571
+| FBG_N11_LDBM_MAP178_LB_SLN_0
+| EVT_LIND1_TN_LB_SLN_0
+|-
+| Lindblum/Industrial Station
+| 572
+| FBG_N11_LDBM_MAP176_LB_FTM_0
+| EVT_LIND1_TN_LB_FTM_0
+|-
+| Lindblum/Residence
+| 573
+| FBG_N11_LDBM_MAP177_LB_LDH_0
+| EVT_LIND1_TN_LB_LDH_0
+|-
+| Lindblum/Festival
+| 574
+| FBG_N11_LDBM_MAP180_LB_WGN_0
+| EVT_LIND1_TN_LB_WGN_0
+|-
+| Lindblum/Festival
+| 575
+| FBG_N11_LDBM_MAP181_LB_CAG_0
+| EVT_LIND1_TN_LB_CAG_0
+|-
+| Lindblum/Festival
+| 576
+| FBG_N11_LDBM_MAP182_LB_SHT_0
+| EVT_LIND1_TN_LB_SHT_0
+|-
+| Lindblum Castle/Royal Chamber
+| 600
+| FBG_N11_LDBM_MAP186_LB_CFR_0
+| EVT_LIND1_CS_LB_CFR_0
+|-
+| Lindblum Castle/Lift
+| 601
+| FBG_N11_LDBM_MAP184_LB_LPF_0
+| EVT_LIND1_CS_LB_LPF_0
+|-
+| Lindblum Castle/Dragon's Gate
+| 602
+| FBG_N11_LDBM_MAP198_LB_EXB_0
+| EVT_LIND1_CS_LB_EXB_0
+|-
+| Lindblum Castle/Base Level
+| 603
+| FBG_N11_LDBM_MAP199_LB_LLP_0
+| EVT_LIND1_CS_LB_LLP_0
+|-
+| Lindblum Castle/Harbor
+| 604
+| FBG_N11_LDBM_MAP201_LB_POT_0
+| EVT_LIND1_CS_LB_POT_0
+|-
+| Lindblum Castle/Serpent's Gate
+| 605
+| FBG_N11_LDBM_MAP200_LB_PLA_0
+| EVT_LIND1_CS_LB_PLA_0
+|-
+| Lindblum Castle/Event
+| 606
+| FBG_N11_LDBM_MAP204_LB_TSP_0
+| EVT_LIND1_CS_LB_TSP_0
+|-
+| Lindblum Castle/Hangar
+| 607
+| FBG_N11_LDBM_MAP202_LB_SCT_0
+| EVT_LIND1_CS_LB_HNG_0
+|-
+| Lindblum Castle/Factory
+| 608
+| FBG_N11_LDBM_MAP197_LB_SHB_0
+| EVT_LIND1_CS_LB_SHB_0
+|-
+| Lindblum Castle/Castle Bridge
+| 609
+| FBG_N11_LDBM_MAP196_LB_BRG_0
+| EVT_LIND1_CS_LB_BRG_0
+|-
+| Lindblum Castle/Castle Station
+| 610
+| FBG_N11_LDBM_MAP195_LB_CTM_0
+| EVT_LIND1_CS_LB_CTM_0
+|-
+| Lindblum Castle/Guest Room
+| 611
+| FBG_N11_LDBM_MAP194_LB_GRM_0
+| EVT_LIND1_CS_LB_GRM_0
+|-
+| Lindblum Castle/Hallway
+| 612
+| FBG_N11_LDBM_MAP193_LB_MHW_0
+| EVT_LIND1_CS_LB_MHW_0
+|-
+| Lindblum Castle/Hallway
+| 613
+| FBG_N11_LDBM_MAP192_LB_HAL_0
+| EVT_LIND1_CS_LB_HAL_0
+|-
+| Lindblum Castle/Airship Dock
+| 614
+| FBG_N11_LDBM_MAP191_LB_ASD_0
+| EVT_LIND1_CS_LB_ASD_0
+|-
+| Lindblum Castle/Telescope
+| 615
+| FBG_N11_LDBM_MAP190_LB_OBS_0
+| EVT_LIND1_CS_LB_OBS_0
+|-
+| Lindblum Castle/Machine Room
+| 616
+| FBG_N11_LDBM_MAP189_LB_LPR_0
+| EVT_LIND1_CS_LB_LPR_0
+|-
+| Lindblum Castle/Hallway
+| 617
+| FBG_N11_LDBM_MAP188_LB_UHW_0
+| EVT_LIND1_CS_LB_UHW_0
+|-
+| Lindblum Castle/Conference Room
+| 618
+| FBG_N11_LDBM_MAP187_LB_MET_0
+| EVT_LIND1_CS_LB_MET_0
+|-
+| Lindblum Castle/Hall
+| 619
+| FBG_N11_LDBM_MAP185_LB_HFC_0
+| EVT_LIND1_CS_LB_HFC_0
+|-
+| Lindblum Castle/Lift
+| 620
+| FBG_N11_LDBM_MAP183_LB_LFT_0
+| EVT_LIND1_CS_LB_LFT_0
+|-
+| Marsh/Entrance
+| 650
+| FBG_N15_KUIN_MAP310_KM_ENT_0
+| EVT_KUINA_KM_ENT_0
+|-
+| Marsh/Shore
+| 651
+| FBG_N15_KUIN_MAP311A_KM_DWN_0
+| EVT_KUINA_KM_DWN_0
+|-
+| Marsh/Shore
+| 652
+| FBG_N15_KUIN_MAP311B_KM_DWN_1
+| EVT_KUINA_KM_DWN_1
+|-
+| Marsh/Shore
+| 653
+| FBG_N15_KUIN_MAP311C_KM_DWN_2
+| EVT_KUINA_KM_DWN_2
+|-
+| Marsh/Shore
+| 654
+| FBG_N15_KUIN_MAP311D_KM_DWN_3
+| EVT_KUINA_KM_DWN_3
+|-
+| Marsh/Thicket
+| 655
+| FBG_N15_KUIN_MAP315_KM_RED_0
+| EVT_KUINA_KM_RED_0
+|-
+| Marsh/Pond
+| 657
+| FBG_N15_KUIN_MAP317_KM_SWP_1
+| EVT_KUINA_KM_SWP_1
+|-
+| Marsh/Master's House
+| 660
+| FBG_N15_KUIN_MAP320_KM_THE_0
+| EVT_KUINA_KM_THE_0
+|-
+| Marsh/Master's House
+| 661
+| FBG_N15_KUIN_MAP321_KM_THI_0
+| EVT_KUINA_KM_THI_0
+|-
+| Gizamaluke/Entrance
+| 701
+| FBG_N12_GZML_MAP251_GZ_ENT_1
+| EVT_GIZ_ENTER_1
+|-
+| Gizamaluke/Cavern
+| 702
+| FBG_N12_GZML_MAP252_GZ_CAV_0
+| EVT_GIZ_CAVERN_0
+|-
+| Gizamaluke/Cavern
+| 703
+| FBG_N12_GZML_MAP253_GZ_CAV_1
+| EVT_GIZ_CAVERN_1
+|-
+| Gizamaluke/Bell Room
+| 704
+| FBG_N12_GZML_MAP254_GZ_HAL_0
+| EVT_GIZ_BELL_0
+|-
+| Gizamaluke/Bell Room
+| 705
+| FBG_N12_GZML_MAP254A_GZ_BEL_0
+| EVT_GIZ_BELL_1
+|-
+| Gizamaluke/Cavern
+| 706
+| FBG_N12_GZML_MAP256_GZ_XIT_1
+| EVT_GIZ_TO_WORLD
+|-
+| Gizamaluke/Sacred Room
+| 707
+| FBG_N12_GZML_MAP255_GZ_XIT_0
+| EVT_GIZ_BOSS
+|-
+| Burmecia/Gate
+| 750
+| FBG_N13_BRMC_MAP260_BU_ENT_0
+| EVT_BURMECIA_ENTER
+|-
+| Burmecia/Suburb
+| 751
+| FBG_N13_BRMC_MAP261_BU_RES_0
+| EVT_BURMECIA_TOWN_0
+|-
+| Burmecia/Suburb
+| 752
+| FBG_N13_BRMC_MAP263_BU_RES_2
+| EVT_BURMECIA_TOWN_1
+|-
+| Burmecia/Suburb
+| 753
+| FBG_N13_BRMC_MAP264_BU_BEL_0
+| EVT_BURMECIA_TOWN_2
+|-
+| Burmecia/Residence
+| 754
+| FBG_N13_BRMC_MAP268_BU_SRR_0
+| EVT_BURMECIA_HOUSE_0
+|-
+| Burmecia/Residence
+| 755
+| FBG_N13_BRMC_MAP269_BU_SRL_0
+| EVT_BURMECIA_HOUSE_1
+|-
+| Burmecia/Residence
+| 756
+| FBG_N13_BRMC_MAP270_BU_DEN_0
+| EVT_BURMECIA_HOUSE_2
+|-
+| Burmecia/Residence
+| 757
+| FBG_N13_BRMC_MAP271_BU_BED_0
+| EVT_BURMECIA_HOUSE_3
+|-
+| Burmecia/Pathway
+| 758
+| FBG_N13_BRMC_MAP272_BU_PTH_0
+| EVT_BURMECIA_PATH
+|-
+| Burmecia/Uptown Area
+| 759
+| FBG_N13_BRMC_MAP265_BU_CYD_0
+| EVT_BURMECIA_PATIO_0
+|-
+| Burmecia/Uptown Area
+| 760
+| FBG_N13_BRMC_MAP273_BU_HAL_0
+| EVT_BURMECIA_PATIO_1
+|-
+| Burmecia/Uptown Area
+| 761
+| FBG_N13_BRMC_MAP274A_BU_HAL_2
+| EVT_BURMECIA_PATIO_2
+|-
+| Burmecia/Uptown Area
+| 762
+| FBG_N13_BRMC_MAP274_BU_HAL_1
+| EVT_BURMECIA_PATIO_3
+|-
+| Burmecia/Square
+| 763
+| FBG_N13_BRMC_MAP266_BU_SQU_0
+| EVT_BURMECIA_SQUARE_0
+|-
+| Burmecia/Vault
+| 764
+| FBG_N13_BRMC_MAP275_BU_TRE_0
+| EVT_BURMECIA_SQUARE_1
+|-
+| Burmecia/Armory
+| 765
+| FBG_N13_BRMC_MAP276_BU_WEP_0
+| EVT_BURMECIA_SQUARE_2
+|-
+| Burmecia/Palace
+| 766
+| FBG_N13_BRMC_MAP267_BU_PAL_0
+| EVT_BURMECIA_PALACE_0
+|-
+| Burmecia/Palace
+| 767
+| FBG_N13_BRMC_MAP277_BU_INT_0
+| EVT_BURMECIA_PALACE_1
+|-
+| Burmecia/Palace
+| 768
+| FBG_N13_BRMC_MAP278_BU_INT_1
+| EVT_BURMECIA_PALACE_2
+|-
+| South Gate/Bohden Gate
+| 800
+| FBG_N16_STGT_MAP330_SG_RND_0
+| EVT_GATE_S_SG_RND_0
+|-
+| South Gate/Bohden Gate
+| 801
+| FBG_N16_STGT_MAP331_SG_RND_1
+| EVT_GATE_S_SG_RND_1
+|-
+| South Gate/Bohden Station
+| 802
+| FBG_N16_STGT_MAP332_SG_RND_3
+| EVT_GATE_S_SG_RND_3
+|-
+| South Gate/Dali Gate
+| 806
+| FBG_N16_STGT_MAP353_SG_ALX_3
+| EVT_GATE_S_SG_ALX_3
+|-
+| South Gate/Berkmea
+| 813
+| FBG_N16_STGT_MAP340_SG_TRN_0
+| EVT_GATE_S_SG_TRN_0
+|-
+| South Gate/Berkmea
+| 814
+| FBG_N16_STGT_MAP340A_SG_TRN_1
+| EVT_GATE_S_SG_TRN_1
+|-
+| South Gate/Bohden Arch
+| 850
+| FBG_N25_NTGT_MAP453_NG_BDA_0
+| EVT_GATE_N_NG_BDA_0
+|-
+| North Gate/Burmecia Arch
+| 851
+| FBG_N25_NTGT_MAP451_NG_BMA_0
+| EVT_GATE_N_NG_BMA_0
+|-
+| North Gate/Melda Arch
+| 852
+| FBG_N25_NTGT_MAP450_NG_MDA_0
+| EVT_GATE_N_NG_MDA_0
+|-
+| Pinnacle Rocks/Entry
+| 1256
+| FBG_N26_PNCL_MAP460_PR_ENT_1
+| EVT_PINA_PR_ENT_1
+|-
+| Chocobo's Forest
+| 2950
+| FBG_N14_CHCB_MAP300_CH_FST_0
+| EVT_CHOCO_CH_FST_0
+|-
+| Chocobo's Dream World
+| 2953
+| FBG_N14_CHCB_MAP303_CH_DWL_0
+| EVT_CHOCO_CH_DWL_0
+|-
+| Evil Forest/Memory
+| 152
+| FBG_N04_EVFT_MAP082_EF_FR6_0
+| EVT_ALEX1_AC_SEAT_N
+|-
+| Marsh/Pond
+| 656
+| FBG_N15_KUIN_MAP316_KM_SWP_0
+| EVT_KUINA_KM_SWP_0
+|-
+| Marsh/Pond
+| 658
+| FBG_N15_KUIN_MAP318_KM_SWP_2
+| EVT_KUINA_KM_SWP_2
+|-
+| Marsh/Pond
+| 659
+| FBG_N15_KUIN_MAP319_KM_SWP_3
+| EVT_KUINA_KM_SWP_3
+|-
+| Marsh/Thicket
+| 662
+| FBG_N15_KUIN_MAP322_KM_FET_0
+| EVT_KUINA_KM_FET_0
+|-
+| Marsh/Cave
+| 663
+| FBG_N15_KUIN_MAP322A_KM_FET_1
+| EVT_KUINA_KM_FET_1
+|-
+| Burmecia/Palace
+| 769
+| FBG_N13_BRMC_MAP278_BU_INT_1
+| EVT_BURMECIA_PALACE_3
+|-
+| South Gate/Alexandria Station
+| 803
+| FBG_N16_STGT_MAP350_SG_ALX_0
+| EVT_GATE_S_SG_ALX_0
+|-
+| South Gate/Trail
+| 804
+| FBG_N16_STGT_MAP351_SG_ALX_1
+| EVT_GATE_S_SG_ALX_1
+|-
+| South Gate/Bridge
+| 805
+| FBG_N16_STGT_MAP352_SG_ALX_2
+| EVT_GATE_S_SG_ALX_2
+|-
+| South Gate/Treno Gate
+| 807
+| FBG_N16_STGT_MAP354_SG_ALX_4
+| EVT_GATE_S_SG_ALX_4
+|-
+| South Gate/Summit Station
+| 809
+| FBG_N16_STGT_MAP342_SG_TOP_0
+| EVT_GATE_S_SG_TOP_0
+|-
+| South Gate/Rest Stop
+| 810
+| FBG_N16_STGT_MAP343_SG_TOP_1
+| EVT_GATE_S_SG_TOP_1
+|-
+| South Gate/Railroad
+| 811
+| FBG_N16_STGT_MAP345_SG_TOP_2
+| EVT_GATE_S_SG_TOP_2
+|-
+| South Gate/Summit Station
+| 812
+| FBG_N16_STGT_MAP342X_SG_TOP_3
+| EVT_GATE_S_SG_TOP_3
+|-
+| South Gate/Berkmea
+| 815
+| FBG_N16_STGT_MAP341_SG_TRN_2
+| EVT_GATE_S_SG_TRN_2
+|-
+| South Gate/Berkmea
+| 816
+| FBG_N16_STGT_MAP341A_SG_TRN_3
+| EVT_GATE_S_SG_TRN_3
+|-
+| Treno/Pub
+| 900
+| FBG_N20_TRNO_MAP417_TR_BAR_0
+| EVT_TRENO1_TR_BAR_0
+|-
+| Treno/Bishop's House
+| 901
+| FBG_N20_TRNO_MAP412_TR_BHE_0
+| EVT_TRENO1_TR_BHE_0
+|-
+| Treno/Synthesist
+| 902
+| FBG_N20_TRNO_MAP413_TR_BHM_0
+| EVT_TRENO1_TR_BHM_0
+|-
+| Treno/Card Stadium
+| 903
+| FBG_N20_TRNO_MAP406_TR_BTA_0
+| EVT_TRENO1_TR_BTA_0
+|-
+| Treno/Knight's House
+| 904
+| FBG_N20_TRNO_MAP402_TR_EKH_0
+| EVT_TRENO1_TR_EKH_0
+|-
+| Treno/Walkway
+| 905
+| FBG_N20_TRNO_MAP405A_TR_FBH_0
+| EVT_TRENO1_TR_FBH_0
+|-
+| Treno/King's House
+| 906
+| FBG_N20_TRNO_MAP404_TR_FKH_0
+| EVT_TRENO1_TR_FKH_0
+|-
+| Treno/Queen's House
+| 907
+| FBG_N20_TRNO_MAP402A_TR_FQH_0
+| EVT_TRENO1_TR_FQH_0
+|-
+| Treno/Gate
+| 908
+| FBG_N20_TRNO_MAP400_TR_GAT_0
+| EVT_TRENO1_TR_GAT_0
+|-
+| Treno/Auction Site
+| 909
+| FBG_N20_TRNO_MAP409_TR_KHA_0
+| EVT_TRENO1_TR_KHA_0
+|-
+| Treno/Knight's House
+| 910
+| FBG_N20_TRNO_MAP411_TR_KHM_0
+| EVT_TRENO1_TR_KHM_0
+|-
+| Treno/Queen's House
+| 911
+| FBG_N20_TRNO_MAP410_TR_QHM_0
+| EVT_TRENO1_TR_QHM_0
+|-
+| Treno/Slums
+| 912
+| FBG_N20_TRNO_MAP401_TR_RES_0
+| EVT_TRENO1_TR_RES_0
+|-
+| Treno/Tot Residence
+| 913
+| FBG_N20_TRNO_MAP414_TR_TMS_0
+| EVT_TRENO1_TR_TMS_0
+|-
+| Treno/Tot Residence
+| 914
+| FBG_N20_TRNO_MAP415_TR_TOT_0
+| EVT_TRENO1_TR_TOT_0
+|-
+| Treno/Bishop's House
+| 915
+| FBG_N20_TRNO_MAP405_TR_WBH_0
+| EVT_TRENO1_TR_WBH_0
+|-
+| Treno/Dock
+| 916
+| FBG_N20_TRNO_MAP403_TR_WHF_0
+| EVT_TRENO1_TR_WHF_0
+|-
+| Treno/Tot Residence
+| 930
+| FBG_N20_TRNO_MAP416_TR_TOT_1
+| EVT_TOT_TR_TOT_1
+|-
+| Treno/Event
+| 931
+| FBG_N20_TRNO_MAP407_TR_WAT_0
+| EVT_TOT_TR_WAT_0
+|-
+| Treno/Event
+| 932
+| FBG_N02_ALXC_MAP850_AC_LBR_A
+| EVT_TOT_AC_LBR_A
+|-
+| Gargan Roo/Entrance
+| 950
+| FBG_N21_GRGR_MAP420_GR_CEN_0
+| EVT_GARGAN_GR_CEN_0
+|-
+| Gargan Roo/Passage
+| 951
+| FBG_N21_GRGR_MAP421_GR_LEF_0
+| EVT_GARGAN_GR_LEF_0
+|-
+| Gargan Roo/Platform
+| 952
+| FBG_N21_GRGR_MAP423_GR_GBA_0
+| EVT_GARGAN_GR_GBA_0
+|-
+| Gargan Roo/Switch Platform
+| 953
+| FBG_N21_GRGR_MAP424_GR_REN_0
+| EVT_GARGAN_GR_REN_0
+|-
+| Gargan Roo/Tunnel
+| 954
+| FBG_N21_GRGR_MAP426_GR_GGT_0
+| EVT_GARGAN_GR_GGT_0
+|-
+| Gargan Roo/Tunnel
+| 955
+| FBG_N21_GRGR_MAP426_GR_GGT_0
+| EVT_GARGAN_GR_GGT_1
+|-
+| Gargan Roo/Last Stop
+| 956
+| FBG_N21_GRGR_MAP427_GR_ALX_0
+| EVT_GARGAN_GR_ALX_0
+|-
+| Gargan Roo/Passage
+| 957
+| FBG_N21_GRGR_MAP423_GR_GBA_0
+| EVT_GARGAN_GR_CON_0
+|-
+| Cleyra/Tree Roots
+| 1000
+| FBG_N18_GTRE_MAP360_GT_GRD_0
+| EVT_CLEYRA1_ENT_0
+|-
+| Cleyra/Tree Roots
+| 1001
+| FBG_N18_GTRE_MAP361_GT_GRD_1
+| EVT_CLEYRA1_ENT_1
+|-
+| Cleyra/Tree Roots
+| 1002
+| FBG_N18_GTRE_MAP362_GT_GRD_2
+| EVT_CLEYRA1_ENT_2
+|-
+| Cleyra/Tree Trunk
+| 1003
+| FBG_N18_GTRE_MAP363_GT_DUN_0
+| EVT_CLEYRA1_DUN_00
+|-
+| Cleyra/Tree Trunk
+| 1004
+| FBG_N18_GTRE_MAP364_GT_DUN_1
+| EVT_CLEYRA1_DUN_01A
+|-
+| Cleyra/Tree Trunk
+| 1005
+| FBG_N18_GTRE_MAP365_GT_DUN_2
+| EVT_CLEYRA1_DUN_01B
+|-
+| Cleyra/Tree Trunk
+| 1006
+| FBG_N18_GTRE_MAP366_GT_DUN_3
+| EVT_CLEYRA1_DUN_03
+|-
+| Cleyra/Tree Trunk
+| 1007
+| FBG_N18_GTRE_MAP367_GT_DUN_4
+| EVT_CLEYRA1_DUN_04
+|-
+| Cleyra/Tree Trunk
+| 1008
+| FBG_N18_GTRE_MAP368_GT_DUN_5
+| EVT_CLEYRA1_DUN_05
+|-
+| Cleyra/Tree Trunk
+| 1009
+| FBG_N18_GTRE_MAP369_GT_DUN_6
+| EVT_CLEYRA1_DUN_06
+|-
+| Cleyra/Bridge
+| 1010
+| FBG_N18_GTRE_MAP370_GT_DUN_7
+| EVT_CLEYRA1_DUN_07
+|-
+| Cleyra/Tree Trunk
+| 1011
+| FBG_N18_GTRE_MAP371_GT_DUN_8
+| EVT_CLEYRA1_DUN_08
+|-
+| Cleyra/Tree Trunk
+| 1012
+| FBG_N18_GTRE_MAP372_GT_DUN_9
+| EVT_CLEYRA1_DUN_09
+|-
+| Cleyra/Tree Trunk
+| 1013
+| FBG_N18_GTRE_MAP373_GT_DUN_A
+| EVT_CLEYRA1_DUN_10
+|-
+| Cleyra/Tree Trunk
+| 1014
+| FBG_N18_GTRE_MAP374_GT_DUN_B
+| EVT_CLEYRA1_DUN_11
+|-
+| Cleyra/Tree Trunk
+| 1015
+| FBG_N18_GTRE_MAP375_GT_DUN_C
+| EVT_CLEYRA1_DUN_12A
+|-
+| Cleyra/Tree Trunk
+| 1016
+| FBG_N18_GTRE_MAP375X_GT_DUN_D
+| EVT_CLEYRA1_DUN_12B
+|-
+| Cleyra/Tree Trunk
+| 1017
+| FBG_N18_GTRE_MAP376_GT_DUN_E
+| EVT_CLEYRA1_DUN_13A
+|-
+| Cleyra/Tree Trunk
+| 1018
+| FBG_N18_GTRE_MAP376X_GT_DUN_F
+| EVT_CLEYRA1_DUN_13B
+|-
+| Cleyra/Tree Trunk
+| 1050
+| FBG_N19_CLIR_MAP380_CY_TWN_0
+| EVT_CLEYRA2_LADDER
+|-
+| Cleyra/Entrance
+| 1051
+| FBG_N19_CLIR_MAP381_CY_TWN_2
+| EVT_CLEYRA2_ENTER
+|-
+| Cleyra/Sandpit
+| 1052
+| FBG_N19_CLIR_MAP381A_CY_TWN_4
+| EVT_CLEYRA2_ANTRION
+|-
+| Cleyra/Water Mill Area
+| 1053
+| FBG_N19_CLIR_MAP382_CY_TWN_5
+| EVT_CLEYRA2_WATER
+|-
+| Cleyra/Windmill Area
+| 1054
+| FBG_N19_CLIR_MAP383_CY_TWN_7
+| EVT_CLEYRA2_WIND
+|-
+| Cleyra/Town Area
+| 1055
+| FBG_N19_CLIR_MAP384_CY_TWN_9
+| EVT_CLEYRA2_TOWN
+|-
+| Cleyra/Inn
+| 1056
+| FBG_N19_CLIR_MAP385_CY_TWN_B
+| EVT_CLEYRA2_INN
+|-
+| Cleyra/Observation Point
+| 1057
+| FBG_N19_CLIR_MAP386_CY_TWN_C
+| EVT_CLEYRA2_VISTA
+|-
+| Cleyra/Cathedral
+| 1058
+| FBG_N19_CLIR_MAP387_CY_TWN_E
+| EVT_CLEYRA2_CATHE_0
+|-
+| Cleyra/Cathedral
+| 1059
+| FBG_N19_CLIR_MAP388X_CY_TWN_J
+| EVT_CLEYRA2_CATHE_1
+|-
+| Cleyra/Cathedral
+| 1060
+| FBG_N19_CLIR_MAP389_CY_TWN_H
+| EVT_CLEYRA2_CATHE_2
+|-
+| Cleyra/Tree Trunk
+| 1100
+| FBG_N19_CLIR_MAP380X_CY_TWN_1
+| EVT_CLEYRA3_LADDER
+|-
+| Cleyra/Entrance
+| 1101
+| FBG_N19_CLIR_MAP381X_CY_TWN_3
+| EVT_CLEYRA3_ENTER
+|-
+| Cleyra/Sandpit
+| 1102
+| FBG_N19_CLIR_MAP381A_CY_TWN_4
+| EVT_CLEYRA3_ANTRION
+|-
+| Cleyra/Water Mill Area
+| 1103
+| FBG_N19_CLIR_MAP382X_CY_TWN_6
+| EVT_CLEYRA3_WATER
+|-
+| Cleyra/Windmill Area
+| 1104
+| FBG_N19_CLIR_MAP383X_CY_TWN_8
+| EVT_CLEYRA3_WIND
+|-
+| Cleyra/Town
+| 1105
+| FBG_N19_CLIR_MAP384X_CY_TWN_A
+| EVT_CLEYRA3_TOWN
+|-
+| Cleyra/Inn
+| 1106
+| FBG_N19_CLIR_MAP385_CY_TWN_B
+| EVT_CLEYRA3_INN
+|-
+| Cleyra/Observation Point
+| 1107
+| FBG_N19_CLIR_MAP386X_CY_TWN_D
+| EVT_CLEYRA3_VISTA
+|-
+| Cleyra/Cathedral
+| 1108
+| FBG_N19_CLIR_MAP387X_CY_TWN_F
+| EVT_CLEYRA3_CATHE_0
+|-
+| Cleyra/Cathedral
+| 1109
+| FBG_N19_CLIR_MAP388_CY_TWN_G
+| EVT_CLEYRA3_CATHE_1
+|-
+| Cleyra/Cathedral
+| 1110
+| FBG_N19_CLIR_MAP389X_CY_TWN_I
+| EVT_CLEYRA3_CATHE_2
+|-
+| Red Rose/Deck
+| 1150
+| FBG_N48_RDRS_MAPV01_RR_DCK_0
+| EVT_ROSE_DECK
+|-
+| Red Rose/Cabin
+| 1151
+| FBG_N48_RDRS_MAPV02_RR_CB1_0
+| EVT_ROSE_CABIN_1
+|-
+| Red Rose/Cabin
+| 1152
+| FBG_N48_RDRS_MAPV03_RR_CB2_0
+| EVT_ROSE_CABIN_2
+|-
+| Red Rose/Bridge
+| 1153
+| FBG_N48_RDRS_MAPV00_RR_BRG_0
+| EVT_ROSE_BRIDGE
+|-
+| Alexandria Castle/Throne
+| 1200
+| FBG_N02_ALXC_MAP878A_AC_RST_X
+| EVT_ALEX2_AC_SEAT_R
+|-
+| Alexandria Castle/Underground
+| 1201
+| FBG_N02_ALXC_MAP864_AC_SRM_0
+| EVT_ALEX2_AC_S_ROOM
+|-
+| Alexandria Castle/Staircase
+| 1202
+| FBG_N02_ALXC_MAP869_AC_STB_0
+| EVT_ALEX2_AC_STAIR_A
+|-
+| Alexandria Castle/Staircase
+| 1203
+| FBG_N02_ALXC_MAP868_AC_STA_0
+| EVT_ALEX2_AC_STAIR_B
+|-
+| Alexandria Castle/Underground
+| 1204
+| FBG_N02_ALXC_MAP865_AC_FMS_0
+| EVT_ALEX2_AC_STAIR_C
+|-
+| Alexandria Castle/Chapel
+| 1205
+| FBG_N02_ALXC_MAP866_AC_MAA_0
+| EVT_ALEX2_AC_SUMMON_A
+|-
+| Alexandria Castle/Queen's Chamber
+| 1206
+| FBG_N02_ALXC_MAP858_AC_QRM_0
+| EVT_ALEX2_AC_QUEEN
+|-
+| Alexandria Castle/Garnet's Room
+| 1207
+| FBG_N02_ALXC_MAP861_AC_DGR_0
+| EVT_ALEX2_AC_PRINCESS
+|-
+| Alexandria Castle/Dungeon
+| 1208
+| FBG_N02_ALXC_MAP857_AC_JIL_0
+| EVT_ALEX2_AC_PRISON_A
+|-
+| Alexandria Castle/Dungeon
+| 1209
+| FBG_N02_ALXC_MAP857B_AC_JIL_2
+| EVT_ALEX2_AC_PRISON_B
+|-
+| Alexandria Castle/West Tower
+| 1210
+| FBG_N02_ALXC_MAP061A_AC_LTH_0
+| EVT_ALEX2_AC_TOWER_L1
+|-
+| Alexandria Castle/East Tower
+| 1211
+| FBG_N02_ALXC_MAP856A_AC_RTH_1
+| EVT_ALEX2_AC_TOWER_R1
+|-
+| Alexandria Castle/East Tower
+| 1212
+| FBG_N02_ALXC_MAP856_AC_RTH_0
+| EVT_ALEX2_AC_TOWER_R2
+|-
+| Alexandria Castle/Guardhouse
+| 1213
+| FBG_N02_ALXC_MAP042_AC_GDR_0
+| EVT_ALEX2_AC_GUARD
+|-
+| Alexandria Castle/Hallway
+| 1214
+| FBG_N02_ALXC_MAP041A_AC_H2F_1
+| EVT_ALEX2_AC_H2F
+|-
+| Alexandria Castle/Hallway
+| 1215
+| FBG_N02_ALXC_MAP046_AC_FTI_0
+| EVT_ALEX2_AC_ENT_2F
+|-
+| Alexandria Castle/Library
+| 1216
+| FBG_N02_ALXC_MAP045_AC_LBR_0
+| EVT_ALEX2_AC_LIB
+|-
+| Alexandria Castle/Guest Room
+| 1217
+| FBG_N02_ALXC_MAP043_AC_PTR_0
+| EVT_ALEX2_AC_PARTY
+|-
+| Alexandria Castle/Kitchen
+| 1218
+| FBG_N02_ALXC_MAP044_AC_KTN_0
+| EVT_ALEX2_AC_KITCHEN
+|-
+| Alexandria Castle/Courtyard
+| 1219
+| FBG_N02_ALXC_MAP852_AC_FGO_A
+| EVT_ALEX2_AC_OUT_E
+|-
+| Alexandria Castle/Courtyard
+| 1220
+| FBG_N02_ALXC_MAP853_AC_GTO_A
+| EVT_ALEX2_AC_OUT_C
+|-
+| Alexandria Castle/Courtyard
+| 1221
+| FBG_N02_ALXC_MAP855_AC_LTW_A
+| EVT_ALEX2_AC_OUT_L
+|-
+| Alexandria Castle/Courtyard
+| 1222
+| FBG_N02_ALXC_MAP854_AC_RTW_A
+| EVT_ALEX2_AC_OUT_R
+|-
+| Alexandria Castle/Queen's Chamber
+| 1223
+| FBG_N02_ALXC_MAP858_AC_QRM_0
+| EVT_ALEX2_AC_QUEEN_2
+|-
+| Alexandria Castle/Interior
+| 1224
+| FBG_N02_ALXC_MAP860_AC_RYH_0
+| EVT_ALEX2_AC_R_HALL
+|-
+| Alexandria Castle/Queen's Chamber
+| 1225
+| FBG_N02_ALXC_MAP858_AC_QRM_0
+| EVT_ALEX2_AC_QUEEN_3
+|-
+| Alexandria Castle/Library
+| 1226
+| FBG_N02_ALXC_MAP045A_AC_LBR_1
+| EVT_ALEX2_AC_LIB_2
+|-
+| Alexandria Castle/Public Seats
+| 1227
+| FBG_N02_ALXC_MAP038C_AC_AST_3
+| EVT_ALEX2_AC_SWD_BTL
+|-
+| Alexandria Castle/Event
+| 1250
+| FBG_N02_ALXC_MAP039_AC_RST_0
+| EVT_PINA_AC_RST_0
+|-
+| Pinnacle Rocks/Hole
+| 1251
+| FBG_N26_PNCL_MAP455_PR_GAL_0
+| EVT_PINA_PR_GAL_0
+|-
+| Pinnacle Rocks/Path
+| 1252
+| FBG_N26_PNCL_MAP456_PR_PW1_0
+| EVT_PINA_PR_PW1_0
+|-
+| Pinnacle Rocks/Path
+| 1253
+| FBG_N26_PNCL_MAP457_PR_PW2_0
+| EVT_PINA_PR_PW2_0
+|-
+| Pinnacle Rocks/Path
+| 1254
+| FBG_N26_PNCL_MAP458_PR_PW3_0
+| EVT_PINA_PR_PW3_0
+|-
+| Pinnacle Rocks/Entry
+| 1255
+| FBG_N26_PNCL_MAP459_PR_ENT_0
+| EVT_PINA_PR_ENT_0
+|-
+| Lindblum/Hunter's Gate
+| 1300
+| FBG_N11_LDBM_MAP913_LB_GAT_W
+| EVT_LIND2_TN_LB_GAT_0
+|-
+| Lindblum/Business Station
+| 1301
+| FBG_N11_LDBM_MAP162_LB_MTM_0
+| EVT_LIND2_TN_LB_MTM_0
+|-
+| Lindblum/Main Street
+| 1302
+| FBG_N11_LDBM_MAP910_LB_MST_W
+| EVT_LIND2_TN_LB_MST_0
+|-
+| Lindblum/Inn
+| 1303
+| FBG_N11_LDBM_MAP160_LB_IN1_0
+| EVT_LIND2_TN_LB_IN1_0
+|-
+| Lindblum/Inn
+| 1304
+| FBG_N11_LDBM_MAP161_LB_IN2_0
+| EVT_LIND2_TN_LB_IN2_0
+|-
+| Lindblum/Shopping Area
+| 1305
+| FBG_N11_LDBM_MAP911_LB_BAZ_W
+| EVT_LIND2_TN_LB_BAZ_0
+|-
+| Lindblum/Residence
+| 1306
+| FBG_N11_LDBM_MAP914_LB_HUS_W
+| EVT_LIND2_TN_LB_HUS_0
+|-
+| Lindblum/Square
+| 1307
+| FBG_N11_LDBM_MAP912_LB_PLZ_W
+| EVT_LIND2_TN_LB_PLZ_0
+|-
+| Lindblum/Synthesist
+| 1308
+| FBG_N11_LDBM_MAP167_LB_ECH_0
+| EVT_LIND2_TN_LB_ECH_0
+|-
+| Lindblum/Weapon Shop
+| 1309
+| FBG_N11_LDBM_MAP915_LB_WPN_W
+| EVT_LIND2_TN_LB_WPN_0
+|-
+| Lindblum/Theater Station
+| 1310
+| FBG_N11_LDBM_MAP171_LB_STN_0
+| EVT_LIND2_TN_LB_STN_0
+|-
+| Lindblum/Studio
+| 1311
+| FBG_N11_LDBM_MAP172_LB_ATL_0
+| EVT_LIND2_TN_LB_ATL_0
+|-
+| Lindblum/Hideout
+| 1312
+| FBG_N11_LDBM_MAP173_LB_TTL_0
+| EVT_LIND2_TN_LB_TTL_0
+|-
+| Lindblum/Station Area
+| 1313
+| FBG_N11_LDBM_MAP916_LB_RFS_W
+| EVT_LIND2_TN_LB_RFS_0
+|-
+| Lindblum/Theater Avenue
+| 1314
+| FBG_N11_LDBM_MAP917_LB_HIG_W
+| EVT_LIND2_TN_LB_HIG_0
+|-
+| Lindblum/Town Walls
+| 1315
+| FBG_N11_LDBM_MAP917A_LB_OMG_W
+| EVT_LIND2_TN_LB_OMG_W
+|-
+| Lindblum Castle/Royal Chamber
+| 1350
+| FBG_N11_LDBM_MAP186_LB_CFR_0
+| EVT_LIND2_CS_LB_CFR_0
+|-
+| Lindblum Castle/Lift
+| 1351
+| FBG_N11_LDBM_MAP184_LB_LPF_0
+| EVT_LIND2_CS_LB_LPF_0
+|-
+| Lindblum Castle/Dragon's Gate
+| 1352
+| FBG_N11_LDBM_MAP198_LB_EXB_0
+| EVT_LIND2_CS_LB_EXB_0
+|-
+| Lindblum Castle/Base Level
+| 1353
+| FBG_N11_LDBM_MAP199_LB_LLP_0
+| EVT_LIND2_CS_LB_LLP_0
+|-
+| Lindblum Castle/Harbor
+| 1354
+| FBG_N11_LDBM_MAP201_LB_POT_0
+| EVT_LIND2_CS_LB_POT_0
+|-
+| Lindblum Castle/Serpent's Gate
+| 1355
+| FBG_N11_LDBM_MAP200_LB_PLA_0
+| EVT_LIND2_CS_LB_PLA_0
+|-
+| Lindblum Castle/Event
+| 1356
+| FBG_N11_LDBM_MAP186_LB_CFR_0
+| EVT_LIND2_CS_LB_TSP_0
+|-
+| Lindblum Castle/Hangar
+| 1357
+| FBG_N11_LDBM_MAP203_LB_HNG_0
+| EVT_LIND2_CS_LB_HNG_0
+|-
+| Lindblum Castle/Factory
+| 1358
+| FBG_N11_LDBM_MAP197_LB_SHB_0
+| EVT_LIND2_CS_LB_SHB_0
+|-
+| Lindblum Castle/Castle Bridge
+| 1359
+| FBG_N11_LDBM_MAP196_LB_BRG_0
+| EVT_LIND2_CS_LB_BRG_0
+|-
+| Lindblum Castle/Castle Station
+| 1360
+| FBG_N11_LDBM_MAP195_LB_CTM_0
+| EVT_LIND2_CS_LB_CTM_0
+|-
+| Lindblum Castle/Guest Room
+| 1361
+| FBG_N11_LDBM_MAP194_LB_GRM_0
+| EVT_LIND2_CS_LB_GRM_0
+|-
+| Lindblum Castle/Hallway
+| 1362
+| FBG_N11_LDBM_MAP193_LB_MHW_0
+| EVT_LIND2_CS_LB_MHW_0
+|-
+| Lindblum Castle/Hallway
+| 1363
+| FBG_N11_LDBM_MAP192_LB_HAL_0
+| EVT_LIND2_CS_LB_HAL_0
+|-
+| Lindblum Castle/Airship Dock
+| 1364
+| FBG_N11_LDBM_MAP191A_LB_ASD_1
+| EVT_LIND2_CS_LB_ASD_1
+|-
+| Lindblum Castle/Telescope
+| 1365
+| FBG_N11_LDBM_MAP190_LB_OBS_0
+| EVT_LIND2_CS_LB_OBS_0
+|-
+| Lindblum Castle/Machine Room
+| 1366
+| FBG_N11_LDBM_MAP189_LB_LPR_0
+| EVT_LIND2_CS_LB_LPR_0
+|-
+| Lindblum Castle/Hallway
+| 1367
+| FBG_N11_LDBM_MAP188_LB_UHW_0
+| EVT_LIND2_CS_LB_UHW_0
+|-
+| Lindblum Castle/Conference Room
+| 1368
+| FBG_N11_LDBM_MAP187_LB_MET_0
+| EVT_LIND2_CS_LB_MET_0
+|-
+| Lindblum Castle/Hall
+| 1369
+| FBG_N11_LDBM_MAP185_LB_HFC_0
+| EVT_LIND2_CS_LB_HFC_0
+|-
+| Lindblum Castle/Lift
+| 1370
+| FBG_N11_LDBM_MAP183_LB_LFT_0
+| EVT_LIND2_CS_LB_LFT_0
+|-
+| Fossil Roo/Cavern
+| 1400
+| FBG_N27_FSLR_MAP470_FR_MV1_0
+| EVT_FOSSIL_FR_MV1_0
+|-
+| Fossil Roo/Cavern
+| 1401
+| FBG_N27_FSLR_MAP470A_FR_MV2_0
+| EVT_FOSSIL_FR_MV2_0
+|-
+| Fossil Roo/Cavern
+| 1402
+| FBG_N27_FSLR_MAP470B_FR_MV3_0
+| EVT_FOSSIL_FR_MV3_0
+|-
+| Fossil Roo/Cavern
+| 1403
+| FBG_N27_FSLR_MAP470C_FR_MV4_0
+| EVT_FOSSIL_FR_MV4_0
+|-
+| Fossil Roo/Cavern
+| 1404
+| FBG_N27_FSLR_MAP470D_FR_MV5_0
+| EVT_FOSSIL_FR_MV5_0
+|-
+| Fossil Roo/Nest
+| 1405
+| FBG_N27_FSLR_MAP468_FR_SL1_0
+| EVT_FOSSIL_FR_SL1_0
+|-
+| Fossil Roo/Nest
+| 1406
+| FBG_N27_FSLR_MAP468A_FR_SL2_0
+| EVT_FOSSIL_FR_SL2_0
+|-
+| Fossil Roo/Nest
+| 1407
+| FBG_N27_FSLR_MAP468B_FR_SL3_0
+| EVT_FOSSIL_FR_SL3_0
+|-
+| Fossil Roo/Nest
+| 1408
+| FBG_N27_FSLR_MAP468C_FR_SL4_0
+| EVT_FOSSIL_FR_SL4_0
+|-
+| Fossil Roo/Nest
+| 1409
+| FBG_N27_FSLR_MAP468D_FR_SL5_0
+| EVT_FOSSIL_FR_SL5_0
+|-
+| Fossil Roo/Nest
+| 1410
+| FBG_N27_FSLR_MAP468E_FR_SM1_0
+| EVT_FOSSIL_FR_SM1_0
+|-
+| Fossil Roo/Nest
+| 1411
+| FBG_N27_FSLR_MAP469_FR_SR1_0
+| EVT_FOSSIL_FR_SR1_0
+|-
+| Fossil Roo/Nest
+| 1412
+| FBG_N27_FSLR_MAP469A_FR_SR2_0
+| EVT_FOSSIL_FR_SR2_0
+|-
+| Fossil Roo/Nest
+| 1413
+| FBG_N27_FSLR_MAP469B_FR_SR3_0
+| EVT_FOSSIL_FR_SR3_0
+|-
+| Fossil Roo/Nest
+| 1414
+| FBG_N27_FSLR_MAP469C_FR_SR4_0
+| EVT_FOSSIL_FR_SR4_0
+|-
+| Fossil Roo/Nest
+| 1415
+| FBG_N27_FSLR_MAP469D_FR_SR5_0
+| EVT_FOSSIL_FR_SR5_0
+|-
+| Fossil Roo/Nest
+| 1416
+| FBG_N27_FSLR_MAP469E_FR_SR6_0
+| EVT_FOSSIL_FR_SR6_0
+|-
+| Fossil Roo/Nest
+| 1417
+| FBG_N27_FSLR_MAP469F_FR_SR7_0
+| EVT_FOSSIL_FR_SR7_0
+|-
+| Fossil Roo/Cavern
+| 1418
+| FBG_N27_FSLR_MAP471_FR_DN1_0
+| EVT_FOSSIL_FR_DN1_0
+|-
+| Fossil Roo/Cavern
+| 1419
+| FBG_N27_FSLR_MAP472_FR_DN2_0
+| EVT_FOSSIL_FR_DN2_0
+|-
+| Fossil Roo/Cavern
+| 1420
+| FBG_N27_FSLR_MAP473_FR_DN3_0
+| EVT_FOSSIL_FR_DN3_0
+|-
+| Fossil Roo/Mining Site
+| 1421
+| FBG_N27_FSLR_MAP474_FR_DN4_0
+| EVT_FOSSIL_FR_DN4_0
+|-
+| Fossil Roo/Entrance
+| 1422
+| FBG_N27_FSLR_MAP465_FR_ENT_0
+| EVT_FOSSIL_FR_ENT_0
+|-
+| Fossil Roo/Passage
+| 1423
+| FBG_N27_FSLR_MAP466_FR_TRP_0
+| EVT_FOSSIL_FR_TRP_0
+|-
+| Fossil Roo/Passage
+| 1424
+| FBG_N27_FSLR_MAP467_FR_SBW_0
+| EVT_FOSSIL_FR_SBW_0
+|-
+| Fossil Roo/Exit
+| 1425
+| FBG_N27_FSLR_MAP475_FR_EXT_0
+| EVT_FOSSIL_FR_EXT_0
+|-
+| Mage Village/Entrance
+| 1450
+| FBG_N30_BMVL_MAP532_BV_ENT_0
+| EVT_MAGE_BV_ENT_0
+|-
+| Mage Village/Pond
+| 1451
+| FBG_N30_BMVL_MAP533_BV_ABR_0
+| EVT_MAGE_BV_ABR_0
+|-
+| Mage Village/Cemetery
+| 1452
+| FBG_N30_BMVL_MAP534_BV_GVY_0
+| EVT_MAGE_BV_GVY_0
+|-
+| Mage Village/Cemetery
+| 1453
+| FBG_N30_BMVL_MAP534A_BV_GVY_1
+| EVT_MAGE_BV_GVY_1
+|-
+| Mage Village/Inn
+| 1454
+| FBG_N30_BMVL_MAP539_BV_INN_0
+| EVT_MAGE_BV_INN_0
+|-
+| Mage Village/Synthesis
+| 1455
+| FBG_N30_BMVL_MAP541_BV_ITS_0
+| EVT_MAGE_BV_ITS_0
+|-
+| Mage Village/Weapon Shop
+| 1456
+| FBG_N30_BMVL_MAP538_BV_WPN_0
+| EVT_MAGE_BV_WPN_0
+|-
+| Mage Village/Rooftop
+| 1457
+| FBG_N30_BMVL_MAP536_BV_ORT_0
+| EVT_MAGE_BV_ORT_0
+|-
+| Mage Village/Water Mil
+| 1458
+| FBG_N30_BMVL_MAP535_BV_CSK_0
+| EVT_MAGE_BV_CSK_0
+|-
+| Mage Village/Water Mil
+| 1459
+| FBG_N30_BMVL_MAP542_BV_CSI_0
+| EVT_MAGE_BV_CSI_0
+|-
+| Mage Village/Item Shop
+| 1460
+| FBG_N30_BMVL_MAP540_BV_ITM_0
+| EVT_MAGE_BV_ITM_0
+|-
+| Mage Village/Event
+| 1461
+| FBG_N30_BMVL_MAP531A_BV_ZTN_0
+| EVT_MAGE_BV_ZDN_0
+|-
+| Mage Village/Event
+| 1462
+| FBG_N30_BMVL_MAP537_BV_EVE_0
+| EVT_MAGE_BV_EVE_0
+|-
+| Dead Forest/Grove
+| 1463
+| FBG_N30_BMVL_MAP530_BV_FR1_0
+| EVT_MAGE_BV_FR1_0
+|-
+| Dead Forest/Dead End
+| 1464
+| FBG_N30_BMVL_MAP531_BV_FR2_0
+| EVT_MAGE_BV_FR2_0
+|-
+| Conde Petie/Entrance
+| 1500
+| FBG_N28_CDPT_MAP480_CP_ENT_0
+| EVT_PATA_T_CP_ENT_0
+|-
+| Conde Petie/Corridor
+| 1501
+| FBG_N28_CDPT_MAP481_CP_GL1_0
+| EVT_PATA_T_CP_GL1_0
+|-
+| Conde Petie/Corridor
+| 1502
+| FBG_N28_CDPT_MAP482_CP_GL2_0
+| EVT_PATA_T_CP_GL2_0
+|-
+| Conde Petie/Weapon Stall
+| 1503
+| FBG_N28_CDPT_MAP483_CP_STR_0
+| EVT_PATA_T_CP_STR_0
+|-
+| Conde Petie/Exit
+| 1504
+| FBG_N28_CDPT_MAP484_CP_EXT_0
+| EVT_PATA_T_CP_EXT_0
+|-
+| Conde Petie/Shrine
+| 1505
+| FBG_N28_CDPT_MAP485_CP_SHN_0
+| EVT_PATA_T_CP_SHN_0
+|-
+| Conde Petie/Event
+| 1506
+| FBG_N28_CDPT_MAP486_CP_ALT_0
+| EVT_PATA_T_CP_ALT_0
+|-
+| Conde Petie/Pathway
+| 1507
+| FBG_N28_CDPT_MAP487_CP_STP_0
+| EVT_PATA_T_CP_STP_0
+|-
+| Conde Petie/Inn
+| 1508
+| FBG_N28_CDPT_MAP488_CP_ROM_0
+| EVT_PATA_T_CP_ROM_0
+|-
+| Conde Petie/Item Shop
+| 1509
+| FBG_N28_CDPT_MAP489_CP_TOL_0
+| EVT_PATA_T_CP_TOL_0
+|-
+| Mountain Path/Trail
+| 1550
+| FBG_N29_CPMP_MAP510_CM_MP0_0
+| EVT_PATA_M_CM_MP0_0
+|-
+| Mountain Path/Trail
+| 1551
+| FBG_N29_CPMP_MAP511_CM_MP1_0
+| EVT_PATA_M_CM_MP1_0
+|-
+| Mountain Path/Trail
+| 1552
+| FBG_N29_CPMP_MAP512_CM_MP2_0
+| EVT_PATA_M_CM_MP2_0
+|-
+| Mountain Path/Roots
+| 1553
+| FBG_N29_CPMP_MAP513_CM_MP3_0
+| EVT_PATA_M_CM_MP3_0
+|-
+| Mountain Path/Roots
+| 1554
+| FBG_N29_CPMP_MAP514_CM_MP4_0
+| EVT_PATA_M_CM_MP4_0
+|-
+| Mountain Path/Roots
+| 1555
+| FBG_N29_CPMP_MAP515_CM_MP5_0
+| EVT_PATA_M_CM_MP5_0
+|-
+| Mountain Path/Roots
+| 1556
+| FBG_N29_CPMP_MAP516_CM_MP6_0
+| EVT_PATA_M_CM_MP6_0
+|-
+| Mountain Path/Roots
+| 1557
+| FBG_N29_CPMP_MAP517_CM_MP7_0
+| EVT_PATA_M_CM_MP7_0
+|-
+| Madain Sari/Entrance
+| 1600
+| FBG_N34_MDSR_MAP570_MS_ENT_0
+| EVT_SARI1_MS_ENT_0
+|-
+| Madain Sari/Open Area
+| 1601
+| FBG_N34_MDSR_MAP571_MS_FNT_0
+| EVT_SARI1_MS_FNT_0
+|-
+| Madain Sari/Path
+| 1602
+| FBG_N34_MDSR_MAP572_MS_EKH_0
+| EVT_SARI1_MS_EKH_0
+|-
+| Madain Sari/Path
+| 1603
+| FBG_N34_MDSR_MAP573_MS_PMR_0
+| EVT_SARI1_MS_PMR_0
+|-
+| Madain Sari/Eidolon Wall
+| 1604
+| FBG_N34_MDSR_MAP576_MS_MRR_0
+| EVT_SARI1_MS_MRR_0
+|-
+| Madain Sari/Eidolon Wall
+| 1605
+| FBG_N34_MDSR_MAP577_MS_MRR_2
+| EVT_SARI1_MS_MRR_2
+|-
+| Madain Sari/Resting Room
+| 1606
+| FBG_N34_MDSR_MAP578_MS_EKI_0
+| EVT_SARI1_MS_EIK_0
+|-
+| Madain Sari/Kitchen
+| 1607
+| FBG_N34_MDSR_MAP579_MS_KTN_0
+| EVT_SARI1_MS_KTN_0
+|-
+| Madain Sari/Secret Room
+| 1608
+| FBG_N34_MDSR_MAP580_MS_SCR_0
+| EVT_SARI1_MS_SCR_0
+|-
+| Madain Sari/Cove
+| 1609
+| FBG_N34_MDSR_MAP574_MS_SSD_0
+| EVT_SARI1_MS_SSD_0
+|-
+| Madain Sari/Cove
+| 1610
+| FBG_N34_MDSR_MAP575_MS_SSD_1
+| EVT_SARI1_MS_SSD_1
+|-
+| Iifa Tree/Outer Seal
+| 1650
+| FBG_N31_IFTR_MAP550A_IF_ENT_1
+| EVT_EVA1_IF_ENT_0
+|-
+| Iifa Tree/Tree Roots
+| 1651
+| FBG_N31_IFTR_MAP551A_IF_PUG_1
+| EVT_EVA1_IF_PUG_0
+|-
+| Iifa Tree/Roots
+| 1652
+| FBG_N31_IFTR_MAP552A_IF_BAS_1
+| EVT_EVA1_IF_BAS_0
+|-
+| Iifa Tree/Tree Roots
+| 1653
+| FBG_N31_IFTR_MAP553_IF_BAS_2
+| EVT_EVA1_IF_BAS_2
+|-
+| Iifa Tree/Tree Trunk
+| 1654
+| FBG_N31_IFTR_MAP555_IF_MKJ_0
+| EVT_EVA1_IF_MKJ_0
+|-
+| Iifa Tree/Tree Path
+| 1655
+| FBG_N31_IFTR_MAP556_IF_PTS_0
+| EVT_EVA1_IF_PTS_0
+|-
+| Iifa Tree/Eidolon Moun
+| 1656
+| FBG_N31_IFTR_MAP556A_IF_PTS_1
+| EVT_EVA1_IF_PTS_1
+|-
+| Iifa Tree/Tree Roots
+| 1657
+| FBG_N31_IFTR_MAP557_IF_GGT_0
+| EVT_EVA1_IF_GGT_0
+|-
+| Iifa Tree/Silver Drago
+| 1658
+| FBG_N31_IFTR_MAP558_IF_MSD_0
+| EVT_EVA1_IF_MSD_0
+|-
+| Iifa Tree/Seashore
+| 1659
+| FBG_N31_IFTR_MAP559_IF_CST_0
+| EVT_EVA1_IF_CST_0
+|-
+| Brahne's Fleet/Event
+| 1660
+| FBG_N49_BRNF_MAPV11_BF_FLS_0
+| EVT_EVA1_BF_FLS_0
+|-
+| Brahne's Fleet/Event
+| 1661
+| FBG_N49_BRNF_MAPV12_BF_DCK_0
+| EVT_EVA1_BF_DCK_0
+|-
+| Brahne's Fleet/Event
+| 1662
+| FBG_N49_BRNF_MAPV13_BF_DCK_1
+| EVT_EVA1_BF_DCK_1
+|-
+| Iifa Tree/Tree Trunk
+| 1663
+| FBG_N31_IFTR_MAP555A_IF_MKJ_1
+| EVT_EVA1_IF_MKJ_1
+|-
+| Iifa Tree/Hollow Roots
+| 1750
+| FBG_N32_IFUG_MAP566_IU_EVE_0
+| EVT_EVA2_IU_EVE_0
+|-
+| Iifa Tree/Inner Roots
+| 1751
+| FBG_N32_IFUG_MAP565_IU_EUG_0
+| EVT_EVA2_IU_EUG_0
+|-
+| Iifa Tree/Inner Roots
+| 1752
+| FBG_N32_IFUG_MAP565A_IU_EUG_1
+| EVT_EVA2_IU_EUG_1
+|-
+| Iifa Tree/Inner Roots
+| 1753
+| FBG_N32_IFUG_MAP565B_IU_EUG_2
+| EVT_EVA2_IU_EUG_2
+|-
+| Iifa Tree/Leaves
+| 1754
+| FBG_N32_IFUG_MAP567_IU_ELV_0
+| EVT_EVA2_IU_ELV_0
+|-
+| Iifa Tree/Bottom
+| 1755
+| FBG_N32_IFUG_MAP568_IU_SDV_0
+| EVT_EVA2_IU_SDV_0
+|-
+| Iifa Tree/Bottom
+| 1756
+| FBG_N32_IFUG_MAP569_IU_SDV_1
+| EVT_EVA2_IU_SDV_1
+|-
+| Iifa Tree/Outer Seal
+| 1757
+| FBG_N31_IFTR_MAP550_IF_ENT_0
+| EVT_EVA2_IF_ENT_1
+|-
+| Iifa Tree/Tree Roots
+| 1758
+| FBG_N31_IFTR_MAP551_IF_PUG_0
+| EVT_EVA2_IF_PUG_1
+|-
+| Iifa Tree/Roots
+| 1759
+| FBG_N31_IFTR_MAP552_IF_BAS_0
+| EVT_EVA2_IF_BAS_1
+|-
+| Alexandria Castle/Tomb
+| 1800
+| FBG_N02_ALXC_MAP873_AC_BRG_0
+| EVT_ALEX3_AC_OHAKA
+|-
+| Quan's/Cave
+| 1950
+| FBG_N23_QUNH_MAP443_QH_CAV_0
+| EVT_KUWAN_QH_CAV_0
+|-
+| Quan's/Cave
+| 1951
+| FBG_N23_QUNH_MAP441_QH_HUH_0
+| EVT_KUWAN_QH_HUH_0
+|-
+| Quan's/Cave
+| 1952
+| FBG_N23_QUNH_MAP440_QH_HUR_0
+| EVT_KUWAN_QH_HUR_0
+|-
+| Quan's/Fishing Area
+| 1953
+| FBG_N23_QUNH_MAP442_QH_LNI_0
+| EVT_KUWAN_QH_LNI_0
+|-
+| South Gate/Bridge
+| 808
+| FBG_N16_STGT_MAP352A_SG_ALX_5
+| EVT_GATE_S_SG_ALX_5
+|-
+| South Gate/Treno Arch
+| 853
+| FBG_N25_NTGT_MAP452A_NG_TRA_1
+| EVT_GATE_N_NG_TRA_1
+|-
+| South Gate/Bohden Arch
+| 854
+| FBG_N25_NTGT_MAP453A_NG_BDA_1
+| EVT_GATE_N_NG_BDA_1
+|-
+| North Gate/Burmecia Arch
+| 855
+| FBG_N25_NTGT_MAP451A_NG_BMA_1
+| EVT_GATE_N_NG_BMA_1
+|-
+| North Gate/Melda Arch
+| 856
+| FBG_N25_NTGT_MAP450A_NG_MDA_1
+| EVT_GATE_N_NG_MDA_1
+|-
+| Alexandria Castle/Queen's Chamber
+| 1801
+| FBG_N02_ALXC_MAP858_AC_QRM_0
+| EVT_ALEX3_AC_QUEEN
+|-
+| Alexandria Castle/Garnet's Room
+| 1802
+| FBG_N02_ALXC_MAP861_AC_DGR_0
+| EVT_ALEX3_AC_PRINCESS
+|-
+| Alexandria Castle/Guardhouse
+| 1803
+| FBG_N02_ALXC_MAP042_AC_GDR_0
+| EVT_ALEX3_AC_GUARD
+|-
+//| Unknown 1805
+| 1805
+| FBG_N02_ALXC_MAP038_AC_AST_0
+| EVT_ALEX3_AC_SEAT_N
+|-
+| Alexandria Castle/Hallway
+| 1806
+| FBG_N02_ALXC_MAP041A_AC_H2F_1
+| EVT_ALEX3_AC_H2F
+|-
+| Alexandria Castle/Hallway
+| 1807
+| FBG_N02_ALXC_MAP046_AC_FTI_0
+| EVT_ALEX3_AC_ENT_2F
+|-
+| Alexandria Castle/Library
+| 1808
+| FBG_N02_ALXC_MAP045_AC_LBR_0
+| EVT_ALEX3_AC_LIB
+|-
+| Alexandria Castle/Guest Room
+| 1809
+| FBG_N02_ALXC_MAP043_AC_PTR_0
+| EVT_ALEX3_AC_PARTY
+|-
+| Alexandria Castle/Kitchen
+| 1810
+| FBG_N02_ALXC_MAP044_AC_KTN_0
+| EVT_ALEX3_AC_KITCHEN
+|-
+| Alexandria Castle/Courtyard
+| 1811
+| FBG_N02_ALXC_MAP852_AC_FGO_A
+| EVT_ALEX3_AC_OUT_E
+|-
+| Alexandria Castle/Courtyard
+| 1812
+| FBG_N02_ALXC_MAP853_AC_GTO_A
+| EVT_ALEX3_AC_OUT_C
+|-
+| Alexandria Castle/Courtyard
+| 1813
+| FBG_N02_ALXC_MAP855_AC_LTW_A
+| EVT_ALEX3_AC_OUT_L
+|-
+| Alexandria Castle/Courtyard
+| 1814
+| FBG_N02_ALXC_MAP854_AC_RTW_A
+| EVT_ALEX3_AC_OUT_R
+|-
+| Alexandria Castle/Courtyard
+| 1815
+| FBG_N02_ALXC_MAP853_AC_GTO_A
+| EVT_ALEX3_AC_OUT_C2
+|-
+| Alexandria Castle/Courtyard
+| 1816
+| FBG_N02_ALXC_MAP885A_AC_GTO_B
+| EVT_ALEX3_AC_OUT_C9
+|-
+| Alexandria Castle/Neptune
+| 1817
+| FBG_N02_ALXC_MAP874_AC_ATP_0
+| EVT_ALEX3_AC_PORT_A
+|-
+| Alexandria Castle/Neptune
+| 1818
+| FBG_N02_ALXC_MAP875_AC_BTP_0
+| EVT_ALEX3_AC_PORT_B
+|-
+| Alexandria Castle/Port
+| 1819
+| FBG_N02_ALXC_MAP877_AC_POT_1
+| EVT_ALEX3_AC_PORT_C0
+|-
+| Alexandria Castle/West Tower
+| 1820
+| FBG_N02_ALXC_MAP061A_AC_LTH_0
+| EVT_ALEX3_AC_TOWER_L1
+|-
+| Alexandria Castle/Interior
+| 1821
+| FBG_N02_ALXC_MAP860_AC_RYH_0
+| EVT_ALEX3_AC_R_HALL
+|-
+| Alexandria Castle/Library
+| 1822
+| FBG_N02_ALXC_MAP045A_AC_LBR_1
+| EVT_ALEX3_AC_LIB_2
+|-
+| Alexandria Castle/Hallway
+| 1823
+| FBG_N02_ALXC_MAP040_AC_H3F_0
+| EVT_ALEX3_AC_H2F_2
+|-
+| Alexandria Castle/Public Seats
+| 1824
+| FBG_N02_ALXC_MAP038B_AC_AST_2
+| EVT_ALEX3_AC_SWD_BTL
+|-
+| Alexandria/Main Street
+| 1850
+| FBG_N01_ALXT_MAP820_AT_MSA_A
+| EVT_ALEX3_AT_STREET_A
+|-
+| Alexandria/Main Street
+| 1851
+| FBG_N01_ALXT_MAP821_AT_MSB_A
+| EVT_ALEX3_AT_STREET_B
+|-
+| Alexandria/Main Street
+| 1852
+| FBG_N01_ALXT_MAP822_AT_MSC_A
+| EVT_ALEX3_AT_STREET_C
+|-
+| Alexandria/Square
+| 1853
+| FBG_N01_ALXT_MAP823_AT_CNT_A
+| EVT_ALEX3_AT_CENTER
+|-
+| Alexandria/Alley
+| 1854
+| FBG_N01_ALXT_MAP824_AT_BST_A
+| EVT_ALEX3_AT_BACK_STR
+|-
+| Alexandria/By the Steeple
+| 1855
+| FBG_N01_ALXT_MAP825_AT_TSS_A
+| EVT_ALEX3_AT_TSS
+|-
+| Alexandria/Main Street
+| 1856
+| FBG_N01_ALXT_MAP826_AT_GAT_A
+| EVT_ALEX3_AT_GATE
+|-
+| Alexandria/Item Shop
+| 1857
+| FBG_N01_ALXT_MAP032_AT_ITM_0
+| EVT_ALEX3_AT_ITEM
+|-
+| Alexandria/Weapon Shop
+| 1858
+| FBG_N01_ALXT_MAP031_AT_WPN_0
+| EVT_ALEX3_AT_WEAPON
+|-
+| Alexandria/Synthesist
+| 1859
+| FBG_N01_ALXT_MAP033_AT_MGC_0
+| EVT_ALEX3_AT_MAGIC
+|-
+| Alexandria/Inn
+| 1860
+| FBG_N01_ALXT_MAP028_AT_INN_0
+| EVT_ALEX3_AT_INN
+|-
+| Alexandria/Pub
+| 1861
+| FBG_N01_ALXT_MAP027_AT_SLN_0
+| EVT_ALEX3_AT_PUB
+|-
+| Alexandria/Residence
+| 1862
+| FBG_N01_ALXT_MAP030_AT_HOM_0
+| EVT_ALEX3_AT_HOUSE_1
+|-
+| Alexandria/Residence
+| 1863
+| FBG_N01_ALXT_MAP029A_AT_HOM_A
+| EVT_ALEX3_AT_HOUSE_2
+|-
+| Alexandria/Mini-Theater
+| 1864
+| FBG_N01_ALXT_MAP029_AT_STH_0
+| EVT_ALEX3_AT_RUBY
+|-
+| Alexandria/Steeple
+| 1865
+| FBG_N01_ALXT_MAP827_AT_SIN_A
+| EVT_ALEX3_AT_SENTOU
+|-
+| Alexandria/Dock
+| 1866
+| FBG_N02_ALXC_MAP871_AC_TSP_0
+| EVT_ALEX3_AT_WHARF
+|-
+| Treno/Pub
+| 1900
+| FBG_N20_TRNO_MAP417_TR_BAR_0
+| EVT_TRENO2_TR_BAR_0
+|-
+| Treno/Bishop's House
+| 1901
+| FBG_N20_TRNO_MAP412_TR_BHE_0
+| EVT_TRENO2_TR_BHE_0
+|-
+| Treno/Synthesist
+| 1902
+| FBG_N20_TRNO_MAP413_TR_BHM_0
+| EVT_TRENO2_TR_BHM_0
+|-
+| Treno/Card Stadium
+| 1903
+| FBG_N20_TRNO_MAP406_TR_BTA_0
+| EVT_TRENO2_TR_BTA_0
+|-
+| Treno/Knight's House
+| 1904
+| FBG_N20_TRNO_MAP402_TR_EKH_0
+| EVT_TRENO2_TR_EKH_0
+|-
+| Treno/Walkway
+| 1905
+| FBG_N20_TRNO_MAP405A_TR_FBH_0
+| EVT_TRENO2_TR_FBH_0
+|-
+| Treno/King's House
+| 1906
+| FBG_N20_TRNO_MAP404_TR_FKH_0
+| EVT_TRENO2_TR_FKH_0
+|-
+| Treno/Queen's House
+| 1907
+| FBG_N20_TRNO_MAP402A_TR_FQH_0
+| EVT_TRENO2_TR_FQH_0
+|-
+| Treno/Gate
+| 1908
+| FBG_N20_TRNO_MAP400_TR_GAT_0
+| EVT_TRENO2_TR_GAT_0
+|-
+| Treno/Auction House
+| 1909
+| FBG_N20_TRNO_MAP409_TR_KHA_0
+| EVT_TRENO2_TR_KHA_0
+|-
+| Treno/Knight's House
+| 1910
+| FBG_N20_TRNO_MAP411_TR_KHM_0
+| EVT_TRENO2_TR_KHM_0
+|-
+| Treno/Queen's House
+| 1911
+| FBG_N20_TRNO_MAP410_TR_QHM_0
+| EVT_TRENO2_TR_QHM_0
+|-
+| Treno/Treno Slums
+| 1912
+| FBG_N20_TRNO_MAP401_TR_RES_0
+| EVT_TRENO2_TR_RES_0
+|-
+| Treno/Tot Residence
+| 1913
+| FBG_N20_TRNO_MAP414_TR_TMS_0
+| EVT_TRENO2_TR_TMS_0
+|-
+| Treno/Tot Residence
+| 1914
+| FBG_N20_TRNO_MAP415_TR_TOT_0
+| EVT_TRENO2_TR_TOT_0
+|-
+| Treno/Bishop's House
+| 1915
+| FBG_N20_TRNO_MAP405_TR_WBH_0
+| EVT_TRENO2_TR_WBH_0
+|-
+| Treno/Knight's House
+| 1916
+| FBG_N20_TRNO_MAP411_TR_KHM_0
+| EVT_TRENO2_TR_KHM_1
+|-
+| Hilda Garde 2/Deck
+| 2000
+| FBG_N52_HLG2_MAPV40_G2_DCK_0
+| EVT_ALEX4_AC_HILDA2_A
+|-
+| Alexandria Castle/Garnet's Room
+| 2001
+| FBG_N02_ALXC_MAP885B_AC_DGR_A
+| EVT_ALEX4_AC_PRINCESS
+|-
+| Alexandria Castle/Altar
+| 2002
+| FBG_N02_ALXC_MAP885_AC_ALT_1
+| EVT_ALEX4_AC_SAI_A
+|-
+| Alexandria Castle/Altar
+| 2003
+| FBG_N02_ALXC_MAP884_AC_ALT_0
+| EVT_ALEX4_AC_SAI_B
+|-
+| Alexandria Castle/Altar
+| 2004
+| FBG_N02_ALXC_MAP883_AC_ST3_0
+| EVT_ALEX4_AC_SAI_C
+|-
+| Alexandria Castle/Altar
+| 2005
+| FBG_N02_ALXC_MAP882_AC_ST2_0
+| EVT_ALEX4_AC_SAI_D
+|-
+| Alexandria Castle/Altar
+| 2006
+| FBG_N02_ALXC_MAP881_AC_ST1_0
+| EVT_ALEX4_AC_SAI_E
+|-
+| Alexandria Castle/Altar
+| 2007
+| FBG_N02_ALXC_MAP880_AC_CTP_0
+| EVT_ALEX4_AC_SAI_F
+|-
+| Alexandria Castle/Altar
+| 2008
+| FBG_N02_ALXC_MAP879_AC_STR_0
+| EVT_ALEX4_AC_SAI_G
+|-
+| Alexandria Castle/Throne
+| 2009
+| FBG_N02_ALXC_MAP853A_AC_RST_A
+| EVT_ALEX4_AC_SEAT_R
+|-
+| Alexandria/Main Street
+| 2050
+| FBG_N01_ALXT_MAP820A_AT_MSA_B
+| EVT_ALEX4_AT_STREET_A
+|-
+| Alexandria/Main Street
+| 2051
+| FBG_N01_ALXT_MAP821A_AT_MSB_B
+| EVT_ALEX4_AT_STREET_B
+|-
+| Alexandria/Main Street
+| 2052
+| FBG_N01_ALXT_MAP822A_AT_MSC_B
+| EVT_ALEX4_AT_STREET_C
+|-
+| Alexandria/Square
+| 2053
+| FBG_N01_ALXT_MAP823A_AT_CNT_B
+| EVT_ALEX4_AT_CENTER
+|-
+| Alexandria/Main Street
+| 2054
+| FBG_N01_ALXT_MAP826A_AT_GAT_B
+| EVT_ALEX4_AT_GATE
+|-
+| Invincible/Garland
+| 2055
+| FBG_N54_INVB_MAPV62A_IV_CTR_1
+| EVT_ALEX4_AT_IV_CTR_1
+|-
+| Lindblum/Hunter's Gate
+| 2100
+| FBG_N11_LDBM_MAP913_LB_GAT_W
+| EVT_LIND3_TN_LB_GAT_0
+|-
+| Lindblum/Business Station
+| 2101
+| FBG_N11_LDBM_MAP162_LB_MTM_0
+| EVT_LIND3_TN_LB_MTM_0
+|-
+| Lindblum/Main Street
+| 2102
+| FBG_N11_LDBM_MAP920_LB_MST_R
+| EVT_LIND3_TN_LB_MST_0
+|-
+| Lindblum/Inn
+| 2103
+| FBG_N11_LDBM_MAP160_LB_IN1_0
+| EVT_LIND3_TN_LB_IN1_0
+|-
+| Lindblum/Inn
+| 2104
+| FBG_N11_LDBM_MAP161_LB_IN2_0
+| EVT_LIND3_TN_LB_IN2_0
+|-
+| Lindblum/Shopping Area
+| 2105
+| FBG_N11_LDBM_MAP921_LB_BAZ_R
+| EVT_LIND3_TN_LB_BAZ_0
+|-
+| Lindblum/Residence
+| 2106
+| FBG_N11_LDBM_MAP924_LB_HUS_R
+| EVT_LIND3_TN_LB_HUS_0
+|-
+| Lindblum/Square
+| 2107
+| FBG_N11_LDBM_MAP922_LB_PLZ_R
+| EVT_LIND3_TN_LB_PLZ_0
+|-
+| Lindblum/Synthesist
+| 2108
+| FBG_N11_LDBM_MAP167_LB_ECH_0
+| EVT_LIND3_TN_LB_ECH_0
+|-
+| Lindblum/Weapon Shop
+| 2109
+| FBG_N11_LDBM_MAP925_LB_WPN_R
+| EVT_LIND3_TN_LB_WPN_0
+|-
+| Lindblum/Theater Station
+| 2110
+| FBG_N11_LDBM_MAP171_LB_STN_0
+| EVT_LIND3_TN_LB_STN_0
+|-
+| Lindblum/Studio
+| 2111
+| FBG_N11_LDBM_MAP172_LB_ATL_0
+| EVT_LIND3_TN_LB_ATL_0
+|-
+| Lindblum/Hideout
+| 2112
+| FBG_N11_LDBM_MAP173_LB_TTL_0
+| EVT_LIND3_TN_LB_TTL_0
+|-
+| Lindblum/Station Area
+| 2113
+| FBG_N11_LDBM_MAP926_LB_RFS_R
+| EVT_LIND3_TN_LB_RFS_0
+|-
+| Lindblum/Theater Avenue
+| 2114
+| FBG_N11_LDBM_MAP927_LB_HIG_R
+| EVT_LIND3_TN_LB_HIG_0
+|-
+| Lindblum Castle/Royal Chamber
+| 2150
+| FBG_N11_LDBM_MAP186_LB_CFR_0
+| EVT_LIND3_CS_LB_CFR_0
+|-
+| Lindblum Castle/Lift
+| 2151
+| FBG_N11_LDBM_MAP184_LB_LPF_0
+| EVT_LIND3_CS_LB_LPF_0
+|-
+| Lindblum Castle/Dragon's Gate
+| 2152
+| FBG_N11_LDBM_MAP198_LB_EXB_0
+| EVT_LIND3_CS_LB_EXB_0
+|-
+| Lindblum Castle/Base Level
+| 2153
+| FBG_N11_LDBM_MAP199_LB_LLP_0
+| EVT_LIND3_CS_LB_LLP_0
+|-
+| Lindblum Castle/Serpent's Gate
+| 2155
+| FBG_N11_LDBM_MAP200_LB_PLA_0
+| EVT_LIND3_CS_LB_PLA_0
+|-
+| Lindblum Castle/Hangar
+| 2157
+| FBG_N11_LDBM_MAP202_LB_SCT_0
+| EVT_LIND3_CS_LB_HNG_0
+|-
+| Lindblum Castle/Factory
+| 2158
+| FBG_N11_LDBM_MAP197_LB_SHB_0
+| EVT_LIND3_CS_LB_SHB_0
+|-
+| Lindblum Castle/Castle Bridge
+| 2159
+| FBG_N11_LDBM_MAP196_LB_BRG_0
+| EVT_LIND3_CS_LB_BRG_0
+|-
+| Lindblum Castle/Castle Station
+| 2160
+| FBG_N11_LDBM_MAP195_LB_CTM_0
+| EVT_LIND3_CS_LB_CTM_0
+|-
+| Lindblum Castle/Guest Room
+| 2161
+| FBG_N11_LDBM_MAP194_LB_GRM_0
+| EVT_LIND3_CS_LB_GRM_0
+|-
+| Lindblum Castle/Hallway
+| 2162
+| FBG_N11_LDBM_MAP193_LB_MHW_0
+| EVT_LIND3_CS_LB_MHW_0
+|-
+| Lindblum Castle/Hallway
+| 2163
+| FBG_N11_LDBM_MAP192_LB_HAL_0
+| EVT_LIND3_CS_LB_HAL_0
+|-
+| Lindblum Castle/Airship Dock
+| 2164
+| FBG_N11_LDBM_MAP191A_LB_ASD_1
+| EVT_LIND3_CS_LB_ASD_1
+|-
+| Lindblum Castle/Machine Room
+| 2167
+| FBG_N11_LDBM_MAP189_LB_LPR_0
+| EVT_LIND3_CS_LB_LPR_0
+|-
+| Lindblum Castle/Hallway
+| 2168
+| FBG_N11_LDBM_MAP188_LB_UHW_0
+| EVT_LIND3_CS_LB_UHW_0
+|-
+| Lindblum Castle/Conference Room
+| 2169
+| FBG_N11_LDBM_MAP187A_LB_MET_A
+| EVT_LIND3_CS_LB_MET_0
+|-
+| Lindblum Castle/Hall
+| 2170
+| FBG_N11_LDBM_MAP185_LB_HFC_0
+| EVT_LIND3_CS_LB_HFC_0
+|-
+| Lindblum Castle/Lift
+| 2171
+| FBG_N11_LDBM_MAP183_LB_LFT_0
+| EVT_LIND3_CS_LB_LFT_0
+|-
+| Lindblum Castle/Telescope
+| 2172
+| FBG_N11_LDBM_MAP918_LB_OBS_M
+| EVT_LIND3_CS_LB_OBS_M
+|-
+| Lindblum Castle/Harbor
+| 2173
+| FBG_N11_LDBM_MAP919_LB_PTM_M
+| EVT_LIND3_CS_LB_POT_M
+|-
+| Palace/Dungeon
+| 2200
+| FBG_N38_SDPL_MAP640_SP_RRO_0
+| EVT_SUNA_SP_RRO_0
+|-
+| Palace/Dungeon
+| 2201
+| FBG_N38_SDPL_MAP641_SP_RPW_0
+| EVT_SUNA_SP_RPW_0
+|-
+| Palace/Dungeon
+| 2202
+| FBG_N38_SDPL_MAP641A_SP_RPE_0
+| EVT_SUNA_SP_RPE_0
+|-
+| Palace/Rack
+| 2203
+| FBG_N38_SDPL_MAP642_SP_RRM_0
+| EVT_SUNA_SP_RRM_0
+|-
+| Palace/Odyssey
+| 2204
+| FBG_N38_SDPL_MAP642A_SP_RFG_0
+| EVT_SUNA_SP_RFG_0
+|-
+| Palace/Odyssey
+| 2205
+| FBG_N38_SDPL_MAP643_SP_RSW_0
+| EVT_SUNA_SP_RSW_0
+|-
+| Palace/Hallway
+| 2206
+| FBG_N38_SDPL_MAP644_SP_REX_0
+| EVT_SUNA_SP_REX_0
+|-
+| Palace/Hall
+| 2207
+| FBG_N38_SDPL_MAP645_SP_KPW_0
+| EVT_SUNA_SP_KPW_0
+|-
+| Palace/Hallway
+| 2208
+| FBG_N38_SDPL_MAP645A_SP_KDR_0
+| EVT_SUNA_SP_KDR_0
+|-
+| Palace/Sanctum
+| 2209
+| FBG_N38_SDPL_MAP646_SP_KKR_0
+| EVT_SUNA_SP_KKR_0
+|-
+| Palace/Dock
+| 2211
+| FBG_N38_SDPL_MAP647_SP_KDC_0
+| EVT_SUNA_SP_KDC_0
+|-
+| Palace/Entrance
+| 2212
+| FBG_N38_SDPL_MAP648_SP_KEX_0
+| EVT_SUNA_SP_KEX_0
+|-
+| Palace/Lobby
+| 2213
+| FBG_N38_SDPL_MAP650_SP_MP1_0
+| EVT_SUNA_SP_MP1_0
+|-
+| Palace/Light Chamber
+| 2214
+| FBG_N38_SDPL_MAP651_SP_MP2_0
+| EVT_SUNA_SP_MP2_0
+|-
+| Palace/Fire Chamber
+| 2215
+| FBG_N38_SDPL_MAP652_SP_MT1_0
+| EVT_SUNA_SP_MT1_0
+|-
+| Palace/Hallway
+| 2216
+| FBG_N38_SDPL_MAP653_SP_MP3_0
+| EVT_SUNA_SP_MP3_0
+|-
+| Palace/Stairwell
+| 2217
+| FBG_N38_SDPL_MAP654_SP_MHL_0
+| EVT_SUNA_SP_MHL_0
+|-
+| Palace/Library
+| 2220
+| FBG_N38_SDPL_MAP655_SP_MT2_0
+| EVT_SUNA_SP_MT2_0
+|-
+| Palace/Shadow Chamber
+| 2221
+| FBG_N38_SDPL_MAP656_SP_MT3_0
+| EVT_SUNA_SP_MT3_0
+|-
+| Palace/Top Level
+| 2222
+| FBG_N38_SDPL_MAP657_SP_MBS_0
+| EVT_SUNA_SP_MBS_0
+|-
+| Oeilvert/Outside
+| 2250
+| FBG_N39_UUVL_MAP660_UV_EXT_0
+| EVT_OEIL_UV_EXT_0
+|-
+| Oeilvert/Entrance
+| 2251
+| FBG_N39_UUVL_MAP661_UV_ENT_0
+| EVT_OEIL_UV_ENT_0
+|-
+| Oeilvert/Hall
+| 2252
+| FBG_N39_UUVL_MAP665_UV_PST_0
+| EVT_OEIL_UV_PST_0
+|-
+| Oeilvert/Planetarium
+| 2253
+| FBG_N39_UUVL_MAP666_UV_DP1_0
+| EVT_OEIL_UV_DP1_0
+|-
+| Oeilvert/Ship Display
+| 2254
+| FBG_N39_UUVL_MAP667_UV_DP2_0
+| EVT_OEIL_UV_DP2_0
+|-
+| Oeilvert/Stairwell
+| 2255
+| FBG_N39_UUVL_MAP670_UV_ELV_0
+| EVT_OEIL_UV_ELV_0
+|-
+| Oeilvert/Grand Hall
+| 2256
+| FBG_N39_UUVL_MAP668_UV_VSL_0
+| EVT_OEIL_UV_VSL_0
+|-
+| Oeilvert/Display
+| 2257
+| FBG_N39_UUVL_MAP668A_UV_VSL_1
+| EVT_OEIL_UV_VSL_1
+|-
+| Oeilvert/Narration
+| 2258
+| FBG_N39_UUVL_MAP669_UV_RFM_0
+| EVT_OEIL_UV_RFM_0
+|-
+| Oeilvert/Star Display
+| 2259
+| FBG_N39_UUVL_MAP671_UV_DEP_0
+| EVT_OEIL_UV_DEP_0
+|-
+| Oeilvert/Tombstone
+| 2260
+| FBG_N39_UUVL_MAP672_UV_FDP_0
+| EVT_OEIL_UV_FDP_0
+|-
+| Oeilvert/Bridge
+| 2261
+| FBG_N51_HLG1_MAPV30_G1_BRG_0
+| EVT_OEIL_G1_BRG_0
+|-
+| Esto Gaza/Terrace
+| 2300
+| FBG_N35_ESTG_MAP600_EG_EXT_0
+| EVT_EST_EG_EXT_0
+|-
+| Esto Gaza/Altar
+| 2301
+| FBG_N35_ESTG_MAP602_EG_RM1_0
+| EVT_EST_EG_RM1_0
+|-
+| Esto Gaza/Altar
+| 2302
+| FBG_N35_ESTG_MAP602_EG_RM1_0
+| EVT_EST_EG_RM1_1
+|-
+| Esto Gaza/Shop
+| 2303
+| FBG_N35_ESTG_MAP603_EG_RM2_0
+| EVT_EST_EG_RM2_0
+|-
+| Esto Gaza/Terrace
+| 2304
+| FBG_N35_ESTG_MAP605_EG_OBS_0
+| EVT_EST_EG_OBS_0
+|-
+| Esto Gaza/Path
+| 2305
+| FBG_N35_ESTG_MAP607_EG_EGV_0
+| EVT_EST_EG_EGV_0
+|-
+| Gulug/Interior
+| 2350
+| FBG_N36_GLGV_MAP790_GV_WHL_0
+| EVT_GULUGU_GV_WHL_0
+|-
+| Gulug/Well
+| 2351
+| FBG_N36_GLGV_MAP791_GV_IDO_0
+| EVT_GULUGU_GV_IDO_0
+|-
+| Gulug/Room
+| 2352
+| FBG_N36_GLGV_MAP792_GV_RM1_0
+| EVT_GULUGU_GV_RM1_0
+|-
+| Gulug/Room
+| 2353
+| FBG_N36_GLGV_MAP793_GV_RM2_0
+| EVT_GULUGU_GV_RM2_0
+|-
+| Gulug/Room
+| 2354
+| FBG_N36_GLGV_MAP794_GV_RM3_0
+| EVT_GULUGU_GV_RM3_0
+|-
+| Gulug/Room
+| 2355
+| FBG_N36_GLGV_MAP795_GV_RM4_0
+| EVT_GULUGU_GV_RM4_0
+|-
+| Gulug/Room
+| 2356
+| FBG_N36_GLGV_MAP796_GV_ATK_0
+| EVT_GULUGU_GV_ATK_0
+|-
+| Gulug/Room
+| 2357
+| FBG_N36_GLGV_MAP797_GV_HLD_0
+| EVT_GULUGU_GV_HLD_0
+|-
+| Gulug/Path
+| 2358
+| FBG_N36_GLGV_MAP798_GV_PW1_0
+| EVT_GULUGU_GV_PW1_0
+|-
+| Gulug/Path
+| 2359
+| FBG_N36_GLGV_MAP799_GV_PW2_0
+| EVT_GULUGU_GV_PW2_0
+|-
+| Gulug/Path
+| 2360
+| FBG_N36_GLGV_MAP800_GV_PW3_0
+| EVT_GULUGU_GV_PW3_0
+|-
+| Gulug/Well
+| 2361
+| FBG_N36_GLGV_MAP801_GV_TIN_0
+| EVT_GULUGU_GV_TIN_0
+|-
+| Gulug/Path
+| 2362
+| FBG_N36_GLGV_MAP802_GV_MGS_0
+| EVT_GULUGU_GV_MGS_0
+|-
+| Gulug/Path
+| 2363
+| FBG_N36_GLGV_MAP803_GV_PW4_0
+| EVT_GULUGU_GV_PW4_0
+|-
+| Gulug/Extraction Site
+| 2364
+| FBG_N36_GLGV_MAP804_GV_MG1_0
+| EVT_GULUGU_GV_MG1_0
+|-
+| Gulug/Extraction Site
+| 2365
+| FBG_N36_GLGV_MAP805_GV_MG2_0
+| EVT_GULUGU_GV_MG2_0
+|-
+| Alexandria Castle/Neptune
+| 2400
+| FBG_N02_ALXC_MAP874_AC_ATP_0
+| EVT_ALEX5_AC_PORT_A
+|-
+| Alexandria Castle/Neptune
+| 2401
+| FBG_N02_ALXC_MAP875_AC_BTP_0
+| EVT_ALEX5_AC_PORT_B
+|-
+| Alexandria Castle/Port
+| 2402
+| FBG_N02_ALXC_MAP877_AC_POT_1
+| EVT_ALEX5_AC_PORT_C0
+|-
+| Alexandria Castle/Port
+| 2403
+| FBG_N02_ALXC_MAP876_AC_POT_0
+| EVT_ALEX5_AC_PORT_C1
+|-
+| Alexandria Castle/Courtyard
+| 2404
+| FBG_N02_ALXC_MAP888_AC_GTO_W
+| EVT_ALEX5_AC_OUT_C
+|-
+| Alexandria Castle/Courtyard
+| 2405
+| FBG_N02_ALXC_MAP889_AC_LTW_W
+| EVT_ALEX5_AC_OUT_L
+|-
+| Alexandria Castle/Courtyard
+| 2406
+| FBG_N02_ALXC_MAP890_AC_LTH_W
+| EVT_ALEX5_AC_TOWER_L1
+|-
+| Alexandria/Main Street
+| 2450
+| FBG_N01_ALXT_MAP830_AT_MSA_W
+| EVT_ALEX5_AT_STREET_A
+|-
+| Alexandria/Main Street
+| 2451
+| FBG_N01_ALXT_MAP832_AT_MSC_W
+| EVT_ALEX5_AT_STREET_C
+|-
+| Alexandria/Square
+| 2452
+| FBG_N01_ALXT_MAP833_AT_CNT_W
+| EVT_ALEX5_AT_CENTER
+|-
+| Alexandria/Alley
+| 2453
+| FBG_N01_ALXT_MAP834_AT_BST_W
+| EVT_ALEX5_AT_BACK_STR
+|-
+| Alexandria/Steeple
+| 2454
+| FBG_N01_ALXT_MAP835_AT_TSS_W
+| EVT_ALEX5_AT_TSS
+|-
+| Alexandria/Inn
+| 2455
+| FBG_N01_ALXT_MAP839_AT_INN_W
+| EVT_ALEX5_AT_INN
+|-
+| Alexandria/Steeple
+| 2456
+| FBG_N01_ALXT_MAP837_AT_SIN_W
+| EVT_ALEX5_AT_SENTOU
+|-
+| Alexandria/Mini-Theater
+| 2457
+| FBG_N01_ALXT_MAP029_AT_STH_0
+| EVT_ALEX5_AT_RUBY
+|-
+| Alexandria/Dock
+| 2458
+| FBG_N02_ALXC_MAP886_AC_DTA_W
+| EVT_ALEX5_AT_WHARF
+|-
+| Ipsen Castle/Entrance
+| 2500
+| FBG_N43_IPSN_MAP740_IP_EXT_0
+| EVT_IPSEN_IP_EXT_0
+|-
+| Ipsen Castle/Hall
+| 2502
+| FBG_N43_IPSN_MAP741_IP_EN1_0
+| EVT_IPSEN_IP_EN1_0
+|-
+| Ipsen Castle/Inverted Hall
+| 2503
+| FBG_N43_IPSN_MAP742_IP_EN2_0
+| EVT_IPSEN_IP_EN2_0
+|-
+| Ipsen Castle/Small Room
+| 2504
+| FBG_N43_IPSN_MAP743_IP_RM1_0
+| EVT_IPSEN_IP_RM1_0
+|-
+| Ipsen Castle/Inverted Room
+| 2505
+| FBG_N43_IPSN_MAP744_IP_RM2_0
+| EVT_IPSEN_IP_RM2_0
+|-
+| Ipsen Castle/Stairwell
+| 2506
+| FBG_N43_IPSN_MAP745_IP_HL1_0
+| EVT_IPSEN_IP_HL1_0
+|-
+| Ipsen Castle/Stairwell
+| 2507
+| FBG_N43_IPSN_MAP745A_IP_HL2_0
+| EVT_IPSEN_IP_HL2_0
+|-
+| Ipsen Castle/Lift
+| 2508
+| FBG_N43_IPSN_MAP746_IP_ST1_0
+| EVT_IPSEN_IP_ST1_0
+|-
+| Ipsen Castle/Lift
+| 2509
+| FBG_N43_IPSN_MAP747_IP_ST2_0
+| EVT_IPSEN_IP_ST2_0
+|-
+| Ipsen Castle/Mural Room
+| 2510
+| FBG_N43_IPSN_MAP748_IP_CNT_0
+| EVT_IPSEN_IP_CNT_0
+|-
+| Ipsen Castle/Mural Room
+| 2512
+| FBG_N43_IPSN_MAP748B_IP_CNT_2
+| EVT_IPSEN_IP_CNT_2
+|-
+| Ipsen Castle/Sword Room
+| 2513
+| FBG_N43_IPSN_MAP749_IP_SMN_0
+| EVT_IPSEN_IP_SMN_0
+|-
+| Earth Shrine/Entrance
+| 2550
+| FBG_N44_EMSH_MAP760_ES_ENT_0
+| EVT_SHRINE_ES_ENT_0
+|-
+| Water Shrine/Entrance
+| 2551
+| FBG_N44_EMSH_MAP760A_ES_ENT_1
+| EVT_SHRINE_ES_ENT_1
+|-
+| Earth Shrine/Interior
+| 2552
+| FBG_N44_EMSH_MAP762A_ES_SEL_1
+| EVT_SHRINE_ES_SEL_1
+|-
+| Wind Shrine/Interior
+| 2553
+| FBG_N44_EMSH_MAP762B_ES_SEL_2
+| EVT_SHRINE_ES_SEL_2
+|-
+| Earth Shrine/Passage
+| 2554
+| FBG_N44_EMSH_MAP761_ES_TRP_0
+| EVT_SHRINE_ES_TRP_0
+|-
+| Terra/Hilltop
+| 2600
+| FBG_N40_TERA_MAP680_TA_THL_0
+| EVT_TERA_TA_THL_0
+|-
+| Terra/Downhill Path
+| 2601
+| FBG_N40_TERA_MAP681_TA_HLD_0
+| EVT_TERA_TA_HLD_0
+|-
+| Terra/Stepping Stones
+| 2602
+| FBG_N40_TERA_MAP682_TA_BST_0
+| EVT_TERA_TA_BST_0
+|-
+| Terra/Path by the Pond
+| 2603
+| FBG_N40_TERA_MAP683_TA_PRB_0
+| EVT_TERA_TA_PRB_0
+|-
+| Terra/Bridge
+| 2604
+| FBG_N40_TERA_MAP684_TA_RPB_0
+| EVT_TERA_TA_RPB_0
+|-
+| Terra/Treetop
+| 2605
+| FBG_N40_TERA_MAP685_TA_ROU_0
+| EVT_TERA_TA_ROU_0
+|-
+| Terra/Tree base
+| 2606
+| FBG_N40_TERA_MAP686_TA_ROD_0
+| EVT_TERA_TA_ROD_0
+|-
+| Terra/Bridge
+| 2607
+| FBG_N40_TERA_MAP687_TA_TOB_0
+| EVT_TERA_TA_TOB_0
+|-
+| Terra/Event
+| 2608
+| FBG_N40_TERA_MAP688_TA_IVK_0
+| EVT_TERA_TA_IVK_0
+|-
+| Bran Bal/Stairway
+| 2650
+| FBG_N41_BRBL_MAP690_BB_STW_0
+| EVT_BAL_BB_STW_0
+|-
+| Bran Bal/Entrance
+| 2651
+| FBG_N41_BRBL_MAP691_BB_SQR_0
+| EVT_BAL_BB_SQR_0
+|-
+| Bran Bal/Gate
+| 2652
+| FBG_N41_BRBL_MAP692_BB_FGT_0
+| EVT_BAL_BB_FGT_0
+|-
+| Bran Bal/Pond
+| 2653
+| FBG_N41_BRBL_MAP693_BB_CDR_0
+| EVT_BAL_BB_CDR_0
+|-
+| Bran Bal/Pond
+| 2654
+| FBG_N41_BRBL_MAP694_BB_CDL_0
+| EVT_BAL_BB_CDL_0
+|-
+| Bran Bal/Storage
+| 2655
+| FBG_N41_BRBL_MAP695_BB_WPS_0
+| EVT_BAL_BB_WPS_0
+|-
+| Bran Bal/Meeting Hall
+| 2656
+| FBG_N41_BRBL_MAP696_BB_GTH_0
+| EVT_BAL_BB_GTH_0
+|-
+| Bran Bal/Storage
+| 2657
+| FBG_N41_BRBL_MAP697_BB_ITS_0
+| EVT_BAL_BB_ITS_0
+|-
+| Bran Bal/Laboratory
+| 2658
+| FBG_N41_BRBL_MAP698_BB_UDL_0
+| EVT_BAL_BB_UDL_0
+|-
+| Bran Bal/Bridge
+| 2659
+| FBG_N41_BRBL_MAP699_BB_BRG_0
+| EVT_BAL_BB_BRG_0
+|-
+| Bran Bal/Hilltop
+| 2660
+| FBG_N41_BRBL_MAP700_BB_THL_0
+| EVT_BAL_BB_THL_0
+|-
+| Bran Bal/Entrance
+| 2661
+| FBG_N41_BRBL_MAP701_BB_INV_0
+| EVT_BAL_BB_INV_0
+|-
+| Pandemonium/Gate
+| 2700
+| FBG_N42_PDMN_MAP720_PD_STR_0
+| EVT_PANDEMO_PD_STR_0
+|-
+| Pandemonium/Path
+| 2701
+| FBG_N42_PDMN_MAP721_PD_CAO_0
+| EVT_PANDEMO_PD_CAO_0
+|-
+| Pandemonium/Observatory
+| 2702
+| FBG_N42_PDMN_MAP722_PD_EAO_0
+| EVT_PANDEMO_PD_EAO_0
+|-
+| Pandemonium/Observatory
+| 2703
+| FBG_N42_PDMN_MAP723_PD_SAO_0
+| EVT_PANDEMO_PD_SAO_0
+|-
+| Pandemonium/Observatory
+| 2704
+| FBG_N42_PDMN_MAP724_PD_AOS_0
+| EVT_PANDEMO_PD_AOS_0
+|-
+| Pandemonium/Mind Control
+| 2705
+| FBG_N42_PDMN_MAP725_PD_BWR_0
+| EVT_PANDEMO_PD_BWR_0
+|-
+| Pandemonium/Hall
+| 2706
+| FBG_N42_PDMN_MAP726_PD_RM1_0
+| EVT_PANDEMO_PD_RM1_0
+|-
+| Pandemonium/Hall
+| 2707
+| FBG_N42_PDMN_MAP727_PD_MCD_0
+| EVT_PANDEMO_PD_MCD_0
+|-
+| Pandemonium/Hall
+| 2708
+| FBG_N42_PDMN_MAP728_PD_RM2_0
+| EVT_PANDEMO_PD_RM2_0
+|-
+| Pandemonium/Generator
+| 2709
+| FBG_N42_PDMN_MAP729_PD_OLB_0
+| EVT_PANDEMO_PD_OLB_0
+|-
+| Pandemonium/Bridge
+| 2710
+| FBG_N42_PDMN_MAP730_PD_ULB_0
+| EVT_PANDEMO_PD_ULB_0
+|-
+| Pandemonium/Control Room
+| 2711
+| FBG_N42_PDMN_MAP731_PD_OEV_0
+| EVT_PANDEMO_PD_OEV_0
+|-
+| Pandemonium/Elevator
+| 2712
+| FBG_N42_PDMN_MAP732_PD_ELV_0
+| EVT_PANDEMO_PD_ELV_0
+|-
+| Pandemonium/Elevator
+| 2713
+| FBG_N42_PDMN_MAP733_PD_EVD_0
+| EVT_PANDEMO_PD_EVD_0
+|-
+| Pandemonium/Maze
+| 2714
+| FBG_N42_PDMN_MAP734_PD_MZM_0
+| EVT_PANDEMO_PD_MZM_0
+|-
+| Pandemonium/Event
+| 2715
+| FBG_N42_PDMN_MAP735_PD_RTA_0
+| EVT_PANDEMO_PD_RTA_0
+|-
+| Pandemonium/Event
+| 2716
+| FBG_N42_PDMN_MAP736_PD_RTB_0
+| EVT_PANDEMO_PD_RTB_0
+|-
+| Pandemonium/Outer Path
+| 2717
+| FBG_N42_PDMN_MAP737_PD_RTC_0
+| EVT_PANDEMO_PD_RTC_0
+|-
+| Pandemonium/Bridge
+| 2718
+| FBG_N42_PDMN_MAP738_PD_ALB_0
+| EVT_PANDEMO_PD_ALB_0
+|-
+| Pandemonium/Exit
+| 2719
+| FBG_N42_PDMN_MAP739_PD_PEV_0
+| EVT_PANDEMO_PD_PEV_0
+|-
+| Pandemonium/Event
+| 2720
+| FBG_N42_PDMN_MAP736_PD_RTB_0
+| EVT_PANDEMO_PD_RTB_1
+|-
+| Invincible/Bridge
+| 2750
+| FBG_N54_INVB_MAPV60_IV_BRG_0
+| EVT_INV_IV_BRG_0
+|-
+| Invincible/Core
+| 2753
+| FBG_N54_INVB_MAPV61_IV_CXI_0
+| EVT_INV_IV_CXI_0
+|-
+| Daguerreo/Entrance
+| 2800
+| FBG_N55_DGLO_MAP775_DG_ENT_0
+| EVT_DAG_DG_ENT_0
+|-
+| Daguerreo/Right Hall
+| 2801
+| FBG_N55_DGLO_MAP777_DG_SRH_0
+| EVT_DAG_DG_SRH_0
+|-
+| Daguerreo/Left Hall
+| 2802
+| FBG_N55_DGLO_MAP776_DG_LFT_0
+| EVT_DAG_DG_LFT_0
+|-
+| Daguerreo/2nd Floor
+| 2803
+| FBG_N55_DGLO_MAP778_DG_2F0_0
+| EVT_DAG_DG_2F0_0
+|-
+| Hilda Garde 3/Bridge
+| 2850
+| FBG_N53_HLG3_MAPV50_G3_BRG_0
+| EVT_HILDA3_G3_BRG_0
+|-
+| Hilda Garde 3/Engine
+| 2851
+| FBG_N53_HLG3_MAPV51_G3_EGR_0
+| EVT_HILDA3_G3_EGR_0
+|-
+| Hilda Garde 3/Deck
+| 2852
+| FBG_N53_HLG3_MAPV52_G3_DCK_0
+| EVT_HILDA3_G3_DCK_0
+|-
+| Hilda Garde 3/Deck
+| 2853
+| FBG_N53_HLG3_MAPV53_G3_EXT_0
+| EVT_HILDA3_G3_EXT_0
+|-
+| Hilda Garde 3/Bridge
+| 2854
+| FBG_N53_HLG3_MAPV50A_G3_BRG_1
+| EVT_HILDA3_G3_BRG_1
+|-
+| Blue Narciss/Bridge
+| 2855
+| FBG_N50_BLNR_MAPV20_BN_DCR_0
+| EVT_HILDA3_BN_DCR_0
+|-
+| Blue Narciss/Bridge
+| 2856
+| FBG_N50_BLNR_MAPV21_BN_DCR_1
+| EVT_HILDA3_BN_DCR_1
+|-
+| Chocobo's Lagoon
+| 2951
+| FBG_N14_CHCB_MAP301_CH_HLG_0
+| EVT_CHOCO_CH_HLG_0
+|-
+| Chocobo's Air Garden
+| 2952
+| FBG_N14_CHCB_MAP302_CH_FGD_0
+| EVT_CHOCO_CH_FGD_0
+|-
+| Chocobo's Paradise
+| 2954
+| FBG_N14_CHCB_MAP304_CH_PDS_0
+| EVT_CHOCO_CH_PDS_0
+|-
+| Chocobo's Paradise
+| 2955
+| FBG_N14_CHCB_MAP305_CH_PDS_1
+| EVT_CHOCO_CH_PDS_1
+|-
+| Mognet Central
+| 3100
+| FBG_N56_MGNT_MAP810_MN_MOG_0
+| EVT_MOGNET_MOG_VER1
+|-
+| Madain Sari/Entrance
+| 1700
+| FBG_N34_MDSR_MAP570A_MS_ENT_1
+| EVT_SARI2_MS_ENT_1
+|-
+| Madain Sari/Open Area
+| 1701
+| FBG_N34_MDSR_MAP571A_MS_FNT_1
+| EVT_SARI2_MS_FNT_1
+|-
+| Madain Sari/Path
+| 1702
+| FBG_N34_MDSR_MAP572A_MS_EKH_1
+| EVT_SARI2_MS_EKH_1
+|-
+| Madain Sari/Path
+| 1703
+| FBG_N34_MDSR_MAP573A_MS_PMR_1
+| EVT_SARI2_MS_PMR_1
+|-
+| Madain Sari/Eidolon Wall
+| 1704
+| FBG_N34_MDSR_MAP576A_MS_MRR_1
+| EVT_SARI2_MS_MRR_1
+|-
+| Madain Sari/Resting Room
+| 1705
+| FBG_N34_MDSR_MAP578A_MS_EKI_1
+| EVT_SARI2_MS_EIK_1
+|-
+| Madain Sari/Kitchen
+| 1706
+| FBG_N34_MDSR_MAP579A_MS_KTN_1
+| EVT_SARI2_MS_KTN_1
+|-
+| Madain Sari/Secret Room
+| 1707
+| FBG_N34_MDSR_MAP580B_MS_SCR_2
+| EVT_SARI2_MS_SCR_1
+|-
+| Treno/Knight's House
+| 1917
+| FBG_N20_TRNO_MAP411_TR_KHM_0
+| EVT_TRENO2_TR_KHM_2
+|-
+| Lindblum Castle/Harbor
+| 2154
+| FBG_N11_LDBM_MAP201_LB_POT_0
+| EVT_LIND3_CS_LB_POT_0
+|-
+| Lindblum Castle/Airship Dock
+| 2165
+| FBG_N11_LDBM_MAP191B_LB_ASD_2
+| EVT_LIND3_CS_LB_ASD_2
+|-
+| Lindblum Castle/Telescope
+| 2166
+| FBG_N11_LDBM_MAP190_LB_OBS_0
+| EVT_LIND3_CS_LB_OBS_0
+|-
+| Ipsen Castle/Entrance
+| 2501
+| FBG_N43_IPSN_MAP740A_IP_EXT_1
+| EVT_IPSEN_IP_EXT_1
+|-
+| Invincible/Bridge
+| 2751
+| FBG_N54_INVB_MAPV60A_IV_BRG_1
+| EVT_INV_IV_BRG_1
+|-
+| Invincible/Bridge
+| 2752
+| FBG_N54_INVB_MAPV60C_IV_BRG_3
+| EVT_INV_IV_BRG_2
+|-
+| Invincible/Controls
+| 2754
+| FBG_N54_INVB_MAPV62_IV_CTR_0
+| EVT_INV_IV_CTR_0
+|-
+| Hilda Garde/Bridge
+| 2755
+| FBG_N53_HLG3_MAPV50B_G3_BRG_2
+| EVT_INV_G3_BRG_2
+|-
+| Red Rose/Bridge
+| 2756
+| FBG_N48_RDRS_MAPV00A_RR_BRG_1
+| EVT_INV_RR_BRG_1
+|-
+| Memoria/Outside
+| 2900
+| FBG_N45_CYSW_MAPX00_CW_ENT_0
+| EVT_LAST_CW_ENT_0
+|-
+| Memoria/Entrance
+| 2901
+| FBG_N45_CYSW_MAPX01_CW_ETH_0
+| EVT_LAST_CW_ETH_0
+|-
+| Memoria/Stairs of Time
+| 2902
+| FBG_N45_CYSW_MAPX02_CW_1LY_0
+| EVT_LAST_CW_1LY_0
+|-
+| Memoria/Recollection
+| 2903
+| FBG_N45_CYSW_MAPX03_CW_1LY_1
+| EVT_LAST_CW_1LY_1
+|-
+| Memoria/Outer Path
+| 2904
+| FBG_N45_CYSW_MAPX04_CW_1LY_2
+| EVT_LAST_CW_1LY_2
+|-
+| Memoria/The Past
+| 2905
+| FBG_N45_CYSW_MAPX05_CW_GIA_0
+| EVT_LAST_CW_GIA_0
+|-
+| Memoria/Oblivion
+| 2906
+| FBG_N45_CYSW_MAPX06_CW_2LY_0
+| EVT_LAST_CW_2LY_0
+|-
+| Memoria/Recollection
+| 2907
+| FBG_N45_CYSW_MAPX07_CW_2LY_1
+| EVT_LAST_CW_2LY_1
+|-
+| Memoria/Time Interval
+| 2908
+| FBG_N45_CYSW_MAPX08_CW_GIA_1
+| EVT_LAST_CW_GIA_1
+|-
+| Memoria/Ruins
+| 2909
+| FBG_N45_CYSW_MAPX09_CW_3LY_0
+| EVT_LAST_CW_3LY_0
+|-
+| Memoria/Lost Memory
+| 2910
+| FBG_N45_CYSW_MAPX10_CW_3LY_1
+| EVT_LAST_CW_3LY_1
+|-
+| Memoria/Familiar Past
+| 2911
+| FBG_N45_CYSW_MAPX11_CW_3LY_2
+| EVT_LAST_CW_3LY_2
+|-
+| Memoria/World Fusion
+| 2912
+| FBG_N45_CYSW_MAPX12_CW_GIA_2
+| EVT_LAST_CW_GIA_2
+|-
+| Memoria/Portal
+| 2913
+| FBG_N45_CYSW_MAPX13_CW_4LY_0
+| EVT_LAST_CW_4LY_0
+|-
+| Memoria/Birth
+| 2914
+| FBG_N45_CYSW_MAPX14_CW_4LY_1
+| EVT_LAST_CW_4LY_1
+|-
+| Memoria/Ocean
+| 2915
+| FBG_N45_CYSW_MAPX15_CW_GIA_3
+| EVT_LAST_CW_GIA_3
+|-
+| Memoria/Time Warp
+| 2916
+| FBG_N45_CYSW_MAPX16_CW_5LY_0
+| EVT_LAST_CW_5LY_0
+|-
+| Memoria/Gaia's Birth
+| 2917
+| FBG_N45_CYSW_MAPX17_CW_GIA_4
+| EVT_LAST_CW_GIA_4
+|-
+| Memoria/Stairs
+| 2918
+| FBG_N45_CYSW_MAPX18_CW_LTP_0
+| EVT_LAST_CW_LTP_0
+|-
+| Memoria/Gate to Space
+| 2919
+| FBG_N45_CYSW_MAPX19_CW_EMP_0
+| EVT_LAST_CW_EMP_0
+|-
+| Memoria/Emptiness
+| 2920
+| FBG_N45_CYSW_MAPX20_CW_SPC_0
+| EVT_LAST_CW_SPC_0
+|-
+| Memoria/To the Origin
+| 2921
+| FBG_N45_CYSW_MAPX21_CW_SPC_1
+| EVT_LAST_CW_SPC_1
+|-
+| Crystal World
+| 2922
+| FBG_N45_CYSW_MAPX22_CW_CYW_0
+| EVT_LAST_CW_CYW_0
+|-
+| Crystal World
+| 2923
+| FBG_N45_CYSW_MAPX23_CW_CYW_1
+| EVT_LAST_CW_CYW_1
+|-
+| Crystal World
+| 2924
+| FBG_N45_CYSW_MAPX24_CW_CYW_2
+| EVT_LAST_CW_CYW_2
+|-
+| Crystal World
+| 2925
+| FBG_N45_CYSW_MAPX25_CW_CYW_3
+| EVT_LAST_CW_CYW_3
+|-
+| Crystal World
+| 2926
+| FBG_N45_CYSW_MAPX26_CW_LST_0
+| EVT_LAST_CW_LST_0
+|-
+| Crystal World
+| 2927
+| FBG_N45_CYSW_MAPX26A_CW_LST_A
+| EVT_LAST_CW_LST_A
+|-
+| Hill of Despair
+| 2928
+| FBG_N45_CYSW_MAPX27_CW_LST_1
+| EVT_LAST_CW_LST_1
+|-
+| last/cw mbg a
+| 2929
+| FBG_N45_CYSW_MAPX29A_CW_MBG_A
+| EVT_LAST_CW_MBG_A
+|-
+| last/cw mbg 0
+| 2930
+| FBG_N45_CYSW_MAPX28_CW_MBG_0
+| EVT_LAST_CW_MBG_0
+|-
+| last/g3 brg 0
+| 2931
+| FBG_N53_HLG3_MAPV50B_G3_BRG_2
+| EVT_LAST_G3_BRG_0
+|-
+| last/rr brg 0
+| 2932
+| FBG_N48_RDRS_MAPV00B_RR_BRG_2
+| EVT_LAST_RR_BRG_0
+|-
+| last/cw mbg 1
+| 2933
+| FBG_N45_CYSW_MAPX29_CW_MBG_1
+| EVT_LAST_CW_MBG_1
+|-
+| last/cw mbg 2
+| 2934
+| FBG_N45_CYSW_MAPX30_CW_MBG_2
+| EVT_LAST_CW_MBG_2
+|-
+| Ending/AT
+| 3000
+| FBG_N01_ALXT_MAP017_AT_MSB_0
+| EVT_ENDING_AT_1
+|-
+| Ending/AC
+| 3001
+| FBG_N31_IFTR_MAP557_IF_GGT_0
+| EVT_ENDING_AC_1
+|-
+| Ending/AC
+| 3002
+| FBG_N02_ALXC_MAP861_AC_DGR_0
+| EVT_ENDING_AC_2
+|-
+| Ending/AC
+| 3003
+| FBG_N02_ALXC_MAP034_AC_FGO_0
+| EVT_ENDING_AC_3
+|-
+| Ending/BU
+| 3004
+| FBG_N13_BRMC_MAP266_BU_SQU_0
+| EVT_ENDING_BU_1
+|-
+| Ending/KM
+| 3005
+| FBG_N02_ALXC_MAP044_AC_KTN_0
+| EVT_ENDING_KM_1
+|-
+| Ending/LB
+| 3006
+| FBG_N11_LDBM_MAP183_LB_LFT_0
+| EVT_ENDING_LB_1
+|-
+| Ending/TR
+| 3007
+| FBG_N16_STGT_MAP352A_SG_ALX_5
+| EVT_ENDING_TR_1
+|-
+| Ending/TH
+| 3008
+| FBG_N00_TSHP_MAP005_TH_MET_0
+| EVT_ENDING_TH_0
+|-
+| Ending/TH
+| 3009
+| FBG_N00_TSHP_MAP011C_TH_STG_3
+| EVT_ENDING_TH_1
+|-
+| Ending/TH
+| 3010
+| FBG_N00_TSHP_MAP011F_TH_STG_6
+| EVT_ENDING_TH_2
+|-
+| Ending/TH
+| 3011
+| FBG_N46_ENDG_MAPX50_ED_EVT_0
+| EVT_ENDING_TH_3
+|-
+| Ending/AC
+| 3012
+| FBG_N46_ENDG_MAPX50_ED_EVT_0
+| EVT_ENDING_AC_4
+|-
+| Mage Village/Entrance
+| 3050
+| FBG_N30_BMVL_MAP532_BV_ENT_0
+| EVT_MAGE2_BV_ENT_0
+|-
+| Mage Village/Pond
+| 3051
+| FBG_N30_BMVL_MAP533_BV_ABR_0
+| EVT_MAGE2_BV_ABR_0
+|-
+| Mage Village/Cemetery
+| 3052
+| FBG_N30_BMVL_MAP534_BV_GVY_0
+| EVT_MAGE2_BV_GVY_0
+|-
+| Mage Village/Inn
+| 3053
+| FBG_N30_BMVL_MAP539_BV_INN_0
+| EVT_MAGE2_BV_INN_0
+|-
+| Mage Village/Synthesis
+| 3054
+| FBG_N30_BMVL_MAP541_BV_ITS_0
+| EVT_MAGE2_BV_ITS_0
+|-
+| Mage Village/Weapon Shop
+| 3055
+| FBG_N30_BMVL_MAP538_BV_WPN_0
+| EVT_MAGE2_BV_WPN_0
+|-
+| Mage Village/Rooftop
+| 3056
+| FBG_N30_BMVL_MAP536_BV_ORT_0
+| EVT_MAGE2_BV_ORT_0
+|-
+| Mage Village/Water Mil
+| 3057
+| FBG_N30_BMVL_MAP535_BV_CSK_0
+| EVT_MAGE2_BV_CSK_0
+|-
+| Mage Village/Water Mil
+| 3058
+| FBG_N30_BMVL_MAP542_BV_CSI_0
+| EVT_MAGE2_BV_CSI_0
+|-
+| Mage Village/Item Shop
+| 3059
+| FBG_N30_BMVL_MAP540_BV_ITM_0
+| EVT_MAGE2_BV_ITM_0
+|}
+
+=World Maps=
+
+{| class="wikitable"
+|-
+! World Map
+! World Map numerical ID
+! Script ID
+|-
+| World Map: No Transport
+| 9000
+| EVT_WORLD_WORLD00
+|-
+| World Map/Event: Cargo Ship
+| 9001
+| EVT_WORLD_WORLD01
+|-
+| World Map: Dagger
+| 9002
+| EVT_WORLD_WORLD02
+|-
+| World Map: Blue Narciss
+| 9003
+| EVT_WORLD_WORLD03
+|-
+| World Map/Event: Hilda Garde 1
+| 9004
+| EVT_WORLD_WORLD04
+|-
+| World Map: Hilda Garde 1
+| 9005
+| EVT_WORLD_WORLD05
+|-
+| World Map/Event: Track Kuja
+| 9006
+| EVT_WORLD_WORLD06
+|-
+| World Map: Hilda Garde 3
+| 9007
+| EVT_WORLD_WORLD07
+|-
+| World Map: Invincible
+| 9008
+| EVT_WORLD_WORLD08
+|-
+| World Map: Invincible 1st time
+| 9009
+| EVT_WORLD_WORLD09
+|-
+| World Map: Flying Airships
+| 9010
+| EVT_WORLD_WORLD10
+|-
+| World Map: Around Dali
+| 9011
+| EVT_WORLD_WORLD11
+|-
+| World Map/Event: Chocobo Treasure
+| 9012
+| EVT_WORLD_WORLD12
+|-
+| 14th World Map (dummied)
+| 9100
+| EVT_WORLD_WORLDTS
+|-
+| 15th World Map (dummied)
+| 9101
+| EVT_WORLD_WORLDSV
+|}
