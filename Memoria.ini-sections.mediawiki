@@ -298,6 +298,9 @@ This sections is enabled by default.
 
 =[Speedrun]=
 This sections is disabled by default.
+
+Also check its [[Speedrunning options|own page]] for more informations.
+
 {| class="wikitable"
 |-
 ! Option
