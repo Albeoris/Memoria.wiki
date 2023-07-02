@@ -1,0 +1,46 @@
+Speedrunners can discuss this topic in [[this Github|https://github.com/Albeoris/Memoria/discussions/210]] or in the [[speedrun.com topic|https://www.speedrun.com/ff9/thread/jdpjw/1#ud7mj]].
+
+=Auto-splitter=
+
+An auto-splitter feature for LiveSplit can be used with the Memoria-modded version of the game.
+To enable auto-split, you must:
+
+* Use LiveSplit.
+* Configure the splits in a text file defining these splits. An example of such file can be downloaded [[here|https://github.com/Albeoris/Memoria/files/10513097/MemoriaSplits.txt]].
+* Enable the option in <code>Memoria.ini</code> in the section <code>[Speedrun]</code> by specifying the path to that file:
+<pre>
+[Speedrun]
+Enabled = 1
+SplitSettingsPath = C:/{path}/MemoriaSplits.txt
+</pre>
+
+The format for that file must consist of lines <code>Split {Name of the split}</code> followed by one or multiple lines coding the triggering conditions.
+Triggering conditions can be of the following formats:
+
+{| class="wikitable"
+|-
+! Code line
+! Description
+|-
+| <code>Trigger BATTLE_WIN {Battle ID}</code>
+| Trigger when the enemies are defeated (on the frame that disables the UI). The list of battles and their IDs can be found [[List of battles|here]].
+|-
+| <code>Trigger BATTLE_STOP {Battle ID}</code>
+| Trigger when the battle gets interrupted (on the frame that disables the UI), which is what happens to many boss battles when the boss doesn't really get killed.
+|-
+| <code>Trigger BATTLE_END {Battle ID}</code>
+| Trigger when the battle ends in any way (during the transition screen).
+|-
+| <code>Trigger FIELD_TRANSITION {Origin} {Destination}</code>
+| Trigger when moving from a field to another. The list of fields and their IDs can be found [[List of fields|here]].
+|-
+| <code>Trigger FIELD_TRANSITION {Origin} {Destination} {Scenario counter}</code>
+| Same as above but more precise by specifying what must be the scenario counter value at the time of the transition. The different values of the scenario counter and when it progresses can be found [[Scenario counter|here]].
+|}
+
+=Todo-list=
+
+* Have a specific Memoria version that locks out most configurable files, with a couple of different presets ("HD experience with the additional QoL changes" / "PSX experience" / "Cutscene remover")
+* The ability to checksum the version/database used
+* Have items per page modifiable in Shop UI / Ability UI / etc (to match the number of items per page of the PSX version)
+* Make Reflect damage formula fit the behaviour of the PSX version: for the reflected damage, the "multi-target damage penalty" is not applied
