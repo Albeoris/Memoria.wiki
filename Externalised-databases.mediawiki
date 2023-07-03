@@ -227,7 +227,7 @@ In this file, comments start with <code>//</code>; the other lines must be forma
 * The keywords <code>Add</code>, <code>Remove</code> and <code>Set</code> can be used to either add, remove or clear-then-add equipment availabilities.
 * The list of [[item IDs|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] must be a space-separated list of numbers identifying the items.
 
-Note that what kind of equipment (weapon, head equipment, wrist equipment, armor and/or accessory) is a property of the items themselves, defined in <code>Items/Items.csv</code>.
+Note that the kind of equipment (weapon, head equipment, wrist equipment, armor and/or accessory) is a property of the items themselves, defined in <code>Items/Items.csv</code>.
 
 '''Example''': the following line makes it so Vivi (1) can use both the Rod (57) as a weapon and the Glutton Robe (171) as an armor (on top of the other stuff that he can natively equip).
 <pre>
