@@ -1,0 +1,246 @@
+This page briefly describes the databases and files that can be found in <code>StreamingAssets/Data/</code> sub-folders.
+
+=CSV files=
+
+[[CSV files|https://en.wikipedia.org/wiki/Comma-separated_values]] have the extension <code>.csv</code>.
+The implementation used by Memoria separates the fields with semicolons instead of commas.
+They also use the character <code>#</code> to specify that the rest of the line is a comment or the code <code>#!</code> to specify a meta-data option.
+
+Meta-data options can be specified at the start of the file or between lines to change the data format.
+Several meta-data options can be used to add or remove fields for each entries following them.
+They allow backward compatibility with CSV generated at a time when some fields were not available.
+All the meta-data options are disabled by default.
+It is possible to disable an option that was previously enabled by placing a <code>-</code> right before it, eg. <code>#! -IncludeCastingTitleType</code>.
+
+{| class="wikitable"
+|-
+! File sub-path
+! Description
+! Optional meta-datas
+|-
+| <code>Battle/Actions.csv</code>
+| This file contains character actions
+| IncludeCastingTitleType
+|-
+| <code>Battle/MagicSwordSets.csv</code>
+| This file contains sets of ablities that get unlocked by other abilities
+| 
+|-
+| <code>Battle/StatusData.csv</code>
+| This file contains data of statuses
+| 
+|-
+| <code>Battle/StatusSets.csv</code>
+| This file contains set of statuses what will be applied to targets in the battle
+| 
+|-
+| <code>Characters/Abilities/AbilityGems.csv</code>
+| This file contains a number of gems, which are required for the activation of passive abilities
+| IncludeBoosted
+|-
+| <code>Characters/Abilities/{CharacterName}.csv</code>
+| These files contain the sets of learnable abilities for the different characters
+| 
+|-
+| <code>Characters/Abilities/{CharacterID}.csv</code>
+| Same as above for custom characters that don't have a native [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Characters/CharacterId.cs]]: in this situation, use the numerical ID directly
+| 
+|-
+| <code>Characters/CharacterParameters.csv</code>
+| This file define basic parameters of characters
+| 
+|-
+| <code>Characters/BattleParameters.csv</code>
+| This file define battle parameters of characters
+| IncludeWeaponSound
+|-
+| <code>Characters/BaseStats.csv</code>
+| This file contains base stats of characters
+| 
+|-
+| <code>Characters/Commands.csv</code>
+| This file contains battle commands
+| IncludeId
+|-
+| <code>Characters/CommandSets.csv</code>
+| This file contains character command sets
+| IncludeId
+|-
+| <code>Characters/CommandTitles.csv</code>
+| This file contains map of active ability's id to command's title; it is now replaced by a field in <code>Actions.csv</code> when the option <code>IncludeCastingTitleType</code> is enabled
+| 
+|-
+| <code>Characters/DefaultEquipment.csv</code>
+| This file contains predefined equipment sets
+| 
+|-
+| <code>Characters/Leveling.csv</code>
+| This file contains amount of experience to the next level and bonus for HP and MP
+| 
+|-
+| <code>Items/InitialItems.csv</code>
+| This file contains the items with which the player starts a new game
+| 
+|-
+| <code>Items/Items.csv</code>
+| This file contains a set of game items
+| IncludeId
+<br>IncludeAuxiliaryIds
+<br>IncludeWeaponId
+<br>IncludeArmorId
+<br>IncludeEffectId
+|-
+| <code>Items/Weapons.csv</code>
+| This file contains a set of game weapons
+| IncludeHitSfx
+<br>IncludeCustomTexture
+|-
+| <code>Items/Armors.csv</code>
+| This file contains a set of game armors
+| 
+|-
+| <code>Items/ItemEffects.csv</code>
+| This file contains a set of usable item effects
+| IncludeId
+|-
+| <code>Items/Stats.csv</code>
+| This file contains a set of bonuses of equipment
+| 
+|-
+| <code>Items/ShopItems.csv</code>
+| This file contains a set of item shops
+| 
+|-
+| <code>Items/Synthesis.csv</code>
+| This file contains a set of game items that can be synthesized
+| UseShopList
+|-
+| <code>TetraMaster/TripleTriad.csv</code>
+| This file contains base stats of cards
+| 
+|-
+| <code>World/TransportControls.csv</code>
+| This file contains world map transport control parameters
+| 
+|-
+| <code>World/WeatherColors.csv</code>
+| This file contains world map weather colors
+| 
+|}
+
+=Special Effects=
+
+This folder contains SFX sequences that are used by the <code>SFXRework</code> system.
+Check its [[Battle SFX Sequence|own page]].
+
+It can also contain custom SFX models, which are JSON-formatted files with the extension <code>.sfxmodel</code>.
+
+SFX models can be channeling SFX, in which case they should have the sub-path <code>SpecialEffects/Common/Channel{ChannelName}.sfxmodel</code>.
+Once a custom channeling SFX is created, it can be used in custom sequence files with lines like <code>Channel: Type={ChannelName}</code>.
+
+They can also be custom SFX models for spells and abilities, in which case they should be registered like that:
+# Create a file <code>SpecialEffects/ef{SFX ID}/FileList.txt</code>,
+# Write the line <code>Model {Custom SFX Name}.sfxmodel</code> inside that file,
+# Place your custom SFX model with the path <code>SpecialEffects/ef{SFX ID}/{Custom SFX Name}.sfxmodel</code>.
+
+A SFX model can contain particle emitters as well as manipulations of existing FBX models.
+
+''To be completed''
+
+=Ability Features=
+
+The file <code>Characters/Abilities/AbilityFeatures.txt</code> contains the effects of [[Supporting ability features|supporting abilities]] and special [[Active ability features|active ability features]].
+
+=World Map Environment=
+
+The file <code>World/Environment.txt</code> can contain special activation conditions of different World Map effects, such as ambiant lights, presence of the mist, rain, sandstorm, alternate form of cities and places.
+
+For example, the default behaviours can be coded with the following lines.
+It's also possible to have no coding lines (in which case, the default hard-coded behaviours will be used).
+
+<pre>
+# Use the "disc 4" settings when the scenario counter reaches 11100 (the cutscene after returning from Terra)
+Disc4 [Condition=ScenarioCounter >= 11090]
+
+# Enable mist before reaching the Outer Continent or after returning from Terra
+Mist [Condition=ScenarioCounter < 5990 || ScenarioCounter > 11090]
+
+# Have the South Gate destroyed between the explosive cinematic and the return from the Outer Continent
+Place SouthGate_Gate [Condition=WorldDisc == 1 && ScenarioCounter >= 2990 && ScenarioCounter < 6990]
+# Have Cleyra destroyed after the Odin cinematic
+Place Cleyra [Condition=WorldDisc == 1 && ScenarioCounter >= 4990]
+# Have Lindblum destroyed after the Atomos cinematic
+Place Lindblum [Condition=WorldDisc == 1 && ScenarioCounter >= 5598]
+# Have the Black Mage Village found form (?) after entering it for the first time
+Place BlackMageVillage [Condition=WorldDisc == 1 && ScenarioCounter >= 6200]
+# Have Alexandria destroyed after the Alexander cinematic
+Place Alexandria [Condition=WorldDisc == 1 && ScenarioCounter >= 8800]
+# Have the different shrines opened for a short time after the Ipsen Castle events
+Place WaterShrine [Condition=WorldDisc == 1 && ScenarioCounter >= 10600 && ScenarioCounter < 10700]
+Place FireShrine [Condition=WorldDisc == 1 && ScenarioCounter >= 10600 && ScenarioCounter < 10700]
+# Have the Chocobo Paradise entrance opened after using a Dead Pepper on it
+Place ChocoboParadise [Condition=(GetEventGlobalByte(101) & 64) != 0]
+# Have the Mognet Central entrance opened after using a Dead Pepper on it
+Place MognetCentral [Condition=(GetEventGlobalByte(101) & 128) != 0]
+
+# Use the Alexandria's Waterfall effect permanently (splashing at the bottom)
+Effect AlexandriaWaterfall [Condition=true]
+# Use Dali's Windmill effect when there is mist (rotating windmill sails)
+Effect Windmill [Condition=ScenarioCounter < 6990 || ScenarioCounter >= 11090]
+# Use Cleyra's Sandstorm before its destruction (sandstorm effect)
+Effect SandStorm [Condition=WorldDisc == 1 && ScenarioCounter < 4990]
+# Use Desert Palace's fake entrance effects between its availability and Kuja's departure from there (sand splashing)
+Effect SandPit [Condition=ScenarioCounter >= 9450 && ScenarioCounter <= 9890]
+# Use the Water Shrine effect while it is opened (splashing at its base)
+Effect WaterShrine [Condition=WorldDisc == 1 && ScenarioCounter >= 10600 && ScenarioCounter < 10700]
+# Use the Fire Shrine effect permanently (lava movements)
+Effect FireShrine [Condition=true]
+# Never use the Wind Shrine effect (no effect)
+Effect WindShrine [Condition=false]
+# Use Memoria's effect in "disc 4" settings (purple orb above the Iifa Tree)
+Effect Memoria [Condition=WorldDisc == 4]
+
+# Have Burmecia's surroundings be rainy in "World Map: No Transport" and "World Map: Invincible" (mist presence, more or less)
+Rain Add [Condition=GetEventGlobalByte(102) == 0 || GetEventGlobalByte(102) == 8] [Position=(247888, 808, -185944)] [RadiusLarge=9184] [RadiusSmall=992] [RainStrength=64] [RainSpeed=64]
+
+# Have Treno's surroundings use evening and then night ambiant colors
+Light Add [Position=(329728, -240896)] [Radius=22016] [Light=1]
+Light Add [Position=(330496, -237568)] [Radius=15104] [Light=2]
+# Have the south part of the Forgotten Continent use evening ambiant colors
+Light Add [Position=(128000, -202240)] [Radius=46080] [Light=1]
+# Have Memoria's surroundings use purple ambiant colors
+Light Add [Condition=WorldDisc == 4] [Position=(196158, -81825)] [Radius=26080] [Light=3]
+</pre>
+
+=Item Equip Patch=
+
+It is possible to have an optional file <code>Items/ItemEquipPatch.txt</code> that changes the characters' equipment availabilities.
+
+This allows to logically tie equipping availabilities to characters instead of tying them to the items themselves (as they are in <code>Items/Items.csv</code>).
+It also allows to define these datas for custom characters.
+
+In this file, comments start with <code>//</code>; the other lines must be formatted like the following:
+<pre>
+{Character ID} {Add/Remove/Set} {List of item IDs}
+</pre>
+* The [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]] must be the number identifying the character.
+* The keywords <code>Add</code>, <code>Remove</code> and <code>Set</code> can be used to either add, remove or clear-then-add equipment availabilities.
+* The list of [[item IDs|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] must be a space-separated list of numbers identifying the items.
+
+Note that what kind of equipment (weapon, head equipment, wrist equipment, armor and/or accessory) is a property of the items themselves, defined in <code>Items/Items.csv</code>.
+
+'''Example''': the following line makes it so Vivi (1) can use both the Rod (57) as a weapon and the Glutton Robe (171) as an armor (on top of the other stuff that he can natively equip).
+<pre>
+1 Add 57 171
+</pre>
+
+=Localization Patch=
+
+It is possible to have an optional file <code>Text/LocalizationPatch.txt</code> that adds or changes the different "interface" texts which are normally defined in the asset <code>EmbeddedAsset/Manifest/Text/Localization.txt</code> (which is itself natively present in the archive <code>resources.assets</code>).
+
+The format for this file is exactly the same as in <code>Localization.txt</code>, that is to say each line corresponds to a text associated with a key code:
+<pre>
+{Key code},{Text in US English},{Text in UK English},{Text in Japanese},{Text in Spanish},{Text in French},{Text in German},{Text in Italian}
+</pre>
+
+The differences with <code>Localization.txt</code> are just that it can be incomplete instead of defining all the key codes required by the game, and also it should not contain the <code>KEY</code> or the <code>Symbol</code> key codes.
