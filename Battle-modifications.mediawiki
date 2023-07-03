@@ -1,10 +1,8 @@
-=Battle modifications=
-
 This is a list of the settings that can be adjusted under the '''[Battle]''' section in '''Memoria.ini'''. To enable these settings, you must set
 <code>Enabled = 1</code>
 under the '''[Battle]''' section.
 
-==Speed==
+=Speed=
 
 This setting changes how the Active Time Battle (ATB) and the battle flow behaves in the game. Please note that this setting is '''not''' directly related to the speed of how quickly an ATB gauge charges from nothing to full.
 
@@ -67,7 +65,7 @@ A character or an enemy performs a command as soon as it is given, except when:
 |}
 
 
-==General settings==
+=General settings=
 
 {| class="wikitable"
 |-
