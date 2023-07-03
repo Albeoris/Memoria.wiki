@@ -33,10 +33,10 @@ Triggering conditions can be of the following formats:
 |-
 | <code>Trigger FIELD_TRANSITION {Origin} {Destination}</code>
 | Trigger when moving from a field to another. The list of fields and their IDs can be found [[List of fields|here]].
-|-
-| <code>Trigger FIELD_TRANSITION {Origin} {Destination} {Scenario counter}</code>
-| Same as above but more precise by specifying what must be the scenario counter value at the time of the transition. The different values of the scenario counter and when it progresses can be found [[Scenario counter|here]].
 |}
+
+For each of these, an additional parameter, <code>{Scenario counter}</code>, can be added after the other parameters.
+In that case, the trigger only works if the [[Scenario counter|Scenario counter]]'s current value (at the time of the battle event or field transition) matches the specified value.
 
 =Todo-list=
 
