@@ -1,9 +1,8 @@
-=Tetra Master=
 It's an in-game card game.
 <br/>To use these tweeks open the '''Memoria.ini''' file and add settings to the '''[TetraMaster]''' section.
 
 
-==General settings:==
+=General settings=
 
 {| class="wikitable"
 |-
@@ -42,7 +41,7 @@ Now chance is based at an arrow number. Less number of arrows - less variation.
 | The maximum number of cards the player can hold.
 |}
 
-==Auto discard:==
+=Auto discard=
 Now you can specify these settings to add a new "Auto" button to the discard card dialog. You can use it to discard many unnecessary cards by the one click.
 {| class="wikitable"
 |-
