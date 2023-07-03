@@ -1,7 +1,6 @@
-=Voice Acting=
 On this page, the name of the voice acting mod is assumed to be <code>VoiceMod</code> but it can be anything else.
 
-==In-Field dialogs==
+=In-Field dialogs=
 This feature allows to play specific sounds when dialog windows show up.
 
 In order to create a voice acting mod, one must do the followings:
@@ -22,17 +21,17 @@ In order to create a voice acting mod, one must do the followings:
 
 When voice files are played in-game, Memoria generates <code>.akb.bytes</code> files next to them (in the subfolder of the mod folder), containing the Final Fantasy IX formatted AKB header. When sharing the mod, share the mod folder with only the <code>.akb.bytes</code> files for optimizing the hard drive space use and loading time (although I didn't see any noticeable frame drop because of isolated sound loads and conversions).
 
-==In-World dialogs==
+=In-World dialogs=
 They work exactly the same as above using the special <code>ZONEID = 68</code>.
 
 '''Example''': <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/68/VA_52.ogg</code> => "I’m sharpening my knife, kupo."
 
-==In-Battle dialogs==
+=In-Battle dialogs=
 There are two different kinds of battle dialogs: the message dialogs and the ambiant dialogs.
 <br>The message dialogs are tied to written messages, mostly enemy messages (like Masked Man's talk when defeating him) or enemy attacks said at loud (like Masked Man's "Gwahaha!" attack).
 <br>The ambiant dialogs are extra voice sounds that can be played in various situations like at the start of the fight or when reacting to something happening (like getting killed), mostly by player characters.
 
-===Message dialogs===
+==Message dialogs==
 They follow the same pathing structure as field dialogs except that battles do not operate within a zone so we replace the zone with <code>battle/[BATTLEID]</code>, i.e.
 <br><code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/battle/[BATTLEID]/VA_[MESSAGEINDEX].ogg</code>
 <br>The message index is the position of the text in that battle's texts, taking the enemy names and attack names into account.
@@ -51,7 +50,7 @@ They follow the same pathing structure as field dialogs except that battles do n
 </ol>
 Thus: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/battle/4/VA_10.ogg</code> => "You’re no match for me!"
 
-===Ambiant dialogs===
+==Ambiant dialogs==
 Ambiant dialogs are setup in a text file <code>BattleVoiceEffects.txt</code> that must be created in the folder <code>VoiceMod</code>.
 
 Each different ambiant dialog must be setup with a block of text describing the situation in which it is played.
@@ -134,10 +133,10 @@ The kind of code that can be used in this condition is the same as for the [[Sup
 
 ''To be completed''
 
-==Audio Format==
+=Audio Format=
 For the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44100Hz, Single Channel (Mono), and using 32-bit float.
 
-==INI options==
+=INI options=
 A voice mod needs to setup a couple of INI options.
 Create a file <code>Memoria.ini</code> in the folder <code>VoiceMod</code> and add the following lines:
 
@@ -154,7 +153,7 @@ AutoDismissDialogAfterCompletion = 1 ; When this option is enabled, dialog boxes
 Volume = 80; base volume at 800% please lower or rise to be correct for your recording not having balanced audio with this could clipping.
 </pre>
 
-==Debugging==
+=Debugging=
 If your having problems with a line and are unable to work out the correct location you can enable VA Support Debugging to do this add the following to your <code>memoria.ini</code>
 
 <pre>
