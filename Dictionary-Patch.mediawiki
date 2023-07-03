@@ -1,11 +1,9 @@
-=Dictionary Patch=
-
 Any mod folder can have a file <code>DictionaryPatch.txt</code>.
 The purpose of that file is to modify static datas, most of them being stored in C# dictionaries, hence the name.
 
 Each line starting with a keyword listed here is interpreted as an instruction to modify dictionary(ies).
 
-==IconSprite==
+=IconSprite=
 
 <code>IconSprite ID NAMEID</code>
 
@@ -17,7 +15,7 @@ The default dictionary can be found [[Icon-Sprites#icon-sprite-id|here]].
 <code>IconSprite 19 arrow_down</code>
 
 
-==DebuffIcon==
+=DebuffIcon=
 
 <code>DebuffIcon DEBUFFID ICONID</code>
 
@@ -31,7 +29,7 @@ The default dictionary can be found [[Icon-Sprites#debuff-icons|here]].
 DebuffIcon 0 ability_stone</pre>
 
 
-==BuffIcon==
+=BuffIcon=
 
 <code>BuffIcon BUFFID ICONID</code>
 
@@ -44,7 +42,7 @@ The default dictionary can be found [[Icon-Sprites#buff-icons|here]].
 BuffIcon 18 ability_stone</pre>
 
 
-==BoostedAbilityColor==
+=BoostedAbilityColor=
 
 <code>BoostedAbilityColor LEVEL R G B</code>
 
@@ -63,7 +61,7 @@ The default colors are:
 BoostedAbilityColor 6 0.8 0.8 0.5</pre>
 
 
-==BattleStatus==
+=BattleStatus=
 
 <pre>BattleStatus LOGICALSTATUS Set NATIVESTATUSLIST
 BattleStatus LOGICALSTATUS Add NATIVESTATUSLIST
@@ -80,7 +78,7 @@ BattleStatus ATBGrey Add Petrify
 BattleStatus DisableRewards Remove Zombie</pre>
 
 
-==HalfTranceCommand==
+=HalfTranceCommand=
 
 <pre>HalfTranceCommand Set COMMANDLIST
 HalfTranceCommand Add COMMANDLIST
@@ -94,7 +92,7 @@ The list of commands can be found [[there|https://github.com/Albeoris/Memoria/bl
 <code>HalfTranceCommand Set DoubleWhiteMagic DoubleBlackMagic HolySword2</code>
 
 
-==DoubleCastCommand==
+=DoubleCastCommand=
 
 <pre>DoubleCastCommand Set COMMANDLIST
 DoubleCastCommand Add COMMANDLIST
@@ -108,7 +106,7 @@ The list of commands can be found [[there|https://github.com/Albeoris/Memoria/bl
 <code>DoubleCastCommand Add BlueMagic</code>
 
 
-==WorldMusicList==
+=WorldMusicList=
 
 <code>WorldMusicList LISTOFMUSICIDS</code>
 
@@ -130,7 +128,7 @@ The list of musics and their IDs can be found [[List-of-musics|here]].
 <code>WorldMusicList 69 22 112 45 95 96 61 62 75</code>
 
 
-==TetraMasterSound==
+=TetraMasterSound=
 
 <pre>TetraMasterSound TETRAMASTERSOUND SOUNDID</pre>
 
@@ -141,7 +139,7 @@ The list of sound type can be found [[there|https://github.com/Albeoris/Memoria/
 <code>TetraMasterSound CANCEL 101</code>
 
 
-==MoogleFieldList==
+=MoogleFieldList=
 
 <pre>MoogleFieldList Set FIELDIDLIST
 MoogleFieldList Add FIELDIDLIST
@@ -154,7 +152,7 @@ This list is used only for the <code>Memoria.ini</code> option <code>[SaveFile] 
 <code>MoogleFieldList Remove 2905 2909 2916 2919</code>
 
 
-==MessageFile==
+=MessageFile=
 
 <code>MessageFile ID NAME</code>
 
@@ -165,7 +163,7 @@ where <code>[LANG]</code> is one the different language codes of the game (US, U
 <code>MessageFile 2000 MES_CUSTOM_PLACE</code>
 
 
-==BattleMapModel==
+=BattleMapModel=
 
 <code>BattleMapModel BATLLEIDENTIFIER BACKGROUNDIDENTIFIER</code>
 
@@ -176,7 +174,7 @@ The list of battle name identifiers and background identifiers can be found [[Li
 <code>BattleMapModel BSC_MS_E075 BBG_B065</code>
 
 
-==FieldScene==
+=FieldScene=
 
 <code>FieldScene SCRIPTID AREAID FIELDMAPIDENTIFIER SCRIPTIDENTIFIER MESID</code>
 
@@ -209,7 +207,7 @@ where <code>LANG</code> is one of the game's language code (US, UK, JP, GR, FR, 
 <code>FieldScene 4000 57 CUSTOM_FIELD CUSTOM_FIELD 2000</code>
 
 
-==BattleScene==
+=BattleScene=
 
 <code>BattleScene SCRIPTID BATTLEIDENTIFIER BACKGROUNDIDENTIFIER</code>
 
@@ -231,7 +229,7 @@ where <code>LANG</code> is one of the game's language code (US, UK, JP, GR, FR, 
 <code>BattleScene 5000 CUSTOM_BATTLE BBG_B065</code>
 
 
-==CharacterDefaultName==
+=CharacterDefaultName=
 
 <code>CharacterDefaultName CHARACTERID LANG NAME</code>
 
@@ -253,7 +251,7 @@ Redefine the default name of a character.
 <code>CharacterDefaultName 0 US Zinedine</code>
 
 
-==3DModel==
+=3DModel=
 
 <code>3DModel LISTOFMODELID MODELNAME</code>
 
@@ -270,7 +268,7 @@ See the [[Model Database spreadsheet|Database/ModelsAndAnimations.xls]] to have 
 3DModelAnimation 54 55 56 57 59 ANH_NPC_F0_RMF_ANGRY_INN</pre>
 
 
-==3DModelAnimation==
+=3DModelAnimation=
 
 <code>3DModel LISTOFANIMATIONID ANIMATIONNAME</code>
 
@@ -280,6 +278,6 @@ See the [[Model Database spreadsheet|Database/ModelsAndAnimations.xls]] to have 
 '''Example''': see in <code>3DModel</code> above
 
 
-==PlayerBattleModel==
+=PlayerBattleModel=
 
 This instruction is not used anymore, because player character battle model datas are now externalised in the file <code>StreamingAssets/Data/Characters/BattleParameters.csv</code>.
