@@ -1,5 +1,3 @@
-=Battle Patch=
-
 Any mod folder can have a file <code>BattlePatch.txt</code>.
 The purpose of that file is to modify battles, enemies and their attacks outside of the binary format of the battle datas (dbfile0000.raw16.bytes).
 
@@ -16,9 +14,9 @@ For example, the following lines increases Necron's Max HP to 100,000:
  MaxHP: 100000
 
 
-==Selectors==
+=Selectors=
 
-===Battle selector===
+==Battle selector==
 
 Battles can be selected either by their numerical ID or by their name ID using the <code>Battle</code> keyword.
 The list of battles with their IDs can be found [[List-of-battles|here]].
@@ -30,7 +28,7 @@ The list of battles with their IDs can be found [[List-of-battles|here]].
  == Battle: BSC_CW_E086 ==
 
 
-===Pattern selector===
+==Pattern selector==
 
 A pattern ("Group" in the tool Hades Workshop) is a disposition of the enemies, mainly used to define different possible number of enemies.
 The AP reward is defined per pattern.
@@ -44,7 +42,7 @@ They can be selected only if a battle was previously selected.
  AP: 4
 
 
-===Enemy selectors===
+==Enemy selectors==
 
 Enemies can be selected either by their index (starting with <code>0</code>) or by their name using one of the keywords <code>Enemy</code>, <code>EnemyByName</code> or <code>AnyEnemyByName</code>.
 The two first keywords can be used only if a battle was previously selected.
@@ -62,7 +60,7 @@ The last keyword will select all the enemies with the given name across all the 
  Speed: 20
 
 
-===Attack selectors===
+==Attack selectors==
 
 As for enemies, enemy attacks can be selected either by their index (starting with <code>0</code>) or by their name using one of the keywords <code>Attack</code>, <code>AttackByName</code> or <code>AnyAttackByName</code>.
 The two first keywords can be used only if a battle was previously selected.
@@ -80,9 +78,9 @@ The last keyword will select all the attacks with the given name across all the 
  Rate: 50
 
 
-==Patchable fields==
+=Patchable fields=
 
-===Battle fields===
+==Battle fields==
 
 The following fields can be modified once a battle is selected:
 {| class="wikitable"
@@ -153,7 +151,7 @@ The following fields can be modified once a battle is selected:
 |}
 
 
-===Pattern fields===
+==Pattern fields==
 
 The following fields can be modified once a pattern is selected.
 The number of enemies and their type cannot be modified yet.
@@ -177,7 +175,7 @@ The number of enemies and their type cannot be modified yet.
 |}
 
 
-===Enemy fields===
+==Enemy fields==
 
 The following fields can be modified after one or several enemies are selected:
 {| class="wikitable"
@@ -347,7 +345,7 @@ The following fields can be modified after one or several enemies are selected:
 |}
 
 
-===Attack fields===
+==Attack fields==
 
 The following fields can be modified after one or several attacks are selected:
 {| class="wikitable"
