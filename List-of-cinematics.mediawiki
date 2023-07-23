@@ -23,177 +23,177 @@ The video and audio streams are always in distinct files.
 | <code>FMV001</code>
 | <code>Sounds02/Movie_/FMV001</code>
 | Opening cinematic: a boat in the storm, a shot of princess Garnet and a shot of Zidane in the Prima Vista
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_00.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_00.png|width=210px|height=160px]]
 |-
 | <code>FMV002</code>
 | <code>Sounds02/Movie_/FMV002</code>
 | Vivi arriving at Alexandria and seeing the Prima Vista in the sky
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_01.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_01.png|width=210px|height=160px]]
 |-
 | <code>FMV003</code>
 | <code>Sounds02/Movie_/FMV003</code>
 | The start of Prima Vista's show at night
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_02.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_02.png|width=210px|height=160px]]
 |-
 | <code>FMV004</code>
 | <code>Sounds02/Movie_/FMV004</code>
 | Garnet, Zidane and Steiner jumping from the tower to land on/in Prima Vista
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_03.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_03.png|width=210px|height=160px]]
 |-
 | <code>FMV005</code>
 | <code>Sounds02/Movie_/FMV005</code>
 | Prima Vista departs but is targeted by anchor cannons and a Bomb cannon
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_04.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_04.png|width=210px|height=160px]]
 |-
 | <code>FMV006A</code>
 | <code>Sounds02/Movie_/FMV006A</code>
 | Prima Vista explodes but still flees out of Alexandria
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_05.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_05.png|width=210px|height=160px]]
 |-
 | <code>FMV006B</code>
 | <code>Sounds02/Movie_/FMV006B</code>
 | Prima Vista crashes in the Evil Forest
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_06.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_06.png|width=210px|height=160px]]
 |-
 | <code>FMV008</code>
 | <code>Sounds02/Movie_/FMV008</code>
 | The party escapes the Evil Forest that turns into stone
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_07.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_07.png|width=210px|height=160px]]
 |-
 | <code>FMV011</code>
 | <code>Sounds02/Movie_/FMV011</code>
 | The Cargo Ship changes its course while Black Waltz 3 appears
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_08.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_08.png|width=210px|height=160px]]
 |-
 | <code>FMV012</code>
 | <code>Sounds02/Movie_/FMV012</code>
 | Black Waltz 3 kills the black mages in the Cargo Ship
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_09.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_09.png|width=210px|height=160px]]
 |-
 | <code>FMV013</code>
 | <code>Sounds02/Movie_/FMV013</code>
 | The Cargo Ship flees through the South Gate and escape Black Waltz 3
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_10.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_10.png|width=210px|height=160px]]
 |-
 | <code>FMV015</code>
 | <code>Sounds02/Movie_/FMV015</code>
 | The Cargo Ship enters Lindblum
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_11.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_11.png|width=210px|height=160px]]
 |-
 | <code>FMV016</code>
 | <code>Sounds02/Movie_/FMV016</code>
 | Zidane finds Garnet singing at the top of Lindblum's castle
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_12.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_12.png|width=210px|height=160px]]
 |-
 | <code>FMV017</code>
 | <code>Sounds02/Movie_/FMV017</code>
 | Kuja departs from Burmecia, leaving the party defeated on the floor
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_13.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_13.png|width=210px|height=160px]]
 |-
 | <code>FMV019</code>
 | <code>Sounds02/Movie_/FMV019</code>
 | Cleyra's sandstorm is cleared by a spell ressembling to Holy
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_14.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_14.png|width=210px|height=160px]]
 |-
 | <code>FMV021</code>
 | <code>Sounds02/Movie_/FMV021</code>
 | Queen Brahne summons Odin and destroys Cleyra
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_15.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_15.png|width=210px|height=160px]]
 |-
 | <code>FMV023</code>
 | <code>Sounds02/Movie_/FMV023</code>
 | The Red Rose, Alexandria's ships and black mages attack Lindblum
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_16.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_16.png|width=210px|height=160px]]
 |-
 | <code>FMV024</code>
 | <code>Sounds02/Movie_/FMV024</code>
 | Queen Brahne summons Atomos while Zidane and Dagger are watching
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_17.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_17.png|width=210px|height=160px]]
 |-
 | <code>FMV027</code>
 | <code>Sounds02/Movie_/FMV027</code>
 | The mist disappears from the Iifa Tree and from the Mist Continent
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_18.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_18.png|width=210px|height=160px]]
 |-
 | <code>FMV029</code>
 | <code>Sounds02/Movie_/FMV029</code>
 | Dagger recalls of Madain Sari's destruction by a storm casted by the Invincible
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_19.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_19.png|width=210px|height=160px]]
 |-
 | <code>FMV031</code>
 | <code>Sounds02/Movie_/FMV031</code>
 | Bahamut is summoned to fight Kuja
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_20.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_20.png|width=210px|height=160px]]
 |-
 | <code>FMV032</code>
 | <code>Sounds02/Movie_/FMV032</code>
 | Kuja calls the Invincible to return Bahamut against Queen Brahne
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_21.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_21.png|width=210px|height=160px]]
 |-
 | <code>FMV033</code>
 | <code>Sounds02/Movie_/FMV033</code>
 | Dagger leaves her mother's tombstone and pose in front of Alexandria's castle
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_22.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_22.png|width=210px|height=160px]]
 |-
 | <code>FMV034</code>
 | <code>Sounds02/Movie_/FMV034</code>
 | Bahamut is summoned and attack Alexandria by night
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_23.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_23.png|width=210px|height=160px]]
 |-
 | <code>FMV035</code>
 | <code>Sounds02/Movie_/FMV035</code>
 | Eiko jumps from Hilda Guard II and finds Dagger at the top of Alexandria's castle
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_24.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_24.png|width=210px|height=160px]]
 |-
 | <code>FMV036</code>
 | <code>Sounds02/Movie_/FMV036</code>
 | Eiko and Dagger summon Alexander, who then defeats Bahamut
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_25.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_25.png|width=210px|height=160px]]
 |-
 | <code>FMV038</code>
 | <code>Sounds02/Movie_/FMV038</code>
 | The Invincible is called above Alexander
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_26.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_26.png|width=210px|height=160px]]
 |-
 | <code>FMV039</code>
 | <code>Sounds02/Movie_/FMV039</code>
 | The Invincible defeats Alexander; Zidane saves Dagger from her fall
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_27.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_27.png|width=210px|height=160px]]
 |-
 | <code>FMV040</code>
 | <code>Sounds02/Movie_/FMV040</code>
 | The Invincible blasts Alexandria
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_28.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_28.png|width=210px|height=160px]]
 |-
 | <code>FMV042</code>
 | <code>Sounds02/Movie_/FMV042</code>
 | Dagger cuts her hair; Hilda Guard III departs
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_29.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_29.png|width=210px|height=160px]]
 |-
 | <code>FMV045</code>
 | <code>Sounds02/Movie_/FMV045</code>
 | The party jumps into the Shimmering Island and reach Terra
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_30.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_30.png|width=210px|height=160px]]
 |-
 | <code>FMV046</code>
 | <code>Sounds02/Movie_/FMV046</code>
 | The Invincible flies up, in front of Bran Bal, Zidane and Dagger
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_31.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_31.png|width=210px|height=160px]]
 |-
 | <code>FMV052</code>
 | <code>Sounds02/Movie_/FMV052</code>
 | Kuja in trance destroys Terra
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_32.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_32.png|width=210px|height=160px]]
 |-
 | <code>FMV053</code>
 | <code>Sounds02/Movie_/FMV053</code>
 | The Invincible escapes the falling Terra and re-appears above the sea
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_33.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_33.png|width=210px|height=160px]]
 |-
 | <code>FMV055A</code>
 | <code>Sounds02/Movie_/FMV055A</code>
 | Battle of the Silver dragons: Lindblum's fleet arrives for the rescue
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_34.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_34.png|width=210px|height=160px]]
 |-
 | <code>FMV055B</code>
 | <code>Sounds02/Movie_/FMV055B</code>
@@ -203,28 +203,28 @@ The video and audio streams are always in distinct files.
 | <code>FMV055C</code>
 | <code>Sounds02/Movie_/FMV055C</code>
 | Battle of the Silver dragons: the Red Rose intercepts dragons chasing the Invincible
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_35.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_35.png|width=210px|height=160px]]
 |-
 | <code>FMV055D</code>
 | <code>Sounds02/Movie_/FMV055D</code>
 | Battle of the Silver dragons: the Invincible reaches Memoria's portal
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_36.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_36.png|width=210px|height=160px]]
 |-
 | <code>FMV056</code>
 | <code>Sounds02/Movie_/FMV056</code>
 | The Hilda Guard III leaves with the party on-board, except for Zidane
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_37.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_37.png|width=210px|height=160px]]
 |-
 | <code>FMV059</code>
 | <code>Sounds02/Movie_/FMV059A</code>
 | Queen Dagger leaves her balcony to meet Zidane, losing her Silver Pendant in the rush
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_38.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_38.png|width=210px|height=160px]]
 |-
 | <code>FMV060</code>
 | <code>Sounds02/Movie_/FMV059B</code>
 <br>or <code>FMV059C</code> in japanese
 | Ending credits with excerpts of other FMVs
-| [[/Images/Movie Gallery Atlas/movie_thumbnail_39.png|height=150px]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_39.png|width=210px|height=160px]]
 |}
 
 =MBG=
