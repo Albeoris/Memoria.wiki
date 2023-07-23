@@ -123,15 +123,23 @@ The list of statuses can be found [[here|https://github.com/Albeoris/Memoria/blo
 Status:Death
 </pre>
 
-The line <code>VoicePath</code> says which audio file should be played.
+The line <code>VoicePath</code> says which audio file(s) should be played.
 In the example <code>VoicePath:Battle/Zidane/Intro</code>, the dialog file is meant to have the path <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/US/Battle/Zidane/Intro.ogg</code> (or <code>Intro.akb.bytes</code>).
+In case of multiple comma-separated files (eg. <code>VoicePath:Battle/Zidane/Intro, IntroAlternate</code>), a random audio will be played, with the restriction that the same ambient dialog trigger will not pick the same audio twice in a row.
 
 The line <code>Priority</code> rates the importance of the dialog: a dialog can be interrupted by another dialog that has a strictly higher priority but it cannot be interrupted by one that has the same priority or lower.
 
 Finally, the line that encloses the code tag <code>[Condition][/Condition]</code> can be used to have precise triggering conditions.
-The kind of code that can be used in this condition is the same as for the [[Supporting-ability-features|ability features]].
+The enclosed code is a [[NCalc-formulas|NCalc formula]] which allows very flexible conditions.
 
-''To be completed''
+=In-Cinematic dialogs=
+
+It is possible to add voice acting inside cinematic by replacing the whole audio file of that cinematic.
+For that, extract the audio file corresponding to the cinematic (the list can be found [[List-of-cinematics|here]]), then place a modded version of that audio file in your mod folder with the corresponding path.
+For example:
+<pre>
+VoiceMod/Assets/Resources/Sounds/Sounds02/Movie_/FMV001.ogg
+</pre>
 
 =Audio Format=
 For the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44100Hz, Single Channel (Mono), and using 32-bit float.
