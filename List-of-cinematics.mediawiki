@@ -1,0 +1,267 @@
+There are two kinds of cinematics:
+* FMV (Full-motion videos) are skippable cinematics that rarely have any inlayed 3D elements.
+* MBG (???) are unskippable cinematics with 3D elements inlayed at realtime.
+
+The video and audio streams are always in distinct files.
+* Video tracks can be found directly out of any archive inside the game's folder <code>StreamingAssets/ma/</code>. Despite their filename extension, they are [[OGG|https://en.wikipedia.org/wiki/Ogg]] videos.
+* Audio tracks can be found in different archives (mostly <code>p0data62.bin</code>) so they require a tool like [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]]'s Unity Assets Viewer to be accessed. They are AKB files, which is just another [[OGG|https://en.wikipedia.org/wiki/Ogg]] format except that an AKB header preceeds it.
+
+=FMV=
+
+{| class="wikitable"
+|-
+! Movie file
+! Audio file
+! Description
+|-
+| <code>FMV000</code>
+| <code>Sounds01/BGM_/music033</code>
+| The title screen's opening
+|-
+| <code>FMV001</code>
+| <code>Sounds02/Movie_/FMV001</code>
+| Opening cinematic: a boat in the storm, a shot of princess Garnet and a shot of Zidane in the Prima Vista
+|-
+| <code>FMV002</code>
+| <code>Sounds02/Movie_/FMV002</code>
+| Vivi arriving at Alexandria and seeing the Prima Vista in the sky
+|-
+| <code>FMV003</code>
+| <code>Sounds02/Movie_/FMV003</code>
+| The start of Prima Vista's show at night
+|-
+| <code>FMV004</code>
+| <code>Sounds02/Movie_/FMV004</code>
+| Garnet, Zidane and Steiner jumping from the tower to land on/in Prima Vista
+|-
+| <code>FMV005</code>
+| <code>Sounds02/Movie_/FMV005</code>
+| Prima Vista departs but is targeted by anchor cannons and a Bomb cannon
+|-
+| <code>FMV006A</code>
+| <code>Sounds02/Movie_/FMV006A</code>
+| Prima Vista explodes but still flees out of Alexandria
+|-
+| <code>FMV006B</code>
+| <code>Sounds02/Movie_/FMV006B</code>
+| Prima Vista crashes in the Evil Forest
+|-
+| <code>FMV008</code>
+| <code>Sounds02/Movie_/FMV008</code>
+| The party escapes the Evil Forest that turns into stone
+|-
+| <code>FMV011</code>
+| <code>Sounds02/Movie_/FMV011</code>
+| The Cargo Ship changes its course while Black Waltz 3 appears
+|-
+| <code>FMV012</code>
+| <code>Sounds02/Movie_/FMV012</code>
+| Black Waltz 3 kills the black mages in the Cargo Ship
+|-
+| <code>FMV013</code>
+| <code>Sounds02/Movie_/FMV013</code>
+| The Cargo Ship flees through the South Gate and escape Black Waltz 3
+|-
+| <code>FMV015</code>
+| <code>Sounds02/Movie_/FMV015</code>
+| The Cargo Ship enters Lindblum
+|-
+| <code>FMV016</code>
+| <code>Sounds02/Movie_/FMV016</code>
+| Zidane finds Garnet singing at the top of Lindblum's castle
+|-
+| <code>FMV017</code>
+| <code>Sounds02/Movie_/FMV017</code>
+| Kuja departs from Burmecia, leaving the party defeated on the floor
+|-
+| <code>FMV019</code>
+| <code>Sounds02/Movie_/FMV019</code>
+| Cleyra's sandstorm is cleared by a spell ressembling to Holy
+|-
+| <code>FMV021</code>
+| <code>Sounds02/Movie_/FMV021</code>
+| Queen Brahne summons Odin and destroys Cleyra
+|-
+| <code>FMV023</code>
+| <code>Sounds02/Movie_/FMV023</code>
+| The Red Rose, Alexandria's ships and black mages attack Lindblum
+|-
+| <code>FMV024</code>
+| <code>Sounds02/Movie_/FMV024</code>
+| Queen Brahne summons Atomos while Zidane and Dagger are watching
+|-
+| <code>FMV027</code>
+| <code>Sounds02/Movie_/FMV027</code>
+| The mist disappears from the Iifa Tree and from the Mist Continent
+|-
+| <code>FMV029</code>
+| <code>Sounds02/Movie_/FMV029</code>
+| Dagger recalls of Madain Sari's destruction by a storm casted by the Invincible
+|-
+| <code>FMV031</code>
+| <code>Sounds02/Movie_/FMV031</code>
+| Bahamut is summoned to fight Kuja
+|-
+| <code>FMV032</code>
+| <code>Sounds02/Movie_/FMV032</code>
+| Kuja calls the Invincible to return Bahamut against Queen Brahne
+|-
+| <code>FMV033</code>
+| <code>Sounds02/Movie_/FMV033</code>
+| Dagger leaves her mother's tombstone and pose in front of Alexandria's castle
+|-
+| <code>FMV034</code>
+| <code>Sounds02/Movie_/FMV034</code>
+| Bahamut is summoned and attack Alexandria by night
+|-
+| <code>FMV035</code>
+| <code>Sounds02/Movie_/FMV035</code>
+| Eiko jumps from Hilda Guard II and finds Dagger at the top of Alexandria's castle
+|-
+| <code>FMV036</code>
+| <code>Sounds02/Movie_/FMV036</code>
+| Eiko and Dagger summon Alexander, who then defeats Bahamut
+|-
+| <code>FMV038</code>
+| <code>Sounds02/Movie_/FMV038</code>
+| The Invincible is called above Alexander
+|-
+| <code>FMV039</code>
+| <code>Sounds02/Movie_/FMV039</code>
+| The Invincible defeats Alexander; Zidane saves Dagger from her fall
+|-
+| <code>FMV040</code>
+| <code>Sounds02/Movie_/FMV040</code>
+| The Invincible blasts Alexandria
+|-
+| <code>FMV042</code>
+| <code>Sounds02/Movie_/FMV042</code>
+| Dagger cuts her hair; Hilda Guard III departs
+|-
+| <code>FMV045</code>
+| <code>Sounds02/Movie_/FMV045</code>
+| The party jumps into the Shimmering Island and reach Terra
+|-
+| <code>FMV046</code>
+| <code>Sounds02/Movie_/FMV046</code>
+| The Invincible flies up, in front of Bran Bal, Zidane and Dagger
+|-
+| <code>FMV052</code>
+| <code>Sounds02/Movie_/FMV052</code>
+| Kuja in trance destroys Terra
+|-
+| <code>FMV053</code>
+| <code>Sounds02/Movie_/FMV053</code>
+| The Invincible escapes the falling Terra and re-appears above the sea
+|-
+| <code>FMV055A</code>
+| <code>Sounds02/Movie_/FMV055A</code>
+| Battle of the Silver dragons: Lindblum's fleet arrives for the rescue
+|-
+| <code>FMV055B</code>
+| <code>Sounds02/Movie_/FMV055B</code>
+| Battle of the Silver dragons: Lindblum's fleet clears a path for the Invincible
+|-
+| <code>FMV055C</code>
+| <code>Sounds02/Movie_/FMV055C</code>
+| Battle of the Silver dragons: the Red Rose intercepts dragons chasing the Invincible
+|-
+| <code>FMV055D</code>
+| <code>Sounds02/Movie_/FMV055D</code>
+| Battle of the Silver dragons: the Invincible reaches Memoria's portal
+|-
+| <code>FMV056</code>
+| <code>Sounds02/Movie_/FMV056</code>
+| The Hilda Guard III leaves with the party on-board, except for Zidane
+|-
+| <code>FMV059</code>
+| <code>Sounds02/Movie_/FMV059A</code>
+| Queen Dagger leaves her balcony to meet Zidane, losing her Silver Pendant in the rush
+|-
+| <code>FMV060</code>
+| <code>Sounds02/Movie_/FMV059B</code>
+<br>or <code>FMV059C</code> in japanese
+| Ending credits with excerpts of other FMVs
+|}
+
+=MBG=
+
+{| class="wikitable"
+|-
+! Movie file
+! Audio file
+! Description
+|-
+| <code>mbg101</code>
+| ???
+| Vivi trips in Alexandria's main street
+|-
+| <code>mbg102</code>
+| <code>sounds02/song_/song0504_0</code>
+| Zidane wakes up and finds the Prima Vista crashed
+|-
+| <code>mbg103</code>
+| <code>sounds02/song_/song0505_0</code>
+| Zoom to Plant Brain
+|-
+| <code>mbg105</code>
+| <code>sounds02/song_/song0503_0</code>
+| The Cargo Ship departs
+|-
+| <code>mbg106</code>
+| <code>sounds02/song_/song0507_0</code>
+| The party arrives at Cleyra's trunk
+|-
+| <code>mbg107</code>
+| <code>sounds02/song_/song0506_0</code>
+| The Gargan flees to the end of the Gargan Roo
+|-
+| <code>mbg108</code>
+| <code>sounds02/song_/song0501_0</code>
+| The Black Mage Village's hidding illusion is opened
+|-
+| <code>mbg109</code>
+| ???
+| Zoom to the Iifa Tree from the Mountain Path
+|-
+| <code>mbg110</code>
+| <code>sounds02/song_/song0502_0</code>
+| Queen Brahne's fleet arrives at the Iifa Tree
+|-
+| <code>mbg111</code>
+| <code>sounds02/song_/song0509_0</code>
+| Alexander's summoning tower rises
+|-
+| <code>mbg112</code>
+| <code>sounds02/song_/song0510_0</code>
+| Oeilvert's lift to the Gulug Stone descends
+|-
+| <code>mbg113</code>
+| <code>sounds02/song_/song0508_0</code>
+| The Invincible is seen above Pandemonium
+|-
+| <code>mbg114</code>
+| ???
+| A Silver dragon is killed right in front of the Invincible (part of <code>FMV055A</code>)
+|-
+| <code>mbg115</code>
+| <code>sounds02/song_/song0511_0</code>
+| Memoria's portal explodes, awakening the Iifa Tree's rampage
+|-
+| <code>mbg116</code>
+| <code>sounds02/song_/song1040_0</code>
+| Zidane runs through the Iifa Tree's rampage and reach Kuja at its core
+|-
+| <code>mbg117</code>
+| <code>sounds02/song_/song0512_0</code>
+| Iifa Tree roots attack Zidane and Kuja
+|-
+| <code>mbg118</code>
+| <code>sounds02/song_/song0513_0</code>
+| Memories of Alexandria's destruction are displayed in Memoria
+<br>Note that this cinematic is longer than the original on PSX
+|-
+| <code>mbg119</code>
+| ???
+| The Hilda Guard III lands next to the Iifa Tree after the battle
+|}
