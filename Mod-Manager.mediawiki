@@ -2,16 +2,19 @@
 
 ''Sections to be written''
 
-The Mod Manager is accessed by clicking on "Install Mods" in the launcher.
-[[/Images/Guides/MemoriaModManager.png|200px]]
+<div align="center">[[/Images/Guides/MemoriaModManager.png|200px]]
+<br>The Mod Manager is accessed by clicking on "Install Mods" in the launcher.</div>
+<br>
 
-In the manager, you can (un)install, (de)activate and configure mods that rely on the Memoria Engine to function.
-[[/Images/Guides/MemoriaModManagerCatalog.png|200px]]
+<div align="center">[[/Images/Guides/MemoriaModManagerCatalog.png|200px]]
+<br>In the manager, you can (un)install, (de)activate and configure mods that rely on the Memoria Engine to function.</div>
+<br>
 
 ==Mod description==
 
-Each mod folder contains a file <code>ModDescription.xml</code> providing various informations about the mod to the Mod Manager.
-If it doesn't exist yet, the Mod Manager generates a default one with minimal informations.
+Modders are encouraged to write a description of their mod in a file <code>ModDescription.xml</code> placed directly in their mod folder.
+The informations provided there are displayed to players in the Mod Manager.
+If that file doesn't exist yet, the Mod Manager generates a default one with minimal informations.
 A typical description file looks like this:
 
  <Mod>
@@ -41,7 +44,7 @@ Here are the possible fields that can provide informations to the tool:
 | '''Recommended''' The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
 |-
 | ReleaseDate
-| '''Not yet implemented''' The date at which the mod was released first
+| The date at which this version of the mod was released
 |-
 | Author
 | '''Recommended''' The author(s) of the mod
@@ -51,7 +54,7 @@ Here are the possible fields that can provide informations to the tool:
 <br>Make sure to [[escape special characters|https://docs.microsoft.com/dotnet/api/system.security.securityelement.escape]] with the equivalent valid XML codes
 |-
 | PatchNotes
-| '''Not yet implemented''' A description of the latest patch's changes
+| A description of the latest patch's changes
 |-
 | Category
 | '''Recommended''' The category of the mod
@@ -59,9 +62,6 @@ Here are the possible fields that can provide informations to the tool:
 |-
 | Website
 | '''Recommended''' The URL of the mod's front page, typically giving more detailed informations about it
-|-
-| DescriptionUrl
-| '''Not yet implemented''' The URL of a remote version of this file, <code>ModDescription.xml</code>, in order to use an up-to-date description in the catalog
 |-
 | DownloadUrl
 | '''Recommended''' A download URL to the mod
@@ -72,10 +72,7 @@ Here are the possible fields that can provide informations to the tool:
 |-
 | DownloadFormat
 | The expected format of the file downloaded
-<br>Currently, it can be either <code>Zip</code> (the default) or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
-|-
-| FileContent
-| '''Not yet implemented''' The list of mod files and assets contained in the mod folder (surely, this information will be automatically generated in the future)
+<br>Currently, it can be either <code>Zip</code> (the default) or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
 |-
 | DownloadSize
 | '''Not yet implemented''' The size of the file to download (taking the eventual compression into account)
@@ -88,6 +85,11 @@ Here are the possible fields that can provide informations to the tool:
 |-
 | PreviewFileUrl
 | The direct URL to a remote preview file (typically a texture)
+|-
+| CompatibilityNotes
+| Precisions about the compatibility of this mod with other mods
+<br>It is possible to specify the other mod concerned by these compatibility informations by specifying the attribute <code>OtherModLow</code> or <code>OtherModHigh</code> (eg. <code><CompatibilityNotes OtherModHigh="MoguriFiles">Notes about the Moguri Mod if it is placed with higher priority than the mod containing this description</CompatibilityNotes></code>)
+<br>Multiple <code>CompatibilityNotes</code> fields can be used
 |-
 | SubMod
 | A list of optional features
@@ -107,3 +109,13 @@ Here are the possible fields that can provide informations to the tool:
 In this example, the main mod folder is <code>MyMod</code> and the music sub-mod folder is <code>MyMod/MusicSubMod</code>.
 Sub-mod informations can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
 |}
+
+==Publishing a Mod==
+
+Modders that have created a mod inside a [[Mod-folders|mod folder]] and have written a <code>ModDescription.xml</code> for it can publish them in Memoria's Mod Manager fairly easily:
+
+# Pack the mod folder inside a ZIP archive (various tools can do that: [[Windows's embedded zipper|https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5]], [[WinRAR|https://www.win-rar.com/download.html]], [[7zip|https://www.7-zip.org/download.html]], etc...). The root of the ZIP archive should either contain your mod folder or be that mod folder iteself directly. Note that other compression formats are not supported yet.
+# Upload your mod somewhere online such that it has a static public download link (eg. with [[Dropbox|https://www.dropbox.com]], [[Mediafire|https://www.mediafire.com/]], etc...). Note that the website "Nexus Mods" doesn't provide such static links and is not supported yet as a valid download source.
+# Open Memoria's remote [[mod catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] and click on "Edit this file": it allows to open a pull request that modifies that catalog. Add a copy of your <code>ModDescription.xml</code>'s content inside the complete catalog and wait for one of the devs to check and validate your pull request.
+
+Since the Mod Manager fetches its catalog online, your mod will be available to other players as soon as the pull request is accepted.
