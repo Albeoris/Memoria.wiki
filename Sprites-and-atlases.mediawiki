@@ -1,0 +1,149 @@
+Sprites are generally packed within "atlas files", which consists of an image that contains multiple sprites together with informations about each sprite's location on this image and other properties.
+
+=Atlas modding=
+
+Atlases are made so that many sprites are contained inside single assets, but it can be problematic to replace the whole atlas texture when one wants to mod only specific sprites.
+Thus, in a [[Mod-folders|mod folder]], one can provide a TPSHEET file specifying which sprites of the atlas are modded.
+When doing so, the texture is not required to contain the duplicate of all the other sprites of the atlas.
+
+TPSHEET files can also define new sprites that don't exist in the vanilla atlas (like adding more item icons without replacing existing ones).
+
+When an atlas texture is provided without a TPSHEET file, it should contain the sprites of all the original atlas at their original locations.
+
+TPSHEET files must be placed next to their related atlas with the same filename as them but with the extension <code>.tpsheet</code>.
+For example, <code>{ModFolder}/EmbeddedAsset/UI/Atlas/Icon Atlas.tpsheet</code> is the TPSHEET describing what the mod does to the Icon Atlas sprites.
+
+They are text files that should look like that:
+<pre>
+:format=40000
+:append=true
+sprite_name;X;Y;WIDTH;HEIGHT;PIVOT_X;PIVOT_Y
+sprite_name;X;Y;WIDTH;HEIGHT;PIVOT_X;PIVOT_Y;PADDING_LEFT;PADDING_RIGHT;PADDING_TOP;PADDING_BOT;BORDER_LEFT;BORDER_RIGHT;BORDER_TOP;BORDER_BOT
+</pre>
+... where each line after the header should contain a (lower-case) <code>sprite_name</code> followed by the numerical properties of the corresponding sprite.
+The padding and border values are optional but you must specify them all as soon as one of them is specified.
+
+The coordinates <code>X</code> and <code>Y</code> is the position of the top-left corner of the sprite.
+
+Typically, for replacing the item icons of the Hammer and the Dagger, you must provide a texture <code>Icon Atlas</code> containing both new icons (most like as two 128x128 icons side by side) and the following <code>Icon Atlas.tpsheet</code>:
+<pre>
+:format=40000
+:append=true
+item00_00;0;0;128;128;0;0
+item01_00;128;0;128;128;0;0
+</pre>
+
+=List of Atlases=
+
+{| class="wikitable"
+|-
+! Archive
+! Atlas path
+! Description
+! Sprite samples
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/EndGame/card_image</code>
+| Blackjack menu
+| [[/Images/EndGame Atlas/card.png|height=150px]] [[/Images/EndGame Atlas/card_club_normal.png]] [[/Images/EndGame Atlas/card_spade_normal.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_image0</code>
+| Tetra Master generic UI
+| 
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_image1</code>
+| Tetra Master cards
+| 
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_it</code>
+| Written Tetra Master messages (italian)
+| 
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_us</code>
+| Written Tetra Master messages (US english)
+| 
+|-
+| <code>resources</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_uk</code>
+| Written Tetra Master messages (UK english)
+| 
+|-
+| <code>resources</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_es</code>
+| Written Tetra Master messages (spanish)
+| 
+|-
+| <code>resources</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_fr</code>
+| Written Tetra Master messages (french)
+| 
+|-
+| <code>resources</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_gr</code>
+| Written Tetra Master messages (german)
+| 
+|-
+| <code>resources</code>
+| <code>EmbeddedAsset/QuadMist/Atlas/quadmist_text_jp</code>
+| Written Tetra Master messages (japanese)
+| 
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Gray Atlas</code>
+| Gray "normal" interface
+| [[/Images/Gray Atlas/dialog_bg.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Blue Atlas</code>
+| Blue "classic" interface
+| [[/Images/Blue Atlas/dialog_bg.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Chocograph Atlas</code>
+| Chocograph menu
+| [[/Images/Chocograph Atlas/chocograph_map_00.png|height=150px]] [[/Images/Chocograph Atlas/chocograph_icon_field.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Ending Text US JP GR Atlas</code>
+| Written messages at the game's ending
+| 
+|-
+| <code>resources</code>
+| <code>EmbeddedAsset/UI/Atlas/Ending Text FR IT ES Atlas</code>
+| Written messages at the game's ending
+| 
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Face Atlas</code>
+| Playable character portraits
+| [[/Images/Face Atlas/face00.png|height=150px]] [[/Images/Face Atlas/face01.png|height=150px]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/General Atlas</code>
+| Diverse UI elements
+| [[/Images/General Atlas/ate_selective_text01_us_uk_jp_fr_gr.png]] [[/Images/General Atlas/balloon_card.png]] [[/Images/General Atlas/title_menu_staff.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Icon Atlas</code>
+| [[Icon-Sprites|Icons and buttons]]
+| [[/Images/Icon Atlas/item00_00.png]] [[/Images/Icon Atlas/ability_stone.png]] [[/Images/Icon Atlas/icon_status_00.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Screen Button Atlas</code>
+| Diverse UI elements
+| [[/Images/Screen Button Atlas/button_x_idle.png|height=150px]] [[/Images/Screen Button Atlas/button_9999.png]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/Movie Gallery Atlas</code>
+| [[List-of-cinematics|Cinematic previews]]
+| [[/Images/Movie Gallery Atlas/movie_thumbnail_00.png|height=150px]]
+|-
+| <code>sharedassets2</code>
+| <code>EmbeddedAsset/UI/Atlas/TutorialUI Atlas</code>
+| Tutorial windows
+| [[/Images/TutorialUI Atlas/tutorial_mobile_01.png|height=150px]] [[/Images/TutorialUI Atlas/tutorial_help_cursor.png|height=150px]]
+|}
