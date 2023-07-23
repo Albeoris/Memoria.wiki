@@ -223,7 +223,7 @@ It contains many different assets, including almost all the texts of the game.
 ==User Interface atlas==
 
 The UI atlas archive is <code>FF9_Data/sharedassets2.assets</code>.
-It contains many important UI textures and sprites.
+It contains many important UI textures and [[Sprites-and-atlases|atlases]].
 
 {| class="wikitable"
 |-
