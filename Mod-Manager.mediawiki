@@ -1,5 +1,3 @@
-=Mod Manager=
-
 ''Sections to be written''
 
 <div align="center">[[/Images/Guides/MemoriaModManager.png|200px]]
