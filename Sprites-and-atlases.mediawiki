@@ -25,13 +25,13 @@ The padding and border values are optional but you must specify them all as soon
 
 The coordinates <code>X</code> and <code>Y</code> is the position of the top-left corner of the sprite.
 
-Typically, for replacing the item icons of the Hammer and the Dagger, you must provide a texture <code>Icon Atlas</code> containing both new icons (most like as two 128x128 icons side by side) and the following <code>Icon Atlas.tpsheet</code>:
-<pre>
+For example, replacing the item icons of the Hammer and the Dagger, can be done by providing a texture <code>Icon Atlas</code> containing both new icons side by side and a corresponding <code>Icon Atlas.tpsheet</code>:
+<div align="center">[[/Images/Illustrations/Custom Item Examples.png]]<pre>
 :format=40000
 :append=true
-item00_00;0;0;128;128;0;0
-item01_00;128;0;128;128;0;0
-</pre>
+item00_00;0;0;64;64;0;0
+item01_00;64;0;64;64;0;0
+</pre></div>
 
 =List of Atlases=
 
