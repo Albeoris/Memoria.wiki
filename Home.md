@@ -6,7 +6,9 @@ These options can be configured by the player, without any prerequisite knowledg
 * [[Memoria.ini sections]]
 * [[Tetra Master]]
 * [[Battle modifications]]
+* [[Speedrunning options]]
 * [[Mod Manager]]
+* [[Model Viewer]]
 
 Modding capacities:
 ---
@@ -14,18 +16,23 @@ The following pages document different tools and systems that can be used to cre
 * [[Mod folders]]
 * [[Dictionary Patch]]
 * [[Battle Patch]]
+* [[Externalised databases]]
+* [[Sprites and atlases]]
 * [[Supporting ability features]]
 * [[Active ability features]]
+* [[External battle scripts]]
 * [[Battle SFX Sequence]]
 * [[Voice acting system]]
-* [[External battle scripts]]
 
 Knowledge base:
 ---
-* [[Different identifiers in different languages]]
-* [[Truncated names of locations]]
+* [[NCalc formulas]]
 * [[Scenario counter]]
+* [[List of fields]]
 * [[List of battles]]
+* [[List of cinematics]]
 * [[List of musics]]
 * [[Icon Sprites]]
+* [[Different identifiers in different languages]]
+* [[Truncated names of locations]]
 * [[XLS list of 3D models|Database/ModelsAndAnimations.xls]]
