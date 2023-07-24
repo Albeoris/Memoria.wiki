@@ -7,28 +7,28 @@
 ! Background name ID
 |-
 | Abadon
-| Pandemonium, Elevator
-| BSC_PD_R010
-| 902
-| BBG_B103
-|-
-| Abadon
-| Pandemonium, Hall (Stone gates)
-| BSC_PD_E068
-| 160
-| BBG_B102
-|-
-| Abadon
 | Pandemonium, Hall (Stone gates)
 | BSC_PD_R009
 | 901
 | BBG_B102
 |-
 | Abadon
+| Pandemonium, Elevator
+| BSC_PD_R010
+| 902
+| BBG_B103
+|-
+| Abadon
 | Pandemonium, Teleportation maze
 | BSC_PD_R011
 | 903
 | BBG_B104
+|-
+| Abadon (Mini-boss)
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_E068
+| 160
+| BBG_B102
 |-
 | Abomination
 | Fossil Roo, Booby-Trapped road
@@ -103,16 +103,16 @@
 | BBG_B121
 |-
 | Amdusias
-| Pandemonium, Hall (Metallic gates)
-| BSC_PD_E067
-| 155
-| BBG_B101
-|-
-| Amdusias
 | Treno, Battle arena
 | BSC_TR_E074C
 | 341
 | BBG_B028
+|-
+| Amdusias (Mini-boss)
+| Pandemonium, Hall (Metallic gates)
+| BSC_PD_E067
+| 155
+| BBG_B101
 |-
 | Anemone
 | Qu Marsh
@@ -1134,13 +1134,13 @@
 | 305
 | BBG_B014
 |-
-| Goblin ; Fang
+| Goblin ; Fang (Duo)
 | Evil Forest, Light clearing
 | BSC_EF_R004
 | 306
 | BBG_B013
 |-
-| Goblin ; Fang
+| Goblin ; Fang (Solo)
 | Evil Forest, Light clearing
 | BSC_EF_R007
 | 67
@@ -2214,7 +2214,7 @@
 | 211
 | BBG_B176
 |-
-| Ozma
+| Ozma (Weakened)
 | Chocobo's Air Garden
 | BSC_CH_E093B
 | 57
@@ -2304,52 +2304,52 @@
 | 330
 | BBG_B011
 |-
-| Ragtime Mouse ; True ; False
-| World Map, Black forest
-| BSC_WM_1914
-| 755
-| BBG_B154
-|-
-| Ragtime Mouse ; True ; False
-| World Map, Black forest
-| BSC_WM_9902
-| 943
-| BBG_B154
-|-
-| Ragtime Mouse ; True ; False
-| World Map, Brown forest
-| BSC_WM_1918
-| 753
-| BBG_B142
-|-
-| Ragtime Mouse ; True ; False
+| Ragtime Mouse ; True ; False (Quizz)
 | World Map, Brown forest
 | BSC_WM_9903
 | 944
 | BBG_B142
 |-
-| Ragtime Mouse ; True ; False
-| World Map, Green forest
-| BSC_WM_1418
-| 627
-| BBG_B136
+| Ragtime Mouse ; True ; False (Quizz)
+| World Map, Black forest
+| BSC_WM_9902
+| 943
+| BBG_B154
 |-
-| Ragtime Mouse ; True ; False
+| Ragtime Mouse ; True ; False (Quizz)
 | World Map, Green forest
 | BSC_WM_9901
 | 942
 | BBG_B136
 |-
-| Ragtime Mouse ; True ; False
-| World Map, Green forest + Mist
-| BSC_WM_1413
-| 634
-| BBG_B127
-|-
-| Ragtime Mouse ; True ; False
+| Ragtime Mouse ; True ; False (Quizz)
 | World Map, Green forest + Mist
 | BSC_WM_9900
 | 941
+| BBG_B127
+|-
+| Ragtime Mouse ; True ; False (Result)
+| World Map, Brown forest
+| BSC_WM_1918
+| 753
+| BBG_B142
+|-
+| Ragtime Mouse ; True ; False (Result)
+| World Map, Black forest
+| BSC_WM_1914
+| 755
+| BBG_B154
+|-
+| Ragtime Mouse ; True ; False (Result)
+| World Map, Green forest
+| BSC_WM_1418
+| 627
+| BBG_B136
+|-
+| Ragtime Mouse ; True ; False (Result)
+| World Map, Green forest + Mist
+| BSC_WM_1413
+| 634
 | BBG_B127
 |-
 | Ralvuimago
@@ -2564,14 +2564,14 @@
 |-
 | Shell Dragon
 | Pandemonium, Hall (Stone gates)
-| BSC_PD_E069
-| 163
-| BBG_B102
-|-
-| Shell Dragon
-| Pandemonium, Hall (Stone gates)
 | BSC_PD_R013
 | 905
+| BBG_B102
+|-
+| Shell Dragon (Mini-boss)
+| Pandemonium, Hall (Stone gates)
+| BSC_PD_E069
+| 163
 | BBG_B102
 |-
 | Silver Dragon
@@ -2851,10 +2851,10 @@
 | BBG_B065
 |-
 | Type C ; Bandersnatch
-| Alexandria Castle, Hidden passage's lower level
-| BSC_AC_E028F
-| 66
-| BBG_B065
+| Alexandria Castle, Hidden passage's stairs
+| BSC_AC_E028H
+| 65
+| BBG_B008
 |-
 | Type C ; Bandersnatch
 | Alexandria Castle, Hidden passage's lower level
@@ -2862,11 +2862,11 @@
 | 913
 | BBG_B065
 |-
-| Type C ; Bandersnatch
-| Alexandria Castle, Hidden passage's stairs
-| BSC_AC_E028H
-| 65
-| BBG_B008
+| Type C ; Bandersnatch (Event)
+| Alexandria Castle, Hidden passage's lower level
+| BSC_AC_E028F
+| 66
+| BBG_B065
 |-
 | Valia Pira
 | Desert Palace, Top level
@@ -3336,16 +3336,16 @@
 | 74
 | BBG_B009
 |-
-| Zorn ; Thorn
-| Mount Gulug, Extraction circle
-| BSC_GV_E090
-| 198
-| BBG_B090
-|-
-| Zorn ; Thorn
+| Zorn ; Thorn (Automatic battle)
 | Mount Gulug, Extraction circle
 | BSC_GV_E091
 | 835
+| BBG_B090
+|-
+| Zorn ; Thorn (Dummied)
+| Mount Gulug, Extraction circle
+| BSC_GV_E090
+| 198
 | BBG_B090
 |-
 | Zuu
