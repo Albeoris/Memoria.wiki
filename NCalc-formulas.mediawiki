@@ -330,7 +330,7 @@ These can be used in NCalc formulas concerning a player character, not necessari
 | The HP / MP / damage limits
 |-
 | HasSA(n)
-| Whether the character as a supporting ability enabled or not
+| Whether the character has a supporting ability enabled or not
 |}
 
 ==Battle unit informations==
