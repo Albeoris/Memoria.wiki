@@ -33,6 +33,7 @@ Knowledge base:
 * [[List of cinematics]]
 * [[List of musics]]
 * [[Icon Sprites]]
+* [[World Map geometry]]
 * [[Different identifiers in different languages]]
 * [[Truncated names of locations]]
 * [[XLS list of 3D models|Database/ModelsAndAnimations.xls]]
