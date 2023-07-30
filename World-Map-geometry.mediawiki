@@ -1,4 +1,4 @@
-=Topograpy=
+=Topography=
 
 <div align="center">'''World Map topography heatmap''' (disc 1-3)</div>
 <div align="center">[[/Images/Illustrations/WorldMapTopographyDisc1.png]]</div>
