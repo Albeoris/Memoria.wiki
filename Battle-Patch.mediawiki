@@ -426,7 +426,7 @@ The following fields can be modified after one or several attacks are selected:
 |-
 | MorphForceAccess
 | Boolean (true/false)
-| For player characters transforming into the enemy: make sure that the attack is added to the command's attack list (by default, an enemy attack is added if its <code>ScriptId</code> is everything but <code>64</code>)
+| For player characters transforming into the enemy: make sure that the attack is added to the command's attack list (by default, an enemy attack is added if its <code>ScriptId</code> is anything but <code>64</code>)
 |-
 | MorphDisableAccess
 | Boolean (true/false)
