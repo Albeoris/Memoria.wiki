@@ -1,0 +1,98 @@
+There are multiple features that can be accessed with keystroke combinations in-game.
+The usage of keyboard commands is limited to specific features in Memoria for portability reasons: in some settings, the same keystroke combinations are used by other programs in the background, which prevents the command to be processed by Memoria (for example, the command <code>Alt+F1</code> is used by GeForce Experience to take a screenshot).
+Also, this kind of command is not convenient when playing with a controller.
+
+=Base game cheat codes=
+
+These keyboard command activate or deactivate cheat codes.
+They exist in the base game.
+However, due to their relative simplicity, Memoria can completly disable them depending on the <code>Memoria.ini</code> options in the section <code>[Cheats]</code> to avoid using them unwillingly.
+
+{| class="wikitable"
+|-
+! Keystroke
+! Description
+|-
+| <code>F1</code>
+| Speed-up the game by a factor defined in <code>Memoria.ini</code> (default is ×3)
+|-
+| <code>F2</code>
+| In battles, your ATB and trance gauges are always filled up and the HP and MP of non-KO characters are always fully restored
+|-
+| <code>F3</code>
+| Your attacks always deal 9999 damage
+|-
+| <code>F4</code>
+| Disable the random encounters
+|-
+| <code>F5</code>
+| Master Abilities: all the abilities that can be learned with the equipments in your possession are immediately learnt
+|-
+| <code>F6</code>
+| Level Max: all your characters get to the level 99 and have 99 magic stones
+|-
+| <code>F7</code>
+| Gil Max: grants you the maximum amount of gil (9,999,999 gil)
+|}
+
+=Menu access=
+
+==<code>Alt+F1</code>==
+
+Using this code opens control panels from which interface options can be configured.
+In the current state, it only works in battles for configuring the battle interface.
+The configuration itself has to be made using the mouse.
+
+Pressing <code>Alt+F1</code> closes the control panel and saves the changes in <code>Memoria.ini</code>.
+
+==<code>Alt+F2</code>==
+
+Using this code on the field or in the world map opens the party menu, which is a menu that is normally only accessible at specific points in the game.
+
+==<code>Alt+F4</code>==
+
+Close the game after confirmation.
+This keyboard command already exists in the base game.
+
+==<code>Alt+F5</code>==
+
+Using this code on the field or in the world map allows you to save anywhere, which can normally only be done with the "Auto-save" feature.
+Be careful, because saving in some situations can trigger soft-locks when loading the save afterwards, as the game was not meant to allow saves from anywhere.
+In general, it is better to not save directly after a cutscene using this feature.
+
+==<code>Alt+F9</code>==
+
+Using this code on the field or in the world map allows you to load a saved game from anywhere.
+
+=Miscellaneous=
+
+==<code>Shift+F4</code>==
+
+Enable the rapid encounter mode: random encounters are much more frequent while this option is activated.
+
+Pressing <code>Shift+F4</code> again deactivates it.
+
+==<code>Alt+Space</code>==
+
+Toggle between widescreen and the soft narrow screen modes.
+It somehow has a lesser effect when toggling this option in-game compared to the widescreen option set in the launcher.
+
+==<code>Alt+Shift+Ctrl+S</code>==
+
+Start the sound debug mode.
+
+==<code>Alt+Shift+Ctrl+M</code>==
+
+Open the Memoria configuration menu (deprecated).
+
+==<code>Alt+Shift+Ctrl+F12</code>==
+
+Open the game to the client listener.
+
+When using <code>Memoria.Client.exe</code>, you are required to:
+# launch both the game and <code>Memoria.Client</code>,
+# press <code>Alt+Shift+Ctrl+F12</code> in-game,
+# click on "Connect" in <code>Memoria.Client</code>.
+
+This allows <code>Memoria.Client</code> to display the object hierarchy of the Unity interface.
+Starting from there, a restricted on-the-fly modification of UI elements can also be done inside <code>Memoria.Client</code>.
