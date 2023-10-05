@@ -9,7 +9,7 @@ StartModelViewer = 1
 
 The mouse wheel zoom in/out the model, the mouse left click rotates it, the mouse right click moves it up and down.
 
-Models are classified in 5 different categories:
+Models are classified in 6 different categories:
 * Accessory models (eg. Dali Barrel, dolls, moving Iifa leaf, moogle book...),
 * Main models (eg. Zidane's battle model, Zidane's model on the field, Garnet's model as a child...),
 * Monster models (eg. Mandragora, Ozma, Fire Guardian's model on the field...),
