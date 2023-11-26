@@ -40,8 +40,8 @@ Save as <code>music123.ogg</code> for example and now, you need to create a spec
 Download this file from this link => [[Pastebin Link !|https://pastebin.com/u9r9LKMV]]
 
 Rename it <code>musicmetadata.txt</code> and place it in this folder :
-- If you don't use mods => <code>FINAL FANTASY IX\x64\FF9_Data\Resources\resources\embeddedasset\manifest\sounds</code>
-- If you use mods, take the folder with the highiest priority and place it here => <code>FINAL FANTASY IX\[YOUR MOD]\FF9_Data\Embeddedasset\manifest\Sounds</code>
+*If you don't use mods => <code>FINAL FANTASY IX\x64\FF9_Data\Resources\resources\embeddedasset\manifest\sounds</code>
+*If you use mods, take the folder with the highiest priority and place it here => <code>FINAL FANTASY IX\[YOUR MOD]\FF9_Data\Embeddedasset\manifest\Sounds</code>
 
 On this file, add theses lines at the end :
 
