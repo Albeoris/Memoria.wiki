@@ -254,95 +254,161 @@ This section shows example of features that can be achieved thanks to this syste
 ==Example of supporting abilities==
 
 '''Auto-Guard''': give Auto-Shell or Auto-Protect depending on which one is the most useful and give both if <code>Defence == MagicDefence</code>.
- StatusInit [code=Condition] Defence <= MagicDefence [/code] AutoStatus Protect
- StatusInit [code=Condition] MagicDefence <= Defence [/code] AutoStatus Shell
+<pre>
+StatusInit [code=Condition] Defence <= MagicDefence [/code] AutoStatus Protect
+StatusInit [code=Condition] MagicDefence <= Defence [/code] AutoStatus Shell
+</pre>
 
 '''Last Resources''': save the user from fatal damage at the cost of half of the trance gauge (max is 255), and add Berserk, Vanish and Reflect permanently when doing so.
 Note how <code>(EffectTargetFlags & 3) == 1</code> verifies that the ability deals damage and doesn't heal.
- Ability AsTarget WhenBattleScriptEnd
-  [code=Condition] HPDamage >= TargetHP && TargetTrance >= 128 && (EffectTargetFlags & 3) == 1 && CasterIsPlayer != TargetIsPlayer [/code]
-  [code=TranceIncrease] -128 [/code]
-  [code=TargetPermanentStatus] CombineStatuses(TargetPermanentStatus, 1 << 11, 1 << 26, 1 << 29) [/code]
-  [code=HPDamage] 0 [/code]
+<pre>
+Ability AsTarget WhenBattleScriptEnd
+ [code=Condition] HPDamage >= TargetHP && TargetTrance >= 128 && (EffectTargetFlags & 3) == 1 && CasterIsPlayer != TargetIsPlayer [/code]
+ [code=TranceIncrease] -128 [/code]
+ [code=TargetPermanentStatus] CombineStatuses(TargetPermanentStatus, 1 << 11, 1 << 26, 1 << 29) [/code]
+ [code=HPDamage] 0 [/code]
+</pre>
 
 '''Battlefield Control''': Make battles 1/2 preemptives, 1/4 back attacks (the preemptive check has to fail) and also give Long Reach to all the player's characters.
- BattleStart PreemptivePriority +1
-  [code=Preemptive] 128 [/code]
-  [code=BackAttack] 128 [/code]
- Command EvenImmobilized
-  [code=Condition] IsAllyOfCaster [/code]
-  [code=IsShortRanged] false [/code]
+<pre>
+BattleStart PreemptivePriority +1
+ [code=Preemptive] 128 [/code]
+ [code=BackAttack] 128 [/code]
+Command EvenImmobilized
+ [code=Condition] IsAllyOfCaster [/code]
+ [code=IsShortRanged] false [/code]
+</pre>
 
 '''Friendly Aid''': cast Cura as a counter on an ally that uses an ability on the SA user.
 The user doesn't need to know the spell to use it as a counter but it costs MP.
 Note that it will trigger on any command, including counters, thus potentially looping.
- Ability AsTarget
-  [code=Condition] CasterIsPlayer == TargetIsPlayer && CasterHP < CasterMaxHP && CasterCharacterIndex != TargetCharacterIndex [/code]
-  [code=Counter] 2 [/code]
+<pre>
+Ability AsTarget
+ [code=Condition] CasterIsPlayer == TargetIsPlayer && CasterHP < CasterMaxHP && CasterCharacterIndex != TargetCharacterIndex [/code]
+ [code=Counter] 2 [/code]
+</pre>
 
 '''Wisdom to the Wise''': Give a 1.5x, 2.5x or 5x bonus experience depending on the user's level.
 The format <code>{condition} ? {formula 1} : {formula 2}</code> uses the 1st formula if the condition is satisfied and uses the 2nd formula if not.
- BattleResult [code=BonusExp] Level < 40 ? 1.5 * BonusExp : (Level < 80 ? 2.5 * BonusExp : 5 * BonusExp) [/code]
+<pre>
+BattleResult [code=BonusExp] Level < 40 ? 1.5 * BonusExp : (Level < 80 ? 2.5 * BonusExp : 5 * BonusExp) [/code]
+</pre>
 
 ==Examples of equipment passive effects==
 
 Those must be included in the <code>>SA Global</code> or <code>>SA GlobalLast</code> section in order not to be bound to any supporting ability.
 
 Have the claws Avenger make its wearer start the battle with Doom.
- StatusInit [code=Condition] WeaponId == 47 [/code] InitialStatus Doom
+<pre>
+StatusInit [code=Condition] WeaponId == 47 [/code] InitialStatus Doom
+</pre>
 
 Have the sword Defender triggers a counter-attack when its wearer is defending.
- Ability AsTarget
-  [code=Condition] TargetWeaponId == 25 && CheckAnyStatus(TargetCurrentStatus, 32768) && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 [/code]
-  [code=Counter] 176 [/code]
-  DisableSA 36 54 56
+<pre>
+Ability AsTarget
+ [code=Condition] TargetWeaponId == 25 && CheckAnyStatus(TargetCurrentStatus, 32768) && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 [/code]
+ [code=Counter] 176 [/code]
+ DisableSA 36 54 56
+</pre>
 
 Have the staff Mace of Zeus reduce MP cost of all spells to 0.
- Permanent [code=Condition] WeaponId == 78 [/code] [code=MPCostFactor] 0 [/code]
+<pre>
+Permanent [code=Condition] WeaponId == 78 [/code] [code=MPCostFactor] 0 [/code]
+</pre>
 
 Have the dagger Orichalcon make its wearer start the battle with its ATB filled.
- StatusInit [code=Condition] WeaponId == 6 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialATB 100
+<pre>
+StatusInit [code=Condition] WeaponId == 6 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialATB 100
+</pre>
 
 Have the spear Kain's Lance trigger a Lancer counter-attack based on its wearer's spirit.
- Ability AsTarget
-  [code=Condition] TargetWeaponId == 39 && TargetMP >= 18 && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 && (TargetHasSA(39) ? 2 * TargetSpirit : TargetSpirit) > GetRandom(0, 100) [/code]
-  [code=Counter] 117 [/code]
-  DisableSA 36 54 56
+<pre>
+Ability AsTarget
+ [code=Condition] TargetWeaponId == 39 && TargetMP >= 18 && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 && (TargetHasSA(39) ? 2 * TargetSpirit : TargetSpirit) > GetRandom(0, 100) [/code]
+ [code=Counter] 117 [/code]
+ DisableSA 36 54 56
+</pre>
 
 Have the claws Duel Claws sometimes make its wearer attack twice in a row.
- Ability
-  [code=Condition] CasterWeaponId == 49 && AbilityId == 176 && CommandId <= 47 && CasterSpirit > GetRandom(0, 100) [/code]
-  [code=Counter] 176 [/code]
+<pre>
+Ability
+ [code=Condition] CasterWeaponId == 49 && AbilityId == 176 && CommandId <= 47 && CasterSpirit > GetRandom(0, 100) [/code]
+ [code=Counter] 176 [/code]
+</pre>
 
 Have the flute Fairy Flute make any buff casted by its wearer on an ally also apply on the wearer.
- Ability EvenImmobilized
-  [code=Condition] CasterWeaponId == 66 && CasterIsPlayer == TargetIsPlayer [/code]
-  [code=CasterCurrentStatus] CombineStatuses(CasterCurrentStatus, StatusesInflicted) [/code]
+<pre>
+Ability EvenImmobilized
+ [code=Condition] CasterWeaponId == 66 && CasterIsPlayer == TargetIsPlayer [/code]
+ [code=CasterCurrentStatus] CombineStatuses(CasterCurrentStatus, StatusesInflicted) [/code]
+</pre>
 
 Have the staff High Mage Staff increase the spell MP cost by 50%, apply a damage boost (+50% if there is not other boost of the same kind) and make single-targeted damaging spells absorb HP.
- Permanent
-  [code=Condition] WeaponId == 77 [/code]
-  [code=MPCostFactor] MPCostFactor + MPCostFactor / 2 [/code]
- Ability WhenCalcDamage EvenImmobilized
-  [code=Condition] CasterWeaponId == 77 && CasterIsPlayer != TargetIsPlayer && (ScriptId == 9 || (ScriptId >= 15 && ScriptId <= 18)) [/code]
-  [code=DamageModifierCount] DamageModifierCount + 1 [/code]
-  [code=IsDrain] !IsAbilityMultiTarget ? true : IsDrain [/code]
+<pre>
+Permanent
+ [code=Condition] WeaponId == 77 [/code]
+ [code=MPCostFactor] MPCostFactor + MPCostFactor / 2 [/code]
+Ability WhenCalcDamage EvenImmobilized
+ [code=Condition] CasterWeaponId == 77 && CasterIsPlayer != TargetIsPlayer && (ScriptId == 9 || (ScriptId >= 15 && ScriptId <= 18)) [/code]
+ [code=DamageModifierCount] DamageModifierCount + 1 [/code]
+ [code=IsDrain] !IsAbilityMultiTarget ? true : IsDrain [/code]
+</pre>
 
 Increase the HP threshold of Eat and Cook when wearing the Bistro Fork.
- Ability WhenBattleScriptStart EvenImmobilized
-  [code=Condition] CasterWeaponId == 83 && (AbilityId == 183 || AbilityId == 184) [/code]
-  [code=Power] AbilityId == 183 ? 3 : 1 [/code]
+<pre>
+Ability WhenBattleScriptStart EvenImmobilized
+ [code=Condition] CasterWeaponId == 83 && (AbilityId == 183 || AbilityId == 184) [/code]
+ [code=Power] AbilityId == 183 ? 3 : 1 [/code]
+</pre>
 
 Give MP+20% to a Magus Hat wearer (cumulative with supporting abilities).
- Permanent [code=Condition] HeadId == 117 [/code] [code=MaxMP] MaxMP + MaxMP / 5 [/code]
+<pre>
+Permanent [code=Condition] HeadId == 117 [/code] [code=MaxMP] MaxMP + MaxMP / 5 [/code]
+</pre>
 
 Make a wearer of Ninja Gear starts battles under the status Vanish.
- StatusInit [code=Condition] ArmorId == 164 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialStatus Vanish
+<pre>
+StatusInit [code=Condition] ArmorId == 164 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialStatus Vanish
+</pre>
 
 Give a bonus in HP and MP to a wearer of a Glutton's Robe depending on the number of frogs catched (x10 and x1 respectively).
- Permanent [code=Condition] ArmorId == 171 [/code] [code=MaxHP] MaxHP + 10 * FrogCount [/code] [code=MaxMP] MaxMP + FrogCount [/code]
+<pre>
+Permanent [code=Condition] ArmorId == 171 [/code] [code=MaxHP] MaxHP + 10 * FrogCount [/code] [code=MaxMP] MaxMP + FrogCount [/code]
+</pre>
 
 Prevent trance to activate when wearing a Gold Choker (as High Tide changes the trance increase after the battle script starts, High Tide removes that limitation).
- Ability AsTarget WhenBattleScriptStart EvenImmobilized
-  [code=Condition] TargetAccessoryId == 213 [/code]
-  [code=TranceIncrease] Min(TranceIncrease, 254 - TargetTrance) [/code]
+<pre>Ability AsTarget WhenBattleScriptStart EvenImmobilized
+ [code=Condition] TargetAccessoryId == 213 [/code]
+ [code=TranceIncrease] Min(TranceIncrease, 254 - TargetTrance) [/code]
+</pre>
+
+==Examples of global balance changes==
+
+On top of all that, these features can also be used to adjust many aspects of the game regarding the battle rewards, difficulty of the enemies, etc.
+Multiple examples in this section can be used by non-modders to eg. use a Exp / AP / Gil multiplier.
+
+The base file <code>StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt</code> can be modified for that purpose in order to add these tweaks without the need to create a whole mod folder for them. The following lines are meant to be added at the end of that file for that purpose.
+
+===Battle reward multipliers===
+
+<pre>>SA GlobalLast+
+BattleResult WhenRewardAll
+ [code=BonusExp] 2 * BonusExp [/code]
+ [code=BonusAP] 2 * BonusAP [/code]
+ [code=BonusGil] 2 * BonusGil [/code]
+</pre>
+
+These double the Experience, AP and Gil obtained after each battle. You can use any other number to adjust the multipliers. You can also use <code>0</code> to completly disable these rewards (or some of them).
+
+<pre>>SA GlobalLast+
+BattleResult WhenRewardAll
+ [code=Condition] IsRandomBattle [/code]
+ [code=BonusItemCount1] 99 [/code]
+ [code=BonusItemCount2] 99 [/code]
+ [code=BonusItemCount3] 99 [/code]
+ [code=BonusItemCount4] 99 [/code]
+ [code=BonusItemCount5] 99 [/code]
+ [code=BonusItemCount6] 99 [/code]
+</pre>
+
+These give 99 of each item dropped by the regular enemies: every item that you successfully obtain from a random encounter is directly maxed to its maximal amount. You can also remove the condition line to extend the effect to the items dropped by bosses and other special battles (eg. the friendly monsters).
