@@ -298,12 +298,12 @@ BattleResult [code=BonusExp] Level < 40 ? 1.5 * BonusExp : (Level < 80 ? 2.5 * B
 
 Those must be included in the <code>>SA Global</code> or <code>>SA GlobalLast</code> section in order not to be bound to any supporting ability.
 
-Have the claws Avenger make its wearer start the battle with Doom.
+➤ Have the claws Avenger make its wearer start the battle with Doom.
 <pre>
 StatusInit [code=Condition] WeaponId == 47 [/code] InitialStatus Doom
 </pre>
 
-Have the sword Defender triggers a counter-attack when its wearer is defending.
+➤ Have the sword Defender triggers a counter-attack when its wearer is defending.
 <pre>
 Ability AsTarget
  [code=Condition] TargetWeaponId == 25 && CheckAnyStatus(TargetCurrentStatus, 32768) && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 [/code]
@@ -311,17 +311,17 @@ Ability AsTarget
  DisableSA 36 54 56
 </pre>
 
-Have the staff Mace of Zeus reduce MP cost of all spells to 0.
+➤ Have the staff Mace of Zeus reduce MP cost of all spells to 0.
 <pre>
 Permanent [code=Condition] WeaponId == 78 [/code] [code=MPCostFactor] 0 [/code]
 </pre>
 
-Have the dagger Orichalcon make its wearer start the battle with its ATB filled.
+➤ Have the dagger Orichalcon make its wearer start the battle with its ATB filled.
 <pre>
 StatusInit [code=Condition] WeaponId == 6 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialATB 100
 </pre>
 
-Have the spear Kain's Lance trigger a Lancer counter-attack based on its wearer's spirit.
+➤ Have the spear Kain's Lance trigger a Lancer counter-attack based on its wearer's spirit.
 <pre>
 Ability AsTarget
  [code=Condition] TargetWeaponId == 39 && TargetMP >= 18 && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 && (TargetHasSA(39) ? 2 * TargetSpirit : TargetSpirit) > GetRandom(0, 100) [/code]
@@ -329,21 +329,21 @@ Ability AsTarget
  DisableSA 36 54 56
 </pre>
 
-Have the claws Duel Claws sometimes make its wearer attack twice in a row.
+➤ Have the claws Duel Claws sometimes make its wearer attack twice in a row.
 <pre>
 Ability
  [code=Condition] CasterWeaponId == 49 && AbilityId == 176 && CommandId <= 47 && CasterSpirit > GetRandom(0, 100) [/code]
  [code=Counter] 176 [/code]
 </pre>
 
-Have the flute Fairy Flute make any buff casted by its wearer on an ally also apply on the wearer.
+➤ Have the flute Fairy Flute make any buff casted by its wearer on an ally also apply on the wearer.
 <pre>
 Ability EvenImmobilized
  [code=Condition] CasterWeaponId == 66 && CasterIsPlayer == TargetIsPlayer [/code]
  [code=CasterCurrentStatus] CombineStatuses(CasterCurrentStatus, StatusesInflicted) [/code]
 </pre>
 
-Have the staff High Mage Staff increase the spell MP cost by 50%, apply a damage boost (+50% if there is not other boost of the same kind) and make single-targeted damaging spells absorb HP.
+➤ Have the staff High Mage Staff increase the spell MP cost by 50%, apply a damage boost (+50% if there is not other boost of the same kind) and make single-targeted damaging spells absorb HP.
 <pre>
 Permanent
  [code=Condition] WeaponId == 77 [/code]
@@ -354,32 +354,41 @@ Ability WhenCalcDamage EvenImmobilized
  [code=IsDrain] !IsAbilityMultiTarget ? true : IsDrain [/code]
 </pre>
 
-Increase the HP threshold of Eat and Cook when wearing the Bistro Fork.
+➤ Increase the HP threshold of Eat and Cook when wearing the Bistro Fork.
 <pre>
 Ability WhenBattleScriptStart EvenImmobilized
  [code=Condition] CasterWeaponId == 83 && (AbilityId == 183 || AbilityId == 184) [/code]
  [code=Power] AbilityId == 183 ? 3 : 1 [/code]
 </pre>
 
-Give MP+20% to a Magus Hat wearer (cumulative with supporting abilities).
+➤ Give MP+20% to a Magus Hat wearer (cumulative with supporting abilities).
 <pre>
 Permanent [code=Condition] HeadId == 117 [/code] [code=MaxMP] MaxMP + MaxMP / 5 [/code]
 </pre>
 
-Make a wearer of Ninja Gear starts battles under the status Vanish.
+➤ Make a wearer of Ninja Gear starts battles under the status Vanish.
 <pre>
 StatusInit [code=Condition] ArmorId == 164 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialStatus Vanish
 </pre>
 
-Give a bonus in HP and MP to a wearer of a Glutton's Robe depending on the number of frogs catched (x10 and x1 respectively).
+➤ Give a bonus in HP and MP to a wearer of a Glutton's Robe depending on the number of frogs catched (x10 and x1 respectively).
 <pre>
 Permanent [code=Condition] ArmorId == 171 [/code] [code=MaxHP] MaxHP + 10 * FrogCount [/code] [code=MaxMP] MaxMP + FrogCount [/code]
 </pre>
 
-Prevent trance to activate when wearing a Gold Choker (as High Tide changes the trance increase after the battle script starts, High Tide removes that limitation).
+➤ Prevent trance to activate when wearing a Gold Choker (as High Tide changes the trance increase after the battle script starts, High Tide removes that limitation).
 <pre>Ability AsTarget WhenBattleScriptStart EvenImmobilized
  [code=Condition] TargetAccessoryId == 213 [/code]
  [code=TranceIncrease] Min(TranceIncrease, 254 - TargetTrance) [/code]
+</pre>
+
+➤ Break the 9999 damage limit for trance abilities, for summons, or when fighting one of the superbosses (Quale, Hades and Ozma).
+<pre>Ability WhenBattleScriptStart EvenImmobilized
+ [code=Condition] CheckAnyStatus(CasterCurrentStatus, BattleStatus_Trance) || CommandId == BattleCommandId_SummonGarnet || CommandId == BattleCommandId_SummonEiko || BattleId == 191 || BattleId == 211 || BattleId == 57 || BattleId == 330 [/code]
+ [code=CasterMaxDamageLimit] 99999 [/code]
+Ability WhenEffectDone EvenImmobilized
+ [code=Condition] CasterMaxDamageLimit > 9999 [/code]
+ [code=CasterMaxDamageLimit] 9999 [/code]
 </pre>
 
 ==Examples of global balance changes==
