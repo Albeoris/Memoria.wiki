@@ -253,13 +253,13 @@ This section shows example of features that can be achieved thanks to this syste
 
 ==Example of supporting abilities==
 
-'''Auto-Guard''': give Auto-Shell or Auto-Protect depending on which one is the most useful and give both if <code>Defence == MagicDefence</code>.
+➤ '''Auto-Guard''': give Auto-Shell or Auto-Protect depending on which one is the most useful and give both if <code>Defence == MagicDefence</code>.
 <pre>
 StatusInit [code=Condition] Defence <= MagicDefence [/code] AutoStatus Protect
 StatusInit [code=Condition] MagicDefence <= Defence [/code] AutoStatus Shell
 </pre>
 
-'''Last Resources''': save the user from fatal damage at the cost of half of the trance gauge (max is 255), and add Berserk, Vanish and Reflect permanently when doing so.
+➤ '''Last Resources''': save the user from fatal damage at the cost of half of the trance gauge (max is 255), and add Berserk, Vanish and Reflect permanently when doing so.
 Note how <code>(EffectTargetFlags & 3) == 1</code> verifies that the ability deals damage and doesn't heal.
 <pre>
 Ability AsTarget WhenBattleScriptEnd
@@ -269,7 +269,7 @@ Ability AsTarget WhenBattleScriptEnd
  [code=HPDamage] 0 [/code]
 </pre>
 
-'''Battlefield Control''': Make battles 1/2 preemptives, 1/4 back attacks (the preemptive check has to fail) and also give Long Reach to all the player's characters.
+➤ '''Battlefield Control''': Make battles 1/2 preemptives, 1/4 back attacks (the preemptive check has to fail) and also give Long Reach to all the player's characters.
 <pre>
 BattleStart PreemptivePriority +1
  [code=Preemptive] 128 [/code]
@@ -279,7 +279,7 @@ Command EvenImmobilized
  [code=IsShortRanged] false [/code]
 </pre>
 
-'''Friendly Aid''': cast Cura as a counter on an ally that uses an ability on the SA user.
+➤ '''Friendly Aid''': cast Cura as a counter on an ally that uses an ability on the SA user.
 The user doesn't need to know the spell to use it as a counter but it costs MP.
 Note that it will trigger on any command, including counters, thus potentially looping.
 <pre>
@@ -288,7 +288,7 @@ Ability AsTarget
  [code=Counter] 2 [/code]
 </pre>
 
-'''Wisdom to the Wise''': Give a 1.5x, 2.5x or 5x bonus experience depending on the user's level.
+➤ '''Wisdom to the Wise''': Give a 1.5x, 2.5x or 5x bonus experience depending on the user's level.
 The format <code>{condition} ? {formula 1} : {formula 2}</code> uses the 1st formula if the condition is satisfied and uses the 2nd formula if not.
 <pre>
 BattleResult [code=BonusExp] Level < 40 ? 1.5 * BonusExp : (Level < 80 ? 2.5 * BonusExp : 5 * BonusExp) [/code]
