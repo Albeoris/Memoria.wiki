@@ -39,7 +39,7 @@
 * Fixed mod settings overwritten
 
 ## Bugfixes (visual)
-* Widescreen: Fixed ~22 unsupported scenes (e.g. pee scene)
+* Widescreen: Restricted ~22 specific non-widescreen scenes
 * Fixed quit screen not filling the window
 * Fixed pause screen bugged with widescreen
 * Fixed Clayra Trunk english name invisible
