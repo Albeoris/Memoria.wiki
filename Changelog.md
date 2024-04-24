@@ -11,7 +11,7 @@
 * New cheat: No time limit for Excalibur II
 
 ## Launcher / settings
-* Complete re-design of the Launcher and Mod Manager [#283](https://github.com/Albeoris/Memoria/pull/283)
+* Complete overhaul of the Launcher and Mod Manager [#283](https://github.com/Albeoris/Memoria/pull/283)
 * Ensured consistency of Memoria.ini
 * Explanation on settings when hovering
 * New Launcher options: MovieVolume, Anti-Aliasing, PSX font, fast battle intro, FPS for each part, Moguri soundtrack/FMV, Camera smoothness, battle speed, menu skip
