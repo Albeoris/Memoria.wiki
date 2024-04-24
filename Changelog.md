@@ -19,7 +19,7 @@
 * Launcher Brazilian-pr translation (Thanks to Felipefpl)
 * Version date on window title
 * New In-game sliders: ATB, volume
-* New ini Option: [menu rows](https://github.com/Albeoris/Memoria/commit/cfc7ccebf17d06aaba47e3d504ca4822c8b6d156#comments)
+* New ini Option: [menu rows](https://github.com/Albeoris/Memoria/commit/cfc7ccebf17d06aaba47e3d504ca4822c8b6d156#comments), old/new audio backend
 
 ## Bugfixes (gameplay)
 * Fixed Moguri crash at endgame "Airship FMV"
