@@ -1,5 +1,7 @@
 # Welcome to the Memoria wiki!
 
+[[Changelog]]
+
 Configuration options:
 ---
 These options can be configured by the player, without any prerequisite knowledge in modding.
