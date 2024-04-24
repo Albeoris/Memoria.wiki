@@ -36,6 +36,7 @@
 * Fixed leveling-up sound stacking
 * Default Battle UI position improved for non-widescreen
 * Turn-based mode [improvements](https://github.com/Albeoris/Memoria/commit/3c0000fa7a4e1877fcd13b8787cdeb01ca06537b)
+* Fixed overwriting of settings by mods
 
 ## Bugfixes (visual)
 * Widescreen: Fixed ~22 unsupported scenes (e.g. pee scene)
@@ -60,7 +61,7 @@
 ## Backend / mods
 * (For devs) Project easier to compile, code improvements, debug messages
 * title_bg, title_logo and gameover now moddable
-* Voice Acting system improvements / fixes [1](https://github.com/Albeoris/Memoria/commit/da5826c4fc4de8ce972cbfd5b791d14f47297376) [2](https://github.com/Albeoris/Memoria/commit/2c7071c045661c686eb6d05a84ff221941fa5950#commitcomment-141268272)
+* Voice Acting system improvements / fixes [1](https://github.com/Albeoris/Memoria/commit/da5826c4fc4de8ce972cbfd5b791d14f47297376) [2](https://github.com/Albeoris/Memoria/commit/2c7071c045661c686eb6d05a84ff221941fa5950#commitcomment-141268272) + [voice volume option](https://github.com/Albeoris/Memoria/pull/392)
 * More scripting support: [1](https://github.com/Albeoris/Memoria/commit/06f1ccf3275dc08f58e9bf2c52de22adf79857e5) [2](https://github.com/Albeoris/Memoria/commit/301db7ee520c85782424f15c73972cb81641a3c6) [3](https://github.com/Albeoris/Memoria/commit/82a0a4392bfcde9754a74c64aa911bab773005f4) [4](https://github.com/Albeoris/Memoria/commit/dffc95aea70152c7987383553dd6b7dd3fc8018c) [5](https://github.com/Albeoris/Memoria/commit/935e207bdf14484c87b52a1d4a790ce2027770bb#comments) [6](https://github.com/Albeoris/Memoria/commit/91e94a66deb83d232a07220d14966cfbb052719f#comments)
 * Command-line [options](https://github.com/Albeoris/Memoria/commit/068c85b6a9b8ff4e2e945cd6b99c7aff3a6f0bc0) [1](
 * Fixed issues with [`[code=Patch]` ](https://github.com/Albeoris/Memoria/wiki/Active-ability-features) (e.g. MP cost confuse base and replacement ability)
