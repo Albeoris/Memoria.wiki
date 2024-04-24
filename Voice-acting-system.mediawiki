@@ -142,7 +142,9 @@ VoiceMod/Assets/Resources/Sounds/Sounds02/Movie_/FMV001.ogg
 </pre>
 
 =Audio Format=
-For the best compatibility, the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44100Hz, Single Channel (Mono), and using 32-bit float.
+The newest audio engine (Backend = 1) is able to handle OGGs of any bit rate, mono or stereo. The output is set to 48,000Hz and uses 32-bit float. This is the backend used by default.
+
+For the best compatibility with the old audio engine (Backend = 0), the software and unity engine are expecting the audio files for voice acting to be OGGs setup with 44,100Hz, Single Channel (Mono), and using 32-bit float.
 
 =INI options=
 A voice mod needs to setup a couple of INI options.
