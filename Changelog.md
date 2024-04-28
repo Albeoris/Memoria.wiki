@@ -37,6 +37,7 @@
 * Default Battle UI position improved for non-widescreen
 * Turn-based mode [improvements](https://github.com/Albeoris/Memoria/commit/3c0000fa7a4e1877fcd13b8787cdeb01ca06537b)
 * Fixed mod settings overwritten
+* Fixed a compatibility problem with Transe Seek (mod) saves
 
 ## Bugfixes (visual)
 * Widescreen: Restricted ~22 specific non-widescreen scenes
