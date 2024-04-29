@@ -8,7 +8,7 @@ For each line, the leading and trailing spaces and symbols <code>=</code> are ig
 
 This file is also the only way to exceed some of integral native limits (such as Max HP being capped at 65,535) or use Memoria features that are not present in the battle binary format.
 
-For example, the following lines increases Necron's Max HP to 100,000:
+For example, the following lines increase Necron's Max HP to 100,000:
  == Battle: 938 ==
  = Enemy: 0 =
  MaxHP: 100000
