@@ -1,6 +1,3 @@
-# DEVELOPERS
-
-
 ## Build & Contribute
 - Use Visual Studio Community (2019 or above). Install .NET dev tools when prompted.
 - Install [.NET Framework 4.7.2 SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks?cid=getdotnetsdk).
