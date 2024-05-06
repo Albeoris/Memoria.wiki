@@ -1,8 +1,7 @@
 # Welcome to the Memoria wiki!
 
-[[Changelog|Changelog-v2024.04.28]] (2024.04.28)
-
-[[Developer-instructions]]
+* [[Changelog|Changelog-v2024.04.28]] (2024.04.28)
+* [[Developer-instructions]]
 
 Configuration options:
 ---
