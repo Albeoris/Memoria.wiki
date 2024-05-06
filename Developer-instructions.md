@@ -28,6 +28,26 @@ https://www.youtube.com/watch?v=cU4T3GSIjxs
 2. Don't change a serializable data that can be deserialized by the Unity Engine. The game will crash or corrupt.
 
 
-## Debug
-1. Check the "Debuggable" checkbox in the Launcher.
-2. Attach to the game process (Debug -> Attach Unity Debugger in the Visual Studio 2015/2017 Tools for Unity)
+
+## Installing required tools to be able to Debug.
+If your trying to run the game in debug mode you need to make sure you have the "Visual Studio Tools for Unity" installed, 
+
+1. Open "Visual Studio Installer"
+2. Click "Modify" on the Visual Studio's version your using for the Memoria Project.
+3. Click "Individual components"
+4. Search for "Unity"
+5. Tick the checkbox for "Visual Studio Tools for Unity" & "Unity Hub"
+6. Click the "Install while downloading" or "Download All, Then Install" button in the bottom right.
+
+## Connect Debugger to Memoria / FFXIV
+
+1. Launch Memoria via Steam
+2. Check the "Debuggable" checkbox in the Launcher.
+3. Click Play
+4. You will get an notice box saying you can now attach
+5. Attach to the game process
+     * In Visual Studios with Project open, 
+     * Click Debug
+     * Click Attach Unity Debugger 
+     * Select the Process from the Table List View
+     * Click OK
