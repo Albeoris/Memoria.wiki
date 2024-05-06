@@ -48,9 +48,7 @@ If your trying to run the game in debug mode you need to make sure you have the 
 * Attach to the game process:
      * In Visual Studios with Project open, select Debug > Attach Unity Debugger
      * Select the Process from the Table List View
-
 ![image](https://github.com/Albeoris/Memoria/assets/9964576/22cd5b33-abbb-448b-baa8-06b0b67e10c5)
-
      * Click OK, it should request firewall access
 
 If you have "Unity_data" missing popup error, or "access refused" console message:
