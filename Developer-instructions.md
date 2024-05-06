@@ -40,15 +40,19 @@ If your trying to run the game in debug mode you need to make sure you have the 
 6. Click the "Install while downloading" or "Download All, Then Install" button in the bottom right.
 8. Wait for installer to complete.
 
-## Connect Debugger to Memoria / FFXIV
+## Connect Debugger to Memoria
 
-1. Launch Memoria via Steam
-2. Check the "Debuggable" checkbox in the Launcher.
-3. Click Play
-4. You will get an notice box saying you can now attach
-5. Attach to the game process
-     * In Visual Studios with Project open, 
-     * Click Debug
-     * Click Attach Unity Debugger 
+* Launch Memoria via Steam
+* Check the "Debuggable" checkbox in the Launcher and press Play
+* You will get an notice box saying you can now attach
+* Attach to the game process:
+     * In Visual Studios with Project open, select Debug > Attach Unity Debugger
      * Select the Process from the Table List View
-     * Click OK
+
+![image](https://github.com/Albeoris/Memoria/assets/9964576/22cd5b33-abbb-448b-baa8-06b0b67e10c5)
+
+     * Click OK, it should request firewall access
+
+If you have "Unity_data" missing popup error, or "access refused" console message:
+* in Visual Studio, right click on Memoria.debuggable project, compile it
+* Copy the content of \\Output\\Debuggable\\x86 in \\Final Fantasy IX\\x86
