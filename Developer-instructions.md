@@ -38,7 +38,7 @@ If your trying to run the game in debug mode you need to make sure you have the 
 4. Search for "Unity"
 5. Tick the checkbox for "Visual Studio Tools for Unity" & "Unity Hub"
 6. Click the "Install while downloading" or "Download All, Then Install" button in the bottom right.
-&. Wait for installer to complete.
+8. Wait for installer to complete.
 
 ## Connect Debugger to Memoria / FFXIV
 
