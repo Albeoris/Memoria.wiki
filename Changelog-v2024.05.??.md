@@ -1,16 +1,16 @@
-Features
+## Features
 - Turn-based mode improvements and fixes\*
 - Dynamic UI columns for items, shops and abilities (optional)\*\*
 - Better detection of controller (optional)
 - Fast dialogs with F9
 
-Launcher
+## Launcher
 - Ukrainian translation (@DragonOfTheEastUA)
 
-Bugfixes
+## Bugfixes
 - Fixed some music not pausing correctly
 
-Visuals fixes
+## Visual fixes
 - Fixed gap/jolting in some scrolling textures
 - 44 layer order problems fixed
 - 12 layers smooth movement
@@ -20,7 +20,7 @@ Visuals fixes
 - Fixed visual problems with UI line increase (icons squished, text shadow...)
 - Fixed text shadow after colored words
 
-Backend / mods
+## Backend / mods
 - logo_title and UI atlases are replaceable as .png
 - Export/import new format: resjson
 - Add AA features and NCalc options
