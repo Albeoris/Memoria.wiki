@@ -16,6 +16,7 @@ For example, <code>{ModFolder}/EmbeddedAsset/UI/Atlas/Icon Atlas.tpsheet</code> 
 They are text files that should look like that:
 <pre>
 :format=40000
+:size=XxY
 :append=true
 sprite_name;X;Y;WIDTH;HEIGHT;PIVOT_X;PIVOT_Y
 sprite_name;X;Y;WIDTH;HEIGHT;PIVOT_X;PIVOT_Y;PADDING_LEFT;PADDING_RIGHT;PADDING_TOP;PADDING_BOT;BORDER_LEFT;BORDER_RIGHT;BORDER_TOP;BORDER_BOT
@@ -32,6 +33,10 @@ For example, replacing the item icons of the Hammer and the Dagger, can be done 
 item00_00;0;0;64;64;0;0
 item01_00;64;0;64;64;0;0
 </pre></div>
+
+The original atlas name must be used (case insensitive) but since you can now use .png on modded atlases, you have the keep the full name with extension before .tpsheet. e.g. "General Atlas.png" -> "General Atlas.png.tpsheet"
+
+The easiest way to start is to activate graphics export and you'll have a base. In Memoria.ini, under \[export\], put enabled to 1 and graphics to 1, launch the game once, everything will be saved in {game folder}\StreamingAssets\UI, but I'll have to place that in the correct folders in your mod.
 
 =List of Atlases=
 
