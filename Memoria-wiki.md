@@ -1,9 +1,13 @@
-# Welcome to the Memoria wiki!
+Changelogs
+---
+* (2024.04.??) [[Changelog|Changelog-v2024.05.??]]
+* (2024.04.28) [[Changelog|Changelog-v2024.04.28]]
 
-* [[Changelog|Changelog-v2024.04.28]] (2024.04.28)
+Developer Instructions
+---
 * [[Developer-instructions]]
 
-Configuration options:
+Configuration options
 ---
 These options can be configured by the player, without any prerequisite knowledge in modding.
 * [[Keyboard commands]]
@@ -14,7 +18,7 @@ These options can be configured by the player, without any prerequisite knowledg
 * [[Mod Manager]]
 * [[Model Viewer]]
 
-Modding capacities:
+Modding capacities
 ---
 The following pages document different tools and systems that can be used to create mods.
 * [[Mod folders]]
@@ -28,7 +32,7 @@ The following pages document different tools and systems that can be used to cre
 * [[Battle SFX Sequence]]
 * [[Voice acting system]]
 
-Knowledge base:
+Knowledge base
 ---
 * [[NCalc formulas]]
 * [[Scenario counter]]
