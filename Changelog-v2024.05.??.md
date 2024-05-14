@@ -1,14 +1,15 @@
 ## Features
 - Turn-based mode improvements and fixes\*
 - Dynamic UI columns for items, shops and abilities (optional)\*\*
-- Better detection of controller (optional)
-- Fast dialogs with F9
+- Controller captured when game is unfocused (optional)
+- Fast dialogs with F9 or by holding RB/Shift + Confirm (optional)
+- Battle auto confirm when holding Confirm (optional)
 
 ## Launcher
 - Ukrainian translation (@DragonOfTheEastUA)
 
-## Bugfixes
-- Fixed some music not pausing correctly
+## Audio fixes
+- SoLoud backend: Fixed some musics playing at an improper time (#429)
 
 ## Visual fixes
 - Fixed gap/jolting in some scrolling textures
@@ -18,7 +19,7 @@
 - 1 camera jerk movement fixed
 - 2 border lines fix
 - Fixed visual problems with UI line increase (icons squished, text shadow...)
-- Fixed text shadow after colored words
+- Fixed text shadow after colored words (#397)
 
 ## Backend / mods
 - logo_title and UI atlases are replaceable as .png
@@ -27,13 +28,15 @@
 - Add more counter possibilities
 - AddedStatuses now notices Death/LowHP
 
-\* Turn based fixes
-- Can only be triggered in battle when no commands are being performed (including enemies).
-- Will advance to the next in line, player or enemy. If it's an enemy it will perform its turn. If it's a player it will switch to it.
-- If all players are ready, it will allow an enemy to take its turn.
+\* Turn-based mode improvements and fixes
+- Reintroduced _Force Next Turn_ functionality by pressing LT (controller) or F (keyboard) (#417)
+- _Force Next Turn_ can only be triggered when no commands are being performed (including enemies).
+- _Force Next Turn_ will advance to the next in line, player or enemy. If it's an enemy it will perform its turn. If it's a player it will switch to it.
+- If all players are ready, _Force Next Turn_ will allow an enemy to take its turn.
 - When only one person is ready, trying to switch player will force a turn.
-- Plays a sound when ForceNextTurn gets activated.
-- Fixed Zidane getting a turn prematurely in the Prison Cage fight in Evil Forest.
+- Plays a sound when _Force Next Turn_ gets activated.
+- Fixed Zidane getting a turn prematurely in the Prison Cage fight in Evil Forest. (#430)
+- Fixed statuses visuals not being applied immediately
 
 \*\* You can select a maximum number of columns for items or abilities, and the columns/lines will adapt to the number of items on screen.
 When you can display everything, the scroll arrow disappear.
