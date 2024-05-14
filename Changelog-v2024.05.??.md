@@ -24,7 +24,6 @@
 - logo_title and UI atlases are replaceable as .png
 - Export/import new format: resjson
 - Add AA features and NCalc options
-- Improve GetItemProperty
 - Add more counter possibilities
 - AddedStatuses now notices Death/LowHP
 
@@ -34,7 +33,7 @@
 - If all players are ready, it will allow an enemy to take its turn.
 - When only one person is ready, trying to switch player will force a turn.
 - Plays a sound when ForceNextTurn gets activated.
-- Fixed Zidane getting a turn prematurely in the Prison Cage fight in Evil Forest
+- Fixed Zidane getting a turn prematurely in the Prison Cage fight in Evil Forest.
 
 \*\* You can select a maximum number of columns for items or abilities, and the columns/lines will adapt to the number of items on screen.
 When you can display everything, the scroll arrow disappear.
