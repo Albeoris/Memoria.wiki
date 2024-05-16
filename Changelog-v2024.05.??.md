@@ -1,18 +1,21 @@
 ## Features
 - Turn-based mode improvements and fixes\*
 - Dynamic UI columns for items, shops and abilities (optional)\*\*
+- Fast UI screen changes (optional)
 - Controller captured when game is unfocused (optional)
 - Fast dialogs with F9 or by holding RB/Shift + Confirm (optional)
 - Battle auto confirm when holding Confirm (optional)
 
 ## Launcher
 - Ukrainian translation (@DragonOfTheEastUA)
+- Simplified some options, Volume is only ingame
 
-## Audio fixes
+## Fixes
 - SoLoud backend: Fixed some musics playing at an improper time (#429)
+- Fixed Turn-based Prison Cage fight (Zidane getting a turn too soon) (#430)
 
 ## Visual fixes
-- Fixed gap/jolting in some scrolling textures
+- Fixed gap/jolting in some scrolling textures (#407)
 - 44 layer order problems fixed
 - 12 layers smooth movement
 - 1 animation fixed
@@ -27,6 +30,8 @@
 - Add AA features and NCalc options
 - Add more counter possibilities
 - AddedStatuses now notices Death/LowHP
+- Eat result can be voiced separately
+- Trance Seek backend Update (CD3)
 
 \* Turn-based mode improvements and fixes
 - Reintroduced _Force Next Turn_ functionality by pressing LT (controller) or F (keyboard) (#417)
@@ -35,8 +40,7 @@
 - If all players are ready, _Force Next Turn_ will allow an enemy to take its turn.
 - When only one person is ready, trying to switch player will force a turn.
 - Plays a sound when _Force Next Turn_ gets activated.
-- Fixed Zidane getting a turn prematurely in the Prison Cage fight in Evil Forest. (#430)
 - Fixed statuses visuals not being applied immediately
 
 \*\* You can select a maximum number of columns for items or abilities, and the columns/lines will adapt to the number of items on screen.
-When you can display everything, the scroll arrow disappear.
+When you can display everything, the scroll arrow disappears.
