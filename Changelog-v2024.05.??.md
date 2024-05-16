@@ -33,6 +33,8 @@
 - Eat result can be voiced separately
 - Trance Seek backend Update (CD3)
 
+---
+
 \* Turn-based mode improvements and fixes
 - Reintroduced _Force Next Turn_ functionality by pressing LT (controller) or F (keyboard) (#417)
 - _Force Next Turn_ can only be triggered when no commands are being performed (including enemies).
