@@ -3,7 +3,7 @@ Changelogs
 * (2024.04.??) [[Changelog|Changelog-v2024.05.??]]
 * (2024.04.28) [[Changelog|Changelog-v2024.04.28]]
 
-Developer Instructions
+General info
 ---
 * [[Developer-instructions]]
 
