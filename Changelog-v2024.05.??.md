@@ -9,10 +9,13 @@
 ## Launcher
 - Ukrainian translation (@DragonOfTheEastUA)
 - Simplified some options, Volume is only ingame
+- New option for UI columns
 
 ## Fixes
 - SoLoud backend: Fixed some musics playing at an improper time (#429)
 - Fixed Turn-based Prison Cage fight (Zidane getting a turn too soon) (#430)
+- Fixed some compatibility problems with cloud save [1e5db2b](https://github.com/Albeoris/Memoria/commit/1e5db2b761123d28a5503772aa80f9751513cdd1)
+- Fixed some bugs Memoria.ini > Battle > AccessMenus
 
 ## Visual fixes
 - Fixed gap/jolting in some scrolling textures (#407)
@@ -25,6 +28,7 @@
 - Fixed text shadow after colored words (#397)
 
 ## Backend / mods
+- Both Freya and Fraya are accepted for translations
 - logo_title and UI atlases are replaceable as .png
 - Export/import new format: resjson
 - Add AA features and NCalc options
