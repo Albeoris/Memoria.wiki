@@ -1,7 +1,7 @@
 ## Features
 - Turn-based mode improvements and fixes\*
-- Dynamic UI columns for items, shops and abilities (optional)\*\*
-- Fast UI screen changes (optional)
+- Dynamic UI columns for items, shops and abilities (optional)
+- Fast UI screen changes (optional, on by default)
 - Controller captured when game is unfocused (optional)
 - Fast dialogs with F9 or by holding RB/Shift + Confirm (optional)
 - Battle auto confirm when holding Confirm (optional)
@@ -9,7 +9,7 @@
 ## Launcher
 - Ukrainian translation (@DragonOfTheEastUA)
 - Simplified some options, Volume is only ingame
-- New option for UI columns
+- New option for displaying more items/abilities, with columns
 
 ## Fixes
 - SoLoud backend: Fixed some musics playing at an improper time (#429)
@@ -47,6 +47,3 @@
 - When only one person is ready, trying to switch player will force a turn.
 - Plays a sound when _Force Next Turn_ gets activated.
 - Fixed statuses visuals not being applied immediately
-
-\*\* You can select a maximum number of columns for items or abilities, and the columns/lines will adapt to the number of items on screen.
-When you can display everything, the scroll arrow disappears.
