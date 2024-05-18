@@ -21,11 +21,12 @@
 
 ## Visual fixes
 - Fixed gap/jolting in some scrolling textures (#407)
-- 44 layer order problems fixed
+- 45 layer order problems fixed
 - 12 layers smooth movement
 - 1 animation fixed
-- 1 camera jerk movement fixed
-- 2 border lines fix
+- 2 camera problems fixed
+- 2 border lines fixed
+- Widescreen: treno gates open all the way
 - Fixed visual problems with UI line increase (icons squished, text shadow...)
 - Fixed text shadow after colored words (#397)
 - Fixed gems displayed instead of command in Ability in some circumstance
