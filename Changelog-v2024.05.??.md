@@ -1,10 +1,11 @@
 ## Features
 - Turn-based mode improvements and fixes\*
 - Dynamic UI columns for items, shops and abilities (optional)
-- Fast UI screen changes (optional, on by default)
+- Fast UI screen changes allowing faster menu navigation (optional, on by default)
 - Controller captured when game is unfocused (optional)
 - Fast dialogs with F9 or by holding RB/Shift + Confirm (optional)
 - Battle auto confirm when holding Confirm (optional)
+- Removed forced wait on Save and Load menus
 
 ## Launcher
 - Ukrainian translation (@DragonOfTheEastUA)
@@ -16,6 +17,7 @@
 - Fixed Turn-based Prison Cage fight (Zidane getting a turn too soon) (#430)
 - Fixed some compatibility problems with cloud save [1e5db2b](https://github.com/Albeoris/Memoria/commit/1e5db2b761123d28a5503772aa80f9751513cdd1)
 - Fixed some bugs Memoria.ini > Battle > AccessMenus
+- Fixed SkipIntros, will now apply when returning to the title screen (after Game Over or from the Config menu)
 
 ## Visual fixes
 - Fixed gap/jolting in some scrolling textures (#407)
@@ -26,6 +28,7 @@
 - 2 border lines fix
 - Fixed visual problems with UI line increase (icons squished, text shadow...)
 - Fixed text shadow after colored words (#397)
+- Fixed gems displayed instead of command in Ability in some circumstance
 
 ## Backend / mods
 - Both Freya and Fraya are accepted for translations
