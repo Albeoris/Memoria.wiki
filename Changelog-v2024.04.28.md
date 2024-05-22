@@ -2,7 +2,7 @@
 * Camera moves, scrolling backgrounds and parallax now unrestricted from their grid (smooth movement)
 * Player camera stabilization (configurable)
 * New audio backend (soLoud): better audio quality and control
-* Native support for PS4, PS5 and Switch controllers
+* Extended native controller support (DS4, DS5 and Switch)
 * PSX font (by Teaito/zePilot) embedded
 * Widescreen support for 16:10 (e.g. Steamdeck)
 * Support for more 19+ widescreen backgrounds, including parallax
