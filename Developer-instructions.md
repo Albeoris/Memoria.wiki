@@ -24,7 +24,7 @@ https://www.youtube.com/watch?v=cU4T3GSIjxs
 
 
 ## Restrictions
-1. **Please** don't change any data that can be sent to the game server! We don't want any trouble.
+1. **Please** don't change any data that can be sent to the game server! We don't want any trouble. (e.g. Saves sent to steam cloud, achievements)
 2. Don't change a serializable data that can be deserialized by the Unity Engine. The game will crash or corrupt.
 
 
