@@ -24,6 +24,9 @@ Bugfixes
 - Fixed a target refresh problem [#502](https://github.com/Albeoris/Memoria/issues/502)
 - Fixed big shadows only displaying after first strike [#510](https://github.com/Albeoris/Memoria/issues/510)
 - Fixed error of characterNameExporter [#498](https://github.com/Albeoris/Memoria/issues/498)
+- Fixed some mods sound glitches (limit to simultaneous sounds)
+- Fixed worldmap ship flapping animation
+- Fixed worldmap camera glich
 - Launcher: Granular battle speed, 60fps by default, PSX movement by default, fixed some alignments, update Ukrainian, fixed swirl skip
 
 Modding
