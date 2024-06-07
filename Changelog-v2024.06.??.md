@@ -1,14 +1,9 @@
 High Framerate overhaul
 -
 - Improved/fixed interpolations of all aspects:
-- Battles:
-  - Position/rotation/scale of camera, actors, shadows, 2D sfx and skies
-
-- World map:
-  - Position/rotation/animation of camera, moving objects and shadows
-
-- Fields:
-  - Position/rotation/animation of camera, actors, shadows and objects
+  - Battles -> Position/rotation/scale of camera, actors, shadows, 2D sfx and skies
+  - World map -> Position/rotation/animation of camera, moving objects and shadows
+  - Fields -> Position/rotation/animation of camera, actors, shadows and objects
 
 Widescreen
 -
