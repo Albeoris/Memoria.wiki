@@ -1,9 +1,19 @@
-Features
+High Framerate overhaul
 -
-- Better high framerate worldmap and battles
-  - battles: smooth animation, no teleportation
-  - worldmap: smooth camera, animations and rotations
-- +9 backgrounds and +7 scenes are now widescreen
+- Improved/fixed interpolations of all aspects:
+- Battles:
+  - Position/rotation/scale of camera, actors, shadows, 2D sfx and skies
+
+- World map:
+  - Position/rotation/animation of camera, moving objects and shadows
+
+- Fields:
+  - Position/rotation/animation of camera, actors, shadows and objects
+
+Widescreen
+-
+- All resolutions (16:10 to ultrawide) are now supported
+- +10 backgrounds and +7 scenes are now widescreen
 
 Bugfixes
 -
@@ -16,6 +26,8 @@ Bugfixes
 - Fixed error displayed when updating through the launcher with "Steam overlay fix"
 - Fixed some widescreens, smooth cams and layers
 - Fixed smooth cam/60fps in Alex Castle [#493](https://github.com/Albeoris/Memoria/issues/493)
+- Fixed a target refresh problem [#502](https://github.com/Albeoris/Memoria/issues/502)
+- Fixed big shadows only displaying after first strike [#510](https://github.com/Albeoris/Memoria/issues/510)
 - Fixed error of characterNameExporter [#498](https://github.com/Albeoris/Memoria/issues/498)
 - Launcher: Granular battle speed, 60fps by default, PSX movement by default, fixed some alignments, update Ukrainian, fixed swirl skip
 
@@ -23,3 +35,4 @@ Modding
 -
 - [Moddable Gil symbol](https://github.com/Albeoris/Memoria/issues/483)
 - log every counter/map changes
+- DoubleCast: compatible with items/throw + Mix command + fixed some problems
