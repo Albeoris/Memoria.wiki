@@ -5,10 +5,12 @@ High Framerate overhaul
   - World map -> Position/rotation/animation of camera, moving objects and shadows
   - Fields -> Position/rotation/animation of camera, actors, shadows and objects
 
-Widescreen
+Other
 -
-- All resolutions (16:10 to ultrawide) are now supported
-- +10 backgrounds and +7 scenes are now widescreen
+- All resolutions (16:10 to ultrawide) are now supported in Widescreen
+- Turn-based re-balance: removed the wait when enemies act, closer to vanilla in difficulty
+- Worldmap rotation with R-Stick
+- +10 backgrounds and +6 scenes are now widescreen
 
 Bugfixes
 -
@@ -27,6 +29,7 @@ Bugfixes
 - Fixed some mods sound glitches (limit to simultaneous sounds)
 - Fixed worldmap ship flapping animation
 - Fixed worldmap camera glich
+- Fixed UI glitch when abilities are 
 - Launcher: Granular battle speed, 60fps by default, PSX movement by default, fixed some alignments, update Ukrainian, fixed swirl skip
 
 Modding
