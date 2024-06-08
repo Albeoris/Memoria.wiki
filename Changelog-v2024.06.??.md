@@ -5,7 +5,7 @@ High Framerate overhaul
   - World map -> Position/rotation/animation of camera, moving objects and shadows
   - Fields -> Position/rotation/animation of camera, actors, shadows and objects
 
-Other
+Other features
 -
 - All resolutions (16:10 to ultrawide) are now supported in Widescreen
 - Turn-based re-balance: removed the wait when enemies act, closer to vanilla in difficulty
