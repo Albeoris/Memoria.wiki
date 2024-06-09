@@ -1,13 +1,11 @@
-High Framerate overhaul
+Features
 -
-- Improved/fixed interpolations of all aspects:
+- High Framerate overhaul
   - Battles -> Position/rotation/scale of camera, actors, shadows, 2D sfx and skies
   - World map -> Position/rotation/animation of camera, moving objects and shadows
   - Fields -> Position/rotation/animation of camera, actors, shadows and objects
-
-Other features
--
 - All resolutions (16:10 to ultrawide) are now supported in Widescreen
+- Edges between foreground layers and 3D objects/effects are now clean [#352](https://github.com/Albeoris/Memoria/issues/352) (thanks to @EricHu33)
 - Turn-based re-balance: removed the wait when enemies act, closer to vanilla in difficulty
 - Worldmap rotation with R-Stick
 - +10 backgrounds and +6 scenes are now widescreen
@@ -29,11 +27,12 @@ Bugfixes
 - Fixed some mods sound glitches (limit to simultaneous sounds)
 - Fixed worldmap ship flapping animation
 - Fixed worldmap camera glich
-- Fixed UI glitch when abilities are 
+- Fixed UI glitch when ability list is empty
 - Launcher: Granular battle speed, 60fps by default, PSX movement by default, fixed some alignments, update Ukrainian, fixed swirl skip
 
 Modding
 -
+- Support for shaders in mods
 - [Moddable Gil symbol](https://github.com/Albeoris/Memoria/issues/483)
 - log every counter/map changes
 - DoubleCast: compatible with items/throw + Mix command + fixed some problems
