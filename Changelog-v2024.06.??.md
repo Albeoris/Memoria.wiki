@@ -28,6 +28,8 @@ Bugfixes
 - Fixed worldmap ship flapping animation
 - Fixed worldmap camera glich
 - Fixed UI glitch when ability list is empty
+- Fixed countdown of Gradual Petrify not disappearing in some cases (e.g. dynamic ATB mode).
+- Fixed bug with 'AbilityElementForBonus' [8b09ef0](https://github.com/Albeoris/Memoria/commit/8b09ef0f2fbeaf1ad4a2a76de544b979a8bdfbe4#commitcomment-142938509)
 - Launcher: Granular battle speed, 60fps by default, PSX movement by default, fixed some alignments, update Ukrainian, fixed swirl skip
 
 Modding
