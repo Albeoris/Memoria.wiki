@@ -1,10 +1,10 @@
 There are multiple features that can be accessed with keystroke combinations in-game.
-The usage of keyboard commands is limited to specific features in Memoria for portability reasons: in some settings, the same keystroke combinations are used by other programs in the background, which prevents the command to be processed by Memoria (for example, the command <code>Alt+F1</code> is used by GeForce Experience to take a screenshot).
-Also, this kind of command is not convenient when playing with a controller.
+The usage of keyboard shortcuts is limited to specific features in Memoria for portability reasons: in some settings, the same keystroke combinations are used by other programs in the background, which prevents the shortcut to be processed by Memoria (for example, the shortcut <code>Alt+F1</code> is used by GeForce Experience to take a screenshot).
+Also, this kind of shortcut is not convenient when playing with a controller.
 
 =Base game cheat codes=
 
-These keyboard command activate or deactivate cheat codes.
+These keyboard shortcut activate or deactivate cheat codes.
 They exist in the base game.
 However, due to their relative simplicity, Memoria can completly disable them depending on the <code>Memoria.ini</code> options in the section <code>[Cheats]</code> to avoid using them unwillingly.
 
@@ -52,7 +52,7 @@ Using this code on the field or in the world map opens the party menu, which is 
 ==<code>Alt+F4</code>==
 
 Close the game after confirmation.
-This keyboard command already exists in the base game.
+This keyboard shortcut already exists in the base game.
 
 ==<code>Alt+F5</code>==
 
