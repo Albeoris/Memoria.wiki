@@ -12,7 +12,7 @@ General info
 Configuration options
 ---
 These options can be configured by the player, without any prerequisite knowledge in modding.
-* [[Keyboard commands]]
+* [[Keyboard shortcuts]]
 * [[Memoria.ini sections]]
 * [[Tetra Master]]
 * [[Battle modifications]]
