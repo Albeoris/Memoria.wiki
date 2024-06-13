@@ -15,11 +15,13 @@ https://forums.qhimm.com/index.php?topic=20007.0
 ![image](https://github.com/Albeoris/Memoria/assets/9964576/219fdffd-b0eb-4556-bb60-309caebbc0d1)
 
 ## Alexandria/Pub
--> **would be better to integrate this in Memoria directly (EventDoCode)**
+> -> **would be better to integrate this in Memoria directly (EventDoCode)**
 
-In both glass_init remove everything except the first and last line.
+> In both glass_init remove everything except the first and last line.
 
-In both glass_loop, remove everything except the first and 2 last lines
+> In both glass_loop, remove everything except the first and 2 last lines
+
+-> Is now directly part of Memoria
 
 ## A.Castle/hallway (3 of them)
 > -> **would be better to integrate this in Memoria directly (EventDoCode)**
