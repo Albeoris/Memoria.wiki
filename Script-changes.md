@@ -22,20 +22,21 @@ In both glass_init remove everything except the first and last line.
 In both glass_loop, remove everything except the first and 2 last lines
 
 ## A.Castle/hallway (3 of them)
--> **would be better to integrate this in Memoria directly (EventDoCode)**
+> -> **would be better to integrate this in Memoria directly (EventDoCode)**
 
-in 153, add in Code21_Loop and Code22_Loop:
+> in 153, add in Code21_Loop and Code22_Loop:
 
-`ifnot ( ( GetEntryPosX(250) > 500 ) || ( GetEntryPosZ(250) < 65286 ) ) {`
+> `ifnot ( ( GetEntryPosX(250) > 500 ) || ( GetEntryPosZ(250) < 65286 ) ) {`
 
-...right before "SetFieldCamera( 0 )" and close with `}` right before "if ( GetEntryPosX(250) > 500 ) {"
+> ...right before "SetFieldCamera( 0 )" and close with `}` right before "if ( GetEntryPosX(250) > 500 ) {"
 
-in 1214 and in 1806, do the same in Code5_Loop
+> in 1214 and in 1806, do the same in Code5_Loop
 
-![image](https://github.com/Albeoris/Memoria/assets/9964576/e35f32f9-402c-40de-9cf4-b4953035ea63)
+> ![image](https://github.com/Albeoris/Memoria/assets/9964576/e35f32f9-402c-40de-9cf4-b4953035ea63)
 
-![image](https://github.com/Albeoris/Memoria/assets/9964576/717549e7-c518-4c3a-aba8-dca23441b06e)
+> ![image](https://github.com/Albeoris/Memoria/assets/9964576/717549e7-c518-4c3a-aba8-dca23441b06e)
 
+-> Is now directly part of Memoria
 
 ## Treno/Gate (both 908, 1908)
 
