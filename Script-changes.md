@@ -12,7 +12,6 @@ https://forums.qhimm.com/index.php?topic=20007.0
 
 ![image](https://github.com/Albeoris/Memoria/assets/9964576/9d38cf48-55b0-4a77-bb05-d8deaab3dd0d)
 
-![image](https://github.com/Albeoris/Memoria/assets/9964576/219fdffd-b0eb-4556-bb60-309caebbc0d1)
 
 ## Alexandria/Pub
 > -> **would be better to integrate this in Memoria directly (EventDoCode)**
@@ -35,8 +34,6 @@ https://forums.qhimm.com/index.php?topic=20007.0
 > in 1214 and in 1806, do the same in Code5_Loop
 
 > ![image](https://github.com/Albeoris/Memoria/assets/9964576/e35f32f9-402c-40de-9cf4-b4953035ea63)
-
-> ![image](https://github.com/Albeoris/Memoria/assets/9964576/717549e7-c518-4c3a-aba8-dca23441b06e)
 
 -> Is now directly part of Memoria
 
