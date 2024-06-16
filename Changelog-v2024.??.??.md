@@ -8,6 +8,7 @@ Features
 
 Bugfixes
 -
+- Includes the patches to [v2024.06.09](https://github.com/Albeoris/Memoria/releases/tag/v2024.06.09)
 - Removal of potential double options in Memoria.ini
 - Launcher doesn't display "Fix overlay" option if it's not Windows (it would brick the game on other systems)
 - Restored never seen animation in Crystal World
