@@ -32,6 +32,7 @@ The following pages document different tools and systems that can be used to cre
 * [[Active ability features]]
 * [[External battle scripts]]
 * [[Battle SFX Sequence]]
+* [[Add a new music]]
 * [[Voice acting system]]
 
 Knowledge base
