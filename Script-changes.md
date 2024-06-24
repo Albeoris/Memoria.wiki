@@ -39,11 +39,13 @@ https://forums.qhimm.com/index.php?topic=20007.0
 
 ## Treno/Gate (both 908, 1908)
 
-Makes gates not disappear while still visible:
+> Makes gates not disappear while still visible:
 
-Change this number to 300:
+> Change this number to 300:
 
-![image](https://github.com/Albeoris/Memoria/assets/9964576/95ba487b-66fb-485c-bd78-b331723f25f5)
+> ![image](https://github.com/Albeoris/Memoria/assets/9964576/95ba487b-66fb-485c-bd78-b331723f25f5)
+
+-> Is now directly part of Memoria
 
 ## Clayra/Tree Trunk 6
 
