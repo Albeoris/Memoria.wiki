@@ -23,6 +23,7 @@ Bugfixes
 - Fixed bugged Daguerreo NPC
 - Widescreen fixes: 8
 - Removed some 4 unwanted shadows
+- Fixed some bugs with the AutoPotionOverhealLimit
 - Launcher fixes:
   - Option "Fix Steam Overlay" removed on other platforms than Windows
   - Made "Check updates" ON by default
@@ -32,8 +33,12 @@ Bugfixes
 
 Modding
 -
+- Most model textures are now moddable as separate files
+- Animated model textures can now be upscaled
 - Model viewer improved (bone view, attach weapons...)
 - Mix feature: bugfixes, compatible with throw, improvements
+- Transe texture moddable when using the normal model (just add "_trance" to the png)
+- Fixed a few unmoddable worldmap textures
 - Some script fixes hardcoded
 - ModCatalog.xml can be edited locally by setting it readOnly
 - Script merging: makes mods compatible when changing the same script
