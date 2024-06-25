@@ -1,10 +1,10 @@
-Updated 2024-06-22
+Updated 2024-06-25
 
 Features
 -
 - Moddable texture for effects (fields, battles, worldmap) [#461](https://github.com/Albeoris/Memoria/pull/461)
-- Quick return to main menu 
-  - "Pause + F8" or "L1 + R1 + L2 + R2 + start + select"
+- Quick return to main menu
+  - "Pause + F8" or "L1 + R1 + L2 + R2 + select"
 - Added cheats "manual trance" and "10000 cards" in Launcher
 
 Bugfixes
@@ -17,6 +17,12 @@ Bugfixes
 - Fixed lights on 5 fields
 - Fixed "Turbo Dialog" stopping in some cases
 - Fixed ambient sounds not stopped when loading a save (Alt + F9)
+- Fixed Desert palace library spoiled by widescreen
+- Fixed delay/flash before some video backgrounds
+- Fixed Alexandria NPCs holding glasses
+- Fixed bugged Daguerreo NPC
+- Widescreen fixes: 8
+- Removed some 4 unwanted shadows
 - Launcher fixes:
   - Option "Fix Steam Overlay" removed on other platforms than Windows
   - Made "Check updates" ON by default
