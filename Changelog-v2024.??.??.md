@@ -14,7 +14,7 @@ Bugfixes
 - Fixed a scene where edges of a ship layer were visible
 - Fixed Mognet bugged animation
 - Restored never seen animation in Crystal World
-- Fixed lights on 5 fields
+- Fixed lights on 7 fields
 - Fixed "Turbo Dialog" stopping in some cases
 - Fixed ambient sounds not stopped when loading a save (Alt + F9)
 - Fixed Desert palace library spoiled by widescreen
