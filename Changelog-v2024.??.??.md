@@ -34,7 +34,7 @@ Bugfixes
 Modding
 -
 - Most model textures are now moddable as separate files
-- Animated model textures can now be upscaled
+- Animated and field monsters textures can now be upscaled
 - Model viewer improved (bone view, attach weapons...)
 - Mix feature: bugfixes, compatible with throw, improvements
 - Transe texture moddable when using the normal model (just add "_trance" to the png)
