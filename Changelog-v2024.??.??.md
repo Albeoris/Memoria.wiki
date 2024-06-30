@@ -1,4 +1,4 @@
-Updated 2024-06-25
+Updated 2024-06-30 19:42
 
 Features
 -
@@ -12,6 +12,7 @@ Bugfixes
 - Includes the patches to [v2024.06.09](https://github.com/Albeoris/Memoria/releases/tag/v2024.06.09)
 - Quitting is now instant and doesn't hang
 - Fixed a scene where edges of a ship layer were visible
+- Fixed combat back-and-forth animations
 - Fixed Mognet bugged animation
 - Restored never seen animation in Crystal World
 - Fixed lights on 7 fields
@@ -24,19 +25,27 @@ Bugfixes
 - Widescreen fixes: 8
 - Removed some 4 unwanted shadows
 - Fixed some bugs with the AutoPotionOverhealLimit
-- Launcher fixes:
-  - Option "Fix Steam Overlay" removed on other platforms than Windows
-  - Made "Check updates" ON by default
-  - Removal of potential double options in Memoria.ini
-  - Restricted widescreen when screen is 4:3 or narrower
-  - Settings.ini is again compatible with the original launcher
+
+Launcher
+-
+- Option "Fix Steam Overlay" removed on other platforms than Windows
+- Made "Check updates" ON by default
+- Mod manager: warning if Memoria is too old for mod
+- Removal of potential double options in Memoria.ini
+- Restricted widescreen when screen is 4:3 or narrower
+- Settings.ini is again compatible with the original launcher
 
 Modding
--
+- 
 - Most model textures are now moddable as separate files
 - Animated and field monsters textures can now be upscaled
-- Model viewer improved (bone view, attach weapons...)
-- Mix feature: bugfixes, compatible with throw, improvements
+- Model viewer:
+  - Battle scene viewer
+  - SFX viewer
+  - Bones overlay
+  - Attach weapons
+- Battle texture exportable (used parts only)
+- Mix feature: bugfixes/improvements, compatible with throw
 - Transe texture moddable when using the normal model (just add "_trance" to the png)
 - Fixed a few unmoddable worldmap textures
 - Some script fixes hardcoded
