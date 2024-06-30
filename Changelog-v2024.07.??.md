@@ -12,7 +12,7 @@ Bugfixes
 - Includes the patches to [v2024.06.09](https://github.com/Albeoris/Memoria/releases/tag/v2024.06.09)
 - Quitting is now instant and doesn't hang
 - Fixed a scene where edges of a ship layer were visible
-- Fixed combat back-and-forth animations
+- Fixed combat back-and-forth animations in 60fps+
 - Fixed Mognet bugged animation
 - Restored never seen animation in Crystal World
 - Fixed lights on 7 fields
