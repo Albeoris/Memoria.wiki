@@ -25,6 +25,7 @@ Bugfixes
 - Widescreen fixes: 8
 - Removed some 4 unwanted shadows
 - Fixed some bugs with the AutoPotionOverhealLimit
+- Improved jump rope animation
 
 Launcher
 -
@@ -40,13 +41,17 @@ Modding
 - Most model textures are now moddable as separate files
 - Animated and field monsters textures can now be upscaled
 - Model viewer:
+  - Full UI/UX overhaul
   - Battle scene viewer
   - SFX viewer
   - Bones overlay
   - Attach weapons
+  - Bugfixes
 - Battle texture exportable (used parts only)
 - Mix feature: bugfixes/improvements, compatible with throw
 - Transe texture moddable when using the normal model (just add "_trance" to the png)
+- Transe model changeable
+- Character specific position/rotation for weapons
 - Fixed a few unmoddable worldmap textures
 - Some script fixes hardcoded
 - ModCatalog.xml can be edited locally by setting it readOnly
