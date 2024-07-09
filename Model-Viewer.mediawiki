@@ -116,7 +116,7 @@ Models are classified in categories:
 <br>''The model of the book used by moogles to save the player's progression''</div>
 <br>
 
-The arrow keys up/down let you navigate through the model's animations.
+* <code>Up/Down</code>: navigate through the model's animations.
 
 The other keys are:
 * <code>Space bar</code>: pause/play animation
@@ -126,6 +126,9 @@ The other keys are:
 * <code>E</code>: start exporting the current animation (see next section)
 * <code>Shift + E</code>: start exporting all the animations of the model (same)
 * <code>L</code>: play the latest animation exported
+* <code>O</code>: Switch between perspective and orthographic view
+* <code>P</code>: Show a weapon to attach to a character's bone. Press again to control the weapon
+  * <code>Shift + P</code>: play the latest animation exported
 
 The Model Viewer is the only way to see some of the dummied animations.
 You'll see that most enemy models have animations probably made for testing purpose.
