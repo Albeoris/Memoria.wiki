@@ -81,3 +81,94 @@ bone000/bone001
 * The <code>FrameRate</code> specifies the expected frame rate of the animation.
 * The multiple lines after <code>BoneHierarchy</code> specifies the expected skeleton of the model for which the exported animation will be used. In order to export an animation for another model than its original model, replace the bone names here by the bone names of the target model... provided that the hierarchies of both models are similar. You can leave empty lines to ignore some parts (for example, if you use a blank line in place of the line corresponding to the left arm's bone, the exported animation will not contain the movement of the left arm).
 * The lines <code>AnimPatch</code> can be used to apply a global modification to a specific bone (this modification is not be time-dependant). For example, the line <code>AnimPatch:bone000;localRotation;Euler(0, 180, 0)</code> export the animation with the model facing the other direction.
+
+
+
+------------------------
+
+NEW VERSION (PENDING RELEASE)
+
+The Model Viewer is a debugging mode that can be activated with the <code>Memoria.ini</code> option:
+<pre>
+[Debug]
+Enabled = 1
+StartModelViewer = 1
+</pre>
+
+=Navigation=
+
+The mouse wheel zoom in/out the model, the mouse left click rotates it, the mouse right click moves it up and down.
+
+Models are classified in categories:
+* Accessory models (e.g. Dali Barrel, dolls, moving Iifa leaf, moogle book...),
+* Main characters models (e.g. Zidane's battle model, Zidane's model on the field, Garnet's model as a child...),
+* Monster models (e.g. Mandragora, Ozma, Fire Guardian's model on the field...),
+* NPC models (e.g. villagers, chocobos, frogs, pigeons...),
+* Secondary characters models (e.g. Baku, Black Waltzes on the field, Zidane's model on the world map...),
+* Weapon models (e.g. Hammer, Dagger, Excalibur...).
+* Battle Maps (models of battle environments)
+* SPS: special effects displayed on the fields. They're separated in 11 categories: 9 for the 9 p0data1X containing the corresponding fields, 1 for worldmap sfx, 1 for prototypes.
+
+<code>Shift + Left/right</code>: jump between categries
+<code>Left/right</code>: navigate models
+
+<div align="center">[[/Images/Illustrations/MoogleBook.png]]
+<br>''The model of the book used by moogles to save the player's progression''</div>
+<br>
+
+The arrow keys up/down let you navigate through the model's animations.
+
+The other keys are:
+* <code>Space bar</code>: pause/play animation
+* <code>I</code>: hide/show UI
+* <code>B</code>: show/hide model bones
+* <code>S</code>: Change animation speed (1x (fields), 0.5x (battles), 0.1x)
+* <code>E</code>: start exporting the current animation (see next section)
+* <code>Shift + E</code>: start exporting all the animations of the model (same)
+* <code>L</code>: play the latest animation exported
+
+The Model Viewer is the only way to see some of the dummied animations.
+You'll see that most enemy models have animations probably made for testing purpose.
+Also, Garnet, Vivi, Steiner, Quina, Freya and Amarant have unused battle animations.
+
+<div align="center">[[/Images/Illustrations/AmarantKickAnimation.gif]]
+<br>''Amarant has a run-then-kick unused animation sequence''</div>
+<br>
+
+=Exporting animations=
+
+It is possible to tweak the animations and re-export them afterwards.
+Unfortunatly, it requires the animations to have been already exported beforehand by some other mean.
+
+Using [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]]'s tool "Unity Assets Viewer":
+# <code>Open → FF9_Laucher</code> to setup the tool,
+# <code>Archive → Streaming Assets → p0data5</code> to open the archive which contains most of model animations,
+# Select them (you can select a range by holding shift) and right-click to export them,
+# Move the animations that were exported from the folder <code>HadesWorkshopAssets/p0data5/assets/...</code> into the folder <code>StreamingAssets/assets/...</code>.
+
+After that, the key <code>E</code> should create and open a configuration file allowing some tweaks before re-exporting the animation(s).
+It looks like that:
+<pre>
+// EXPORT ANIMATION
+// Write the configurations for exporting an animation, then save the file and press "E" again on the model viewer
+
+Animation:ANH_ACC_F0_BBT_B
+ExportPath:StreamingAssets/Assets/Resources/Animations/240/65.anim
+DeleteThisOnSuccess:true
+Reverse:false
+//AnimPatch:bone000;localRotation;Euler(0, 0, 0)
+//AnimPatch:bone000;localRotation;Quaternion(0, 0, 0, 1)
+//AnimPatch:bone000;localPosition;(0, 0, 0)
+//AnimPatch:bone000;localScale;(1, 1, 1)
+FrameRate:30
+BoneHierarchy:
+bone000
+bone000/bone001
+</pre>
+
+* It is possible to have multiple <code>Animation</code> lines to export multiple animations but there should be just as many <code>ExportPath</code> lines as well.
+* The option <code>DeleteThisOnSuccess</code> deletes the text file (<code>MemoriaExportAnim.txt</code>) after pressing the key <code>E</code> in the Model Viewer.
+* The option <code>Reverse</code> exported a reversed version of the animation.
+* The <code>FrameRate</code> specifies the expected frame rate of the animation.
+* The multiple lines after <code>BoneHierarchy</code> specifies the expected skeleton of the model for which the exported animation will be used. In order to export an animation for another model than its original model, replace the bone names here by the bone names of the target model... provided that the hierarchies of both models are similar. You can leave empty lines to ignore some parts (for example, if you use a blank line in place of the line corresponding to the left arm's bone, the exported animation will not contain the movement of the left arm).
+* The lines <code>AnimPatch</code> can be used to apply a global modification to a specific bone (this modification is not be time-dependant). For example, the line <code>AnimPatch:bone000;localRotation;Euler(0, 180, 0)</code> export the animation with the model facing the other direction.
