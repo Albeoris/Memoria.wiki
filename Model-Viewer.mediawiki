@@ -100,25 +100,27 @@ StartModelViewer = 1
 The mouse wheel zoom in/out the model, the mouse left click rotates it, the mouse right click moves it up and down.
 
 Models are classified in categories:
-* Accessory models (e.g. Dali Barrel, dolls, moving Iifa leaf, moogle book...),
-* Main characters models (e.g. Zidane's battle model, Zidane's model on the field, Garnet's model as a child...),
-* Monster models (e.g. Mandragora, Ozma, Fire Guardian's model on the field...),
-* NPC models (e.g. villagers, chocobos, frogs, pigeons...),
-* Secondary characters models (e.g. Baku, Black Waltzes on the field, Zidane's model on the world map...),
-* Weapon models (e.g. Hammer, Dagger, Excalibur...).
-* Battle Maps (models of battle environments)
-* SPS: special effects displayed on the fields. They're separated in 11 categories: 9 for the 9 p0data1X containing the corresponding fields, 1 for worldmap sfx, 1 for prototypes.
+* (1) Accessory models (e.g. Dali Barrel, dolls, moving Iifa leaf, moogle book...),
+* (2) Main characters models (e.g. Zidane's battle model, Zidane's model on the field, Garnet's model as a child...),
+* (3) Monster models (e.g. Mandragora, Ozma, Fire Guardian's model on the field...),
+* (4) NPC models (e.g. villagers, chocobos, frogs, pigeons...),
+* (5) Secondary characters models (e.g. Baku, Black Waltzes on the field, Zidane's model on the world map...),
+* (6) Weapon models (e.g. Hammer, Dagger, Excalibur...).
+* (7) Battle Maps (models of battle environments)
+* (8) SPS: special effects displayed on the fields. They're separated in 11 categories: 9 for the 9 p0data1X containing the corresponding fields, 1 for worldmap sfx, 1 for prototypes.
 
-<code>Shift + Left/right</code>: jump between categries
-<code>Left/right</code>: navigate models
 
 <div align="center">[[/Images/Illustrations/MoogleBook.png]]
 <br>''The model of the book used by moogles to save the player's progression''</div>
 <br>
 
-* <code>Up/Down</code>: navigate through the model's animations.
+<div align="center">[[https://github.com/Albeoris/Memoria/assets/9964576/8593a9f8-8c51-4a73-b21f-d0e960df348c]]
 
-The other keys are:
+
+The keyboard shortcuts are:
+* <code>Shift + Left/right</code>, or <code>corresponding number</code>: jump between categories
+* <code>Left/right</code>: navigate models
+* <code>Up/Down</code>: navigate through the model's animations.
 * <code>Space bar</code>: pause/play animation
 * <code>I</code>: hide/show UI
 * <code>B</code>: show/hide model bones
@@ -127,8 +129,11 @@ The other keys are:
 * <code>Shift + E</code>: start exporting all the animations of the model (same)
 * <code>L</code>: play the latest animation exported
 * <code>O</code>: Switch between perspective and orthographic view
-* <code>P</code>: Show a weapon to attach to a character's bone. Press again to control the weapon
-  * <code>Shift + P</code>: play the latest animation exported
+* <code>P</code>: Show a weapon to attach to a character's bone
+  * <code>Shift + P</code>: Control the weapon's rotation and position with mouse
+  * <code>Shift + Scroll</code>: Change bone that the weapon is attached to
+  * <code>Ctrl + Scroll</code>: Browse weapon models
+
 
 The Model Viewer is the only way to see some of the dummied animations.
 You'll see that most enemy models have animations probably made for testing purpose.
