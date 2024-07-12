@@ -8,6 +8,7 @@ General info
 ---
 * [[Project-Overview]]
 * [[Developer-instructions]]
+* [[Github best practice to contribute]]
 
 Configuration options
 ---
