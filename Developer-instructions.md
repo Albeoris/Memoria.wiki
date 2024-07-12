@@ -54,3 +54,6 @@ If your trying to run the game in debug mode you need to make sure you have the 
 If you have "Unity_data" missing popup error, or "access refused" console message:
 * in Visual Studio, right click on Memoria.debuggable project, compile it
 * Copy the content of \\Output\\Debuggable\\x86 in \\Final Fantasy IX\\x86
+
+## Github best practice to contribute
+[[Github best practice to contribute]]
