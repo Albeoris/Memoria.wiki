@@ -44,7 +44,7 @@ Launcher
 - Removal of potential double options in Memoria.ini
 - Restricted widescreen when screen is 4:3 or narrower
 - Settings.ini is again compatible with the original launcher
-- Battle speed displayed as multiplyer instead of TPS
+- Battle speed displayed as multiplier instead of TPS
 - FPS setting made a into a single dropdown menu
 - If mod list is empty, mod manager open on catalog
 
