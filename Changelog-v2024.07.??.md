@@ -1,4 +1,4 @@
-Updated 2024-07-15 2AM
+Updated 2024-07-27 1PM
 
 Modding
 - 
@@ -10,12 +10,19 @@ Modding
   - Field monsters textures can now be upscaled
   - Transe texture moddable when using the normal model (just add "_trance" to the png)
   - Fixed a few unmoddable worldmap textures
+- [Status system overhaul](https://github.com/Albeoris/Memoria/pull/592):
+  - Moddable statuses, now externalized in csv files
+  - Up to 31 new statuses can be created (with custom sfx)
+  - Some stat modifiers are now statuses
 - Model viewer:
   - Full UI/UX overhaul
   - Battle scene viewer
   - SFX viewer
-  - Bones overlay
-  - Attach weapons
+  - Button to switch between modded and vanilla textures
+  - Bones overlay and bone hiding
+  - Attach weapons or items to bones
+  - Models stay upright
+  - Position saved between models and sessions
   - Bugfixes
 - Export:
   - Battle texture exportable (useful regions only)
@@ -56,17 +63,24 @@ Bugfixes (Gameplay)
 Bugfixes (Visual)
 -
 - Fixed Mognet machine bugged animation
-- Fixed Clayra battle black waterfall
-- Fixed Clayra Trunk battle invisible sand
-- Fixed Desert Palace docks battle texture half displaying behind other textures
+- Fixed some battle texture problems:
+  - Fixed seams when modding textures
+  - Clayra battle black waterfall
+  - Clayra Trunk invisible sand
+  - Desert Palace docks light half hidden
+  - Branbal web half hidden
+  - Alex stage invisible torch
+  - Oeilvert invisible flame
+  - Shadows in Madain Sari and Lindblum
 - Restored never seen animation in Crystal World
 - Fixed lights on 8 fields
 - Fixed 10 Widescreen scenes/backgrounds
-- Fixed delay/flash before some video backgrounds
+- Fixed delay/flash before some FMV backgrounds
 - Fixed Alexandria NPCs holding glasses
 - Fixed a scene where edges of a ship layer were visible
 - Removed 4 unwanted shadows
 - Improved jump rope animation
+- Fixed mounting chocobo animation in 60fps+
 - Fixed combat back-and-forth animations in 60fps+
 
 Launcher
