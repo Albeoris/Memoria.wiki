@@ -47,7 +47,6 @@ Modding (new possibilities)
 - Add scripts at the start of battles
 - Scan can display attacks and resistances
 - White Wind more moddable
-- Weapon
 - Mix feature: improvements/bugfixes, compatible with throw
 
 UI
