@@ -1,21 +1,22 @@
 Updated 2024-07-27 1PM
 
-Modding
+Features
+-
+- Blank/Zidane sword **fight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
+- 5 Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
+
+Modding (vanilla)
 - 
 - Textures:
-  - Texture for special effects (fields, battles, worldmap) are now moddable [#461](https://github.com/Albeoris/Memoria/pull/461)
-  - Most model textures are now moddable as separate files, outside of bundles
-  - Animated textures on monsters and NPC can now be upscaled
+  - Textures for **special effects** (fields, battles, worldmap) are now moddable [#461](https://github.com/Albeoris/Memoria/pull/461)
+  - Most **textures are now moddable** as separate files, outside of bundles
+  - **Animated textures** on monsters and NPC can now be upscaled
   - Animated battle backgrounds can now be upscaled
   - Field monsters textures can now be upscaled
   - Transe texture moddable when using the normal model (just add "_trance" to the png)
   - Fixed a few unmoddable worldmap textures
-- [Status system overhaul](https://github.com/Albeoris/Memoria/pull/592):
-  - Moddable statuses, now externalized in csv files
-  - Up to 31 new statuses can be created (with custom sfx)
-  - Some stat modifiers are now statuses
-- Model viewer:
-  - Full UI/UX overhaul
+- **Model viewer overhaul**:
+  - UI/UX redone
   - Battle scene viewer
   - SFX viewer
   - Button to switch between modded and vanilla textures
@@ -23,20 +24,31 @@ Modding
   - Attach weapons or items to bones
   - Models stay upright
   - Position saved between models and sessions
-  - Bugfixes
 - Export:
   - Battle texture exportable (useful regions only)
   - Field backgrounds exportable
   - Fixed error when exporting field scripts
   - Fixed battle export language problem
-- Mix feature: bugfixes/improvements, compatible with throw
-- Transe model changeable
-- Character specific position/rotation for weapons
-- Fixed custom monster animations
-- Added ModDB download links support
-- ModCatalog.xml can be edited locally by setting it readOnly
-- Some script fixes are now hardcoded
+- Some script fixes are now hardcoded (more mods compatibility)
 - Script merging: makes mods compatible when changing the same script
+
+Modding (new possibilities)
+-
+- Status system overhaul: [#592](https://github.com/Albeoris/Memoria/pull/592) [1437ccd](https://github.com/Albeoris/Memoria/commit/1437ccddb531cab0878811d27248dd122d771fea#commitcomment-144897498)
+  - Moddable statuses, now externalized in csv files
+  - Up to 31 new statuses can be created (with custom sfx)
+  - Some stat modifiers are now statuses
+- Transe model changeable
+- Summon SFX applied to allies
+- Items/abilities: one target can become all targets, all targets can become one target
+- Character specific position/rotation for weapons
+- Any monster/character can wield any model, with offset
+- Custom monsters/character textures
+- Add scripts at the start of battles
+- Scan can display attacks and resistances
+- White Wind more moddable
+- Weapon
+- Mix feature: improvements/bugfixes, compatible with throw
 
 UI
 -
@@ -52,6 +64,7 @@ Bugfixes (Gameplay)
 - Quitting is now instant and doesn't hang
 - Fixed Steiner magic sword attacks being way too long
 - Removed wait when only one attack queued
+- Fixed occasional double input in battle
 - Fixed ViviAutoAttack not active in auto-battle
 - Fixed ViviAutoAttack when Vivi can't use magic
 - Fixed "Turbo Dialog" stopping in some cases
@@ -59,6 +72,7 @@ Bugfixes (Gameplay)
 - Fixed Desert palace library spoiled by widescreen
 - Fixed bugged Daguerreo NPC
 - Fixed some bugs with the AutoPotionOverhealLimit
+- Many Model Viewer bugfixes
 
 Bugfixes (Visual)
 -
@@ -82,11 +96,11 @@ Bugfixes (Visual)
 - Improved jump rope animation
 - Fixed mounting chocobo animation in 60fps+
 - Fixed combat back-and-forth animations in 60fps+
+- Fixed custom monster animations
 
 Launcher
 -
 - Added cheats "manual trance" and "10000 cards" in Launcher
-- Mod manager: warning if Memoria is too old for mod
 - Removal of potential double options in Memoria.ini
 - Option "Fix Steam Overlay" removed on other platforms than Windows
 - Made "Check updates" ON by default
@@ -94,4 +108,10 @@ Launcher
 - Settings.ini is again compatible with the original launcher
 - Battle speed displayed as multiplier instead of TPS
 - FPS setting made a into a single dropdown menu
+
+Mod Manager
+-
+- Added ModDB download links support
+- Added minimum required Memoria for mod catalog, with warning message at download
 - If mod list is empty, mod manager open on catalog
+- ModCatalog.xml can be edited locally by setting it readOnly
