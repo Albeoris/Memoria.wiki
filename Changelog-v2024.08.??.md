@@ -4,6 +4,10 @@ Features
 -
 - Blank/Zidane sword **fight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
 - 5 Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
+- UI
+  - Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
+  - Quick return to main menu (`Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`)
+  - Minimap on/off stay between sessions
 
 Modding (vanilla)
 - 
