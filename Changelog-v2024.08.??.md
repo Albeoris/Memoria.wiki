@@ -53,14 +53,6 @@ Modding (new possibilities)
 - White Wind more moddable
 - Mix feature: improvements/bugfixes, compatible with throw
 
-UI
--
-- Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
-- Quick return to main menu
-  - Pause + F8
-  - Start + Select + L1 + R1 + L2 + R2
-- Minimap on/off stay between sessions
-
 Bugfixes (Gameplay)
 -
 - Includes the patches to [v2024.06.09](https://github.com/Albeoris/Memoria/releases/tag/v2024.06.09)
