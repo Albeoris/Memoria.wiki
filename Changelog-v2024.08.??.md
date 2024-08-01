@@ -53,6 +53,24 @@ Modding (new possibilities)
 - White Wind more moddable
 - Mix feature: improvements/bugfixes, compatible with throw
 
+Launcher
+-
+- Added cheats "manual trance" and "10000 cards" in Launcher
+- Removal of potential double options in Memoria.ini
+- Option "Fix Steam Overlay" removed on other platforms than Windows
+- Made "Check updates" ON by default
+- Restricted widescreen when screen is 4:3 or narrower
+- Settings.ini is again compatible with the original launcher
+- Battle speed displayed as multiplier instead of TPS
+- FPS setting made a into a single dropdown menu
+
+Mod Manager
+-
+- Added ModDB download links support
+- Added minimum required Memoria for mod catalog, with warning message at download
+- If mod list is empty, mod manager open on catalog
+- ModCatalog.xml can be edited locally by setting it readOnly
+
 Bugfixes (Gameplay)
 -
 - Includes the patches to [v2024.06.09](https://github.com/Albeoris/Memoria/releases/tag/v2024.06.09)
@@ -92,21 +110,3 @@ Bugfixes (Visual)
 - Fixed mounting chocobo animation in 60fps+
 - Fixed combat back-and-forth animations in 60fps+
 - Fixed custom monster animations
-
-Launcher
--
-- Added cheats "manual trance" and "10000 cards" in Launcher
-- Removal of potential double options in Memoria.ini
-- Option "Fix Steam Overlay" removed on other platforms than Windows
-- Made "Check updates" ON by default
-- Restricted widescreen when screen is 4:3 or narrower
-- Settings.ini is again compatible with the original launcher
-- Battle speed displayed as multiplier instead of TPS
-- FPS setting made a into a single dropdown menu
-
-Mod Manager
--
-- Added ModDB download links support
-- Added minimum required Memoria for mod catalog, with warning message at download
-- If mod list is empty, mod manager open on catalog
-- ModCatalog.xml can be edited locally by setting it readOnly
