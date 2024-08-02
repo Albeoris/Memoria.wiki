@@ -10,19 +10,19 @@ Features
   - Quick return to main menu (`Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`)
 
 Modding (vanilla)
-- 
+-
 - Textures:
   - Textures for **special effects** (fields, battles, worldmap) are now moddable [#461](https://github.com/Albeoris/Memoria/pull/461)
   - Most **textures are now moddable** as separate files, outside of bundles
   - **Animated textures** on monsters and NPC can now be upscaled
   - Animated battle backgrounds can now be upscaled
   - Field monsters textures can now be upscaled
-  - Transe texture moddable when using the normal model (just add "_trance" to the png)
+  - Trance texture moddable when using the normal model (just add "_trance" to the png)
   - Fixed a few unmoddable worldmap textures
 - **Model viewer overhaul**:
   - UI/UX fully redone
   - Added Battle scenes
-  - Added SFX
+  - Added SPS
   - Added worldmap objects
   - Button to switch between modded and vanilla textures
   - Bones overlay and bone hiding
@@ -41,17 +41,19 @@ Modding (new possibilities)
 -
 - Status system overhaul: [#592](https://github.com/Albeoris/Memoria/pull/592) [1437ccd](https://github.com/Albeoris/Memoria/commit/1437ccddb531cab0878811d27248dd122d771fea#commitcomment-144897498)
   - Moddable statuses, now externalized in csv files
-  - Up to 31 new statuses can be created (with custom sfx)
-  - Some stat modifiers are now statuses
-- Transe model changeable
+  - Up to 31 new statuses can be created (with custom effects and visual effects)
+  - Some stat modifiers are now registered as a status
+- Trance model animations may now differ from normal ones
 - Summon SFX applied to allies
-- Items/abilities: one target can become all targets, all targets can become one target
+- Items/abilities: handle any kind of targeting in menus
+- Items/abilities: can mod the effects in the menu
 - Character specific position/rotation for weapons
 - Any monster/character can wield any model, with offset
 - Custom monsters/character textures
-- Add scripts at the start of battles
+- Can run custom scripts at the start of battles
 - Scan can display attacks and resistances
-- White Wind more moddable
+- White Wind more easily moddable
+- Lots of new NCalc formula parameters
 - Mix feature: improvements/bugfixes, compatible with throw
 
 Launcher
@@ -81,6 +83,7 @@ Bugfixes (Gameplay)
 - Fixed occasional double input in battle
 - Fixed ViviAutoAttack not active in auto-battle
 - Fixed ViviAutoAttack when Vivi can't use magic
+- Fixed the german translation for Sword Magic attacks
 - Fixed "Turbo Dialog" stopping in some cases
 - Fixed ambient sounds not stopped when loading a save (Alt + F9)
 - Fixed Desert palace library spoiled by widescreen
