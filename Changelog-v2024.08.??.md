@@ -1,5 +1,7 @@
 Updated 2024-08-01 6PM
 
+Still working to integrate [FakeEric's shaders contribution](https://github.com/Albeoris/Memoria/pull/531)
+
 Features
 -
 - Blank/Zidane sword **fight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
