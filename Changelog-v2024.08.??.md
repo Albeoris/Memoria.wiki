@@ -5,9 +5,9 @@ Features
 - Blank/Zidane sword **fight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
 - 5 Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
 - UI
+  - Minimap position fix and customization, state saved between sessions
   - Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
   - Quick return to main menu (`Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`)
-  - Minimap on/off stay between sessions
 
 Modding (vanilla)
 - 
@@ -20,9 +20,10 @@ Modding (vanilla)
   - Transe texture moddable when using the normal model (just add "_trance" to the png)
   - Fixed a few unmoddable worldmap textures
 - **Model viewer overhaul**:
-  - UI/UX redone
-  - Battle scene viewer
-  - SFX viewer
+  - UI/UX fully redone
+  - Added Battle scenes
+  - Added SFX
+  - Added worldmap objects
   - Button to switch between modded and vanilla textures
   - Bones overlay and bone hiding
   - Attach weapons or items to bones
