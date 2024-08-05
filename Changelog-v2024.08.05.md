@@ -9,6 +9,10 @@ Features
   - Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
   - Soft reset (return to main menu) with `Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`
 
+![image](https://github.com/user-attachments/assets/6f3fb96d-d8da-4810-b0e1-bd4bae04da4e)
+![image](https://github.com/user-attachments/assets/afd6dcae-db90-44bb-9bd3-4e41564863cd) 
+![image](https://github.com/user-attachments/assets/85ae0319-52f8-4966-85b6-388ccf47eb1e)
+
 Modding (vanilla)
 -
 - Textures:
@@ -55,12 +59,13 @@ Modding (new possibilities)
 - White Wind more easily moddable
 - Lots of new NCalc formula parameters
 - Mix feature: improvements/bugfixes, compatible with throw
+- Script merging (solves script differences in 2 mods)
 
 Launcher
 -
 - **New "Advanced settings" menu with new shaders**
 - **Shortcut to Model Viewer from new menu**
-- Added cheats "manual trance" and "10000 cards" to Launcher
+- Added cheats "manual trance", "10000 cards" and "Tetra Master randomness" to Launcher
 - Removal of potential double options in Memoria.ini
 - Option "Fix Steam Overlay" removed on other platforms than Windows
 - Made "Check updates" ON by default
