@@ -1,5 +1,6 @@
 Changelogs
 ---
+* (2024.08.05) [[Changelog|Changelog-v2024.08.05]]
 * (2024.06.09) [[Changelog|Changelog-v2024.06.09]]
 * (2024.05.19) [[Changelog|Changelog-v2024.05.19]]
 * (2024.04.28) [[Changelog|Changelog-v2024.04.28]]
