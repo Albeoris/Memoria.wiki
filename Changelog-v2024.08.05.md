@@ -5,7 +5,7 @@ Features
 - Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
 - Added original "**Change to disc**" screens (optional)
 - UI
-  - **Minimap position** fix and customization, state saved between sessions
+  - **Minimap alignment**, settings, and state saved between sessions
   - Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
   - Soft reset (return to main menu) with `Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`
 
