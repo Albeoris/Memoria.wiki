@@ -1,15 +1,13 @@
-Updated 2024-08-05 7PM
-
 Features
 -
 - **Experimental shaders** for 3D models (Realistic, Toon, outlines) [#531](https://github.com/Albeoris/Memoria/pull/531) (by FakeEric)
 - Blank/Zidane **swordfight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
 - Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
-- Added original "Change to disc" screens (optional)
+- Added original "**Change to disc**" screens (optional)
 - UI
-  - Minimap position fix and customization, state saved between sessions
+  - **Minimap position** fix and customization, state saved between sessions
   - Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
-  - Quick return to main menu (`Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`)
+  - Soft reset (return to main menu) with `Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`
 
 Modding (vanilla)
 -
