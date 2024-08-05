@@ -1,6 +1,4 @@
-Updated 2024-08-01 6PM
-
-Still working to integrate [FakeEric's shaders contribution](https://github.com/Albeoris/Memoria/pull/531)
+Updated 2024-08-05 7PM
 
 Features
 -
