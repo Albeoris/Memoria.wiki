@@ -4,8 +4,10 @@ Still working to integrate [FakeEric's shaders contribution](https://github.com/
 
 Features
 -
-- Blank/Zidane sword **fight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
-- 5 Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
+- **Experimental shaders** for 3D models (Realistic, Toon, outlines) [#531](https://github.com/Albeoris/Memoria/pull/531) (by FakeEric)
+- Blank/Zidane **swordfight minigame**: Setting to make it harder (like PSX) or easier (no time limit)
+- Settings for **texture filtering** for each category (models, worldmap...): Square (PSX) / Bilinear (default) / Trilinear
+- Added original "Change to disc" screens (optional)
 - UI
   - Minimap position fix and customization, state saved between sessions
   - Visible stock for synth shops [#594](https://github.com/Albeoris/Memoria/issues/594)
@@ -21,7 +23,7 @@ Modding (vanilla)
   - Field monsters textures can now be upscaled
   - Trance texture moddable when using the normal model (just add "_trance" to the png)
   - Fixed a few unmoddable worldmap textures
-- **Model viewer overhaul**:
+- **Model viewer overhaul** (now accessible from Launcher):
   - UI/UX fully redone
   - Added Battle scenes
   - Added SPS
@@ -41,7 +43,7 @@ Modding (vanilla)
 
 Modding (new possibilities)
 -
-- Status system overhaul: [#592](https://github.com/Albeoris/Memoria/pull/592) [1437ccd](https://github.com/Albeoris/Memoria/commit/1437ccddb531cab0878811d27248dd122d771fea#commitcomment-144897498)
+- **Status system overhaul**: [#592](https://github.com/Albeoris/Memoria/pull/592) [1437ccd](https://github.com/Albeoris/Memoria/commit/1437ccddb531cab0878811d27248dd122d771fea#commitcomment-144897498)
   - Moddable statuses, now externalized in csv files
   - Up to 31 new statuses can be created (with custom effects and visual effects)
   - Some stat modifiers are now registered as a status
@@ -60,7 +62,9 @@ Modding (new possibilities)
 
 Launcher
 -
-- Added cheats "manual trance" and "10000 cards" in Launcher
+- **New "Advanced settings" menu with new shaders**
+- **Shortcut to Model Viewer from new menu**
+- Added cheats "manual trance" and "10000 cards" to Launcher
 - Removal of potential double options in Memoria.ini
 - Option "Fix Steam Overlay" removed on other platforms than Windows
 - Made "Check updates" ON by default
@@ -92,6 +96,7 @@ Bugfixes (Gameplay)
 - Fixed bugged Daguerreo NPC
 - Fixed some bugs with the AutoPotionOverhealLimit
 - Many Model Viewer bugfixes
+- Added some instructions in case patcher can't find the game
 
 Bugfixes (Visual)
 -
@@ -107,7 +112,7 @@ Bugfixes (Visual)
   - Shadows in Madain Sari and Lindblum
 - Restored never seen animation in Crystal World
 - Fixed lights on 8 fields
-- Fixed 10 Widescreen scenes/backgrounds
+- Fixed 11 Widescreen scenes/backgrounds
 - Fixed delay/flash before some FMV backgrounds
 - Fixed Alexandria NPCs holding glasses
 - Fixed a scene where edges of a ship layer were visible
