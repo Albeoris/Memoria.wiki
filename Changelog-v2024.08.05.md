@@ -10,6 +10,7 @@ Features
   - Soft reset (return to main menu) with `Pause + F8` / `Start + Select + L1 + R1 + L2 + R2`
 
 ![image](https://github.com/user-attachments/assets/6f3fb96d-d8da-4810-b0e1-bd4bae04da4e)
+![image](https://github.com/user-attachments/assets/3b84929f-a0cf-4ba2-859a-fc4d0bfa6f6b)
 ![image](https://github.com/user-attachments/assets/afd6dcae-db90-44bb-9bd3-4e41564863cd) 
 ![image](https://github.com/user-attachments/assets/85ae0319-52f8-4966-85b6-388ccf47eb1e)
 
@@ -33,6 +34,9 @@ Modding (vanilla)
   - Attach weapons or items to bones
   - Models stay upright
   - Position saved between models and sessions
+
+![image](https://github.com/user-attachments/assets/4557adb8-6d15-4ffc-a90b-48783f4576fc)
+![image](https://github.com/user-attachments/assets/13c9822c-37b6-46f5-b813-32f965855a4e)
 - Export:
   - Battle texture exportable (useful regions only)
   - Field backgrounds exportable
@@ -73,6 +77,8 @@ Launcher
 - Settings.ini is again compatible with the original launcher
 - Battle speed displayed as multiplier instead of TPS
 - FPS setting made a into a single dropdown menu
+
+![image](https://github.com/user-attachments/assets/d21d7969-1f7e-497e-a4e6-617e41198e6e)
 
 Mod Manager
 -
