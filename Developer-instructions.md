@@ -40,6 +40,16 @@ If your trying to run the game in debug mode you need to make sure you have the 
 6. Click the "Install while downloading" or "Download All, Then Install" button in the bottom right.
 8. Wait for installer to complete.
 
+## Debug
+
+- After first running the game, you should see "Memoria.ini" in the game directory.
+- If something went wrong, there should be errors in "Memoria.log".
+- If you can't see "Memoria.log", try running the game with administrator rights.
+- "Sharing violation on path" error: close applications holding the file.
+- "at Memoria.CsvReader.Read" error: delete files in (game)\StreamingAssets\Data and patch again.
+- "at Memoria.ScriptsLoader.Initialize" error: delete files in (game)\StreamingAssets\Scripts and patch again.
+- If an error persists, check "\FINAL FANTASY IX\x64(or x86)\FF9_Data\output_log.txt".
+
 ## Connect Debugger to Memoria
 
 * Launch Memoria via Steam
