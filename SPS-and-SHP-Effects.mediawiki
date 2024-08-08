@@ -1,0 +1,66 @@
+SPS are little visual effects, used:
+* in fields for eg. the flames of Fire spells in cutscenes or as part of teleportation effects in Desert Palace or Pandemonium
+* in world maps with the same purpose: smoke when Moguo moves, splashes when flying above the sea or even the forest movements
+* in battles for the visual effect of many statuses, like Poison, Sleep, Berserk...
+
+SHP are similar to SPS but are only used for statuses in battles and are restricted to animated textures (Slow, Haste, Trouble and Silence).
+
+<div align="center">[[/Videos/WhirlingMagicSPS.mp4]]
+<br>'''FieldMaps/fbg_n55_dglo_map775_dg_ent_0/1933.sps'''
+<br>''A SPS used in Daggerreo's entrance when transforming Ores into Aquamarines''</div>
+<br>
+
+=Use any SPS in any event scripts=
+
+It's not very convenient because it uses the native API for SPS. So mostly it would be copy-paste existing code from a field script to somewhere else. Also, it's required to specify the SPS's orgin. So for example, you would use this code:
+<pre>
+// The SPS index picked there is 15 because it's usually not used by native code
+RunSPSCode( 15, 129, 2800, 0, 0 ) // Specify the SPS's origin: it's the field 2800
+RunSPSCode( 15, 130, 1933, 0, 0 ) // Load the SPS 1933
+RunSPSCode( 15, 131, 8, 1, 0 ) // Enable the flag "Unload on finish", so it disappears instead of looping
+RunSPSCode( 15, 145, 18000, 0, 0 ) // Increase the SPS's size
+RunSPSCode( 15, 150, 255, 0, 0 ) // Attach the SPS to the entry in which the code is copied
+RunSPSCode( 15, 156, 1, 0, 0 ) // Setup ABR
+// The best is to re-init the SPS origin to the current field ID, so the native SPS can load correctly
+//RunSPSCode( 15, 129, ???, 0, 0 )
+</pre>
+World map SPS can be loaded with <code>RunSPSCode( spsIndex, 129, 9000, 0, 0 )</code> (there are 40 world map SPS, with IDs from 0 to 39).
+Other SPS, including battle status SPS, can be loaded with <code>RunSPSCode( spsIndex, 130, spsID, 1, 0 )</code>. These SPS are the ones defined in <code>StreamingAssets/Data/SpecialEffects/Common/SPS.csv</code>.
+
+So, these are very niche usage, but still it could be interesting to have some of these cool FF9 effects without restriction.
+
+=Configure custom SPS and SHP=
+
+There are now two new CSV files in the folder <code>StreamingAssets/Data/SpecialEffects/Common/</code>, the files <code>SPS.csv</code> and <code>SHP.csv</code>. They define the battle status SPS and SHP by default and can be used to create new ones, either to be used for statuses, or custom SFX sequences or in scripts.
+
+SHP effects are very simple: you use a collection of PNG images and these icons loop like a GIF (placed in a 3D environment).
+Just add an entry in <code>SHP.csv</code> with the filename of the texture you want to use with a <code>%</code> in the filename in place of the frame number. For example:
+<pre>
+Power Up;4;CustomTextures/PowerUp_%.png;3;0;6
+</pre>
+This line will look for the 3 textures <code>FF9_Data/CustomTextures/PowerUp_1.png</code>, <code>PowerUp_2.png</code> and <code>PowerUp_3.png</code>, use the ABR <code>0</code> (opaque; you can also use <code>1</code> for textures with semi-transparence) and use them as a kind of GIF that lasts 6 frames per loop in total.
+
+A SPS is more complicated: it uses both a binary file that you cannot really create yourself (it's a custom binary format) and a single texture with possibly multiple parts as the SPS can have a texture animation. SPS work a lot like "particle emitters" for which all the frames were already compiled. You can use a custom texture to change the look of the SPS but the movement and the colour of the particles are coded inside the binary part. You can use a field SPS as a basis with a line like that:
+<pre>
+Whirling magic;8;FieldMaps/fbg_n55_dglo_map775_dg_ent_0/1933.sps;ExportedSPSTextures/1933.png;1;4;5
+</pre>
+The model viewer helps there because you'll be able to browse the existing SPS and export their texture, which also gives up the path you must use for the binary.
+
+=Use SPS and SHP in custom SFX sequences=
+
+It is now possible to display these small visual effects in [[Battle-SFX-Sequence|SFX sequences]]. They are much lighter than SFX effects and don't have a camera constraint.
+For that, use a line like that in a SFX <code>.seq</code>:
+<pre>
+CreateVisualEffect: SPS=0 ; Char=Caster ; Bone=Weapon ; Offset=(0, 300, 0) ; Size=3 ; Time=30 ; Speed=-1
+</pre>
+This will create the SPS effect registered with ID <code>0</code> in <code>SPS.csv</code> (the effect of Poison by default) 300 units above the caster's weapon, with a size 3 times bigger than usual and in reverse animation speed for 30 frames.
+You may use <code>Time=-1</code> (or don't specify <code>Time</code> at all) in order to display the SPS for a single loop.
+The keywords for <code>Bone</code> will be documented in the wiki at some point.
+
+You can also use <code>CreateVisualEffect: SHP=0 ; ...</code> in order to use a SHP effect instead.
+
+=Using the Model Viewer=
+
+You can also use the key <code>C</code> to change the background to a brighter colour (needed to see a couple of SPS).
+
+You can also export the SPS's texture from there with the key <code>E</code>. It will be saved in the folder <code>StreamingAssets/EffectSPS/[MapName]/[ID].png</code> so you know that you can refer to its binary file with <code>FieldMaps/[MapName]/[ID].sps</code> inside <code>SPS.csv</code>.
