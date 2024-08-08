@@ -22,6 +22,18 @@ SHP are similar to SPS but are only used for statuses in battles and are restric
 <br>''A SPS used in Daggerreo's entrance when transforming Ores into Aquamarines''</p>
 <br>
 
+<p align="center">[[/Images/Resources/QuMarshBushesSPS.png]]
+<br>'''FieldMaps/fbg_n15_kuin_map315_km_red_0/1180.sps'''
+<br>''The texture of the SPS used when moving in Qu's Marsh brushes''
+<br>''It is one of the few SPS for which the colour is in the texture itself''</p>
+<br>
+
+<p align="center">[[/Images/Resources/GarlandTeleporterSPS.png]]
+<br>'''FieldMaps/fbg_n41_brbl_map700_bb_thl_0/570.sps'''
+<br>''The texture of one of the SPS used by Terran teleporters (such as when Garland first appears)''
+<br>''It is used as an intensity map: the white parts gets coloured frame by frame with different colours''</p>
+<br>
+
 =Use any SPS in any event scripts=
 
 It's not very convenient because it uses the native API for SPS. So mostly it would be copy-paste existing code from a field script to somewhere else. Also, it's required to specify the SPS's orgin. So for example, you would use this code:
