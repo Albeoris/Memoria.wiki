@@ -5,7 +5,7 @@ SPS are little visual effects, used:
 
 SHP are similar to SPS but are only used for statuses in battles and are restricted to animated textures (Slow, Haste, Trouble and Silence).
 
-<div align="center">[[/Videos/WhirlingMagicSPS.mp4]]
+<div align="center">[[/Images/Illustrations/WhirlingMagicSPS.gif]]
 <br>'''FieldMaps/fbg_n55_dglo_map775_dg_ent_0/1933.sps'''
 <br>''A SPS used in Daggerreo's entrance when transforming Ores into Aquamarines''</div>
 <br>
