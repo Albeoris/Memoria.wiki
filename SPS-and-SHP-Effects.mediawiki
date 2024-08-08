@@ -5,9 +5,21 @@ SPS are little visual effects, used:
 
 SHP are similar to SPS but are only used for statuses in battles and are restricted to animated textures (Slow, Haste, Trouble and Silence).
 
-<div align="center">[[/Images/Illustrations/WhirlingMagicSPS.gif]]
+=Examples of SPS=
+
+<p align="center">[[/Images/Illustrations/KujaAsleepMagicSPS.gif]]
+<br>'''FieldMaps/fbg_n02_alxc_map858_ac_qrm_0/8.sps'''
+<br>''The SPS used when Kuja sends Garnet to sleep''</p>
+<br>
+
+<p align="center">[[/Images/Illustrations/BeatrixAwakeMagicSPS.gif]]
+<br>'''FieldMaps/fbg_n02_alxc_map858_ac_qrm_0/1963.sps'''
+<br>''A part of the SPS used when Beatrix wakes Garnet up from her sleep''</p>
+<br>
+
+<p align="center">[[/Images/Illustrations/WhirlingMagicSPS.gif]]
 <br>'''FieldMaps/fbg_n55_dglo_map775_dg_ent_0/1933.sps'''
-<br>''A SPS used in Daggerreo's entrance when transforming Ores into Aquamarines''</div>
+<br>''A SPS used in Daggerreo's entrance when transforming Ores into Aquamarines''</p>
 <br>
 
 =Use any SPS in any event scripts=
