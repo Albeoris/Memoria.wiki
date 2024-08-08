@@ -20,7 +20,7 @@ The default dictionary can be found [[Icon-Sprites#icon-sprite-id|here]].
 <code>DebuffIcon DEBUFFID ICONID</code>
 
 Change the icon of a negative buff.
-<code>ICONID</code> can be either numerical or name ID, but numerical is prefered.
+<code>ICONID</code> can be either numerical ID or name ID.
 
 The default dictionary can be found [[Icon-Sprites#debuff-icons|here]].
 
@@ -63,26 +63,25 @@ BoostedAbilityColor 6 0.8 0.8 0.5</pre>
 
 =BattleStatus=
 
-<pre>BattleStatus LOGICALSTATUS Set NATIVESTATUSLIST
-BattleStatus LOGICALSTATUS Add NATIVESTATUSLIST
-BattleStatus LOGICALSTATUS Remove NATIVESTATUSLIST</pre>
+<pre>BattleStatus STATUSATTRIBUTE Set STATUSES
+BattleStatus STATUSATTRIBUTE Add STATUSES
+BattleStatus STATUSATTRIBUTE Remove STATUSES</pre>
 
-Modify the alteration statuses that are parts of status logical groups.
-For example, some statuses prevent the characters suffering from them to act at all: those are the status logical group <code>CannotAct</code>.
+Modify the alteration statuses that are parts of status logical groups, or attributes.
+For example, some statuses prevent the characters suffering from them to act at all: those have the status attribute <code>CannotAct</code>.
 One may change this group to remove eg. <code>Venom</code> from it or on the contrary to add eg. <code>Zombie</code> to it.
-Both the native statuses and the status logical groups can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]].
+Both the list of status names and the status attributes can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]].
 
 '''Examples''':
 <pre>BattleStatus BattleEnd Set Petrify Venom Stop Zombie
-BattleStatus ATBGrey Add Petrify
 BattleStatus DisableRewards Remove Zombie</pre>
 
 
 =HalfTranceCommand=
 
-<pre>HalfTranceCommand Set COMMANDLIST
-HalfTranceCommand Add COMMANDLIST
-HalfTranceCommand Remove COMMANDLIST</pre>
+<pre>HalfTranceCommand Set COMMANDS
+HalfTranceCommand Add COMMANDS
+HalfTranceCommand Remove COMMANDS</pre>
 
 Change the list of the commands that consume only half of the trance gauge, typically for double-cast commands.
 The default list contains <code>DoubleWhiteMagic</code> and <code>DoubleBlackMagic</code>.
@@ -94,9 +93,9 @@ The list of commands can be found [[there|https://github.com/Albeoris/Memoria/bl
 
 =DoubleCastCommand=
 
-<pre>DoubleCastCommand Set COMMANDLIST
-DoubleCastCommand Add COMMANDLIST
-DoubleCastCommand Remove COMMANDLIST</pre>
+<pre>DoubleCastCommand Set COMMANDS
+DoubleCastCommand Add COMMANDS
+DoubleCastCommand Remove COMMANDS</pre>
 
 Change the list of the commands that allow two casts per turn.
 The default list contains <code>DoubleWhiteMagic</code> and <code>DoubleBlackMagic</code>.
@@ -104,6 +103,29 @@ The list of commands can be found [[there|https://github.com/Albeoris/Memoria/bl
 
 '''Example''':
 <code>DoubleCastCommand Add BlueMagic</code>
+
+
+=MixCommand=
+
+<pre>MixCommand COMMAND FALLBACKTYPE
+MixCommand COMMAND FALLBACKTYPE Consume
+MixCommand COMMAND FAIL_ITEM ITEM</pre>
+
+Define a "mix" command, which is a command that combines 2 different items to create another one. The table for the mix recipes must be defined in the CSV <code>StreamingAssets/Data/Items/MixItems.csv</code>. For attempts of mixing items that don't have any recipe in that file, the <code>FALLBACKTYPE</code> is used. It can be either:
+* <code>FIRST_ITEM</code>: use the first item picked instead,
+* <code>SECOND_ITEM</code>: use the second item picked instead,
+* <code>USE_ITEMS</code>: both items are used one after the other,
+* <code>SKIP_TURN</code>: the turn is wasted with a failure message,
+* <code>CANCEL_MENU</code>: the item choice is canceled without skipping the turn,
+* <code>FAIL_ITEM ITEM</code>: use a default item.
+The keyword <code>Consume</code> can be added to specify that item(s) are consumed even for that fallback situation.
+The list of commands can be found [[there|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandId.cs]].
+
+'''Examples''':
+<pre>MixCommand RedMagic1 SKIP_TURN
+MixCommand 1000 SKIP_TURN Consume
+MixCommand RedMagic2 FAIL_ITEM 254
+MixCommand 1001 FAIL_ITEM 254 Consume</pre>
 
 
 =WorldMusicList=
