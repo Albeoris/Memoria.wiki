@@ -10,6 +10,18 @@
 | cursor_hand_choice
 | [[/Images/Icon Atlas/cursor_hand_choice.png]]
 |-
+| 2
+| cursor_hand_here
+| [[/Images/Icon Atlas/cursor_hand_here.png]]
+|-
+| 17
+| arrow_left
+| [[/Images/Icon Atlas/arrow_left.png]]
+|-
+| 18
+| arrow_right
+| [[/Images/Icon Atlas/arrow_right.png]]
+|-
 | 19
 | arrow_up
 | [[/Images/Icon Atlas/arrow_up.png]]
@@ -270,6 +282,10 @@
 | icon_status_21
 | [[/Images/Icon Atlas/icon_status_21.png]]
 |-
+| 155
+| icon_status_04_es
+| [[/Images/Icon Atlas/icon_status_04_es.png]]
+|-
 | 180
 | text_lv_us_uk_jp_gr_it
 | [[/Images/Icon Atlas/text_lv_us_uk_jp_gr_it.png]]
@@ -298,9 +314,61 @@
 | skill_stone_gem
 | [[/Images/Icon Atlas/skill_stone_gem.png]]
 |-
+| 194
+| skill_stone_gem_00
+| [[/Images/Icon Atlas/skill_stone_gem_00.png]]
+|-
+| 195
+| skill_stone_gem_01
+| [[/Images/Icon Atlas/skill_stone_gem_01.png]]
+|-
+| 196
+| skill_stone_gem_02
+| [[/Images/Icon Atlas/skill_stone_gem_02.png]]
+|-
+| 197
+| skill_stone_gem_03
+| [[/Images/Icon Atlas/skill_stone_gem_03.png]]
+|-
+| 198
+| skill_stone_gem_04
+| [[/Images/Icon Atlas/skill_stone_gem_04.png]]
+|-
+| 199
+| skill_stone_gem_05
+| [[/Images/Icon Atlas/skill_stone_gem_05.png]]
+|-
+| 200
+| skill_stone_gem_06
+| [[/Images/Icon Atlas/skill_stone_gem_06.png]]
+|-
 | 244
 | skill_stone_off
 | [[/Images/Icon Atlas/skill_stone_off.png]]
+|-
+| 245
+| config_arrow
+| [[/Images/Icon Atlas/config_arrow.png]]
+|-
+| 246
+| balloon_beach_act
+| [[/Images/Icon Atlas/balloon_beach_act.png]]
+|-
+| 247
+| balloon_exclamation_act
+| [[/Images/Icon Atlas/balloon_exclamation_act.png]]
+|-
+| 248
+| balloon_question_act
+| [[/Images/Icon Atlas/balloon_question_act.png]]
+|-
+| 249
+| balloon_card_act
+| [[/Images/Icon Atlas/balloon_card_act.png]]
+|-
+| 250
+| virtual_map
+| [[/Images/Icon Atlas/virtual_map.png]]
 |-
 | 254
 | ap_bar_full
@@ -309,6 +377,10 @@
 | 255
 | ap_bar_half
 | [[/Images/Icon Atlas/ap_bar_half.png]]
+|-
+| 256
+| balloon_beach
+| [[/Images/Icon Atlas/balloon_beach.png]]
 |-
 | 257
 | balloon_exclamation
@@ -657,6 +729,194 @@
 | 343
 | icon_beach
 | [[/Images/Icon Atlas/icon_beach.png]]
+|-
+| 350
+| icon_ff
+| [[/Images/Icon Atlas/icon_ff.png]]
+|-
+| 351
+| icon_battle
+| [[/Images/Icon Atlas/icon_battle.png]]
+|-
+| 352
+| icon_9999
+| [[/Images/Icon Atlas/icon_9999.png]]
+|-
+| 353
+| icon_encounter
+| [[/Images/Icon Atlas/icon_encounter.png]]
+|-
+| 354
+| icon_gil
+| [[/Images/Icon Atlas/icon_gil.png]]
+|-
+| 355
+| icon_masterskill
+| [[/Images/Icon Atlas/icon_masterskill.png]]
+|-
+| 360
+| icon_bubble
+| [[/Images/Icon Atlas/icon_bubble.png]]
+|-
+| 361
+| icon_card
+| [[/Images/Icon Atlas/icon_card.png]]
+|-
+| 362
+| icon_new_exclamation
+| [[/Images/Icon Atlas/icon_new_exclamation.png]]
+|-
+| 363
+| icon_new_text
+| [[/Images/Icon Atlas/icon_new_text.png]]
+|-
+| 364
+| icon_time
+| [[/Images/Icon Atlas/icon_time.png]]
+|-
+| 450
+| item00_15
+| [[/Images/Icon Atlas/item00_15.png]]
+|-
+| 451
+| item01_15
+| [[/Images/Icon Atlas/item01_15.png]]
+|-
+| 452
+| item02_15
+| [[/Images/Icon Atlas/item02_15.png]]
+|-
+| 453
+| item03_15
+| [[/Images/Icon Atlas/item03_15.png]]
+|-
+| 454
+| item04_15
+| [[/Images/Icon Atlas/item04_15.png]]
+|-
+| 455
+| item05_15
+| [[/Images/Icon Atlas/item05_15.png]]
+|-
+| 456
+| item06_15
+| [[/Images/Icon Atlas/item06_15.png]]
+|-
+| 457
+| item07_15
+| [[/Images/Icon Atlas/item07_15.png]]
+|-
+| 458
+| item08_15
+| [[/Images/Icon Atlas/item08_15.png]]
+|-
+| 459
+| item09_15
+| [[/Images/Icon Atlas/item09_15.png]]
+|-
+| 460
+| item10_15
+| [[/Images/Icon Atlas/item10_15.png]]
+|-
+| 461
+| item11_15
+| [[/Images/Icon Atlas/item11_15.png]]
+|-
+| 462
+| item12_15
+| [[/Images/Icon Atlas/item12_15.png]]
+|-
+| 463
+| item13_15
+| [[/Images/Icon Atlas/item13_15.png]]
+|-
+| 464
+| item14_15
+| [[/Images/Icon Atlas/item14_15.png]]
+|-
+| 465
+| item15_15
+| [[/Images/Icon Atlas/item15_15.png]]
+|-
+| 466
+| item16_15
+| [[/Images/Icon Atlas/item16_15.png]]
+|-
+| 467
+| item17_15
+| [[/Images/Icon Atlas/item17_15.png]]
+|-
+| 468
+| item18_15
+| [[/Images/Icon Atlas/item18_15.png]]
+|-
+| 469
+| item19_15
+| [[/Images/Icon Atlas/item19_15.png]]
+|-
+| 470
+| item20_15
+| [[/Images/Icon Atlas/item20_15.png]]
+|-
+| 471
+| item21_15
+| [[/Images/Icon Atlas/item21_15.png]]
+|-
+| 472
+| item22_15
+| [[/Images/Icon Atlas/item22_15.png]]
+|-
+| 473
+| item23_15
+| [[/Images/Icon Atlas/item23_15.png]]
+|-
+| 474
+| item24_15
+| [[/Images/Icon Atlas/item24_15.png]]
+|-
+| 475
+| item25_15
+| [[/Images/Icon Atlas/item25_15.png]]
+|-
+| 476
+| item26_15
+| [[/Images/Icon Atlas/item26_15.png]]
+|-
+| 477
+| item27_15
+| [[/Images/Icon Atlas/item27_15.png]]
+|-
+| 478
+| item28_15
+| [[/Images/Icon Atlas/item28_15.png]]
+|-
+| 479
+| item29_15
+| [[/Images/Icon Atlas/item29_15.png]]
+|-
+| 480
+| item30_15
+| [[/Images/Icon Atlas/item30_15.png]]
+|-
+| 481
+| item31_15
+| [[/Images/Icon Atlas/item31_15.png]]
+|-
+| 482
+| item32_15
+| [[/Images/Icon Atlas/item32_15.png]]
+|-
+| 483
+| item33_15
+| [[/Images/Icon Atlas/item33_15.png]]
+|-
+| 484
+| item34_15
+| [[/Images/Icon Atlas/item34_15.png]]
+|-
+| 485
+| item35_15
+| [[/Images/Icon Atlas/item35_15.png]]
 |-
 | 512
 | item01_06
@@ -1177,6 +1437,122 @@
 | 641
 | joystick_button_y
 | [[/Images/Icon Atlas/joystick_button_y.png]]
+|-
+| 642
+| joystick_button_x
+| [[/Images/Icon Atlas/joystick_button_x.png]]
+|-
+| 643
+| joystick_button_a
+| [[/Images/Icon Atlas/joystick_button_a.png]]
+|-
+| 644
+| joystick_button_b
+| [[/Images/Icon Atlas/joystick_button_b.png]]
+|-
+| 645
+| joystick_analog_r
+| [[/Images/Icon Atlas/joystick_analog_r.png]]
+|-
+| 646
+| joystick_select
+| [[/Images/Icon Atlas/joystick_select.png]]
+|-
+| 647
+| joystick_l1
+| [[/Images/Icon Atlas/joystick_l1.png]]
+|-
+| 648
+| joystick_r1
+| [[/Images/Icon Atlas/joystick_r1.png]]
+|-
+| 649
+| keyboard_button
+| [[/Images/Icon Atlas/keyboard_button.png]]
+|-
+| 650
+| keyboard_button_backspace
+| [[/Images/Icon Atlas/keyboard_button_backspace.png]]
+|-
+| 651
+| keyboard_button_backspace_fr_gr_it
+| [[/Images/Icon Atlas/keyboard_button_backspace_fr_gr_it.png]]
+|-
+| 652
+| keyboard_button_enter_fr_gr
+| [[/Images/Icon Atlas/keyboard_button_enter_fr_gr.png]]
+|-
+| 653
+| keyboard_button_enter_it
+| [[/Images/Icon Atlas/keyboard_button_enter_it.png]]
+|-
+| 654
+| keyboard_button_num
+| [[/Images/Icon Atlas/keyboard_button_num.png]]
+|-
+| 655
+| ps_dpad
+| [[/Images/Icon Atlas/ps_dpad.png]]
+|-
+| 656
+| ps_dpad_down
+| [[/Images/Icon Atlas/ps_dpad_down.png]]
+|-
+| 657
+| ps_dpad_left
+| [[/Images/Icon Atlas/ps_dpad_left.png]]
+|-
+| 658
+| ps_dpad_right
+| [[/Images/Icon Atlas/ps_dpad_right.png]]
+|-
+| 659
+| ps_dpad_up
+| [[/Images/Icon Atlas/ps_dpad_up.png]]
+|-
+| 700
+| shop_icon_part_0
+| [[/Images/Icon Atlas/shop_icon_part_0.png]]
+|-
+| 701
+| shop_icon_part_1
+| [[/Images/Icon Atlas/shop_icon_part_1.png]]
+|-
+| 702
+| shop_icon_part_2
+| [[/Images/Icon Atlas/shop_icon_part_2.png]]
+|-
+| 703
+| shop_icon_part_3
+| [[/Images/Icon Atlas/shop_icon_part_3.png]]
+|-
+| 704
+| shop_icon_part_4
+| [[/Images/Icon Atlas/shop_icon_part_4.png]]
+|-
+| 710
+| status_arrow
+| [[/Images/Icon Atlas/status_arrow.png]]
+|-
+| 720
+| text_hp_es
+| [[/Images/Icon Atlas/text_hp_es.png]]
+|-
+| 721
+| text_hp_us_uk_jp_fr_gr_it
+| [[/Images/Icon Atlas/text_hp_us_uk_jp_fr_gr_it.png]]
+|-
+| 722
+| text_mp_es
+| [[/Images/Icon Atlas/text_mp_es.png]]
+|-
+| 723
+| text_mp_us_uk_jp_fr_gr_it
+| [[/Images/Icon Atlas/text_mp_us_uk_jp_fr_gr_it.png]]
+|-
+| 724
+| text_sp_us_uk_jp_es_fr_gr_it
+| [[/Images/Icon Atlas/text_sp_us_uk_jp_es_fr_gr_it.png]]
 |}
 
 ==Debuff Icons==
