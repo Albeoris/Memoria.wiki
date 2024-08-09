@@ -98,11 +98,17 @@ These can be used in any NCalc formula.
 | [[BattleAbilityId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleAbilityId.cs]]
 | <code>BattleAbilityId_Void</code>, <code>BattleAbilityId_Cure</code>, <code>BattleAbilityId_Cura</code>, <code>BattleAbilityId_Curaga</code>...
 |-
+| [[BattleCommandMenu|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandMenu.cs]]
+| <code>BattleCommandMenu_Attack</code>, <code>BattleCommandMenu_Defend</code>, <code>BattleCommandMenu_Change</code>, <code>BattleCommandMenu_Ability1</code>, <code>BattleCommandMenu_Ability2</code>, <code>BattleCommandMenu_Item</code>
+|-
 | [[RegularItem|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
 | <code>RegularItem_Hammer</code>, <code>RegularItem_Dagger</code>, <code>RegularItem_MageMasher</code>, <code>RegularItem_MythrilDagger</code>...
 |-
 | [[TetraMasterCardId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/TetraMaster/TetraMasterCardId.cs]]
 | <code>TetraMasterCardId_Goblin</code>, <code>TetraMasterCardId_Fang</code>, <code>TetraMasterCardId_Skeleton</code>, <code>TetraMasterCardId_Flan</code>...
+|-
+| [[BattleStatus|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]]
+| <code>BattleStatus_Petrify</code>, <code>BattleStatus_Venom</code>... <code>BattleStatus_AnyPositive</code>, <code>BattleStatus_DisableRewards</code>... <code>BattleStatus_Set_3</code> (Panacea), <code>BattleStatus_Set_26</code> (Mighty Guard)...
 |-
 | [[EffectElement|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
 | <code>EffectElement_Fire</code>, <code>EffectElement_Cold</code>, <code>EffectElement_Thunder</code>, <code>EffectElement_Earth</code>, <code>EffectElement_Aqua</code>, <code>EffectElement_Wind</code>, <code>EffectElement_Holy</code>, <code>EffectElement_Darkness</code>
@@ -118,6 +124,9 @@ These can be used in any NCalc formula.
 |-
 | [[CalcFlag|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/CalcFlag.cs]]
 | <code>CalcFlag_HpAlteration</code>, <code>CalcFlag_HpRecovery</code>, <code>CalcFlag_Critical</code>, <code>CalcFlag_MpAlteration</code>, <code>CalcFlag_MpRecovery</code>, <code>CalcFlag_HpDamageOrHeal</code>, <code>CalcFlag_MpDamageOrHeal</code>
+|-
+| [[EatResult|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/EatResult.cs]]
+| <code>EatResult_Failed</code>, <code>EatResult_CannotEat</code>, <code>EatResult_Yummy</code>, <code>EatResult_TasteBad</code>
 |}
 
 ===Variables and properties===
@@ -144,6 +153,9 @@ These can be used in any NCalc formula.
 | BattleCount
 | The number of battles started
 |-
+| TotalKillCount
+| The number of enemies killed
+|-
 | StepCount
 | Unused / dummied
 |-
@@ -155,7 +167,11 @@ These can be used in any NCalc formula.
 <br>TetraMasterDrawCount
 <br>TetraMasterCardCount
 <br>TetraMasterPlayerPoints
+<br>TetraMasterPlayerRank
 | The different Tetra Master related stats
+|-
+| TreasureHunterPoints
+| The treasure hunter points obtained by picking up items in chests etc...
 |-
 | [[List-of-battles|BattleId]]
 | The numerical ID of the current battle (*)
@@ -169,26 +185,24 @@ These can be used in any NCalc formula.
 <br>It is a floating-point number
 |-
 | CurrentPartyCount
-| The total number of player characters in the battle (*)
-|-
-| CurrentEnemyCount
-| The total number of enemies in the battle (*)
+<br>CurrentEnemyCount
+| The total number of player characters or enemies in the battle (*)
 |-
 | CurrentTargetablePartyCount
-| The number of targetable player characters in the battle (*)
-<br>It rules out Freya when she's in the air or hidden characters before they show up (like Blank against Plant Brain)
+<br>CurrentTargetableEnemyCount
+| The number of targetable player characters or enemies in the battle (*)
+<br>It rules out Freya when she's in the air or hidden characters before they show up (like Blank against Plant Brain or Magic Vice in Mimic battles)
 |-
-| CurrentTargetableEnemyCount
-| The number of targetable enemies in the battle (*)
+| CurrentPartyAverageLevel
+| The total number of enemies in the battle (*)
+|-
+| BattleGroupIndex
+| The group index for battles that have multiple groups (also called "formations" in some places) (*)
 |-
 | IsRandomBattle
-| Whether the current battle is a random battle (excluding friendly and Ragtime encounters) (*)
-|-
-| IsFriendlyBattle
-| Whether the current battle is a friendly battle (*)
-|-
-| IsRagtimeBattle
-| Whether the current battle is a Ragtime encounter (*)
+<br>IsFriendlyBattle
+<br>IsRagtimeBattle
+| Check the kind of battle (friendly and Ragtime encounters are not flagged as "random battles" here, nor bosses and forced encounters) (*)
 |-
 | IsBattlePreemptive
 <br>IsBattleBackAttack
@@ -223,7 +237,9 @@ These can be used in any NCalc formula.
 |-
 | GetPartyMemberIndex(n)
 | The [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]] of the n-th party member
-<br>'''Note:''' not currently working correctly but you can use <code>Abs(GetPartyMemberIndex(n))</code> instead to avoid a bug
+|-
+| IsCharacterInParty(n)
+| Check if the [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]] is currently in the party
 |-
 | GetCategoryKillCount(n)
 | The number of defeated enemies of a given category
@@ -263,6 +279,23 @@ These can be used in any NCalc formula.
 | BattleFilter(basis, playerFilter, targetableFilter, statusFilter)
 | The list of battle units identified with <code>basis</code>, filtered out with different filters
 <br>Eg. <code>BattleFilter(CommandTargetId, 1, 1, BattleStatus_Zombie)</code> represents the targets of the context's command that are targetable player characters under the status Zombie
+<br>'''Deprecated''': prefer <code>BattleUnitFilter</code> instead
+|-
+| BattleUnitFilter(conditionFormula)
+| The list of battle units verifying a certain condition
+<br>The condition must use [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] with the prefix <code>Candidate</code>
+<br>Eg. <code>GetRandomBit(BattleUnitFilter(CandidateIsPlayer && CandidateHP > 100))</code> picks a random unit amonst the player characters with more than 100 HP
+|-
+| GetItemProperty(itemId, propertyName)
+| Retrieve an [[NCalc-formulas#user-content-Item_properties|item property]] from an item identified by its [[item ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]]
+<br>Eg. <code>GetItemProperty(RegularItem_Excalibur, 'WeaponPower')</code>
+|-
+| GetUnitProperty(characterId, propertyName)
+| Retrieve an [[NCalc-formulas#user-content-Unit_properties|unit property]] from a player character identified by its [[character ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]]
+<br>Eg. <code>GetUnitProperty(CharacterId_Vivi, 'CurrentStatus')</code>
+|-
+| MemoriaLog(expression)
+| Write a message in the file <code>Memoria.log</code>, to help testing and debugging processes
 |}
 
 ==Player character informations==
