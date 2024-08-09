@@ -662,19 +662,19 @@ On top of all these, the functions <code>GetItemProperty</code> and <code>GetUni
 ! Accessible informations
 |-
 | Any kind
-| 'Price', 'Shape', 'Color', 'EquipLevel', 'SortOrder', 'Type'
-<br>'Ability SLOTNO' (retrieve the ability, active or supporting, taught by the item in one of its ability slots)
-<br>'HasActiveAbility ABILID' (whether the item teaches an active ability; the ID must be numerical there)
-<br>'HasSupportAbility SUPPORTID' (whether the item teaches an supporting ability; the ID must be numerical there)
+| <code>'Price'</code>, <code>'Shape'</code>, <code>'Color'</code>, <code>'EquipLevel'</code>, <code>'SortOrder'</code>, <code>'Type'</code>,
+<br><code>'Ability SLOTNO'</code> (retrieve the ability, active or supporting, taught by the item in one of its ability slots),
+<br><code>'HasActiveAbility ABILID'</code> (whether the item teaches an active ability; the ID must be numerical there),
+<br><code>'HasSupportAbility SUPPORTID'</code> (whether the item teaches an supporting ability; the ID must be numerical there)
 |-
 | Weapon
-| 'WeaponCategory', 'WeaponStatus', 'WeaponModelId', 'WeaponScriptId', 'WeaponPower', 'WeaponElement', 'WeaponStatusRate', 'WeaponOffset1', 'WeaponOffset2', 'WeaponHitSfx'
+| <code>'WeaponCategory'</code>, <code>'WeaponStatus'</code>, <code>'WeaponModelId'</code>, <code>'WeaponScriptId'</code>, <code>'WeaponPower'</code>, <code>'WeaponElement'</code>, <code>'WeaponStatusRate'</code>, <code>'WeaponOffset1'</code>, <code>'WeaponOffset2'</code>, <code>'WeaponHitSfx'</code>
 |-
 | Armor
-| 'ArmorDefence', 'ArmorEvade', 'ArmorMagicDefence', 'ArmorMagicEvade'
+| <code>'ArmorDefence'</code>, <code>'ArmorEvade'</code>, <code>'ArmorMagicDefence'</code>, <code>'ArmorMagicEvade'</code>
 |-
 | Effect
-| 'EffectTargetType', 'EffectDefaultAlly', 'EffectDisplayStats', 'EffectVfxIndex', 'EffectForDead', 'EffectDefaultCamera', 'EffectDefaultOnDead', 'EffectScriptId', 'EffectPower', 'EffectElement', 'EffectRate', 'EffectStatus'
+| <code>'EffectTargetType'</code>, <code>'EffectDefaultAlly'</code>, <code>'EffectDisplayStats'</code>, <code>'EffectVfxIndex'</code>, <code>'EffectForDead'</code>, <code>'EffectDefaultCamera'</code>, <code>'EffectDefaultOnDead'</code>, <code>'EffectScriptId'</code>, <code>'EffectPower'</code>, <code>'EffectElement'</code>, <code>'EffectRate'</code>, <code>'EffectStatus'</code>
 |}
 
 ==Unit property names==
@@ -682,44 +682,41 @@ On top of all these, the functions <code>GetItemProperty</code> and <code>GetUni
 Unit property names are the same as in the section [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]].
 For example, <code>CasterPropertyByName('MaxHP')</code> is an alias for <code>CasterMaxHP</code>.
 
-However, you can also access to specific informations concerning statuses the unit that the has thanks to the property 'StatusProperty STATUS FIELD'. <code>STATUS</code> there must be a unique [[status ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatusId.cs]]. <code>FIELD</code> must be the C# code name of a public field in the status's code.
+However, you can also access to specific informations concerning statuses the unit that the has thanks to the property <code>'StatusProperty STATUS FIELD'</code> where <code>STATUS</code> must be a unique [[status ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatusId.cs]] and <code>FIELD</code> must be the C# code name of a public field in the status's code.
 
-By default, the concerned public fields are these:
+For example, <code>CasterPropertyByName('StatusProperty Doom Counter')</code> retrieves the current number above the caster if the caster is under Doom.
+
+By default, the concerned public fields of status scripts are these:
 {| class="wikitable"
 |-
-! Status
-! Field
+! Retrieval code
 ! Description
 |-
-| <code>BattleStatus_AutoLife</code>
-| <code>HPRestore</code>
+| <code>'StatusProperty AutoLife HPRestore'</code>
 | The HP amount with which the unit will be revived
 |-
-| <code>BattleStatus_Doom</code> and
-<br><code>BattleStatus_GradualPetrify</code>
-| <code>Counter</code>
-<br><code>InitialCounter</code>
-| The current and initial counter of the countdown
+| <code>'StatusProperty Doom Counter'</code>
+<br><code>'StatusProperty Doom InitialCounter'</code>
+<br><code>'StatusProperty GradualPetrify Counter'</code>
+<br><code>'StatusProperty GradualPetrify InitialCounter'</code>
+| The current and initial counters of the countdown
 |-
-| <code>BattleStatus_Float</code>
-| <code>CurrentlyDodging</code>
+| <code>'StatusProperty Float CurrentlyDodging'</code>
 | Whether the enemy unit is currently displaced higher up because of float's special dodging
 |-
-| <code>BattleStatus_Jump</code>
-| <code>SpearCommandId</code>
-<br><code>SpearAbilityId</code>
-<br><code>SpearTargetId</code>
-<br><code>SpearCountdown</code>
+| <code>'StatusProperty Jump SpearCommandId'</code>
+<br><code>'StatusProperty Jump SpearAbilityId'</code>
+<br><code>'StatusProperty Jump SpearTargetId'</code>
+<br><code>'StatusProperty Jump SpearCountdown'</code>
 | The different parameters for the upcoming spear attack
 |-
-| <code>BattleStatus_Trance</code>
-| <code>PhantomAbility</code>
-<br><code>PhantomCommandSent</code>
-<br><code>PhantomCountdown</code>
+| <code>'StatusProperty Trance PhantomAbility'</code>
+<br><code>'StatusProperty Trance PhantomCommandSent'</code>
+<br><code>'StatusProperty Trance PhantomCountdown'</code>
 | The different parameters for the upcoming Eidolon echo for Garnet's trance
 |}
 
-You can also use those that you have in [[custom C# scripts|https://github.com/Albeoris/Memoria/wiki/Status-C#-scripts]].
+You can also use those that you have in [[custom C# scripts|https://github.com/Albeoris/Memoria/wiki/Status-C#-scripts]], for example if you want to create a status that has different levels.
 
 =Specific usage=
 
