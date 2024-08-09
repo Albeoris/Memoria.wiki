@@ -12,9 +12,9 @@ Models are classified in categories:
 * (4) NPC models (e.g. villagers, chocobos, frogs, pigeons...),
 * (5) Secondary characters models (e.g. Baku, Black Waltzes on the field),
 * (6) World map models,
-* (6) Weapon models (e.g. Hammer, Dagger, Excalibur...).
-* (7) Battle Maps (models of battle environments),
-* (8) SPS: special effects displayed on the fields. They're separated in 11 categories: 9 for the 9 p0data1X containing the corresponding fields, 1 for worldmap sfx, 1 for prototypes registered in [[SPS-and-SHP-Effects|SPS.csv]].
+* (7) Weapon models (e.g. Hammer, Dagger, Excalibur...).
+* (8) Battle Maps (models of battle environments),
+* (9) SPS: special effects displayed on the fields. They're separated in 11 categories: 9 for the 9 p0data1X containing the corresponding fields, 1 for worldmap sfx, 1 for prototypes registered in [[SPS-and-SHP-Effects|SPS.csv]].
 
 
 <div align="center">[[/Images/Illustrations/MoogleBook.png]]
