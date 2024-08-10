@@ -130,9 +130,23 @@ Bugfixes (Visual)
 - Fixed custom monster animations
 
 ## Hotfix 2024-08-10
+- Mod Catalog redesign, added original release date
+- Fixed softlock in specific scenario at Madain Sari
+- Fixed ViviAutoAttack option working only in the auto-attack mode
+- Fixed realistic shader with some AMD graphics cards
+- Fixed Weapons have outlines when shaders are ON but outlines off
+- Fixed battle scene before Memoria trembling
+- Fixed ending flashes of backgrounds at the end of fade to black in 60fps+
 - Fixed 1-2 frames teleportation before a battle on the worldmap
-- 
-
-
+- Fixed field 1604 camera
+- Fixed Alexandria pub floating cup
+- Fixed Iifa interior scrolling background
+- Fixed Field 507: sky intermittently visible on the left
+- Fixed Field 768 Visible teleporting during fade
+- Fixed field 1207 garnet teleporting in scene
+- Fixed Field 1554 flash after FMV
+- Fixed when on route to Oeilvert, bugged minimap displayed
+- Fixed field 312 left white line
+- Fixed field 2903 intermittent black line on border
 - Fixed Translation
 - Fixed volume of some invocations
