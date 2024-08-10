@@ -128,3 +128,11 @@ Bugfixes (Visual)
 - Fixed mounting chocobo animation in 60fps+
 - Fixed combat back-and-forth animations in 60fps+
 - Fixed custom monster animations
+
+## Hotfix 2024-08-10
+- Fixed 1-2 frames teleportation before a battle on the worldmap
+- 
+
+
+- Fixed Translation
+- Fixed volume of some invocations
