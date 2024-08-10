@@ -135,6 +135,7 @@ Bugfixes (Visual)
 - Fixed ViviAutoAttack option working only in the auto-attack mode
 - Fixed realistic shader with some AMD graphics cards
 - Fixed Weapons have outlines when shaders are ON but outlines off
+- Fixed moving battle objects movement, position and modded textures
 - Fixed battle scene before Memoria trembling
 - Fixed ending flashes of backgrounds at the end of fade to black in 60fps+
 - Fixed 1-2 frames teleportation before a battle on the worldmap
