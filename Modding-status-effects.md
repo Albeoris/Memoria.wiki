@@ -1,3 +1,10 @@
+# Table of contents
+1. [Status CSV files](#Status-CSV-files)
+2. [Status attributes](#Status-attributes)
+3. [C# scripts](#C#-scripts)
+    1. [Status own scripts](#Status-own-scripts)
+    2. [Overloaded C# methods](#Overloaded-C#-methods)
+
 In the base game, there are 32 different statuses, including special ones like ``Jump``, ``Low HP``...
 
 Using Memoria, it is possible to have up to 64 different statuses. A new status has been added to handle many positive/negative stat changes (like ``Power Break``, ``Focus`` or ``Lv3 Defless``), making it easier to create a dispel effect that reverts these stat changes (or only the positive parts of them, or only the negative parts of them).
@@ -150,15 +157,8 @@ The different interfaces can be found [here](https://github.com/Albeoris/Memoria
 * ``IFigurePointStatusScript`` for statuses that triggers an effect at the "figure point" of attacks, ie. not when the damage is actually done but when it is displayed as a figure (or a message like ``Miss``, ``Death``...). By default, only ``Trouble`` uses it to spread damage to the allies of the affected character. Note that the figures displayed can be modified there (for statuses that hides to the player the damage taken or dealt) but not the actual damage.
 
 ## Overloaded C# methods
-Similarly, although not only related to statuses, it is now possible to overload parts of some methods with custom code.
 
-The different methods that can be modded and their related interface are [here](https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Scripts/IOverloadableMethod.cs):
+A couple of [overloadable methods](External-C#-scripts#Overloadable-methods) are heavily tied to specific status effects:
 * ``IOverloadUnitCheckPointScript`` determines by default whether the status ``LowHP`` is applied to a character, as well as their UI color in battles.
-* ``IOverloadPlayerUIScript`` determines by default the UI colors for HP / MP / Magic Stones in menus.
-* ``IOverloadOnBattleInitScript`` executes a script at the start of each battle, which can be useful for many purposes.
-* ``IOverloadOnBattleScriptStartScript`` executes a script before all the scripts of [external battle scripts](https://github.com/Albeoris/Memoria/wiki/External-Battle-scripts), handling things like the instant killing of frozen targets.
-* ``IOverloadOnFleeScript`` executes a script when fleeing. By default, it's the part that triggers gil loss (and display a message about it) when fleeing with Zidane's skill.
-* ``IOverloadOnCommandRunScript`` executes a script when a command changes from the status "queued" to the status "performed". It's the part that kills acting characters under ``Heat`` by default.
-* ``IOverloadOnGameOverScript`` executes a script when a Game Over is about to happen. By default, it may trigger Eiko's Rebirth Flame to avoir the Game Over.
-* ``IOverloadOnFleeScript`` executes a script when fleeing. By default, it's the part that triggers gil loss (and display a message about it) when fleeing with Zidane's skill.
-* ``IOverloadDamageModifierScript`` executes a script whenever the ``DamageModifierCount`` of an attack is modified. It can be overloaded in order to easily control how damage bonuses and penalties are handled.
+* ``IOverloadOnBattleScriptStartScript`` handles the instant killing of targets under ``Freeze`` when attacked physically.
+* ``IOverloadOnCommandRunScript`` handles the instant killing of acting characters under ``Heat``.
