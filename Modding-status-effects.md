@@ -3,7 +3,7 @@
 2. [Status attributes](#Status-attributes)
 3. [C# scripts](#C#-scripts)
     1. [Status own scripts](#Status-own-scripts)
-    2. [Overloaded C# methods](#Overloaded-C#-methods)
+    2. [Overloaded C# methods](#Overloaded-C%23-methods)
 
 In the base game, there are 32 different statuses, including special ones like ``Jump``, ``Low HP``...
 
