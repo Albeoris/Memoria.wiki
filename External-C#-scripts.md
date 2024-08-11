@@ -1,8 +1,8 @@
 # Table of contents
 1. [Introduction](#Introduction)
 2. [Sections that are involved](#Sections-that-are-involved)
-3. [Base C# code](#Base-C#-code)
-    1. [Ability effects (menu)](#Ability-effects-(menu))
+3. [Base C# code](#Base-C-code)
+    1. [Ability effects (menu)](#Ability-effects-menu)
     2. [Status effects](#Status-effects)
     3. [Overloadable methods](#Overloadable-methods)
 
