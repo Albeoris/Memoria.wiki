@@ -1,6 +1,7 @@
-# Introduction
+It is possible to create custom ability effects, change their damage formulas, the conditions for their effect to apply, etc... by coding them in externalised C# scripts.
+Check the page [External C# scripts](External-C%23-scripts) for the setup of modded ``.cs`` files and compiling it.
 
-Check the page [External C# scripts](External-C#-scripts) for the setup of modded ``.cs`` files and compiling it.
+It is also possible to change the effect of abilities and items [out of battles](External-C%23-scripts#Ability-effects-menu).
 
 # Application Programming Interface (API)
 
