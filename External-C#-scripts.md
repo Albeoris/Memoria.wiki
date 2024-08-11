@@ -33,10 +33,10 @@ using Memoria.Data;
 
 namespace Memoria.MyMod
 {
-    public class ...
-    {
-        ...
-    }
+  public class ...
+  {
+    ...
+  }
 }
 ```
 
@@ -573,4 +573,231 @@ namespace Memoria.MyMod
 
 ## Overloadable methods
 
-_To be completed_
+* ``IOverloadPlayerUIScript`` determines UI elements of player details when seen in various menus:
+```csharp
+using System;
+using Assets.Sources.Scripts.UI.Common;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedPlayerUI : IOverloadPlayerUIScript
+  {
+    public IOverloadPlayerUIScript.Result UpdatePointStatus(PLAYER player)
+    {
+      IOverloadPlayerUIScript.Result result = new IOverloadPlayerUIScript.Result();
+      result.ColorHP = (player.cur.hp == 0) ? FF9TextTool.Red
+                     : (player.cur.hp <= player.max.hp / 6) ? FF9TextTool.Yellow : FF9TextTool.White;
+      result.ColorMP = (player.cur.mp <= player.max.mp / 6) ? FF9TextTool.Yellow : FF9TextTool.White;
+      result.ColorMagicStone = (player.cur.capa == 0) ? FF9TextTool.Yellow : FF9TextTool.White;
+      return result;
+    }
+  }
+}
+```
+
+* ``IOverloadUnitCheckPointScript`` runs every ATB tick to update the status of units depending on their state:
+```csharp
+using System;
+using Assets.Sources.Scripts.UI.Common;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedUnitCheckPoint : IOverloadUnitCheckPointScript
+  {
+    public BattleStatus UpdatePointStatus(BattleUnit unit)
+    {
+      Boolean isLowHP = unit.IsPlayer && unit.CurrentHp * 6 <= unit.MaximumHp;
+      if (isLowHP)
+      {
+        unit.UIColorHP = FF9TextTool.Yellow;
+        if (!btl_stat.CheckStatus(unit, BattleStatus.LowHP))
+          btl_stat.AlterStatus(unit, BattleStatusId.LowHP);
+      }
+      else
+      {
+        unit.UIColorHP = FF9TextTool.White;
+        btl_stat.RemoveStatus(unit, BattleStatusId.LowHP);
+      }
+      unit.UIColorMP = unit.CurrentMp <= unit.MaximumMp / 6f ? FF9TextTool.Yellow : FF9TextTool.White;
+      return isLowHP ? BattleStatus.LowHP : 0;
+    }
+  }
+}
+```
+
+* ``IOverloadOnBattleInitScript`` runs a script at the start of each battle, right after the initialisation of all battle units:
+```csharp
+using System;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedBattleInit : IOverloadOnBattleInitScript
+  {
+    public void OnBattleInit()
+    {
+      // This can add all kinds of initialisation code
+    }
+  }
+}
+```
+
+* ``IOverloadOnBattleScriptStartScript`` runs a script before all the scripts of [external battle scripts](https://github.com/Albeoris/Memoria/wiki/External-Battle-scripts), possibly skipping it:
+```csharp
+using System;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedBattleScriptStart : IOverloadOnBattleScriptStartScript
+  {
+    public Boolean OnBattleScriptStart(BattleCalculator calc)
+    {
+      if ((calc.Command.AbilityCategory & 8) != 0 && calc.Target.TryKillFrozen()) // Physical attacks shatter frozen targets
+        return true;
+      return false;
+    }
+  }
+}
+```
+
+* ``IOverloadOnCommandRunScript`` runs a script when a command changes from being queued to being performed, possibly preventing it:
+```csharp
+using System;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedCommandRun : IOverloadOnCommandRunScript
+  {
+    public Boolean OnCommandRun(BattleCommand cmd)
+    {
+      // Kill units under Heat that try to act
+      if (cmd.Id < BattleCommandId.EnemyReaction || cmd.Id > BattleCommandId.BoundaryUpperCheck)
+      {
+        BattleUnit caster = cmd.Caster;
+        if (caster.IsUnderAnyStatus(BattleStatus.Heat))
+        {
+          if (btl_stat.AlterStatus(caster, BattleStatusId.Death) == btl_stat.ALTER_SUCCESS)
+          {
+            BattleVoice.TriggerOnStatusChange(caster, "Used", BattleStatusId.Heat);
+            btl_cmd.KillCommand(cmd);
+            return true;
+          }
+        }
+      }
+      return false;
+    }
+  }
+}
+```
+
+* ``IOverloadOnGameOverScript`` runs a script when a Game Over is about to happen, possibly preventing it:
+```csharp
+using System;
+using System.Linq;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedGameOver : IOverloadOnGameOverScript
+  {
+    public Boolean OnGameOver(FF9StateBattleSystem state, BattleUnit dyingPC)
+    {
+      BattleUnit eiko = BattleState.EnumerateUnits().FirstOrDefault(unit => unit.PlayerIndex == CharacterId.Eiko);
+      if (eiko == null || eiko.IsUnderAnyStatus(BattleStatusConst.NoRebirthFlame))
+        return false;
+      if (btl_cmd.CheckSpecificCommand(eiko, BattleCommandId.SysLastPhoenix))
+        return true;
+      Boolean procRebirthFlame = GameState.ItemCount(RegularItem.PhoenixPinion) > GameRandom.Next8();
+      if (procRebirthFlame)
+      {
+        UIManager.Battle.FF9BMenu_EnableMenu(true);
+        btl_cmd.SetCommand(eiko.ATBCommand, BattleCommandId.SysLastPhoenix, (Int32)BattleAbilityId.RebirthFlame, btl_scrp.GetBattleID(0u), 1u);
+        return true;
+      }
+      return false;
+    }
+  }
+}
+```
+
+* ``IOverloadOnFleeScript`` runs a script when fleeing:
+```csharp
+using System;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedFlee : IOverloadOnFleeScript
+  {
+    public void OnFlee(FF9StateGlobal state)
+    {
+      if ((state.btl_flag & battle.BTL_FLAG_ABILITY_FLEE) != 0)
+      {
+        // Retrieve the total gil of the battle: those of enemies already defeated and those of enemies not yet defeated
+        UInt32 gil = (UInt32)battle.btl_bonus.gil;
+        foreach (BattleUnit unit in BattleState.EnumerateUnits())
+          if (!unit.IsPlayer)
+            gil += unit.Enemy.BonusGil;
+        UInt32 gilLost = gil / 10u;
+        if (state.party.gil > gilLost)
+        {
+          state.party.gil -= gilLost;
+        }
+        else
+        {
+          gilLost = state.party.gil;
+          state.party.gil = 0u;
+        }
+        UIManager.Battle.SetBattleFollowMessage(BattleMesages.DroppedGil, gilLost);
+      }
+    }
+  }
+}
+```
+
+* ``IOverloadDamageModifierScript`` runs a script whenever the ``DamageModifierCount`` of an attack is modified:
+```csharp
+using System;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  public class OverloadedDamageModifier : IOverloadDamageModifierScript
+  {
+    // The usual bonuses and penalties, such as elemental boost, weakness and resistance, defences like Shell / Protect, Bird Killer, etc...
+    public void OnDamageModifierChange(BattleCalculator v, Int32 previousValue, Int32 bonus)
+    {
+      if (bonus >= 0)
+      {
+        for (Int32 i = 0; i < bonus; i++)
+          v.Context.Attack = v.Context.Attack * 3 >> 1;
+      }
+      else
+      {
+        for (Int32 i = 0; i < bonus; i++)
+          v.Context.Attack >>= 1;
+      }
+    }
+
+    // The heavy damage reduction (physical attacks under Mini)
+    public void OnDamageDrasticReduction(BattleCalculator v)
+    {
+      v.Context.Attack = 1;
+    }
+
+    // The last potential modifications of damage
+    public void OnDamageFinalChanges(BattleCalculator v)
+    {
+      if (v.Target.Flags == 0)
+        return;
+      Int32 reflectMultiplier = v.Command.GetReflectMultiplierOnTarget(v.Target.Id);
+      if ((v.Target.Flags & CalcFlag.HpAlteration) != 0)
+        v.Target.HpDamage *= reflectMultiplier;
+      if ((v.Target.Flags & CalcFlag.MpAlteration) != 0)
+        v.Target.MpDamage *= reflectMultiplier;
+    }
+  }
+}
+```
