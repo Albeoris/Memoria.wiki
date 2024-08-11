@@ -158,7 +158,7 @@ The different interfaces can be found [here](https://github.com/Albeoris/Memoria
 
 ## Overloaded C# methods
 
-A couple of [overloadable methods](External-C#-scripts#Overloadable-methods) are heavily tied to specific status effects:
+A couple of [overloadable methods](External-C%23-scripts#Overloadable-methods) are heavily tied to specific status effects:
 * ``IOverloadUnitCheckPointScript`` determines by default whether the status ``LowHP`` is applied to a character, as well as their UI color in battles.
 * ``IOverloadOnBattleScriptStartScript`` handles the instant killing of targets under ``Freeze`` when attacked physically.
 * ``IOverloadOnCommandRunScript`` handles the instant killing of acting characters under ``Heat``.
