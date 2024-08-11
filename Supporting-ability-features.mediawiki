@@ -107,99 +107,34 @@ The properties that can be modified are the following ones:
   ReturnMagic (formula should return 0),
   AutoItem (formula defines the Item ID of the counter)
 
+'''Note''': <code>Counter</code> can use multiple formulas to specify the ability ID to use, its command ID, the targets of the counter and even the countering unit.
+Example:
+<pre>[code=Counter] BattleAbilityId_Odin ; BattleCommandId_Counter ; BattleUnitFilter(CandidateIsPlayer != TargetIsPlayer) ; BattleUnitFilter(CandidateIsPlayer == TargetIsPlayer && CandidateCharacterIndex == CharacterId_Garnet) [/code]</pre>
+
 <code>Command</code>:
   Power, AbilityStatus, AbilityElement, AbilityElementForBonus, IsShortRanged, AbilityCategory,
-  AbilityFlags, IsReflectNull, IsMeteorMiss, IsShortSummon, TryCover, ScriptId, HitRate
+  AbilityFlags, IsReflectNull, IsMeteorMiss, IsShortSummon, TryCover, ScriptId, HitRate,
+  Counter (formula defines the Ability ID of the counter)
 
 <code>BattleResult</code>:
-  Status, BonusAP, BonusCard, BonusExp, BonusGil, BonusItem1, BonusItemCount1,
-  BonusItem2, BonusItemCount2, BonusItem3, BonusItemCount3, BonusItem4, BonusItemCount4,
-  BonusItem5, BonusItemCount5, BonusItem6, BonusItemCount6,
+  Status, BonusAP, BonusCard, BonusExp, BonusGil, BonusItemAdd, EachBonusItem, EachBonusItemCount,
+  BonusItem1, BonusItemCount1, BonusItem2, BonusItemCount2, BonusItem3, BonusItemCount3,
+  BonusItem4, BonusItemCount4, BonusItem5, BonusItemCount5, BonusItem6, BonusItemCount6,
   FleeGil (Gil reward of all the enemies, even not killed, divided by 10)
 
 ==Accessible properties==
 
-The formulas can include these variables and functions
+Check [[NCalc-formulas|this page]] for an extensive list of properties and functions that can be used in formulas.
 
-Common:
-  GetRandom(min, max)              -> Return a random number between min and max-1
-  GetRandom()                      -> Same as GetRandom(0, 256)
-  GetRandomBit(binary number)      -> Return a binary number that only has 1 bit set amongst the bits of the input
-  GetEventGlobalByte(index)        -> Return the value of an event general variable, which is the main pool of variables shared with the event system
-  GetAbilityUsageCount(ability ID) -> Return the number of times the player used an ability
-  GetItemCount(item ID)            -> Return the number of items owned by the player (works also on cards and key items)
-  CheckAnyStatus(list, condition)  -> Check if any status of the conditions is in the list
-  CheckAllStatus(list, condition)  -> Check if all the statuses of the conditions are in the list
-  CombineStatuses(list, addition)  -> Add all the additional statuses to the list
-  RemoveStatuses(list, removal)    -> Remove all the statuses from the list (do nothing for those that are not there)
-                                 Note that "condition", "addition" or "removal" above can be a comma-separated list
-  Gil                              -> The number of gil owned by the player
-  DragonCount                      -> The number of dragon-type enemies killed
-  FrogCount                        -> The number of frogs catched
-  StealCount                       -> The number of successful steals
-  EscapeCount                      -> The number of successful flees (either way)
-  StepCount                        -> The number of steps the player has walked
-  TonberryCount                    -> The number of Tonberries killed
-  TetraMasterWinCount              -> The number of Tetra Master wins
-  TetraMasterLossCount             -> The number of Tetra Master losses
-  TetraMasterDrawCount             -> The number of Tetra Master draws
-  GameTime                         -> The total duration of the played game, in seconds
-  BattleId                         -> The ID of the current battle
-  FieldId                          -> The ID of the current field
-  IsRandomBattle                   -> Whether the current battle was triggered randomly, excluding friendly and Ragtime Mouse encounters
-  IsFriendlyBattle                 -> Whether the current battle is a friendly monster battle, excluding the Ragtime Mouse
-  IsRagtimeBattle                  -> Whether the current battle is a Ragtime Mouse battle
-  CurrentPartyCount                -> The number of fighting party members
-  CurrentEnemyCount                -> The number of fighting enemies
-  IsBattlePreemptive               -> Whether the current battle is a preemptive strike
-  IsBattleBackAttack               -> Whether the current battle is a back attack
-  ScenarioCounter                  -> The scenario counter, see below
-  UseSFXRework                     -> Whether the option "SFXRework" is enabled from "Memoria.ini"
-
-The scenario counter pivot points are listed [[Scenario-counter|here]].
-
-<code>Permanent</code>:
-  Level, Exp, CharacterIndex, WeaponId, HeadId, WristId, ArmorId, AccessoryId,
-  HasSA(support ability ID),
-  (+ modifiable properties)
-
-<code>BattleStart</code>: only the common informations
-
-<code>StatusInit</code>:
-  MaxHP, MaxMP, MaxATB, HP, MP, ATB, Trance, InTrance, CurrentStatus, PermanentStatus,
-  ResistStatus, HalfElement, GuardElement, AbsorbElement, WeakElement, BonusElement, WeaponPower,
-  WeaponRate, WeaponElement, WeaponStatus, WeaponCategory, , WeaponId, HeadId, WristId, ArmorId,
-  AccessoryId, Row, Position, SummonCount, IsPlayer, IsSlave, IsOutOfReach, Level, Exp, Speed,
-  Strength, Magic, Spirit, Defence, Evade, MagicDefence, MagicEvade, PlayerCategory, Category,
-  CharacterIndex, IsStrengthModified, IsMagicModified, IsEvadeModified, IsDefenceModified,
-  IsMagicDefenceModified, IsMagicEvadeModified, CriticalRateBonus, CriticalRateWeakening,
-  HasSA(support ability ID)
-
-<code>Ability</code>:
-  All those of "StatusInit" for both the caster and the target (eg. CasterMaxHP or TargetMaxHP),
-  ReflectFactor, StatusesInflicted, CommandId, AbilityId, ScriptId, ItemUseId, WeaponThrowShape,
-  SpecialEffectId, TargetType, IsAbilityMultiTarget, IsShortSummon, IsSpellReflected, IsCovered,
-  IsDodged, IsReflectNull, MPCost, CalcMainCounter,
-  (+ the other modifiable properties, except for "ClearStatus" and "ClearAutoStatus")
-
-<code>Command</code>:
-  All those of "StatusInit" for both the caster and the target, but not in the condition formula,
-  All those of "StatusInit" for the SA user (that can be neither the caster nor a target),
-  CommandId, AbilityId, ItemUseId, WeaponThrowShape, SpecialEffectId, TargetType,
-  IsAbilityMultiTarget, IsSpellReflected, IsCovered, IsDodged, MPCost, CalcMainCounter,
-  IsCasterWellDefined, IsTargeted, IsSingleTarget, IsTheCaster, IsAllyOfTarget, IsAllyOfCaster,
-  IsEnemyOfTarget, IsEnemyOfCaster, AreCasterAndTargetEnemies, AreCasterAndTargetAllies,
-  (+ the other modifiable properties)
-  Note that:
-    "CasterMaxHP" and such should only be used in formulas if "IsCasterWellDefined" is true
-    "TargetMaxHP" and such should only be used in formulas if "IsSingleTarget" is true
-
-<code>BattleResult</code>:
-  Level, Exp, CharacterIndex, MaxHP, MaxMP, Speed, Strength, Magic, Spirit, Defence, Evade,
-  MagicDefence, MagicEvade, PlayerCategory, MPCostFactor, WeaponId, HeadId, WristId, ArmorId,
-  AccessoryId, IsFlee, IsFleeByLuck,
-  HasSA(support ability ID),
-  (+ modifiable properties)
+More specifically:
+* <code>Permanent</code> features can use their modifiable properties as part of the formula + [[NCalc-formulas#user-content-Ability_features|a few others]].
+* <code>BattleStart</code> features can use only the common informations.
+* <code>StatusInit</code> features can use their modifiable properties as part of the formula + [[NCalc-formulas#user-content-Ability_features|a few others]].
+* <code>Ability</code> features can use their modifiable properties as part of the formula + [[NCalc-formulas#user-content-Ability_features|a few others]], except <code>ClearStatus</code>, <code>ClearAutoStatus</code>, <code>Counter</code>, <code>ReturnMagic</code> and <code>AutoItem</code>.
+* <code>Command</code> features can use their modifiable properties as part of the formula + [[NCalc-formulas#user-content-Ability_features|a few others]], except <code>Counter</code>. Note that:
+** <code>CasterMaxHP</code> and such should only be used in formulas if <code>IsCasterWellDefined</code> is true.
+** <code>TargetMaxHP</code> and such should only be used in formulas if <code>IsSingleTarget</code> is true.
+* <code>BattleResult</code> features can use their modifiable properties as part of the formula + [[NCalc-formulas#user-content-Ability_features|a few others]].
 
 ==Bit flags meanings==
 
