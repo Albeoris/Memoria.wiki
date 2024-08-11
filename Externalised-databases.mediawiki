@@ -12,6 +12,8 @@ They allow backward compatibility with CSV generated at a time when some fields 
 All the meta-data options are disabled by default.
 It is possible to disable an option that was previously enabled by placing a <code>-</code> right before it, eg. <code>#! -IncludeCastingTitleType</code>.
 
+The rule of thumb there, at least when modifying CSV files manually, is usually to check what are the current meta-data options specified in the base version of the CSV and use the same options and the same format for modded CSV.
+
 {| class="wikitable"
 |-
 ! File sub-path
@@ -114,6 +116,18 @@ It is possible to disable an option that was previously enabled by placing a <co
 | <code>Items/Synthesis.csv</code>
 | This file contains a set of game items that can be synthesized
 | UseShopList
+|-
+| <code>Items/MixItems.csv</code>
+| This file contains the mix table for a potential [[Dictionary-Patch#user-content-MixCommand|Mix command]]
+| 
+|-
+| <code>SpecialEffects/Common/SPS.csv</code>
+| This file contains a set of [[SPS-and-SHP-Effects|SPS prototypes]]
+| 
+|-
+| <code>SpecialEffects/Common/SHP.csv</code>
+| This file contains a set of [[SPS-and-SHP-Effects|SHP prototypes]]
+| 
 |-
 | <code>TetraMaster/TripleTriad.csv</code>
 | This file contains base stats of cards
