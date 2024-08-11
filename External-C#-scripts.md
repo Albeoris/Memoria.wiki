@@ -1,3 +1,11 @@
+# Table of contents
+1. [Introduction](#Introduction)
+2. [Sections that are involved](#Sections-that-are-involved)
+3. [Base C# code](#Base-C#-code)
+    1. [Ability effects (menu)](#Ability-effects-(menu))
+    2. [Status effects](#Status-effects)
+    3. [Overloadable methods](#Overloadable-methods)
+
 # Introduction
 
 Memoria can externalise the C# code of specific parts of the game's code.
@@ -33,7 +41,7 @@ namespace Memoria.MyMod
 ```
 
 
-# Sections that can use custom C# scripts
+# Sections that are involved
 
 There can be custom C# scripts for modding:
 * The effects of [abilities in battle](External-Battle-scripts)
