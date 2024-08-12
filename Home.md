@@ -7,8 +7,8 @@ Changelogs
 
 General info
 ---
-* [[Project-Overview]]
-* [[Developer-instructions]]
+* [[Project Overview]]
+* [[Developer instructions]]
 * [[Github best practice to contribute]]
 
 Configuration options
@@ -30,10 +30,13 @@ The following pages document different tools and systems that can be used to cre
 * [[Battle Patch]]
 * [[Externalised databases]]
 * [[Sprites and atlases]]
+* [[SPS and SHP Effects]]
 * [[Supporting ability features]]
 * [[Active ability features]]
+* [[External C# scripts]]
 * [[External battle scripts]]
 * [[Battle SFX Sequence]]
+* [[Modding status effects]]
 * [[Add a new music]]
 * [[Voice acting system]]
 
@@ -49,4 +52,5 @@ Knowledge base
 * [[World Map geometry]]
 * [[Different identifiers in different languages]]
 * [[Truncated names of locations]]
+* [[Script changes]]
 * [[XLS list of 3D models|Database/ModelsAndAnimations.xls]]
