@@ -129,6 +129,7 @@ These can be used in any NCalc formula.
 | <code>EatResult_Failed</code>, <code>EatResult_CannotEat</code>, <code>EatResult_Yummy</code>, <code>EatResult_TasteBad</code>
 |}
 (*) These are flags: you can use [[bitwise operations|https://en.wikipedia.org/wiki/Bitwise_operation]] with them such as <code>|</code> or <code>&</code> to have combination of those.
+
 (**) <code>BattleStatus</code> works similar to flags but you must rather use functions like <code>CombineStatuses</code> or <code>CheckAnyStatus</code> to manipulate them.
 
 ===Variables and properties===
