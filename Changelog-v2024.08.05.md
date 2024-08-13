@@ -130,7 +130,7 @@ Bugfixes (Visual)
 - Fixed custom monster animations
 
 ## Hotfix 2024-08-10
-- Mod Catalog redesign, added original release date
+- Mod Catalog redesign, added original release date and back button
 - Fixed softlock in specific scenario at Madain Sari
 - Fixed ViviAutoAttack option working only in the auto-attack mode
 - Fixed realistic shader with some AMD graphics cards
