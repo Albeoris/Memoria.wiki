@@ -107,27 +107,29 @@ These can be used in any NCalc formula.
 | [[TetraMasterCardId|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/TetraMaster/TetraMasterCardId.cs]]
 | <code>TetraMasterCardId_Goblin</code>, <code>TetraMasterCardId_Fang</code>, <code>TetraMasterCardId_Skeleton</code>, <code>TetraMasterCardId_Flan</code>...
 |-
-| [[BattleStatus|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]]
+| [[BattleStatus|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]] (**)
 | <code>BattleStatus_Petrify</code>, <code>BattleStatus_Venom</code>... <code>BattleStatus_AnyPositive</code>, <code>BattleStatus_DisableRewards</code>... <code>BattleStatus_Set_3</code> (Panacea), <code>BattleStatus_Set_26</code> (Mighty Guard)...
 |-
-| [[EffectElement|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| [[EffectElement|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]] (*)
 | <code>EffectElement_Fire</code>, <code>EffectElement_Cold</code>, <code>EffectElement_Thunder</code>, <code>EffectElement_Earth</code>, <code>EffectElement_Aqua</code>, <code>EffectElement_Wind</code>, <code>EffectElement_Holy</code>, <code>EffectElement_Darkness</code>
 |-
-| [[CharacterCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/CharacterCategory.cs]]
+| [[CharacterCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/CharacterCategory.cs]] (*)
 | <code>CharacterCategory_Male</code>, <code>CharacterCategory_Female</code>, <code>CharacterCategory_Terra</code>, <code>CharacterCategory_Gaia</code>, <code>CharacterCategory_Subpc</code>
 |-
-| [[EnemyCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]]
+| [[EnemyCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]] (*)
 | <code>EnemyCategory_Humanoid</code>, <code>EnemyCategory_Beast</code>, <code>EnemyCategory_Devil</code>, <code>EnemyCategory_Dragon</code>, <code>EnemyCategory_Undead</code>, <code>EnemyCategory_Stone</code>, <code>EnemyCategory_Soul</code>, <code>EnemyCategory_Flight</code>
 |-
-| [[BattleCalcFlags|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/BattleCalcFlags.cs]]
+| [[BattleCalcFlags|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/BattleCalcFlags.cs]] (*)
 | <code>BattleCalcFlags_Miss</code>, <code>BattleCalcFlags_Dodge</code>, <code>BattleCalcFlags_MpAttack</code>, <code>BattleCalcFlags_Absorb</code>, <code>BattleCalcFlags_TrueFB</code>, <code>BattleCalcFlags_FalseFB</code>, <code>BattleCalcFlags_Guard</code>, <code>BattleCalcFlags_DirectHP</code>, <code>BattleCalcFlags_AddStat</code>
 |-
-| [[CalcFlag|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/CalcFlag.cs]]
+| [[CalcFlag|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/CalcFlag.cs]] (*)
 | <code>CalcFlag_HpAlteration</code>, <code>CalcFlag_HpRecovery</code>, <code>CalcFlag_Critical</code>, <code>CalcFlag_MpAlteration</code>, <code>CalcFlag_MpRecovery</code>, <code>CalcFlag_HpDamageOrHeal</code>, <code>CalcFlag_MpDamageOrHeal</code>
 |-
 | [[EatResult|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Battle/Calculator/EatResult.cs]]
 | <code>EatResult_Failed</code>, <code>EatResult_CannotEat</code>, <code>EatResult_Yummy</code>, <code>EatResult_TasteBad</code>
 |}
+(*) These are flags: you can use [[bitwise operations|https://en.wikipedia.org/wiki/Bitwise_operation]] with them such as <code>|</code> or <code>&</code> to have combination of those.
+(**) <code>BattleStatus</code> works similar to flags but you must rather use functions like <code>CombineStatuses</code> or <code>CheckAnyStatus</code> to manipulate them.
 
 ===Variables and properties===
 
