@@ -17,7 +17,7 @@ Generic comments should be placed at the beginning of the file.
 The 64 supporting abilities must be defined in the main AbilityFeatures.txt.
 However, only a part of them can be present in AbilityFeatures.txt of mod folders.
 
-A special group of features can be optionally defined using <code>>SA Global</code> or <code>>SA GlobalLast</code>.
+A special group of features can be optionally defined using <code>>SA Global+</code> or <code>>SA GlobalLast+</code>.
 Features in these global blocks will always apply, even when no Supporting Ability is active, even for enemies.
 These Global feature blocks can be used to link features with pieces of equipment.
 The "Global" block applies before other supporting abilities while "GlobalLast" applies after.
@@ -106,7 +106,7 @@ The properties that can be modified are the following ones:
   AutoItem (formula defines the Item ID of the counter)
 
 '''Note''': <code>Counter</code> can use multiple formulas to specify the ability ID to use, its command ID, the targets of the counter and even the countering unit.
-Example:
+Example: the following triggers a counter-Odin by Garnet on all the enemies of the attacked unit, even when Garnet is not the one who is attacked.
 <pre>[code=Counter] BattleAbilityId_Odin ; BattleCommandId_Counter ; BattleUnitFilter(CandidateIsPlayer != TargetIsPlayer) ; BattleUnitFilter(CandidateIsPlayer == TargetIsPlayer && CandidateCharacterIndex == CharacterId_Garnet) [/code]</pre>
 
 <code>Command</code>:
@@ -139,46 +139,15 @@ More specifically:
 Bit flags are numerical identifiers that have a non-numerical meaning in the correct context.
 Their particularity is that one can add them in order to have a numerical identifier refering to the combination of its summands.
 
-For example, the elements <code>Thunder</code> and <code>Holy</code> are identified by the numbers <code>4</code> and <code>64</code> respectively.
-Thus, the sum <code>68</code> refers to both the elements at the same time.
-<code>68</code> can be, in this context, obtained both as <code>64 + 4</code> but also as <code>64 | 4</code> (the latter is a [[bitwise operation|https://en.wikipedia.org/wiki/Bitwise_operation]] and it is more adapted to bit flags than a plain sum even if it is an operation people are usually less familiar with).
+In recent updates, these numerical identifiers tend to be replaced by [[NCalc-formulas#constants|named identifiers]], even though internally they are still numbers.
+
+For example, the [[elements|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]] <code>Thunder</code> and <code>Holy</code> are identified by <code>EffectElement_Thunder</code> and <code>EffectElement_Holy</code> respectively.
+In order to represent both, the [[bitwise operation|https://en.wikipedia.org/wiki/Bitwise_operation]] <code>|</code> can be used: <code>EffectElement_Thunder | EffectElement_Holy</code>.
 
 Another important operation is the <code>&</code> operation: that one gives the common elementary pieces of each of its operands.
 Thus, one can perform checks such as those:
-<pre>[code=Condition](TargetGuardElement & 68) != 0[/code]      -> Checks that the target guards against either Holy or Thunder
-[code=Condition](TargetGuardElement & 68) == 68[/code]     -> Checks that the target guards against both Holy and Thunder</pre>
-
-Elements are identified by these numbers:
-  1 -> Fire        2 -> Ice        4 -> Thunder       8 -> Earth
- 16 -> Water      32 -> Wind      64 -> Holy        128 -> Shadow
-
-Statuses ('''Warning'''! Do not use the <code>&</code> or <code>|</code> operators with these but rather the functions <code>CheckAnyStatus</code>, <code>CheckAllStatus</code>, <code>CombineStatuses</code> and <code>RemoveStatuses</code>):
-       1 -> Petrify          2 -> Venom             4 -> Virus           8 -> Silence
-      16 -> Darkness        32 -> Trouble          64 -> Zombie        128 -> Easy kill proof
-     256 -> Death          512 -> Low HP         1024 -> Confuse      2048 -> Berserk
-    4096 -> Stop          8192 -> Auto-Life     16384 -> Trance      32768 -> Defend
- 1 << 16 -> Poison     1 << 17 -> Sleep       1 << 18 -> Regen     1 << 19 -> Haste
- 1 << 20 -> Slow       1 << 21 -> Float       1 << 22 -> Shell     1 << 23 -> Protect
- 1 << 24 -> Heat       1 << 25 -> Freeze      1 << 26 -> Vanish    1 << 27 -> Doom
- 1 << 28 -> Mini       1 << 29 -> Reflect     1 << 30 -> Jump      1 << 31 -> Gradual Petrify
-
-EffectCasterFlags and EffectTargetFlags:
- 1  -> Ability deals HP damage
- 2  -> Ability heals HP instead of damaging (both bits are set)
- 4  -> Critical strike connected
- 8  -> Ability deals MP damage
- 16 -> Ability heals MP instead of damaging (both bits are set)
-
-EffectFlags:
- 1   -> Ability has missed
- 2   -> Ability is dodged (usually together with miss)
- 4   -> MP Attack, consume 1/8 of CasterMaxMP at the end of the effect
- 8   -> Target absorbs the element
- 16  -> Unknown/unused
- 32  -> Unknown/unused
- 64  -> Target is guarded
- 128 -> Direct HP damage, such as Matra Magic that brings HP to a specific number (and doesn't show damage numbers)
- 256 -> Add Status, add the caster's weapon status at the end of the effect, before damage
+<pre>[code=Condition](TargetGuardElement & EffectElement_Thunder | EffectElement_Holy) != 0[/code]      -> Checks that the target guards against either Holy or Thunder
+[code=Condition](TargetGuardElement & EffectElement_Thunder | EffectElement_Holy) == EffectElement_Thunder | EffectElement_Holy[/code]     -> Checks that the target guards against both Holy and Thunder</pre>
 
 =Examples=
 
@@ -193,12 +162,12 @@ StatusInit [code=Condition] MagicDefence <= Defence [/code] AutoStatus Shell
 </pre>
 
 ➤ '''Last Resources''': save the user from fatal damage at the cost of half of the trance gauge (max is 255), and add Berserk, Vanish and Reflect permanently when doing so.
-Note how <code>(EffectTargetFlags & 3) == 1</code> verifies that the ability deals damage and doesn't heal.
+Note how <code>(EffectTargetFlags & CalcFlag_HpDamageOrHeal) == CalcFlag_HpAlteration</code> verifies that the ability deals damage and doesn't heal.
 <pre>
 Ability AsTarget WhenBattleScriptEnd
- [code=Condition] HPDamage >= TargetHP && TargetTrance >= 128 && (EffectTargetFlags & 3) == 1 && CasterIsPlayer != TargetIsPlayer [/code]
+ [code=Condition] HPDamage >= TargetHP && TargetTrance >= 128 && (EffectTargetFlags & CalcFlag_HpDamageOrHeal) == CalcFlag_HpAlteration && CasterIsPlayer != TargetIsPlayer [/code]
  [code=TranceIncrease] -128 [/code]
- [code=TargetPermanentStatus] CombineStatuses(TargetPermanentStatus, 1 << 11, 1 << 26, 1 << 29) [/code]
+ [code=TargetPermanentStatus] CombineStatuses(TargetPermanentStatus, BattleStatus_Berserk, BattleStatus_Vanish, BattleStatus_Reflect) [/code]
  [code=HPDamage] 0 [/code]
 </pre>
 
@@ -218,7 +187,7 @@ Note that it will trigger on any command, including counters, thus potentially l
 <pre>
 Ability AsTarget
  [code=Condition] CasterIsPlayer == TargetIsPlayer && CasterHP < CasterMaxHP && CasterCharacterIndex != TargetCharacterIndex [/code]
- [code=Counter] 2 [/code]
+ [code=Counter] BattleAbilityId_Cura [/code]
 </pre>
 
 ➤ '''Wisdom to the Wise''': Give a 1.5x, 2.5x or 5x bonus experience depending on the user's level.
@@ -229,60 +198,60 @@ BattleResult [code=BonusExp] Level < 40 ? 1.5 * BonusExp : (Level < 80 ? 2.5 * B
 
 ==Examples of equipment passive effects==
 
-Those must be included in the <code>>SA Global</code> or <code>>SA GlobalLast</code> section in order not to be bound to any supporting ability.
+Those must be included in the <code>>SA Global+</code> or <code>>SA GlobalLast+</code> section in order not to be bound to any supporting ability.
 
 ➤ Have the claws Avenger make its wearer start the battle with Doom.
 <pre>
-StatusInit [code=Condition] WeaponId == 47 [/code] InitialStatus Doom
+StatusInit [code=Condition] WeaponId == RegularItem_Avenger [/code] InitialStatus Doom
 </pre>
 
 ➤ Have the sword Defender triggers a counter-attack when its wearer is defending.
 <pre>
 Ability AsTarget
- [code=Condition] TargetWeaponId == 25 && CheckAnyStatus(TargetCurrentStatus, 32768) && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 [/code]
- [code=Counter] 176 [/code]
+ [code=Condition] TargetWeaponId == RegularItem_Defender && CheckAnyStatus(TargetCurrentStatus, BattleStatus_Defend) && IsCounterableCommand && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 [/code]
+ [code=Counter] BattleAbilityId_Attack [/code]
  DisableSA 36 54 56
 </pre>
 
 ➤ Have the staff Mace of Zeus reduce MP cost of all spells to 0.
 <pre>
-Permanent [code=Condition] WeaponId == 78 [/code] [code=MPCostFactor] 0 [/code]
+Permanent [code=Condition] WeaponId == RegularItem_MaceOfZeus [/code] [code=MPCostFactor] 0 [/code]
 </pre>
 
 ➤ Have the dagger Orichalcon make its wearer start the battle with its ATB filled.
 <pre>
-StatusInit [code=Condition] WeaponId == 6 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialATB 100
+StatusInit [code=Condition] WeaponId == RegularItem_Orichalcon && !CheckAnyStatus(CurrentStatus, BattleStatus_Immobilized) [/code] InitialATB 100
 </pre>
 
 ➤ Have the spear Kain's Lance trigger a Lancer counter-attack based on its wearer's spirit.
 <pre>
 Ability AsTarget
- [code=Condition] TargetWeaponId == 39 && TargetMP >= 18 && CommandId <= 47 && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 && (TargetHasSA(39) ? 2 * TargetSpirit : TargetSpirit) > GetRandom(0, 100) [/code]
- [code=Counter] 117 [/code]
+ [code=Condition] TargetWeaponId == RegularItem_KainLance && TargetMP >= 18 && IsCounterableCommand && CasterIsPlayer != TargetIsPlayer && (AbilityCategory & 8) != 0 && (TargetHasSA(39) ? 2 * TargetSpirit : TargetSpirit) > GetRandom(0, 100) [/code]
+ [code=Counter] BattleAbilityId_Lancer [/code]
  DisableSA 36 54 56
 </pre>
 
 ➤ Have the claws Duel Claws sometimes make its wearer attack twice in a row.
 <pre>
 Ability
- [code=Condition] CasterWeaponId == 49 && AbilityId == 176 && CommandId <= 47 && CasterSpirit > GetRandom(0, 100) [/code]
- [code=Counter] 176 [/code]
+ [code=Condition] CasterWeaponId == RegularItem_DuelClaws && AbilityId == BattleAbilityId_Attack && IsCounterableCommand && CasterSpirit > GetRandom(0, 100) [/code]
+ [code=Counter] BattleAbilityId_Attack [/code]
 </pre>
 
 ➤ Have the flute Fairy Flute make any buff casted by its wearer on an ally also apply on the wearer.
 <pre>
 Ability EvenImmobilized
- [code=Condition] CasterWeaponId == 66 && CasterIsPlayer == TargetIsPlayer [/code]
+ [code=Condition] CasterWeaponId == RegularItem_FairyFlute && CasterIsPlayer == TargetIsPlayer [/code]
  [code=CasterCurrentStatus] CombineStatuses(CasterCurrentStatus, StatusesInflicted) [/code]
 </pre>
 
 ➤ Have the staff High Mage Staff increase the spell MP cost by 50%, apply a damage boost (+50% if there is not other boost of the same kind) and make single-targeted damaging spells absorb HP.
 <pre>
 Permanent
- [code=Condition] WeaponId == 77 [/code]
+ [code=Condition] WeaponId == RegularItem_HighMageStaff [/code]
  [code=MPCostFactor] MPCostFactor + MPCostFactor / 2 [/code]
 Ability WhenCalcDamage EvenImmobilized
- [code=Condition] CasterWeaponId == 77 && CasterIsPlayer != TargetIsPlayer && (ScriptId == 9 || (ScriptId >= 15 && ScriptId <= 18)) [/code]
+ [code=Condition] CasterWeaponId == RegularItem_HighMageStaff && CasterIsPlayer != TargetIsPlayer && (ScriptId == 9 || (ScriptId >= 15 && ScriptId <= 18)) [/code]
  [code=DamageModifierCount] DamageModifierCount + 1 [/code]
  [code=IsDrain] !IsAbilityMultiTarget ? true : IsDrain [/code]
 </pre>
@@ -290,28 +259,28 @@ Ability WhenCalcDamage EvenImmobilized
 ➤ Increase the HP threshold of Eat and Cook when wearing the Bistro Fork.
 <pre>
 Ability WhenBattleScriptStart EvenImmobilized
- [code=Condition] CasterWeaponId == 83 && (AbilityId == 183 || AbilityId == 184) [/code]
- [code=Power] AbilityId == 183 ? 3 : 1 [/code]
+ [code=Condition] CasterWeaponId == RegularItem_BistroFork && (AbilityId == BattleAbilityId_Eat || AbilityId == BattleAbilityId_Cook) [/code]
+ [code=Power] AbilityId == BattleAbilityId_Eat ? 3 : 1 [/code]
 </pre>
 
 ➤ Give MP+20% to a Magus Hat wearer (cumulative with supporting abilities).
 <pre>
-Permanent [code=Condition] HeadId == 117 [/code] [code=MaxMP] MaxMP + MaxMP / 5 [/code]
+Permanent [code=Condition] HeadId == RegularItem_MagusHat [/code] [code=MaxMP] MaxMP + MaxMP / 5 [/code]
 </pre>
 
 ➤ Make a wearer of Ninja Gear starts battles under the status Vanish.
 <pre>
-StatusInit [code=Condition] ArmorId == 164 && !CheckAnyStatus(CurrentStatus, 1, 256) [/code] InitialStatus Vanish
+StatusInit [code=Condition] ArmorId == RegularItem_NinjaGear && !CheckAnyStatus(CurrentStatus, BattleStatus_Immobilized) [/code] InitialStatus Vanish
 </pre>
 
 ➤ Give a bonus in HP and MP to a wearer of a Glutton's Robe depending on the number of frogs catched (x10 and x1 respectively).
 <pre>
-Permanent [code=Condition] ArmorId == 171 [/code] [code=MaxHP] MaxHP + 10 * FrogCount [/code] [code=MaxMP] MaxMP + FrogCount [/code]
+Permanent [code=Condition] ArmorId == RegularItem_GluttonRobe [/code] [code=MaxHP] MaxHP + 10 * FrogCount [/code] [code=MaxMP] MaxMP + FrogCount [/code]
 </pre>
 
 ➤ Prevent trance to activate when wearing a Gold Choker (as High Tide changes the trance increase after the battle script starts, High Tide removes that limitation).
 <pre>Ability AsTarget WhenBattleScriptStart EvenImmobilized
- [code=Condition] TargetAccessoryId == 213 [/code]
+ [code=Condition] TargetAccessoryId == RegularItem_GoldChoker [/code]
  [code=TranceIncrease] Min(TranceIncrease, 254 - TargetTrance) [/code]
 </pre>
 
@@ -333,6 +302,9 @@ The base file <code>StreamingAssets/Data/Characters/Abilities/AbilityFeatures.tx
 
 ===Battle reward multipliers===
 
+➤ Double the Experience, AP and Gil obtained after each battle.
+You can use any other number to adjust the multipliers.
+You can also use <code>0</code> to completly disable these rewards (or some of them).
 <pre>>SA GlobalLast+
 BattleResult WhenRewardAll
  [code=BonusExp] 2 * BonusExp [/code]
@@ -340,17 +312,10 @@ BattleResult WhenRewardAll
  [code=BonusGil] 2 * BonusGil [/code]
 </pre>
 
-These double the Experience, AP and Gil obtained after each battle. You can use any other number to adjust the multipliers. You can also use <code>0</code> to completly disable these rewards (or some of them).
-
+➤ Give 99 of each item dropped by the regular enemies: every item that you successfully obtain from a random encounter is directly maxed to its maximal amount.
+You can also remove the condition line to extend the effect to the items dropped by bosses and other special battles (eg. the friendly monsters).
 <pre>>SA GlobalLast+
 BattleResult WhenRewardAll
  [code=Condition] IsRandomBattle [/code]
- [code=BonusItemCount1] 99 [/code]
- [code=BonusItemCount2] 99 [/code]
- [code=BonusItemCount3] 99 [/code]
- [code=BonusItemCount4] 99 [/code]
- [code=BonusItemCount5] 99 [/code]
- [code=BonusItemCount6] 99 [/code]
+ [code=EachBonusItemCount] 99 [/code]
 </pre>
-
-These give 99 of each item dropped by the regular enemies: every item that you successfully obtain from a random encounter is directly maxed to its maximal amount. You can also remove the condition line to extend the effect to the items dropped by bosses and other special battles (eg. the friendly monsters).
