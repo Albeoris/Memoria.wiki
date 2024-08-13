@@ -146,6 +146,7 @@ Bugfixes (Visual)
 - Fixed Field 768 Visible teleporting during fade
 - Fixed field 1207 garnet teleporting in scene
 - Fixed Field 1554 flash after FMV
+- Fixed fire position in Esto Gaza
 - Fixed when on route to Oeilvert, bugged minimap displayed
 - Fixed field 312 left white line
 - Fixed field 2903 intermittent black line on border
