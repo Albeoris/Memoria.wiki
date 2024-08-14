@@ -26,17 +26,18 @@ The padding and border values are optional but you must specify them all as soon
 
 The coordinates <code>X</code> and <code>Y</code> is the position of the top-left corner of the sprite.
 
-For example, replacing the item icons of the Hammer and the Dagger, can be done by providing a texture <code>Icon Atlas</code> containing both new icons side by side and a corresponding <code>Icon Atlas.tpsheet</code>:
+For example, the following image and TPSHEET replaces the item icon of the Dagger (<code>item01_00</code>, so replacing the normal Dagger's colour scheme) and create a new colour variant for the Hammer (<code>item00_01</code>: the colour variant <code>_01</code> is usually used for variations with golden colours).
+The texture <code>Icon Atlas</code> contains both new icons side by side and the corresponding <code>Icon Atlas.tpsheet</code> consists of these lines:
 <div align="center">[[/Images/Illustrations/Custom Item Examples.png]]<pre>
 :format=40000
 :append=true
-item00_00;0;0;64;64;0;0
+item00_01;0;0;64;64;0;0
 item01_00;64;0;64;64;0;0
 </pre></div>
 
-The original atlas name must be used (case insensitive) but since you can now use .png on modded atlases, you have the keep the full name with extension before .tpsheet. e.g. "General Atlas.png" -> "General Atlas.png.tpsheet"
+The original atlas name must be used (case insensitive) but since you can now use .png on modded atlases, you have the keep the full name with extension before extension .tpsheet. e.g. <code>General Atlas.png</code> -> <code>General Atlas.png.tpsheet</code>
 
-The easiest way to start is to activate graphics export and you'll have a base. In Memoria.ini, under \[export\], put enabled to 1 and graphics to 1, launch the game once, everything will be saved in {game folder}\StreamingAssets\UI, but I'll have to place that in the correct folders in your mod.
+The easiest way to start is to activate graphics export and you'll have a base. In <code>Memoria.ini</code>, in the section <code>[export]</code>, set the options <code>Enabled</code> to 1 and <code>Graphics</code> to 1, then launch the game once: everything will be saved in <code>{Game folder}/StreamingAssets/UI/</code>. Next you'll have to place modded versions of these atlases in the correct folders in your mod.
 
 =List of Atlases=
 
