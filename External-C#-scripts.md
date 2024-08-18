@@ -776,7 +776,8 @@ namespace Memoria.MyMod
       }
       else
       {
-        for (Int32 i = 0; i < bonus; i++)
+        Int32 malus = -bonus;
+        for (Int32 i = 0; i < malus; i++)
           v.Context.Attack >>= 1;
       }
     }
