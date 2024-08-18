@@ -70,7 +70,7 @@ Here are the possible fields that can provide informations to the tool:
 |-
 | DownloadFormat
 | The expected format of the file downloaded
-<br>Currently, it can be either <code>Zip</code> (the default) or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
+<br>Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
 |-
 | DownloadSize
 | '''Not yet implemented''' The size of the file to download (taking the eventual compression into account)
