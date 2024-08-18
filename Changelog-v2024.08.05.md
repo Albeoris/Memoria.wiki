@@ -129,7 +129,7 @@ Bugfixes (Visual)
 - Fixed combat back-and-forth animations in 60fps+
 - Fixed custom monster animations
 
-## Hotfix 2024-08-10
+## Patch 2024-08-10
 - Mod Catalog redesign, added original release date and back button
 - Fixed softlock in specific scenario at Madain Sari
 - Fixed ViviAutoAttack option working only in the auto-attack mode
@@ -146,9 +146,34 @@ Bugfixes (Visual)
 - Fixed Field 768 Visible teleporting during fade
 - Fixed field 1207 garnet teleporting in scene
 - Fixed Field 1554 flash after FMV
-- Fixed fire position in Esto Gaza
 - Fixed when on route to Oeilvert, bugged minimap displayed
 - Fixed field 312 left white line
 - Fixed field 2903 intermittent black line on border
 - Fixed Translation
 - Fixed volume of some invocations
+
+## Patch 2024-08-12
+- Mod Manager fixes and features (website/description display, back button, double click install)
+- Fixed fire position in Esto Gaza
+
+## Patch 2024-08-18
+- Fixed back row resistance and elemental equipment resistance being ignored
+- Fixed worldmap sometimes displayed black due to minimap state
+- Fixed Trouble not spreading damage on lethal blows
+- Fixed Angel Bless display angle
+- Fixed battle outlines setting also applied to field models
+- Partially fixed a looping audio pop
+- Fixed first scene in ultra-wide
+- Fixed launcher option for max card count
+- Removed "Fix Steam overlay" button when using Wine (Mac, SteamDeck...)
+- Mod manager:
+  - Added support for many archive formats (.7z, .rar, .tar...)
+  - Added ⏫ icon when mod update is available
+  - Activate column header is acting as "activate all" toggle
+  - Fixed error when cancelling several mods
+  - Fixed occasional download problem with high-speed internet
+  - Removed confusing and mostly useless compatibility check button, replaced with simple "incompatible with" tag to display along description for now
+  - UI changes
+  - Made old moguri distinct, shows as outdated
+- Some modding fixes: [9adfb04](https://github.com/Albeoris/Memoria/commit/9adfb04db16a20a223e31315c6b93ee1cecce2d8#commitcomment-145332014) + #749 + [91d61b](https://github.com/Albeoris/Memoria/commit/91d61b358c11a585ed669964cefa4947e0acd0de#commitcomment-145459887)
+- New mod possibilities: overlap SHP, HudMessage, trance control
