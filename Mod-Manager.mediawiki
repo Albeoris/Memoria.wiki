@@ -1,11 +1,11 @@
 ''Sections to be written''
 
 <div align="center">[[/Images/Guides/MemoriaModManager.png|200px]]
-<br>The Mod Manager is accessed by clicking on "Install Mods" in the launcher.</div>
+<br>''The Mod Manager is accessible from the launcher''</div>
 <br>
 
 <div align="center">[[/Images/Guides/MemoriaModManagerCatalog.png|200px]]
-<br>In the manager, you can (un)install, (de)activate and configure mods that rely on the Memoria Engine to function.</div>
+<br>''In the manager, you can (un)install, (de)activate and configure mods that rely on the Memoria Engine to function''</div>
 <br>
 
 ==Mod description==
