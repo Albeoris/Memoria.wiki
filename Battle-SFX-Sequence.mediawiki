@@ -35,7 +35,7 @@ The key of an argument can be implicit, in which case the keys are implicitly us
 
 ==Threads==
 
-The only flow control is done by the special codes <code>StartThread</code> and <code>EndThread</code>.
+The flow control is done by the special codes <code>StartThread</code>, <code>EndThread</code>, and optionally one or multiple <code>ElseThread</code> in-between.
 These may define a condition for the enclosed instructions to run, may let several instruction threads run in parallel or may loop the enclosed instructions several times.
 
 <pre>StartThread
@@ -45,51 +45,7 @@ EndThread</pre>
 ===Conditional threads===
 
 When the argument <code>Condition</code> is provided, the enclosed instructions will run only if the condition is satisfied.
-The condition must be a formula returning a boolean value and may use the following variables and functions:
-
- 
- Common:
-  GetRandom(min, max)              -> Return a random number between min and max-1
-  GetRandom()                      -> Same as GetRandom(0, 256)
-  GetAbilityUsageCount(ability ID) -> Return the number of times the player used an ability
-  GetItemCount(item ID)            -> Return the number of items owned by the player (works also on cards and key items)
-  CheckAnyStatus(list, condition)  -> Check if any status of the conditions is in the list
-  CheckAllStatus(list, condition)  -> Check if all the statuses of the conditions are in the list
-  CombineStatuses(list, addition)  -> Add all the additional statuses to the list
-  RemoveStatuses(list, removal)    -> Remove all the statuses from the list (do nothing for those that are not there)
-                                 Note that "condition", "addition" or "removal" above can be a comma-separated list
-  Gil                              -> The number of gil owned by the player
-  DragonCount                      -> The number of dragon-type enemies killed
-  FrogCount                        -> The number of frogs catched
-  StealCount                       -> The number of successful steals
-  EscapeCount                      -> The number of successful flees (either way)
-  TonberryCount                    -> The number of Tonberries killed
-  TetraMasterWinCount              -> The number of Tetra Master wins
-  TetraMasterLossCount             -> The number of Tetra Master losses
-  TetraMasterDrawCount             -> The number of Tetra Master draws
-  GameTime                         -> The total duration of the played game, in seconds
-  
-  SFXUseCamera, IsSingleTarget, AreCasterAndTargetsEnemies, AreCasterAndTargetsAllies,
-  IsSingleSelectedTarget, AreCasterAndSelectedTargetsEnemies, AreCasterAndSelectedTargetsAllies,
- 
- The followings can be used after an effect point has been triggered:
-  IsAttackHeal, IsAttackCritical, IsAttackMiss, IsAttackKill, IsAttackGuard
-  AttackDamage, AttackMPDamage
- 
- For both the Caster and the Target (eg. CasterMaxHP):
-  MaxHP, MaxMP, MaxATB, HP, MP, ATB, Trance, InTrance, CurrentStatus, PermanentStatus,
-  ResistStatus, HalfElement, GuardElement, AbsorbElement, WeakElement, BonusElement, WeaponPower,
-  WeaponRate, WeaponElement, WeaponStatus, WeaponCategory, , WeaponId, HeadId, WristId, ArmorId,
-  AccessoryId, Row, Position, SummonCount, IsPlayer, IsSlave, IsOutOfReach, Level, Exp, Speed,
-  Strength, Magic, Spirit, Defence, Evade, MagicDefence, MagicEvade, PlayerCategory, Category,
-  CharacterIndex, IsStrengthModified, IsMagicModified, IsEvadeModified, IsDefenceModified,
-  IsMagicDefenceModified, IsMagicEvadeModified, CriticalRateBonus, CriticalRateWeakening,
-  HasSA(support ability ID)
- 
-  CommandId, AbilityId, ItemUseId, WeaponThrowShape, SpecialEffectId, TargetType,
-  IsAbilityMultiTarget, IsSpellReflected, IsCovered, IsDodged, MPCost, CalcMainCounter,
-  Power, AbilityStatus, AbilityElement, AbilityElementForBonus, IsShortRanged, AbilityCategory,
-  AbilityFlags, IsReflectNull, IsMeteorMiss, IsShortSummon, TryCover, ScriptId, HitRate
+The condition must be a [[NCalc-formulas|NCalc formula]] returning a boolean value and that can use the parameters related to [[NCalc-formulas#user-content-SFX_Sequence|the command, the caster and the target]].
 
 '''Example''':
 <pre>// The condition "CasterRow == 0 && AreCasterAndSelectedTargetsEnemies" checks that
@@ -97,6 +53,28 @@ The condition must be a formula returning a boolean value and may use the follow
 // 2) The caster is an enemy of all of the targets selected by the command (ignoring the changes induced by Reflect or by target swap instructions)
 StartThread: Condition = CasterRow == 0 && AreCasterAndSelectedTargetsEnemies
 	MoveToPosition: Char=Caster ; RelativePosition=(0, 0, 400) ; Anim=MP_STEP_FORWARD
+EndThread</pre>
+
+A <code>ElseThread</code> is a thread that may run only if the previous thread's condition was not satisfied.
+It can use the same arguments as a <code>StartThread</code>.
+
+'''Example''':
+<pre>// Randomly play the SFX Fire, Blizzard or Thunder with 33% chance for each
+StartThread: Condition = GetRandom(0, 3) == 0 ; Sync
+	LoadSFX: SFX = Fire__Single ; Reflect
+	WaitSFXLoaded: SFX = Fire__Single ; Reflect
+	PlaySFX: SFX = Fire__Single ; Reflect
+	WaitSFXDone: SFX = Fire__Single ; Reflect
+ElseThread: Condition = GetRandom(0, 2) == 0 ; Sync
+	LoadSFX: SFX = Blizzard__Single ; Reflect
+	WaitSFXLoaded: SFX = Blizzard__Single ; Reflect
+	PlaySFX: SFX = Blizzard__Single ; Reflect
+	WaitSFXDone: SFX = Blizzard__Single ; Reflect
+ElseThread: Sync
+	LoadSFX: SFX = Thunder__Single ; Reflect
+	WaitSFXLoaded: SFX = Thunder__Single ; Reflect
+	PlaySFX: SFX = Thunder__Single ; Reflect
+	WaitSFXDone: SFX = Thunder__Single ; Reflect
 EndThread</pre>
 
 ===Synchronous and asynchronous threads===
@@ -210,8 +188,8 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/><code>Target</code> (character): the target(s) of the visual effect.
 <br/><code>TargetPosition</code> (position): a custom position for visual effects allowing it.
 <br/><code>UseCamera</code> (boolean): force the usage or not of camera movements.
-<br/><code>FirstBone</code> (number): bone ID of the caster, for the visual effect usage.
-<br/><code>SecondBone</code> (number): bone ID of the caster, for the visual effect usage.
+<br/><code>FirstBone</code> (bone): bone of the caster, for the visual effect usage.
+<br/><code>SecondBone</code> (bone): bone of the caster, for the visual effect usage.
 <br/><code>Args</code> (number): unknown.
 <br/><code>MagicCaster</code> (character): the magic caster of the visual effect for Magic Sword-like effects.
 |-
@@ -222,6 +200,16 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/><code>SkipSequence</code> (boolean): do not run the corresponding <code>Sequence.seq</code> file.
 <br/><code>HideMeshes</code> (SFX mesh list): prevent the rendering of SFX meshes.
 <br/><code>MeshColors</code> (SFX mesh colors): multiply SFX mesh RGB color channels with a custom color.
+|-
+| <code>CreateVisualEffect</code>
+| <code>SPS</code> (number) or <code>SHP</code> (number) or <code>SFXModel</code> (file path): the ID or path of the [[SPS-and-SHP-Effects|visual effect]] to use.
+<br/><code>Char</code> (character): to show the visual effect on each of these characters.
+<br/><code>Bone</code> (bone): the attachment point of the effect.
+<br/><code>Offset</code> (position): an offset to add to the effect's position (or the "average position" in case of SFX Model).
+<br/><code>Size</code> (decimal): the scaling factor of the visual effect.
+<br/><code>Time</code> (number): the duration of the visual effect.
+<br/><code>Speed</code> (decimal): the speed factor for the effect's animation.
+<br/><code>UseSHP</code> (boolean) or <code>UseSFXModel</code>: specify that the first argument provided is a SHP ID or a SFX model path.
 |-
 | <code>Turn</code>
 | <code>Char</code> (character): the character(s) to turn.
@@ -315,10 +303,14 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/><code>Time</code> (number): the fading time.
 <br/><code>HoldDuration</code> (number): the duration of the intensity drop.
 |-
+| <code>ShiftWorld</code>
+| <code>Offset</code> (position): the offset by which the world is moved (characters and background, but not camera nor SFX).
+<br/><code>Angle</code> (angle): the angle(s) by which the world is rotated.
+|-
 | <code>SetVariable</code>
 | <code>Variable</code> (variable type): the variable to change.
+<br/><code>Index</code> (depends on variable type): either the array index or a string key.
 <br/><code>Value</code> (variable value): the updated value.
-<br/><code>Index</code> (number): the index for array variables.
 |-
 | <code>SetupReflect</code>
 | <code>Delay</code> (reflect delay): the delay to wait before the reflect visual effect gets displayed.
@@ -352,6 +344,7 @@ This second cast triggers when a multi-target spell is reflected by some but not
 |-
 | character
 | <code>AllTargets</code>: the targets of the thread, subject to target swap or reflect bounce.
+<br/><code>AllNonTargets</code>: all the units except those in <code>AllTargets</code>.
 <br/><code>RandomTarget</code>: a random target amongst <code>AllTargets</code>.
 <br/><code>Caster</code>: the user of the command.
 <br/><code>AllPlayers</code>: the player's team.
@@ -361,6 +354,13 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/><code>FirstTarget</code>, <code>SecondTarget</code> etc.: the corresponding target amongst <code>AllTargets</code> if there are at least that many.
 <br/>A number: the character(s) as a bit flag.
 <br/><code>MatchingCondition({Condition})</code>: a [[NCalc formulas#user-content-SFX_Sequence|NCalc formula]] specifying a custom condition, eg. <code>MatchingCondition(IsPlayer != CasterIsPlayer && Level < CasterLevel)</code> for picking all the caster's enemies that are of a lower level.
+|-
+| bone
+| <code>Target</code>: the bone that is used for target selection.
+<br/><code>Weapon</code>: the weapon's bone, if any.
+<br/><code>Root</code>: the bone 0, which is always the model's root bone (usually somewhere around the chest).
+<br/><code>Icon:{number}</code>: one of the 6 icon attachement points, from <code>0</code> to <code>5</code> (eg. <code>Icon:2</code> is the "mouth" attachement point, used by the SHP of Silence).
+<br/>A number: the bone ID.
 |-
 | SFX
 | <code>Weapon</code>: for player characters, the SFX corresponding to the character's attack.
@@ -450,14 +450,16 @@ This second cast triggers when a multi-target spell is reflected by some but not
 <br/>A value (for <code>tar_bone</code>): the new value.
 |-
 | variable type
-| <code>btl_seq</code>: the battle sub-phase (see [[battle phases|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase.cs]] and battle sub-phases [[close|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_close.cs]], [[defeat|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_defeat.cs]], [[menu off|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_menu_off.cs]] and [[victory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_victory.cs]]).
+| <code>_ZWrite</code>: the battle background's ground opacity value (<code>1</code> to make it opaque).
+<br/><code>btl_seq</code>: the battle sub-phase (see [[battle phases|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase.cs]] and battle sub-phases [[close|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_close.cs]], [[defeat|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_defeat.cs]], [[menu off|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_menu_off.cs]] and [[victory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/battle_phase_victory.cs]]).
 <br/><code>cmd_status</code>: the battle command status (see [[command system statuses|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/FF9/Command.cs]]).
 <br/><code>gEventGlobal</code>: the array of "general" event script variables (see [[Hades Workshop's list|https://github.com/Tirlititi/Hades-Workshop/blob/master/Source/Database_Script.h#L718]]); their modification here is done bytewise.
-<br/><code>_ZWrite</code>: the battle background's ground opacity value (<code>1</code> to make it opaque).
+<br/><code>local</code>: a dictionary that associates a number (the argument <code>Value</code>) to a string key (the argument <code>Index</code>); the parameter <code>local_{Index}</code> can then be used for thread conditions.
 |-
 | variable value
 | A number: the new value.
 <br/>A number in the format <code>+N</code>: the offset to add to the current value.
 <br/>A number in the format <code>&N</code>: the bit flags to keep from the current value.
 <br/>A number in the format <code>|N</code>: the bit flags to add to the current value.
+<br/><code>Formula({Formula})</code>: a [[NCalc-formulas|NCalc formula]] that can use only the shared informations and the parameter <code>Current</code> for the previous value of the variable that is modified. For example, <code>Formula(Current + 3)</code> is synonymous to <code>+3</code>.
 |}
