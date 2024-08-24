@@ -180,4 +180,11 @@ Bugfixes (Visual)
 
 ## Patch 2024-08-24
 - Fixed a crash on disc change (only for some people) // thank you to Admiral Buttloaf, rayn-i and pandesaurus for their help reporting, reproducing and testing
-- ...
+- Fixed worldmap auto-flight being too fast and hitting a wall when path crosses a border
+- Mod Manager:
+  - Added Mod updates and incompatibilities colored notifications in the launcher and the manager, with informative tooltips
+  - Removed confusing confirmation of overwrite when updating a mod
+  - Memoria can force a mod version to be seen as "outdated"
+- Completed translation of the launcher
+- Fixed visual problems with Scan
+- Fixed some modding bugs (statuses)
