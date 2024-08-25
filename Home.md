@@ -8,6 +8,7 @@ Changelogs
 General info
 ---
 * [[Project Overview]]
+* [[Creating and publishing a mod]]
 * [[Developer instructions]]
 * [[Github best practice to contribute]]
 
@@ -19,7 +20,6 @@ These options can be configured by the player, without any prerequisite knowledg
 * [[Tetra Master]]
 * [[Battle modifications]]
 * [[Speedrunning options]]
-* [[Mod Manager]]
 * [[Model Viewer]]
 
 Modding capacities
