@@ -42,69 +42,69 @@ Here are the possible fields that can provide informations to the tool:
 |-
 ! Field
 ! Description
+! Note
 |-
 | Name
-| '''Required''' The name of the mod
-|-
-| CurrentVersion
-| '''Recommended''' The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
-|-
-| ReleaseDateOriginal
-| The date at which the first version of the mod was released (preferably in YYYY-MM-DD format)
-|-
-| ReleaseDate
-| The date at which this version of the mod was released (preferably in YYYY-MM-DD format)
-|-
-| Author
-| '''Recommended''' The author(s) of the mod
-|-
-| Description
-| '''Recommended''' A description of the mod that can be multi-lined
-<br>Make sure to [[escape special characters|https://docs.microsoft.com/dotnet/api/system.security.securityelement.escape]] with the equivalent valid XML codes
-|-
-| PatchNotes
-| A description of the latest patch's changes
-|-
-| Category
-| '''Recommended''' The category of the mod
-<br>It is better to use one of the followings: <code>Gameplay</code>, <code>Visual</code>, <code>Audio</code>, <code>Story</code>, <code>Translation</code> or <code>Various</code>
-|-
-| Website
-| '''Recommended''' The URL of the mod's front page, typically giving more detailed information about it
-|-
-| DownloadUrl
-| '''Recommended''' A download URL to the mod
-<br>It has to be a permanent direct download link (most likely of a ZIP file) with no extra step
+| The name of the mod
+| '''Required'''
 |-
 | InstallationPath
-| '''Required''' The name of the [[Mod-folders|mod folder]]
+| The name of the [[Mod-folders|mod folder]]
+| '''Required'''
+|-
+| Author
+| The author(s) of the mod
+| '''Recommended'''
+|-
+| CurrentVersion
+| The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
+| '''Recommended'''
+|-
+| Category
+| The category of the mod
+<br>
+| '''Recommended''', It is better to use existing categories: <code>Gameplay</code>, <code>Visual</code>, <code>Audio</code>, <code>Story</code>, <code>Translation</code> or <code>Various</code>
+|-
+| DownloadUrl
+| A download URL to the mod
+| '''Recommended'''<br>It has to be a permanent direct download link (most likely of a ZIP file) with no extra step. e.g. for dropbox, have 'dl=1' at the end. '&' is not valid and needs to be replaced by '&amp;'
+|-
+| ReleaseDateOriginal
+| The date at which ''the first version'' of the mod was released
+| Preferably in YYYY-MM-DD format
+|-
+| ReleaseDate
+| The date at which ''this version'' of the mod was released
+| Preferably in YYYY-MM-DD format
+|-
+| Description
+| A description of the mod that can be multi-lined
+<br>Make sure to [[escape special characters|https://docs.microsoft.com/dotnet/api/system.security.securityelement.escape]] with the equivalent valid XML codes
+| '''Recommended'''
+|-
+| PatchNotes
+| A description of the changes in your latest version
+|
+|-
+| Website
+| The URL of the mod's front page, typically giving more detailed information about it
+| '''Recommended'''
 |-
 | DownloadFormat
 | The expected format of the file downloaded
-<br>Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
-|-
-| DownloadSize
-| '''Not yet implemented''' The size of the file to download (taking the eventual compression into account)
-|-
-| FullSize
-| '''Not yet implemented''' The size of the mod folder once installed
+| Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
 |-
 | PreviewFile
 | The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead
+|
 |-
 | PreviewFileUrl
 | Direct URL to a remote preview file (typically a jpg/png) 
+| If you upload your image to imgur, make sure it's permanent by being logged-in, right click on it, copy image link. e.g. https://i.imgur.com/yz2cgYv.jpeg
 |-
 | IncompatibleWith
 | A list of mod names that are not compatible with your mod (separated by ',')
-|-
-| IncompatibleWith
-| A list of mod names that are not compatible with your mod (separated by ',')
-|-
-| CompatibilityNotes
-| Precision about the compatibility of this mod with other mods
-<br>It is possible to specify the other mod concerned by these compatibility informations by specifying the attribute <code>OtherModLow</code> or <code>OtherModHigh</code> (eg. <code><CompatibilityNotes OtherModHigh="MoguriFiles">Notes about the Moguri Mod if it is placed with higher priority than the mod containing this description</CompatibilityNotes></code>)
-<br>Multiple <code>CompatibilityNotes</code> fields can be used
+| When both mods are active, they'll both display a red icon and the launcher will show a red cross on the mod manager
 |-
 | SubMod
 | A list of optional features
@@ -123,6 +123,25 @@ Here are the possible fields that can provide informations to the tool:
 </pre>
 In this example, the main mod folder is <code>MyMod</code> and the music sub-mod folder is <code>MyMod/MusicSubMod</code>.
 Sub-mod informations can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
+|
+|-
+| DownloadSize
+| The size of the file to download (taking the eventual compression into account)
+| '''Not yet implemented'''
+|-
+| FullSize
+| The size of the mod folder once installed
+| '''Not yet implemented'''
+|-
+| HasPriorityOverMods
+| Mods that should be lower than your mod
+| '''Not yet implemented'''
+|-
+| CompatibilityNotes
+| Precision about the compatibility of this mod with other mods
+<br>It is possible to specify the other mod concerned by these compatibility informations by specifying the attribute <code>OtherModLow</code> or <code>OtherModHigh</code> (eg. <code><CompatibilityNotes OtherModHigh="MoguriFiles">Notes about the Moguri Mod if it is placed with higher priority than the mod containing this description</CompatibilityNotes></code>)
+<br>Multiple <code>CompatibilityNotes</code> fields can be used
+| Currently unused
 |}
 
 ==Publishing a Mod==
