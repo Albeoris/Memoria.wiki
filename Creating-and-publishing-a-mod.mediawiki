@@ -155,7 +155,7 @@ Modders that have created a mod inside a [[Mod-folders|mod folder]] and have wri
 Since the Mod Manager fetches its catalog online, your mod will be available to other players as soon as the pull request is accepted.
 
 
-<div align="center">[[/Images/Guides/MemoriaModManager.png|200px]]
+<div width="50px" align="center">[[File:MemoriaModManager.png|50px|link=/Images/Guides]]
 <br>''The Mod Manager is accessible from the launcher''</div>
 <br>
 
