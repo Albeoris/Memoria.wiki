@@ -34,6 +34,8 @@ A typical description file looks like this:
  	<PreviewFileUrl>https://www.example.com/image.png</PreviewFileUrl>
  </Mod>
 
+Attention: the character '&' is not valid and needs to be replaced by '&amp;', for example in mod download links
+
 The fields <code>Name</code> and <code>InstallationPath</code> are required while the others are optional, although some of them are strongly recommended.
 Here are the possible fields that can provide informations to the tool:
 {| class="wikitable"
@@ -47,8 +49,11 @@ Here are the possible fields that can provide informations to the tool:
 | CurrentVersion
 | '''Recommended''' The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
 |-
+| ReleaseDateOriginal
+| The date at which the first version of the mod was released (preferably in YYYY-MM-DD format)
+|-
 | ReleaseDate
-| The date at which this version of the mod was released
+| The date at which this version of the mod was released (preferably in YYYY-MM-DD format)
 |-
 | Author
 | '''Recommended''' The author(s) of the mod
@@ -85,10 +90,16 @@ Here are the possible fields that can provide informations to the tool:
 | '''Not yet implemented''' The size of the mod folder once installed
 |-
 | PreviewFile
-| The relative path to a preview file (typically a texture) inside the mod folder
+| The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead
 |-
 | PreviewFileUrl
-| The direct URL to a remote preview file (typically a texture)
+| Direct URL to a remote preview file (typically a jpg/png) 
+|-
+| IncompatibleWith
+| A list of mod names that are not compatible with your mod (separated by ',')
+|-
+| IncompatibleWith
+| A list of mod names that are not compatible with your mod (separated by ',')
 |-
 | CompatibilityNotes
 | Precision about the compatibility of this mod with other mods
