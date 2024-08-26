@@ -8,10 +8,11 @@ Installed mods are each in a folder inside the Final Fantasy IX folder. They hav
 * <code>StreamingAssets</code> (folder)
 ** (files that will replace content in \StreamingAssets)
 *** The folder structure can also replace files inside p0dataX.bin archives, following their internal path (use [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]] to export files, and they'll be exported with their full internal path
-* <code>Memoria.ini</code>
-** Contains settings that will overwrite the value in \Final Fantasy IX\Memoria.ini
 * <code>ModDescription.xml</code>
 ** See *Mod description
+* <code>Memoria.ini</code>
+** An optional file that contains settings that will overwrite the value in \Final Fantasy IX\Memoria.ini
+
 
 The CONTENT of the mod folder (without the folder itself) can be packaged in a zip/rar/7z/tar and added to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] for automatic download and installation.
 
