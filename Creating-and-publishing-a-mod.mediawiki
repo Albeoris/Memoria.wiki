@@ -2,7 +2,7 @@ This page is for modders who want to create a mod and add it in the mod catalog.
 
 ==Mod folder structure==
 
-Installed mods are each in a folder inside the Final Fantasy IX folder. They have this structure (each element optional)
+Installed mods are each in a folder inside the Final Fantasy IX folder. Typically, they have the following contents : 
 * <code>FF9_Data</code> (folder)
 ** (files that will replace content in \x64\FF9_Data)
 * <code>StreamingAssets</code> (folder)
