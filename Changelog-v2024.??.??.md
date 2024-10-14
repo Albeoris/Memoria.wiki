@@ -3,6 +3,9 @@ WIP - needs reordering - Commits until 14/10
 
 
 
+
+
+
 ### Launcher
 * Full redesign (w/ @SamsamTS)
 * 4 menu tabs: Settings, Cheats, Advanced (previously a second window) and Mods
@@ -16,6 +19,7 @@ WIP - needs reordering - Commits until 14/10
 * Added button to save current config as preset, and one to remove presets
 * Font list populated on game launching (@SamsamTS)
 * New button to copy the content of Memoria.log
+* Fixed Font and emojis on Linux / SteamDeck
 * New options:
   * Worldmap: mist presets
   * Worldmap: view distance presets
@@ -46,20 +50,23 @@ WIP - needs reordering - Commits until 14/10
   * Skip battle intro only on when time is 0
   * Unchecking PSX font sets default pc font
   * Speed cheat 1x = off
+  * Fix Memoria.ini interface Row/column overridden by Launcher
+  * Memoria.ini "Fixes" section removed, moved to Battle
 
 
 
 ### Mod Manager
+* Auto-reorder mods button
+* Submods can have conditional values based on another mod being on/off
 * Integrated into launcher (Mods tab)
 * Design overhaul (w/ @SamsamTS)
 * Mod checkboxes resemble FFIX abilities.
+* Added preset for mods, with user prompt
 
 ### Patcher
 * Made more verbose and with colors
 * Checks if 100% processed, more error catching
 * Closes automatically after 5s if success
-
-
 
 
 ### Backend
@@ -69,45 +76,18 @@ WIP - needs reordering - Commits until 14/10
 
 
 
-* Fix #848 Memoria.ini interface Row/column overridden by Launcher
-* "Fixes" section removed, moved to Battle
-* Changed UI a bit
 
-* Added preset for mods, with user prompt
 * Voice acting: Added ForceMessageSpeed option
 * Voice acting: Added ForceLanguage option
 
 
-Fixed #856 - Some music starting later in the track
-Add support for Special Events that need handling in the Voice Acting system Hot and Cold and Festival of the Hunt
 
 
 
 
-- Worldmap settings section
-- WM view distance changeable (up to 4.5x)
-- Settings for mist/normal fog start/end distance, fog is radial
-- Settings for WM Camera FOV, distance, height and direction options
-- WM FOV boost on ship acceleration (default on)
-- Tilt strength on ships option, fixed tilting the wrong way
-- Fixed worldmap sky blinking
-- Fixed waterfall visible behind the fog
 
 
 
-I added a button in the main menu to change the party when ``AllCharactersAvailable`` is activated, in order to fix #783
-<img width="406" alt="FF9FormParty" src="https://github.com/user-attachments/assets/903243f3-4895-43fc-bf5d-6c7229a02366">
-
-But then, with the option ``[Battle] AccessMenus``, that button still appears and lets you change the party during battle (of course it was very buggy at first). So I try to make it work for good in this PR. That's a very old goal; it was already mentioned in #235
-It looks like I will not be able to make character swaps work buglessly in all possible situations. In particular, I'm afraid it is dangerous to swap a character out of the team in the middle of that character's action; I think that situation cannot be totally fixed easily.
-
-https://github.com/user-attachments/assets/5936da16-7ade-46a3-8f52-a6871186fe5b
-
-Also in this PR:
-- Fix #787 and #792
-- Add a couple of ``try / catch`` again to catch more exceptions and make debugging easier
-- Fix a bug in which Doom / Gradual Petrify countdown get hidden if the character's model changes (most likely because Trance ended)
-- Add a command type ``Instant`` (4) that is similar to command type ``Normal`` (corresponds to 1 ability) except that the targeting is automatic and instant, much like the Defend and Change command (and unlike the command Focus that requires an extra input compared to those). It can be used only with abilities that have a target type that doesn't give any choice to the player, like ``Self``, ``AllEnemies`` etc...
 
 **EDIT:**
 Characters can no longer be swapped in/out if they are busy (ie. currently acting or being the target of an ability) or if they have a crippling status (``NoInput`` to be precise). The current decision is to have the character swap be instant after closing the menu and returning to the battle. In the future, it might become a delayed swapping with eg. the character fading out, let their place and the new character fading in. That will depend on how this feature evolves if it ever evolves at some point.
@@ -163,7 +143,6 @@ Also, I used the occasion for:
 - Continent title fade durations can now be customized in ``Data/World/Environment.txt``
 - Fix the vertical alignment of the text opcode ``[u][/u]`` (underline)
 
-I'll write a page on the wiki for some of these things eventually.
 
 
 
@@ -184,6 +163,42 @@ I'll write a page on the wiki for some of these things eventually.
 - #870: adjust the cursor position in the Party menu.
 
 
+
+
+
+
+
+### GAMEPLAY
+
+- Worldmap settings section
+- WM view distance changeable (up to 4.5x)
+- Settings for mist/normal fog start/end distance, fog is radial
+- Settings for WM Camera FOV, distance, height and direction options
+- WM FOV boost on ship acceleration (default on)
+- Tilt strength on ships option, fixed tilting the wrong way
+
+
+- I added a button in the main menu to change the party when ``AllCharactersAvailable`` is activated (to fix #783)
+- Form party menu accessible from battle with ``[Battle] AccessMenus`` (experimental, potentially buggy feature)
+<img width="406" alt="FF9FormParty" src="https://github.com/user-attachments/assets/903243f3-4895-43fc-bf5d-6c7229a02366">
+https://github.com/user-attachments/assets/5936da16-7ade-46a3-8f52-a6871186fe5b
+
+
+### BUGFIXES
+
+
+
+* Fixed some music starting later in the track
+* Add support for Special Events that need handling in the Voice Acting system Hot and Cold and Festival of the Hunt
+
+- Fixed worldmap sky blinking
+- Fixed waterfall visible behind the fog
+
+- Fix Manual trance broken with PSX GUI
+- Fix cursor resetting position in some cases
+- Add a couple of ``try / catch`` again to catch more exceptions and make debugging easier
+- Fix a bug in which Doom / Gradual Petrify countdown get hidden if the character's model changes (most likely because Trance ended)
+
 - Field Foreground - Alexandria's candle fire animation does not overlap character https://github.com/Albeoris/Memoria/issues/883
 - Field Foreground - Daguerreo middle floor does not overlap character https://github.com/Albeoris/Memoria/issues/874
 - Field animation - just one candle was lit with fire animation, nothing on the other 2 candles https://github.com/Albeoris/Memoria/issues/862
@@ -199,7 +214,7 @@ I'll write a page on the wiki for some of these things eventually.
 - fixed Steiner scene camera
 - camera shows more of f609
 
-* Auto-reorder mods button
-* Submods can have conditional values based on another mod being on/off
-* Fixed Font and emojis on Linux / SteamDeck
-* Some MM visual adjustments
+
+
+
+
