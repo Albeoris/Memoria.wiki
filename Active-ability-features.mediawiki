@@ -114,7 +114,7 @@ The actual ability effect, including the removal of these items, has to be coded
 
 '''No MP in Oeilvert''': Disable all the abilities costing MP in Oeilvert (not only magic spells).
   >AA Global+ Oeilvert extended curse
-  [code=Condition] (GetEventGlobalByte(227) & 1) != 0 && MPCost > 0 [/code]
+  [code=Disable] (GetEventGlobalByte(227) & 1) != 0 && MPCost > 0 [/code]
 
 =Command features=
 
