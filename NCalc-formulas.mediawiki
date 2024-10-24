@@ -816,6 +816,15 @@ NCalc formulas are the basis of [[supporting ability features]] and [[active abi
 | [[NCalc-formulas#user-content-Player_character_informations|Player character informations]]
 |-
 | AA
+| Condition
+<br>MPCost
+| [[NCalc-formulas#user-content-Command_informations|Command informations]] and [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>)
+|-
+| AA
+| Disable
+| [[NCalc-formulas#user-content-Command_informations|Command informations]], [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>) and <code>CheckInMenu</code> (to avoid canceling a command already sent)
+|-
+| AA
 | Priority
 <br>GilCost
 <br>ItemRequirement
@@ -826,6 +835,13 @@ NCalc formulas are the basis of [[supporting ability features]] and [[active abi
 <br>Target
 <br>SpecialEffect
 | [[NCalc-formulas#user-content-Command_informations|Command informations]], [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>), <code>IsSingleTarget</code>, <code>IsSelfTarget</code>, <code>AreCasterAndTargetEnemies</code> and <code>AreCasterAndTargetAllies</code>
+|-
+| CMD
+| Condition
+<br>Patch
+<br>Disable
+<br>HardDisable
+| [[NCalc-formulas#user-content-Player_character_informations|Player character informations]] and [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with no prefix)
 |}
 
 ==SFX Sequence==
