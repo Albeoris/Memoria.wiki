@@ -42,7 +42,8 @@ For example, here is how one of Mogster's line:
 [YADD=9][FEED=2][ICON=189][YSUB=1]Ability Name:[XTAB=94]Equipped.
 [XTAB=224][ENDN]</pre>
 And that line is displayed like that in-game:
-''Screenshot incoming''
+
+[[/Images/Illustrations/MogsterAbilityStatus.png]]
 
 ==Field texts==
 
@@ -176,6 +177,8 @@ Even when the path of these images don't end with <code>.png</code>, you can use
 
 ===Field titles===
 
+<div align="center">[[/Images/Illustrations/ChocoboParadiseTitle.png|width=416px]]</div>
+
 Field place titles, that appear when visiting a new place for the first time, are actually parts of the field backgrounds.
 In order to avoid modding the whole background for these, you can mod specific layers by providing <code>.bgx</code> text files:
 * <code>{ModFolder}/StreamingAssets/Assets/Resources/FieldMaps/{Field Map Identifier}/{Field Map Identifier}.bgx</code>
@@ -203,6 +206,8 @@ You may also resize or reposition these continent titles by editing the followin
 
 ==Character presentations==
 
+<div align="center">[[/Images/Illustrations/ZidaneQuote.png|width=500px]]</div>
+
 The character presentations there are the adjectives used to characterise them along with their personal quote, when waiting on the title screen.
 These have the following paths:
 * <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/Title_Image_{Num}_Text0</code>
@@ -210,6 +215,8 @@ These have the following paths:
 with <code>Num</code> ranging from <code>00</code> to <code>07</code>, which makes 16 of them (8 adjectives and 8 quotes).
 
 ==Translatable sprites==
+
+<div align="center">[[/Images/Illustrations/TranslationGeneralAtlas.png|width=500px]]</div>
 
 The other images are [[Sprites-and-atlases|image atlases]] containing textual sprites.
 They are thus better provided with a file <code>.tpsheet</code> that determines which sprites are modded and how they are lined up in the image.
