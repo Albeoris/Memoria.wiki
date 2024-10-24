@@ -1,17 +1,21 @@
-=Introduction=
-
 In Final Fantasy IX, several abilities are handled specially by the game in order to have original effects.
 For example, Carbuncle changes depending on the accessory currently equipped, or Roulette's target is randomised on casting.
 Memoria's active ability features allow to control these very special ways to handle abilities, that go beyond the effect of the ability when it hits its targets.
 The effects of active abilities are stored in the file <code>StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt</code>, together with [[Supporting-ability-features|supporting ability features]] and can be modified using a simple text editor such as a Notepad.
 To some extent, they also work similarly to supporting ability features.
 
-=Documentation=
+=Active Ability features=
+
+Similarly to supporting ability features, active ability features are introduced by a line <code>>AA {AbilId} {Comment}</code> with <code>AbilId</code> being the [[numerical ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleAbilityId.cs]] of the ability to which a feature is applied.
+
+It is also possible to declare features <code>>AA Global+ {Comment}</code> that can apply to multiple abilities, in which case a code <code>Condition</code> is mandatory.
+Also, <code>Patch</code> cannot be used in global features.
 
 Each ability can optionnally have special modifiers that change their behaviour depending on the context.
-There are 10 possible different modifiers, triggered by 10 different tags:
+There are 12 possible different modifiers, triggered by 12 different tags:
   [code=Patch] {Formula} [/code]              -> Swap the ability with another one
                                              This affects the ability in battles but also in the menu
+  [code=Disable] {Formula} [/code]            -> Setup a special requirement for using the ability
   [code=Priority] {Formula} [/code]           -> Change the command's priority, to make it trigger as soon as inputted
   [code=MPCost] {Formula} [/code]             -> Change the ability's MP cost
   [code=GilCost] {Formula} [/code]            -> Add a gil cost to the cast of the ability
@@ -26,9 +30,15 @@ There are 10 possible different modifiers, triggered by 10 different tags:
   [code=SpecialEffect] {Formula} [/code]      -> Dynamically change the ability's special effect
 
 Most of the time, formulas should use the format <code>{condition} ? {formula 1} : {formula 2}</code> in order to be efficient.
+Alternatively, you can add a condition <code>[code=Condition] {Formula} [/code]</code> that will make the features apply only if that condition is satisfied.
+Note that <code>Condition</code> doesn't work with <code>Patch</code> features: for these, only the method using a formula in the form <code>{condition} ? {formula 1} : {formula 2}</code> can be done.
+
+[[NCalc-formulas#user-content-Ability_features|Check here]] what parameters can be used in these formulas.
 
 The feature <code>Patch</code> applies at any time.
 Its formula may include informations about the player character (their current HP or level for instance) but not about their state in battle (their ATB cannot be used for instance).
+
+The features <code>Disable</code> and <code>MPCost</code> apply only in battles but is also used when browsing the menus, so before any command is sent.
 
 The feature <code>Priority</code> applies as soon as a command is sent (either as a player input or as a reaction).
 Its formula may include the same variables and functions as below for the other features.
@@ -37,7 +47,7 @@ The other features apply when the command starts, on the tick before the <code>C
 before the setup of a few informations (<code>IsCovered</code> will always return false, for example).
 [[NCalc-formulas#ability-features|Check here]] which informations they can include.
 
-=Examples=
+==Examples==
 
 '''Fenrir Earth/Wind''': Alternate between Fenrir (Earth) and Fenrir (Wind) when casting it, instead of patching the ability depending on Eiko's accessory.
   >AA 66 Fenrir
@@ -47,7 +57,8 @@ before the setup of a few informations (<code>IsCovered</code> will always retur
 '''Change Meteor's missing condition''': Have Vivi's Meteor always miss in random battles but never miss against bosses and scripted battles.
 This is done by changing the [[special effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]] of Meteor to the version that fails (and that has no effect point).
   >AA 46 Meteor
-  [code=SpecialEffect] IsRandomBattle ? 143 : 134 [/code]
+  [code=Condition] IsRandomBattle [/code]
+  [code=SpecialEffect] 143 [/code]
 
 
 '''Change Spare Change gil cost''': Have the gil cost of Spare Change be a fraction of the player's total gil (Spare Change's power should then be set to a number between 0 and 100).
@@ -94,3 +105,39 @@ The actual ability effect, including the removal of these items, has to be coded
   >AA 200 Mix Jewels
   [code=Power] RegularItem_Garnet + GetRandom(0, 12) [/code]
   [code=ItemRequirement] RegularItem_Ore ; 2 ; Power ; 1 [/code]
+
+
+'''Don't waste Soul Blade''': Cannot select Soul Blade and thus waste a turn when a weapon other than a thief sword is equipped.
+  >AA 104 Soul Blade
+  [code=Disable] CasterWeaponShape != 2 [/code]
+
+
+'''No MP in Oeilvert''': Disable all the abilities costing MP in Oeilvert (not only magic spells).
+  >AA Global+ Oeilvert extended curse
+  [code=Condition] (GetEventGlobalByte(227) & 1) != 0 && MPCost > 0 [/code]
+
+=Command features=
+
+Very similarly, it is possible to define command features.
+These are introduced by a line <code>>CMD {CommandId} {Comment}</code> with <code>CommandId</code> being the [[numerical ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandId.cs]] of the command to which a feature is applied.
+
+Again, it is possible to declare non-<code>Patch</code> features <code>>CMD Global+ {Comment}</code> that can apply to multiple commands, in which case a code <code>Condition</code> is mandatory.
+
+The possible features for commands are:
+  [code=Patch] {Formula} [/code]              -> Swap the command with another one
+  [code=Disable] {Formula} [/code]            -> Setup a special requirement for accessing the command (greyed out)
+  [code=HardDisable] {Formula} [/code]        -> Setup a special requirement for accessing the command (hide completly)
+
+The formulas there can use [[NCalc-formulas#user-content-Player_character_informations|player character informations]] and [[NCalc-formulas#user-content-Battle_unit_informations|battle unit informations]].
+
+==Examples==
+
+'''Defender's own command''': Change the command "Defend" to a custom command with ID 104 when the weapon Defender is equipped.
+  >CMD 4 Defend
+  [code=Patch] WeaponId == RegularItem_Defender ? 104 : -1 [/code]
+
+
+'''Summon is spoiler''': Completly disable Garnet's summoning command before the events in Alexandria's dungeon.
+  >CMD 16 Garnet's summon
+  [code=Condition] ScenarioCounter < 5080 [/code]
+  [code=HardDisable] true [/code]
