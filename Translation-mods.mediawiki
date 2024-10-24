@@ -1,0 +1,230 @@
+'''NOTE:''' Some features documented in this page are not yet available in the current Memoria release.
+
+Translation mods allow to play the game in languages that are not officially supported.
+Usually, it works by completly modifying one of the official languages into the mod's language.
+
+Translation requires modifying 2 kinds of files:
+# The different text files: in Final Fantasy IX, these are usually in a format <code>.mes</code>, <code>.strings</code> or <code>.txt</code>, all of which support UTF-8 Unicode encoding.
+# A few images or sprites that contain texts to be translated: the easiest is to use PNG images (sometimes with the <code>.png</code> extension but other times with no extension at all). These images are possibly tied to textual files that describe how they should be interpreted, eg. for [[Sprites-and-atlases|sprites and atlases]].
+
+=Mod Format=
+
+It is possible to provide a translation mod in two slightly different formats: using the <code>[Import]</code> feature of Memoria or using a [[Mod-folders|mod folder]].
+
+Currently, most translation mods use the former format, relying on the <code>[Import]</code> feature, but the goal is to have all mods provided as mod folders: that latter format allows more compatibility with other mods and to be downloaded and installed automatically using Memoria's Mod Manager.
+
+Except for the section "Creating a translation mod folder from an existing translation", this page refers to file formats and paths for mod folders.
+
+=Base language=
+
+Usually, a translation mod replaces the "English (US)" language (or sometimes "Japanese").
+That choice has a small importance because:
+* The base language will not be available as long as the mod is activated.
+* A couple of images and sprites are shared by multiple languages, so the translation mod may affect other languages than the base language, depending on that one.
+* The cutscenes and scripts are actually slightly different depending on the language selected: for example, you don't win 10,000 gil in Japanese when doing a perfect score in the mini-game swordfight with Blank early game, unlike other languages. Small differences like that might be arguments in favor of choosing a language instead of another as the base language.
+
+''To be completed: language script differences''
+
+The base language is called <code>{Lang}</code> on this page.
+For example, it is <code>US</code> when the base language is "English (US)" or <code>JP</code> when the base language is "Japanese".
+
+=Using <code>[Export] Translation</code>=
+
+''To be completed''
+
+=The different textual files=
+
+When possible, it is advised to use the tool [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]] to generate these files, as that tool provides support for the text opcodes that can be used in these texts.
+For example, here is how one of Mogster's line:
+<pre>[STRT=224,5][ICON=27]
+[CENT=93][68C0D8][HSHD]-[FEED=2]Ability Status[FEED=2]-[C8C8C8][HSHD]
+[YADD=9][FEED=2][ICON=244][YSUB=1]Ability Name:[XTAB=94]Not Equipped.
+[YADD=9][FEED=2][ICON=189][YSUB=1]Ability Name:[XTAB=94]Equipped.
+[XTAB=224][ENDN]</pre>
+And that line is displayed like that in-game:
+''Screenshot incoming''
+
+==Field texts==
+
+These are the main batches of texts and dialogs that need to be translated.
+On top of cutscene dialogs, it also contains pretty much every text that appear on the screen in fields.
+
+These texts are splitted in different files, for the different regions.
+There are 64 of them (63 for field texts and 1 for the World Map texts), all in the following folder:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Field/</code>
+
+These <code>.mes</code> files contains multiple text entries that all start with an opcode <code>[STRT=...]</code> and end with either <code>[ENDN]</code> or <code>[TIME=...]</code>.
+
+==Battle texts==
+
+Battle text files contain the name of the enemies, of their abilities and possibly messages that can appear when fighting them.
+There are 562 of them, all in the following folder:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Battle/</code>
+
+Note that many of these are duplicates of each other, because [[List-of-battles|the battles themselves]] are almost the same (for example, <code>901.mes</code>, <code>902.mes</code> and <code>903.mes</code> are duplicates since they are the texts of the battles against Abadon, but <code>160.mes</code> contains extra dialogs because it is the mini-boss battle against Abadon).
+
+Much like field texts, these <code>.mes</code> files contains multiple text entries that all start with an opcode <code>[STRT=...]</code> and end with <code>[ENDN]</code>.
+
+==Interface texts==
+
+There are multiple files containing different texts of the UI.
+Those that are in a text format are the followings:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/Card.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/CmdTitle.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/FF9Choco.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/Follow.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/Libra.mes</code>
+* <code>{ModFolder}/StreamingAssets/Data/Text/LocalizationPatch.txt</code>
+
+<code>.mes</code> files contains a list of text entries that always end with <code>[ENDN]</code>.
+For example:
+<pre>
+Chocograph[ENDN]Select[ENDN]Cancel[ENDN]Chooses from
+acquired Chocographs.[ENDN]...
+</pre>
+
+<code>Follow.mes</code> is a bit special because after the 8th entry, each text entry starts with a single-digit number that is not part of the text itself but determines the priority of that text: since there can only be 1 battle text displayed at a time, the message with highest priority will be the one displayed in case of conflicts.
+Best is to keep that digit untouched when translating that file.
+
+<code>LocalizationPatch.txt</code> has a different format and contains many more entries: each line corresponds to one entry and is formatted as <code>ENTRY_NAME,ENTRY_VALUE</code>.
+The <code>ENTRY_NAME</code> must not be translated: it is the internal identifier for that text.
+Also, the entry value (that must be translated), can be wrapped inside quotes (") when required (for example when the text contains commas) and use <code>\n</code> in place of new lines.
+
+That file has additional rules: it must start with the non-translated entries <code>KEY</code> and <code>Symbol</code>, eg.:
+<pre>
+KEY,English(US)
+Symbol,US
+</pre>
+Also entries wrapped inside quotes can use double quotes when the text itself contains quotes, eg.:
+<pre>
+CharacterProfile0,"Race: Tailed ""Human"", Genome\nGender: Male\nAge: 16\nDominant Hand: Right"
+</pre>
+... will be displayed in-game like that:
+<pre>
+Race: Tailed "Human", Genome
+Gender: Male
+Age: 16
+Dominant Hand: Right
+</pre>
+Also, some entries are not actual texts but rather sprite names that shouldn't be translated, but optionally changed to another sprite name.
+The entries in this situation are easy to spot: they use an underscore (_) in place of spaces.
+And finally, the special entry <code>ReadingDirection</code> is the reading direction of the language, which can be either <code>Left_To_Right</code> or <code>Right_To_Left</code>.
+
+==Databases==
+
+These files are in standard <code>.mes</code> format: each entry ends with <code>[ENDN]</code>.
+
+===Card names===
+Card names can be found in the file:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/Minista.mes</code>
+
+===Location names===
+Field locations and world map area names can be found in the files:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Etc/WorldLoc.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Location/Loc_Name.mes</code>
+
+===Abilities===
+Names and descriptions of the commands (Com), active abilities (AA) and supporting abilities (SA) can be found in the followings:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Command/Com_Name.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Command/Com_Help.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Ability/AA_Name.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Ability/AA_Help.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Ability/SA_Name.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Ability/SA_Help.mes</code>
+
+===Items===
+Item names, descriptions and descriptions in battle can be found in the followings:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Item/Itm_Name.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Item/Itm_Help.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/Item/Itm_Btl.mes</code>
+
+For key items, their names, descriptions and exposé can be found in the followings:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/KeyItem/Imp_Name.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/KeyItem/Imp_Help.mes</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/Text/{Lang}/KeyItem/Imp_Skin.mes</code>
+
+==Party members names==
+
+The character default names can be defined in:
+* <code>{ModFolder}/DictionaryPatch.txt</code>
+
+In the context of translation mods, that file allows to change the [[Dictionary-Patch#user-content-CharacterDefaultName|default names]] of party members.
+The party member names are sometimes changed directly by scripts, for example when controlling Zidane before naming him, the script changes his name to "???".
+That temporary (non-)name is in field text blocks instead, but the character default names are used otherwise (in particular for characters that cannot be renamed).
+
+Example (when using the language US as the base language):
+<pre>
+CharacterDefaultName 0 US Zidane
+CharacterDefaultName 1 US Vivi
+CharacterDefaultName 2 US Dagger
+CharacterDefaultName 3 US Steiner
+CharacterDefaultName 4 US Freya
+CharacterDefaultName 5 US Quina
+CharacterDefaultName 6 US Eiko
+CharacterDefaultName 7 US Amarant
+CharacterDefaultName 8 US Cinna
+CharacterDefaultName 9 US Marcus
+CharacterDefaultName 10 US Blank
+CharacterDefaultName 11 US Beatrix
+</pre>
+
+=The different images=
+
+Even when the path of these images don't end with <code>.png</code>, you can use PNG files for these.
+
+==Place titles==
+
+===Field titles===
+
+Field place titles, that appear when visiting a new place for the first time, are actually parts of the field backgrounds.
+In order to avoid modding the whole background for these, you can mod specific layers by providing <code>.bgx</code> text files:
+* <code>{ModFolder}/StreamingAssets/Assets/Resources/FieldMaps/{Field Map Identifier}/{Field Map Identifier}.bgx</code>
+And these can define external <code>.png</code> as layers.
+
+Most likely, these files should be generated by the option <code>[Export] Translation</code> so only the PNG files have to be modded.
+
+Note that you may use that feature to also translate more complex layers containing texts, such as the map that can be looked at in different fields of the South Gate.
+
+===Continent titles===
+
+Continent titles appear on the World Map.
+They are separated images that have the following paths:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_mist_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_mist_shadow_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_outer_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_outer_shadow_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_lost_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_lost_shadow_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_forgotten_{Lang}</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/title_world_forgotten_shadow_{Lang}</code>
+
+You may also resize or reposition these continent titles by editing the following file:
+* <code>{ModFolder}/StreamingAssets/Data/World/{Field Map Identifier}/Environment.txt</code>
+
+==Character presentations==
+
+The character presentations there are the adjectives used to characterise them along with their personal quote, when waiting on the title screen.
+These have the following paths:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/Title_Image_{Num}_Text0</code>
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/{Lang}/Title_Image_{Num}_Text1</code>
+with <code>Num</code> ranging from <code>00</code> to <code>07</code>, which makes 16 of them (8 adjectives and 8 quotes).
+
+==Translatable sprites==
+
+The other images are [[Sprites-and-atlases|image atlases]] containing textual sprites.
+They are thus better provided with a file <code>.tpsheet</code> that determines which sprites are modded and how they are lined up in the image.
+
+The main atlases that contain translatable sprites have the following paths:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Atlas/Ending_Text_{LangGroup}_Atlas</code> (the game's final words)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Atlas/General Atlas</code> (multiple interface captions, especially on the title screen)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Atlas/TutorialUI Atlas</code> (Tutorial texts)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/QuadMist/Atlas/QuadMist_Text_{Lang}</code> (Tetra Master and Black Jack)
+and their related <code>.tpsheet</code>, that can be edited manually with a text editor.
+
+One could also wish to mod a couple of sprites in:
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Atlas/Chocograph Atlas</code> (the Choco abilities in the chocograph menu)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Atlas/Icon Atlas</code> (a couple of sprites such as "!New", the HP/MP/Lv captions or controller button captions...)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/GameOver.png</code> (the Game Over screen)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/Logo.png</code> (the title screen's light effect)
+* <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/Title_BG.png</code> (the title screen)
+although these are usually not translated even in the officially supported languages.

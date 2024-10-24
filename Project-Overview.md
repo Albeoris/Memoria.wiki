@@ -20,5 +20,8 @@ The engine introduces a new audio API, extending the native engine with the dyna
 - **Memoria.Patcher**: A custom self-extracting archive used for Memoria installation.
 - **Memoria.Launcher** and **Memoria.SteamFix**: Components of an alternative launcher that allows use it without disabling the Steam Overlay.
 
+## Custom Fonts
+To perform the following actions you require Windows Administrative user permissions. When trying to use custom font's Unity does not have access to user font's it uses the `C:\Windows\Fonts` path to install a font into this location you can open it and copy the font file into this window, or Right Click the Font File and `Install For All Users` do not install it for only your user it wont work.
+
 ## Game Ownership Requirement
 To use this engine, owning a licensed copy of the game is necessary as it requires several native DLLs and a set of original assets to function properly. This ensures compatibility with all APIs and serialized data, essential for correct operation with the game's scenes and other assets.

@@ -1,0 +1,160 @@
+This page is for modders who want to create a mod and add it in the mod catalog.
+
+==Mod folder structure==
+
+Installed mods are each in a folder inside the Final Fantasy IX folder. Typically, they have the following contents : 
+* <code>FF9_Data</code> (folder)
+** (files that will replace content in \x64\FF9_Data)
+* <code>StreamingAssets</code> (folder)
+** (files that will replace content in \StreamingAssets)
+*** The folder structure can also replace files inside p0dataX.bin archives, following their internal path (use [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]] to export files, and they'll be exported with their full internal path
+* <code>ModDescription.xml</code>
+** See *Mod description
+* <code>Memoria.ini</code>
+** An optional file that contains settings that will overwrite the value in \Final Fantasy IX\Memoria.ini
+
+
+The CONTENT of the mod folder (without the folder itself) can be packaged in a zip/rar/7z/tar and added to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] for automatic download and installation.
+
+==Mod description==
+
+<code>ModDescription.xml</code> (in the root of the mod folder) contains the information of a mod (name, version, incompatibilities...). This is the information displayed in "Installed Mods", This is better if the content corresponds to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]], which is what's displayed in the "Catalog" tab. If the mod is only downloadable through the catalog, and ModDescription.xml is missing from your mod, the mod manager will create one from [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] upon downloading it.
+
+A typical description file looks like this:
+
+ <Mod>
+ 	<Name>My Mod</Name>
+ 	<Version>1.0</Version>
+ 	<InstallationPath>MyModFolder</InstallationPath>
+ 	<Author>My Name</Author>
+ 	<Description>This mod enhances the game to a point never attained before.
+ Be sure to try it.</Description>
+ 	<Category>Various</Category>
+ 	<Website>https://www.example.com</Website>
+ 	<DownloadUrl>https://www.example.com/file.zip?optionA=1&amp;optionB=2</DownloadUrl>
+ 	<PreviewFileUrl>https://www.example.com/image.png</PreviewFileUrl>
+ </Mod>
+
+Attention: the character '&' is not valid and needs to be replaced by '&amp;', for example in mod download links
+
+The fields <code>Name</code> and <code>InstallationPath</code> are required while the others are optional, although some of them are strongly recommended.
+Here are the possible fields that can provide informations to the tool:
+{| class="wikitable"
+|-
+! Field
+! Description
+|-
+| Name
+| The name of the mod
+<br>'''Required'''
+|-
+| InstallationPath
+| The name of the [[Mod-folders|mod folder]]
+<br>'''Required'''
+|-
+| Author
+| The author(s) of the mod
+<br>'''Recommended'''
+|-
+| CurrentVersion
+| The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
+<br>'''Recommended'''
+|-
+| Category
+| The category of the mod
+<br>'''Recommended''', It is better to use existing categories: <code>Gameplay</code>, <code>Visual</code>, <code>Audio</code>, <code>Story</code>, <code>Translation</code> or <code>Various</code>
+|-
+| DownloadUrl
+| A download URL to the mod
+<br>'''Recommended'''<br>It has to be a permanent direct download link (most likely of a ZIP file) with no extra step. e.g. for dropbox, have 'dl=1' at the end. '&' is not valid and needs to be replaced by '&amp;'
+|-
+| ReleaseDateOriginal
+| The date at which ''the first version'' of the mod was released
+<br>Preferably in YYYY-MM-DD format
+|-
+| ReleaseDate
+| The date at which ''this version'' of the mod was released
+<br>Preferably in YYYY-MM-DD format
+|-
+| Description
+| A description of the mod that can be multi-lined
+<br>Make sure to [[escape special characters|https://docs.microsoft.com/dotnet/api/system.security.securityelement.escape]] with the equivalent valid XML codes
+<br>'''Recommended'''
+|-
+| PatchNotes
+| A description of the changes in your latest version
+|-
+| Website
+| The URL of the mod's front page, typically giving more detailed information about it
+<br>'''Recommended'''
+|-
+| DownloadFormat
+| The expected format of the file downloaded
+<br>Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
+|-
+| PreviewFile
+| The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead
+|-
+| PreviewFileUrl
+| Direct URL to a remote preview file (typically a jpg/png) 
+<br>If you upload your image to imgur, make sure it's permanent by being logged-in, right click on it, copy image link. e.g. https://i.imgur.com/yz2cgYv.jpeg
+|-
+| IncompatibleWith
+| A list of mod names that are not compatible with your mod (separated by ',')
+<br>When both mods are active, they'll both display a red icon and the launcher will show a red cross on the mod manager
+|-
+| SubMod
+| A list of optional features
+<br>From players' perspective: each option can be toggled on/off depending on their preference
+<br>From modders' perspective: a sub-mod is a mod folder contained in the main mod folder. The assets related to the optional feature of the mod must be placed in that sub-mod folder and the sub-mod must be registered with the relevant informations, typically:
+<pre>
+<Mod>
+	<Name>My Mod</Name>
+	<InstallationPath>MyMod</InstallationPath>
+	<SubMod>
+		<Name>Optional music</Name>
+		<InstallationPath>MusicSubMod</InstallationPath>
+		<Description>Use the optional musics of the mod.</Description>
+	</SubMod>
+</Mod>
+</pre>
+In this example, the main mod folder is <code>MyMod</code> and the music sub-mod folder is <code>MyMod/MusicSubMod</code>.
+Sub-mod informations can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
+|-
+| DownloadSize
+| The size of the file to download (taking the eventual compression into account)
+<br>'''Not yet implemented'''
+|-
+| FullSize
+| The size of the mod folder once installed
+<br>'''Not yet implemented'''
+|-
+| HasPriorityOverMods
+| Mods that should be lower than your mod
+<br>'''Not yet implemented'''
+|-
+| CompatibilityNotes
+| Precision about the compatibility of this mod with other mods
+<br>It is possible to specify the other mod concerned by these compatibility informations by specifying the attribute <code>OtherModLow</code> or <code>OtherModHigh</code> (eg. <code><CompatibilityNotes OtherModHigh="MoguriFiles">Notes about the Moguri Mod if it is placed with higher priority than the mod containing this description</CompatibilityNotes></code>)
+<br>Multiple <code>CompatibilityNotes</code> fields can be used
+<br>Currently unused
+|}
+
+==Publishing a Mod==
+
+Modders that have created a mod inside a [[Mod-folders|mod folder]] and have written a <code>ModDescription.xml</code> for it can publish them in Memoria's Mod Manager fairly easily:
+
+# Pack the mod folder inside a archive (various tools can do that: [[Windows's embedded zipper|https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5]], [[WinRAR|https://www.win-rar.com/download.html]], [[7zip|https://www.7-zip.org/download.html]], etc...). The root of the archive should either contain your mod folder or be that mod folder itself directly. Note currently we support compression formats Zip, Rar, Tar, Bzip, Gzip, 7-Zip.
+# Upload your mod somewhere online such that it has a static public download link (eg. with [[Dropbox|https://www.dropbox.com]], [[Mediafire|https://www.mediafire.com/]], etc...). Note that the website "Nexus Mods" doesn't provide such static links and is not supported yet as a valid download source. Moddb links are supported and should look like this <code>https://www.moddb.com/downloads/start/123456/</code>
+# Open Memoria's remote [[mod catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] and click on "Edit this file": it allows to open a pull request that modifies that catalog. Add a copy of your <code>ModDescription.xml</code>'s content inside the complete catalog and wait for one of the devs to check and validate your pull request.
+
+Since the Mod Manager fetches its catalog online, your mod will be available to other players as soon as the pull request is accepted.
+
+
+<div align="center">[[/Images/Guides/MemoriaModManager.png|200px]]
+<br>''The Mod Manager is accessible from the launcher''</div>
+<br>
+
+<div align="center">[[/Images/Guides/MemoriaModManagerCatalog.png|200px]]
+<br>''In the manager, you can (un)install, (de)activate and configure mods that rely on the Memoria Engine to function''</div>
+<br>

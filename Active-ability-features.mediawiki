@@ -35,7 +35,7 @@ Its formula may include the same variables and functions as below for the other 
 
 The other features apply when the command starts, on the tick before the <code>Command</code> supporting ability features take effect.
 before the setup of a few informations (<code>IsCovered</code> will always return false, for example).
-[[Check here|NCalc-formulas#ability-features]] which informations they can include.
+[[NCalc-formulas#ability-features|Check here]] which informations they can include.
 
 =Examples=
 
@@ -45,7 +45,7 @@ before the setup of a few informations (<code>IsCovered</code> will always retur
 
 
 '''Change Meteor's missing condition''': Have Vivi's Meteor always miss in random battles but never miss against bosses and scripted battles.
-This is done by changing the [[https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs|special effect]] of Meteor to the version that fails (and that has no effect point).
+This is done by changing the [[special effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]] of Meteor to the version that fails (and that has no effect point).
   >AA 46 Meteor
   [code=SpecialEffect] IsRandomBattle ? 143 : 134 [/code]
 
@@ -83,7 +83,7 @@ Note that returning the value -1 will not apply any change.
 
 
 '''Concentrate improves Haste''': Have Haste upgrade to a party-wide spell if Concentrate is equipped.
-Note that the SFX Rework system allows to use the [[https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs|special effect]] Haste (89) on multiple targets but it has to be switched to Carbuncle's Emerald effect (506) if that system is deactivated.
+Note that the SFX Rework system allows to use the [[special effect|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/SpecialEffect.cs]] Haste (89) on multiple targets but it has to be switched to Carbuncle's Emerald effect (506) if that system is deactivated.
   >AA 13 Haste
   [code=Target] HasSA(33) ? BattleUnitFilter(CandidateIsPlayer == CasterIsPlayer && CandidateIsTargetable && !CheckAnyStatus(CandidateCurrentStatus, BattleStatus_Death, BattleStatus_Jump)) : -1 [/code]
   [code=SpecialEffect] HasSA(33) ? (UseSFXRework ? 89 : 506) : -1 [/code]

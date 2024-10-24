@@ -1,13 +1,7 @@
-Changelogs
----
-* (2024.08.05) [[Changelog|Changelog-v2024.08.05]]
-* (2024.06.09) [[Changelog|Changelog-v2024.06.09]]
-* (2024.05.19) [[Changelog|Changelog-v2024.05.19]]
-* (2024.04.28) [[Changelog|Changelog-v2024.04.28]]
-
-General info
+Developers
 ---
 * [[Project Overview]]
+* [[Creating and publishing a mod]]
 * [[Developer instructions]]
 * [[Github best practice to contribute]]
 
@@ -19,7 +13,6 @@ These options can be configured by the player, without any prerequisite knowledg
 * [[Tetra Master]]
 * [[Battle modifications]]
 * [[Speedrunning options]]
-* [[Mod Manager]]
 * [[Model Viewer]]
 
 Modding capacities
@@ -54,3 +47,10 @@ Knowledge base
 * [[Truncated names of locations]]
 * [[Script changes]]
 * [[XLS list of 3D models|Database/ModelsAndAnimations.xls]]
+
+Changelogs
+---
+* (2024.08.05) [[Changelog|Changelog-v2024.08.05]]
+* (2024.06.09) [[Changelog|Changelog-v2024.06.09]]
+* (2024.05.19) [[Changelog|Changelog-v2024.05.19]]
+* (2024.04.28) [[Changelog|Changelog-v2024.04.28]]

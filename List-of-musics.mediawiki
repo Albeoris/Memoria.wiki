@@ -1,3 +1,5 @@
+A couple of musics have 2 different IDs.
+When it is the case, the secondary ID is written inside parenthesis.
 {| class="wikitable"
 |-
 ! Music
@@ -25,7 +27,7 @@
 | Sounds01/BGM_/music003
 |-
 | Victory Fanfare
-| 5
+| 5 (93)
 | Sounds01/BGM_/music000
 |-
 | Game Over
@@ -41,7 +43,7 @@
 | Sounds01/BGM_/music008
 |-
 | Steiner's Theme
-| 10
+| 10 (137)
 | Sounds01/BGM_/music007
 |-
 | The Meeting
@@ -65,7 +67,7 @@
 | Sounds01/BGM_/music014
 |-
 | Vamo Alla Flamenco
-| 22
+| 22 (78)
 | Sounds01/BGM_/music015
 |-
 | Aloha De Chocobo
@@ -391,6 +393,10 @@
 | Dark Messenger
 | 134
 | Sounds01/BGM_/music098
+|-
+| ??? (eg. in Prima Vista when fleeing Steiner)
+| 136
+| [Missing], surely a mute music
 |-
 | Peaceful City
 | 138

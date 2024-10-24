@@ -177,3 +177,15 @@ Bugfixes (Visual)
   - Made old moguri distinct, shows as outdated
 - Some modding fixes: [9adfb04](https://github.com/Albeoris/Memoria/commit/9adfb04db16a20a223e31315c6b93ee1cecce2d8#commitcomment-145332014) + #749 + [91d61b](https://github.com/Albeoris/Memoria/commit/91d61b358c11a585ed669964cefa4947e0acd0de#commitcomment-145459887)
 - New mod possibilities: overlap SHP, HudMessage, trance control
+
+## Patch 2024-08-24
+- Fixed a crash on disc change (only for some people) // thank you to Admiral Buttloaf, rayn-i and pandesaurus for their help reporting, reproducing and testing
+- Fixed worldmap auto-flight being too fast and hitting a wall when path crosses a border
+- Fixed Shaders being fully black on thin meshes like fins
+- Mod Manager:
+  - Added Mod updates and incompatibilities colored notifications in the launcher and the manager, with informative tooltips
+  - Removed confusing confirmation of overwrite when updating a mod
+  - Memoria can force a mod version to be seen as "outdated"
+- Completed translation of the launcher
+- Fixed visual problems with Scan
+- Fixed some modding bugs (statuses)
