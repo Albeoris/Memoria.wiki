@@ -30,7 +30,33 @@ For example, it is <code>US</code> when the base language is "English (US)" or <
 
 =Using <code>[Export] Translation</code>=
 
-''To be completed''
+You can generate a mod folder for a translation mod by using the following option in <code>Memoria.ini</code>:
+<pre>
+[Export]
+Enabled = 1
+Translation = 1
+</pre>
+
+Contrary to the other options of this section, it only exports 1 language, the language that is currently selected in-game, and doesn't use the export <code>Path</code> defined in the section, but rather create a mod folder <code>ExportedTranslation{Lang}/</code> directly inside the game's folder.
+
+This option serves 2 purposes:
+* it can convert an already existing translation mod that uses the <code>[Import]</code> feature of Memoria into a mod using a mod folder,
+* it can generate the canvas for making a translation mod.
+
+In order to convert an already existing translation mod, you just need to:
+# Enable that mod thanks to the <code>[Import]</code> feature of Memoria (most likely, the mod requires <code>Text</code> and <code>Graphics</code> to be activated in that section).
+# On the title screen in-game, select the language of the mod.
+# Exit the game, activate the export of <code>Translation</code> (keep the <code>[Import]</code> part activated as well) and restart the game.
+# Rename the mod folder <code>ExportedTranslation{Lang}/</code> that has just been generated to a relevant name.
+# Check the mod folder's content and compare it to the original translation mod's files: if there are things that are in the mod folder but not translated, you may either complete the translation or remove the files. On the other way around, if there are things in the original translation that were not exported to the mod folder, copy them to the mod folder (this most likely concerns the sprites and atlases that are not supported by <code>Translation</code>, see the section [[Translation-mods#user-content-Translatable_sprites|Translatable sprites]]).
+
+In order to generate a canvas for making a translation mod, simply enable the option to generate the base files to be translated.
+Note that the files will be generated according to the other mods you have activated at that time: if a mod creates new items, their names and descriptions will also be exported in the files that need to be translated.
+
+Concerning text files, they are generated twice in two different formats: the files in the sub-directory <code>ExportedTranslation{Lang}/HadesWorshop/</code> don't require any translation as they are duplicates of text files found elsewhere as well (mostly as <code>.mes</code>).
+The text files in that sub-directory can be used:
+* to read the entries in a more convenient way than their counterparts in <code>.mes</code> format, as each entry is clearly separated from others,
+* possibly, the tool Hades Workshop will be able to import them in the future, which will make the preview of complex texts much easier, especially concerning text opcodes.
 
 =The different textual files=
 
@@ -235,3 +261,5 @@ One could also wish to mod a couple of sprites in:
 * <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/Logo.png</code> (the title screen's light effect)
 * <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Sprites/Title_BG.png</code> (the title screen)
 although these are usually not translated even in the officially supported languages.
+Only the 4 atlases above are supported by the feature <code>[Export] Translation</code>.
+If you want to add translated sprites in <code>Chocograph Atlas</code> and so on, you'll need to write the <code>.tpsheet</code> manually for them (see [[Sprites-and-atlases|there]]).
