@@ -25,10 +25,10 @@ Launcher
 - Settings reorganized by subcategories
 - Tooltip overhaul, made to look like FFIX help boxes (with cursor)
 - New texts, tooltips, translations and illustration images
-  - Spanish fixed by Carú
-  - Brazilian-Portuguese fixed by dkPsycho
-  - Chinese (Simplified) fixed by imcloud
-  - Turkish written by sangacanga1
+  - Spanish fixed by **Carú**
+  - Brazilian-Portuguese fixed by **dkPsycho**
+  - Chinese (Simplified) fixed by **imcloud**
+  - Turkish written by **sangacanga1**
 - Added presets with three pre-made presets: Memoria default, Steam default and PSX default
 - Added ability to save current settings as preset, these custom presets can be deleted
 - Font list populated on game launching
@@ -80,7 +80,7 @@ Mod Manager
 - Auto-reorder mods button
 - Submods can have conditional values based on another mod being on/off
 - Integrated into launcher (Mods tab)
-- Design overhaul (w/ @SamsamTS)
+- Design overhaul (w/ **SamsamTS**)
 - Mod checkboxes resemble FFIX abilities
 - Add preset for mods, with user prompt
 
