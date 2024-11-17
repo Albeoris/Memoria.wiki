@@ -1,5 +1,3 @@
-WIP - needs reordering - Commits until 16/11
-
 Features
 -
 - World map settings
