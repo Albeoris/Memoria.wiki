@@ -31,7 +31,7 @@ Launcher
 - Added ability to save current settings as preset, these custom presets can be deleted
 - Font list populated on game launching
 - New button to copy the content of Memoria.log
-- New button to display Memoria changelogs
+- Memoria's changelog is now displayed the first time after install/update
 - Fixed Font and emojis on Linux / SteamDeck
 - Minimized ini files read/write access
 - New options:
