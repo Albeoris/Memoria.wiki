@@ -147,6 +147,7 @@ Example:
 WeaponModel: GEO_WEP_B1_013 NONE GEO_WEP_B1_015 GEO_WEP_B1_016 DEFAULT GEO_WEP_B1_037
 ```
 <img width="200" alt="MalirisCustomWeapons" src="https://github.com/user-attachments/assets/207f5677-4a6b-4c2d-808f-9ff729fe8262">
+
 - Better support of ``Settings.ini``
 
 
