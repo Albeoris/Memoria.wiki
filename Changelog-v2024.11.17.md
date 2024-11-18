@@ -16,6 +16,7 @@ Features
 - Form party menu accessible from battle with ``[Battle] AccessMenus``
 <img width="406" alt="FF9FormParty" src="https://github.com/user-attachments/assets/903243f3-4895-43fc-bf5d-6c7229a02366">
 
+
 Launcher
 -
 - Full redesign 
@@ -71,7 +72,6 @@ Launcher
   - Memoria.ini "Fixes" section removed, moved to Battle
 
 
-
 Mod Manager
 -
 - Mods downloaded separately can now be installed with drag-and-drop
@@ -82,11 +82,13 @@ Mod Manager
 - Mod checkboxes resemble FFIX abilities
 - Add preset for mods, with user prompt
 
+
 Patcher
 -
 - Made more verbose and with colors
 - Checks if 100% processed, more error catching
 - Closes automatically after 5s if success
+- No longer run ``Memoria.SteamFix.exe`` and thus no longer requires the administrator rights when the "Steam Overlay Fix" option is activated
 
 
 Backend
@@ -145,6 +147,7 @@ Example:
 WeaponModel: GEO_WEP_B1_013 NONE GEO_WEP_B1_015 GEO_WEP_B1_016 DEFAULT GEO_WEP_B1_037
 ```
 <img width="200" alt="MalirisCustomWeapons" src="https://github.com/user-attachments/assets/207f5677-4a6b-4c2d-808f-9ff729fe8262">
+- Better support of ``Settings.ini``
 
 
 Bugfixes
@@ -198,3 +201,7 @@ Bugfixes
 - Fix [#844](https://github.com/Albeoris/Memoria/issues/844): Freya's spear animation no longer stutters
 - Fix many clipping during battles
 - Fix [#830](https://github.com/Albeoris/Memoria/issues/830): fix a soft-lock sometimes happening after a soft-reset in a battle
+- Fix a soft-lock that could occur when cheating a party with less than 4 members before going to Oeilvert
+- Fix Esuna not curing Blind in vanilla (a bug introduced in v2024.08.05)
+- Fix some custom item icons not appearing properly in tooltips
+- Fix [#963](https://github.com/Albeoris/Memoria/issues/963): analog sticks messing with Tetra Master card placement
