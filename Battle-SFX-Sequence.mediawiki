@@ -319,6 +319,7 @@ This second cast triggers when a multi-target spell is reflected by some but not
 | No argument
 |-
 | <code>StartThread</code>
+<br/><code>ElseThread</code>
 | <code>Condition</code> (formula): see [[Battle-SFX-Sequence#conditional-threads|Conditional threads]].
 <br/><code>LoopCount</code> (number): see [[Battle-SFX-Sequence#looping-threads|Looping threads]].
 <br/><code>Target</code> (character): see [[Battle-SFX-Sequence#target-swap|Target swap]].
