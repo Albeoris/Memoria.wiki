@@ -196,9 +196,6 @@ These can be used in any NCalc formula.
 | The number of targetable player characters or enemies in the battle (*)
 <br>It rules out Freya when she's in the air or hidden characters before they show up (like Blank against Plant Brain or Magic Vice in Mimic battles)
 |-
-| CurrentPartyAverageLevel
-| The total number of enemies in the battle (*)
-|-
 | BattleGroupIndex
 | The group index for battles that have multiple groups (also called "formations" in some places) (*)
 |-
@@ -235,6 +232,9 @@ These can be used in any NCalc formula.
 | GetItemCount(n)
 | The number of [[items|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] in the player's inventory (eg. <code>GetItemCount(RegularItem_Ore)</code>)
 |-
+| HasKeyItem(n)
+| Check if the player has a key item, identified by its numerical ID (eg. <code>HasKeyItem(5)</code> checks if the player has the "Desert Star")
+|-
 | GetPartyMemberLevel(n)
 | The level of the n-th party member, with <code>n</code> between <code>0</code> and <code>3</code> inclusively
 |-
@@ -256,12 +256,18 @@ These can be used in any NCalc formula.
 | GetEventGlobalByte(n)
 | The value of a <code>gEventGlobal</code> entry (called "general variables" in Hades Workshop), which may correspond to a whole lot of different things
 |-
+| GetMemoriaVector(ID, index)
+| The value of a <code>MemoriaVector</code> entry, which is a custom pool of variables that can be used in multiple contexts and are guaranteed to be unused by the base game
+|-
+| GetMemoriaDictionary(ID, key)
+| The value of a <code>MemoriaDictionary</code> entry, which is a custom pool of variables that can be used in multiple contexts and are guaranteed to be unused by the base game
+|-
 | CheckAnyStatus(x, y)
-| Check if two status sets share a status in common
+| Check if two status sets or more share a status in common
 <br>Same as <code>(x & y) != 0</code>
 |-
 | CheckAllStatus(x, y)
-| Check if the first status set contains all the statuses of the second status set
+| Check if the first status set contains all the statuses of the subsequent status set(s)
 <br>Same as <code>(x & y) == y</code>
 |-
 | CombineStatuses(x, y)
@@ -269,7 +275,7 @@ These can be used in any NCalc formula.
 <br>Same as <code>x | y</code>
 |-
 | RemoveStatuses(x, y)
-| Remove the second status set from the first one
+| Remove the second status set (and the subsequent ones if any) from the first one
 <br>Same as <code>x & ~y</code>
 |-
 | HasKilledCharacter(killer, character)
@@ -334,17 +340,20 @@ These can be used in NCalc formulas concerning a player character, not necessari
 <br>[[PlayerPermanentStatus|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatus.cs]]
 | Self-explanatory
 |-
+| Trance
+| The trance gauge's progress, between 0 and 255
+|-
 | CharacterIndex
 | The [[character's ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]]
+|-
+| SerialNumber
+| The character's [[serial number|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterSerialNumber.cs]], which is a more precise information than the character's ID
 |-
 | PlayerCategory
 | The character's [[player category|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/CharacterCategory.cs]]
 |-
 | MPCostFactor
 | The percentage-based multiplier for the character's MP cost, which is 100 by default and eg. 50 with "Half MP"
-|-
-| SerialNumber
-| The character's [[serial number|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterSerialNumber.cs]], which is a more precise information than the character's ID
 |-
 | WeaponShape
 | The icon shape of the equipped weapon
@@ -392,6 +401,7 @@ For example, in the context of an ability usage, one should use <code>CasterHP</
 <br>Evade
 <br>MagicDefence
 <br>MagicEvade
+<br>Trance
 <br>[[PlayerCategory|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/CharacterCategory.cs]]
 <br>MPCostFactor
 <br>[[CharacterIndex|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterId.cs]]
@@ -426,8 +436,16 @@ For example, in the context of an ability usage, one should use <code>CasterHP</
 <br>InTrance
 | Self-explanatory
 |-
-| Trance
-| The trance gauge's progress, between 0 and 255
+| UnitId
+| The identifier of the battle unit:
+<br>1 for the first player character
+<br>2 for the second player character
+<br>4 for the third player character
+<br>8 for the fourth player character
+<br>16 for the first enemy
+<br>32 for the second enemy
+<br>64 for the third enemy
+<br>128 for the fourth enemy
 |-
 | Row
 | It is 0 for player characters in back row, 1 front row and 2 for the enemies
@@ -481,6 +499,7 @@ For example, in the context of an ability usage, one should use <code>CasterHP</
 ==Command informations==
 
 These can be used in NCalc formulas concerning an unit command in battles, either queued or currently performing.
+When the command is not yet sent but is only potential when browsing the command's menu (eg. for ability features dynamically changing an ability's MP cost), the informations marked (*) are not accessible.
 
 {| class="wikitable"
 |-
@@ -510,60 +529,61 @@ These can be used in NCalc formulas concerning an unit command in battles, eithe
 | [[CommandMenu|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleCommandMenu.cs]]
 | The menu that the player used to send that command
 |-
-| ItemUseId
+| ItemUseId (*)
 | The [[item|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/RegularItem.cs]] used by the commands Items, Throw or AutoPotion (no item for the other commands)
 |-
-| WeaponThrowShape
+| WeaponThrowShape (*)
 | The icon shape of the item used by a Throw command (otherwise defaults to <code>-1</code>)
 |-
-| IsATBCommand
+| IsATBCommand (*)
 | Whether the command is the caster's ATB command and not a counter or any other specially triggered command
 |-
-| IsAbilityMultiTarget
+| IsAbilityMultiTarget (*)
 | Whether the ability can be single-multi targets and is indeed casted in multi-target mode (and thus is susceptible to damage or hit rate reduction)
 |-
-| IsShortSummon
+| IsShortSummon (*)
 | Whether the ability is a summon and has been decided to be casted as its short version
 |-
-| IsSpellReflected
+| IsSpellReflected (*)
 | Whether the command is currently in a reflect state, that is all its current targets are the targets on which the spell was reflected to
 |-
-| IsCovered
+| IsCovered (*)
 | Whether the attack is deflected to a party member covering their ally
 |-
-| IsDodged
+| IsDodged (*)
 | Whether the ability has been dodged (which can be known only after the ability hitted)
 |-
-| IsShortRanged
+| IsShortRanged (*)
 | By default, it concerns all the enemy abilities and the Attack command of player characters when they use short-ranged weapons
 <br>When using the INI option <code>[Battle] CustomBattleFlagsMeaning = 1</code>, it concerns abilities that are flagged as "Contact attack"
 |-
-| IsReflectNull
+| IsReflectNull (*)
 | Whether the command ignores Reflect
 |-
-| IsMeteorMiss
-| A special flag for Vivi's Meteor that can be enabled randomly and make Meteor miss
+| IsMeteorMiss (*)
+| A special flag for Meteor that can be enabled randomly and make Meteor miss (using the special effect <code>Meteor__Fail</code>)
 |-
-| IsCounterableCommand
+| IsCounterableCommand (*)
 | Whether the command is counterable by the game's default standards, ie. when the command ID is out of the "boundary check" commands: it corresponds to the commands that are declared in <code>Commands.csv</code>
 |-
-| CommandIsCounter
+| CommandIsCounter (*)
 | Whether the command is a counter (according to its command ID)
 |-
-| CommandTargetId
+| CommandTargetId (*)
 | The command's targets as a bit-flags
 |-
-| CommandTargetCount
+| CommandTargetCount (*)
 | The command's number of targets
 |-
-| CalcMainCounter
+| CalcMainCounter (*)
 | The number of time the ability applied its effect already, for custom multi-hit abilities
 |}
+(*) These are not accessible in restricted context.
 
 ==Ability effect informations==
 
 These can be used in NCalc formulas concerning an ability at the moment its effect is applied to each of its targets.
-Formulas that can use these informations can also automatically access to [[NCalc-formulas#user-content-Command_informations|command informations]].
+Formulas that can use these informations can automatically access to [[NCalc-formulas#user-content-Command_informations|command informations]] as well.
 
 {| class="wikitable"
 |-
@@ -685,7 +705,7 @@ On top of all these, the functions <code>GetItemProperty</code> and <code>GetUni
 Unit property names are the same as in the section [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]].
 For example, <code>CasterPropertyByName('MaxHP')</code> is an alias for <code>CasterMaxHP</code>.
 
-However, you can also access to specific informations concerning statuses the unit that the has thanks to the property <code>'StatusProperty STATUS FIELD'</code> where <code>STATUS</code> must be a unique [[status ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatusId.cs]] and <code>FIELD</code> must be the C# code name of a public field in the status's code.
+However, you can also access to specific informations concerning the unit's status ailments thanks to the property <code>'StatusProperty STATUS FIELD'</code> where <code>STATUS</code> must be a unique [[status ID|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/BattleStatusId.cs]] and <code>FIELD</code> must be the C# code name of a public field in the status's code.
 
 For example, <code>CasterPropertyByName('StatusProperty Doom Counter')</code> retrieves the current number above the caster if the caster is under Doom.
 
@@ -719,7 +739,7 @@ By default, the concerned public fields of status scripts are these:
 | The different parameters for the upcoming Eidolon echo for Garnet's trance
 |}
 
-You can also use those that you have in [[custom C# scripts|https://github.com/Albeoris/Memoria/wiki/Status-C#-scripts]], for example if you want to create a status that has different levels.
+You can also use those that you have in [[custom C# scripts|https://github.com/Albeoris/Memoria/wiki/Status-C#-scripts]], for example if you want to create a status that use multiple levels.
 
 =Specific usage=
 
@@ -818,11 +838,11 @@ NCalc formulas are the basis of [[supporting ability features]] and [[active abi
 | AA
 | Condition
 <br>MPCost
-| [[NCalc-formulas#user-content-Command_informations|Command informations]] and [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>)
+| [[NCalc-formulas#user-content-Command_informations|Command informations]] (restricted (*)) and [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>)
 |-
 | AA
 | Disable
-| [[NCalc-formulas#user-content-Command_informations|Command informations]], [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>) and <code>CheckInMenu</code> (to avoid canceling a command already sent)
+| [[NCalc-formulas#user-content-Command_informations|Command informations]] (restricted (*)), [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code>) and <code>CheckInMenu</code> (to avoid canceling a command already sent)
 |-
 | AA
 | Priority
@@ -858,6 +878,9 @@ NCalc formulas can be used in different arguments of custom [[Battle-SFX-Sequenc
 |-
 | <code>MatchingCondition({formula})</code> of a character argument
 | [[NCalc-formulas#user-content-Battle_unit_informations|Battle unit informations]] (with prefix <code>Caster</code> or with no prefix), <code>IsTargeted</code> and <code>IsTheCaster</code>
+|-
+| <code>Formula({formula})</code> of a <code>SetVariable</code> operation
+| Only shared informations and <code>Current</code> (for the variable's value before changing it)
 |}
 
 ==Battle voice==
@@ -892,9 +915,12 @@ NCalc formulas can be used for [[Voice-acting-system#user-content-Ambiant_dialog
 | Entry <code>BattleParameterFormula</code> of <code>CharacterParameters.csv</code>
 | [[NCalc-formulas#user-content-Player_character_informations|Player character informations]]
 |-
+| Formula for a <code>CharacterSecondWeapon</code> in <code>DictionaryPatch.txt</code>
+| [[NCalc-formulas#user-content-Player_character_informations|Player character informations]]
+|-
 | Activation condition of a World Map effect in <code>Environment.txt</code>
 | [[NCalc-formulas#user-content-World_Map_informations|World Map informations]]
 |-
 | In parametric movements of custom SFX models <code>.sfxmodel</code>
-| Coordinates <code>CasterPositionX</code>, <code>CasterRootX</code>, <code>CasterMainX</code>, <code>CasterWeaponX</code>, <code>CasterAngleX</code> (+ the same for the coordinates <code>Y</code> and <code>Z</code>), <code>CasterRadius</code>, <code>CasterIsPlayer</code> (+ the same for <code>Target</code>), <code>TargetAveragePositionX</code>, <code>TargetAveragePositionY</code>, <code>TargetAveragePositionZ</code> and <code>Parameter0</code>, <code>Parameter1</code>... (depending on the configured emission parameters)
+| Coordinates <code>CasterPositionX</code>, <code>CasterRootX</code>, <code>CasterMainX</code>, <code>CasterWeaponX</code>, <code>CasterAngleX</code> (+ the same for the coordinates <code>Y</code> and <code>Z</code>), <code>CasterRadius</code>, <code>CasterHeight</code>, <code>CasterIsPlayer</code> (+ the same for <code>Target</code>), <code>TargetAveragePositionX</code>, <code>TargetAveragePositionY</code>, <code>TargetAveragePositionZ</code> and <code>Parameter0</code>, <code>Parameter1</code>... (depending on the configured emission parameters)
 |}
