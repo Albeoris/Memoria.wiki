@@ -32,6 +32,7 @@ The following pages document different tools and systems that can be used to cre
 * [[Modding status effects]]
 * [[Add a new music]]
 * [[Voice acting system]]
+* [[Translation mods]]
 
 Knowledge base
 ---
