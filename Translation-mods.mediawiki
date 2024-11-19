@@ -1,5 +1,3 @@
-'''NOTE:''' Some features documented in this page are not yet available in the current Memoria release.
-
 Translation mods allow to play the game in languages that are not officially supported.
 Usually, it works by completly modifying one of the official languages into the mod's language.
 
