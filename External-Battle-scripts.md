@@ -98,6 +98,34 @@ _To be complete_
 
 # Script examples
 
+## Status temporary immunity
+
+This spell effect temporarily adds one or multiple status immunities to their targets.
+The immunity's duration is setup in the "Accuracy" parameter of the spell, with 1 point roughly corresponding to 1 second of ATB time.
+
+```c#
+public void Perform()
+{
+	BattleStatus resistAdd = _v.Command.AbilityStatus & ~_v.Target.ResistStatus;
+	if (resistAdd == 0)
+	{
+		// The target already resists to that status
+		_v.Context.Flags |= BattleCalcFlags.Miss;
+		return;
+	}
+	
+	// Add status resistance
+	_v.Target.ResistStatus |= resistAdd;
+	
+	// Setup a timed effect that will remove the status resistance in a while
+	Int32 counter = 15 * _v.Command.HitRate;
+	_v.Target.AddDelayedModifier(
+		target => (counter -= BattleState.ATBTickCount) > 0,
+		target => target.ResistStatus &= ~resistAdd
+	);
+}
+```
+
 ## Quick
 
 This spell effect makes its target act twice for their next action: the next command used is duplicated (including its target) and added as a counter.
