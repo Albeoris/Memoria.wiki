@@ -30,18 +30,30 @@ Everything on the same line after the ID is ignored.
 
 There are 6 different feature types:
 
-<code>Permanent</code> -> Applies as soon as the ability is enabled (refreshes when equipment changes), typically for stat modifications of a player character.
+{| class="wikitable"
+|-
+! <code>Permanent</code>
+| Applies as soon as the ability is enabled (refreshes when equipment changes), typically for stat modifications of a player character.
+|}
   Arguments:
     [code=Condition] {Formula} [/code] -> Define a condition for the feature to apply
     [code={Prop.}] {Formula} [/code]   -> Modify the property according to the formula
 
-<code>BattleStart</code> -> Applies when a battle is triggered, at the moment of picking the start type, typically for changing the chances to have a back attack or preemptive start type.
+{| class="wikitable"
+|-
+! <code>BattleStart</code>
+| Applies when a battle is triggered, at the moment of picking the start type, typically for changing the chances to have a back attack or preemptive start type.
+|}
   Arguments:
     [code=Condition] {Formula} [/code] -> Define a condition for the feature to apply
     [code={Prop.}] {Formula} [/code]   -> Modify the property according to the formula
     PreemptivePriority {DELTA}         -> Use "PreemptivePriority +1" for letting preemptive have priority over back attacks (in case both random checks pass)
 
-<code>StatusInit</code> -> Applies a status modification at the start of each battle.
+{| class="wikitable"
+|-
+! <code>StatusInit</code>
+| Applies a status modification at the start of each battle.
+|}
   Arguments:
     [code=Condition] {Formula} [/code] -> Define a condition for the feature to apply
     AutoStatus {Status Name}           -> Let the character have a permanent status
@@ -49,7 +61,11 @@ There are 6 different feature types:
     ResistStatus {Status Name}         -> Let the character be immune to a status
     InitialATB {ATB Pourcent}          -> Fill the character's ATB at start (100 for a full gauge)
 
-<code>Ability</code> -> Apply an effect at some point during an ability's effect calculation, typically for increasing the power of some attacks or triggering a reaction.
+{| class="wikitable"
+|-
+! <code>Ability</code>
+| Apply an effect at some point during an ability's effect calculation, typically for increasing the power of some attacks or triggering a reaction.
+|}
   Arguments:
     EvenImmobilized                    -> (Try to) apply the feature even if the SA user has a status amongst Death, Petrify, Venom, Stop, Freeze, Jump
     AsTarget                           -> Apply the feature if the SA user is one of the target(s) instead of being the caster (default)
@@ -64,13 +80,21 @@ There are 6 different feature types:
     [code={Prop.}] {Formula} [/code]   -> Modify the property according to the formula
     DisableSA {ID 1} {ID 2}...         -> Disable the "Ability" features of the specified SA for the rest of the ability's effect calculation (even for a different moment but not for a different target)
 
-<code>Command</code> -> Apply an effect when a battle command is executed by anyone on anywho, typically for letting a character cover an ally or modifying a flag before visual effect.
+{| class="wikitable"
+|-
+! <code>Command</code>
+| Apply an effect when a battle command is executed by anyone on anywho, typically for letting a character cover an ally or modifying a flag before visual effect.
+|}
   Arguments:
     EvenImmobilized                    -> (Try to) apply the feature even if the SA user has a status amongst Death, Petrify, Venom, Stop, Freeze, Jump
     [code=Condition] {Formula} [/code] -> Define a condition for the feature to apply
     [code={Prop.}] {Formula} [/code]   -> Modify the property according to the formula
 
-<code>BattleResult</code> -> Apply an effect at the end of a battle, typically for improving the rewards of a battle.
+{| class="wikitable"
+|-
+! <code>BattleResult</code>
+| Apply an effect at the end of a battle, typically for improving the rewards of a battle.
+|}
   Arguments:
     When{Moment}                       -> Pick the moment to apply the feature amongst these:
                                       WhenBattleEnd (applies even if there is no reward screen)
@@ -83,24 +107,29 @@ There are 6 different feature types:
 
 The properties that can be modified are the following ones:
 
-<code>Permanent</code>:
-  MaxHP, MaxMP, Speed, Strength, Magic, Spirit, Defence, Evade,
-  MagicDefence, MagicEvade, PlayerCategory, MPCostFactor
+<div align="center">Possible codes for <code>Permanent</code> features</div>
+  MaxHP, MaxMP, Speed, Strength, Magic, Spirit, Defence, Evade, MagicDefence, MagicEvade,
+  PlayerCategory, MPCostFactor, MaxHPLimit, MaxMPLimit, MaxDamageLimit, MaxMPDamageLimit,
+  PlayerPermanentStatus
 
-<code>BattleStart</code>:
+----
+<div align="center">Possible codes for <code>BattleStart</code> features</div>
   BackAttack (chances of having a back attack, with 0 for 0% and 255 for 100%)
   Preemptive (chances of having a back attack, with 0 for 0% and 255 for 100%)
 
-<code>Ability</code>:
-  CasterHP, CasterMP, CasterATB, CasterTrance, CasterCurrentStatus, CasterPermanentStatus,
-  CasterResistStatus, CasterHalfElement, CasterGuardElement, CasterAbsorbElement, CasterWeakElement,
-  CasterBonusElement, CasterSpeed, CasterStrength, CasterMagic, CasterSpirit, CasterDefence,
-  CasterEvade, CasterMagicDefence, CasterMagicEvade, CasterCriticalRateBonus, CasterCriticalRateWeakening,
+----
+<div align="center">Possible codes for <code>Ability</code> features</div>
+  CasterHP, CasterMP, CasterMaxHP, CasterMaxMP, CasterATB, CasterTrance, CasterCurrentStatus,
+  CasterPermanentStatus, CasterResistStatus, CasterHalfElement, CasterGuardElement, CasterAbsorbElement,
+  CasterWeakElement, CasterBonusElement, CasterSpeed, CasterStrength, CasterMagic, CasterSpirit, CasterDefence,
+  CasterEvade, CasterMagicDefence, CasterMagicEvade, CasterRow, CasterSummonCount, CasterCriticalRateBonus,
+  CasterCriticalRateResistance, CasterMaxDamageLimit, CasterMaxMPDamageLimit, CasterBonusExp,
+  CasterBonusGil, CasterBonusCard,
   (+ same as above for the target, eg. TargetHP),
   EffectCasterFlags, CasterHPDamage, CasterMPDamage, EffectTargetFlags, HPDamage, MPDamage,
-  FigureInfo, Power, AbilityStatus, AbilityElement, AbilityElementForBonus, IsShortRanged,
-  AbilityCategory, AbilityFlags, Attack, AttackPower, DefencePower, StatusRate, HitRate,
-  Evade, EffectFlags, DamageModifierCount, TranceIncrease, ItemSteal, Gil, IsDrain,
+  FigureInfo, Power, AbilityStatus, AbilityElement, AbilityElementForBonus, IsShortRanged, IsDrain,
+  AbilityCategory, AbilityFlags, Attack, AttackPower, DefencePower, StatusRate, HitRate, Evade,
+  EffectFlags, DamageModifierCount, TranceIncrease, ItemSteal, Gil, BattleBonusAP,
   Counter (formula defines the Ability ID of the counter),
   ReturnMagic (formula should return 0),
   AutoItem (formula defines the Item ID of the counter)
@@ -109,16 +138,27 @@ The properties that can be modified are the following ones:
 Example: the following triggers a counter-Odin by Garnet on all the enemies of the attacked unit, even when Garnet is not the one who is attacked.
 <pre>[code=Counter] BattleAbilityId_Odin ; BattleCommandId_Counter ; BattleUnitFilter(CandidateIsPlayer != TargetIsPlayer) ; BattleUnitFilter(CandidateIsPlayer == TargetIsPlayer && CandidateCharacterIndex == CharacterId_Garnet) [/code]</pre>
 
-<code>Command</code>:
+----
+<div align="center">Possible codes for <code>Command</code> features</div>
   Power, AbilityStatus, AbilityElement, AbilityElementForBonus, IsShortRanged, AbilityCategory,
   AbilityFlags, IsReflectNull, IsMeteorMiss, IsShortSummon, TryCover, ScriptId, HitRate,
+  CommandTargetId, HP, MP, MaxHP, MaxMP, ATB, Trance, CurrentStatus, PermanentStatus, ResistStatus,
+  HalfElement, GuardElement, AbsorbElement, WeakElement, BonusElement, Speed, Strength, Magic, Spirit,
+  Defence, Evade, MagicDefence, MagicEvade, Row, CriticalRateBonus, CriticalRateResistance,
+  MaxDamageLimit, MaxMPDamageLimit, BonusExp, BonusGil, BonusCard, BattleBonusAP,
   Counter (formula defines the Ability ID of the counter)
 
-<code>BattleResult</code>:
-  Status, BonusAP, BonusCard, BonusExp, BonusGil, BonusItemAdd, EachBonusItem, EachBonusItemCount,
+----
+<div align="center">Possible codes for <code>BattleResult</code> features</div>
+  HP, MP, Trance, Status, BonusAP, BonusCard, BonusExp, BonusGil,
+  BonusItemAdd, EachBonusItem, EachBonusItemCount,
   BonusItem1, BonusItemCount1, BonusItem2, BonusItemCount2, BonusItem3, BonusItemCount3,
   BonusItem4, BonusItemCount4, BonusItem5, BonusItemCount5, BonusItem6, BonusItemCount6,
   FleeGil (Gil reward of all the enemies, even not killed, divided by 10)
+
+'''Note''': <code>BonusItemAdd</code> can use multiple formulas to give multiple items and specify the amount of each item type.
+Example: the following adds 3 ores, 2 potions and 1 ether to the item rewards.
+<pre>[code=BonusItemAdd] RegularItem_Ore ; 3 ; RegularItem_Potion ; 2 ; RegularItem_Ether [/code]</pre>
 
 ==Accessible properties==
 
@@ -146,8 +186,11 @@ In order to represent both, the [[bitwise operation|https://en.wikipedia.org/wik
 
 Another important operation is the <code>&</code> operation: that one gives the common elementary pieces of each of its operands.
 Thus, one can perform checks such as those:
-<pre>[code=Condition](TargetGuardElement & EffectElement_Thunder | EffectElement_Holy) != 0[/code]      -> Checks that the target guards against either Holy or Thunder
-[code=Condition](TargetGuardElement & EffectElement_Thunder | EffectElement_Holy) == EffectElement_Thunder | EffectElement_Holy[/code]     -> Checks that the target guards against both Holy and Thunder</pre>
+<pre>Checks that the target guards against either Holy or Thunder
+[code=Condition](TargetGuardElement & (EffectElement_Thunder | EffectElement_Holy)) != 0[/code]
+-
+Checks that the target guards against both Holy and Thunder
+[code=Condition](TargetGuardElement & (EffectElement_Thunder | EffectElement_Holy)) == EffectElement_Thunder | EffectElement_Holy[/code]</pre>
 
 =Examples=
 
