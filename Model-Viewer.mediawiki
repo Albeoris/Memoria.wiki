@@ -55,6 +55,7 @@ Unfortunatly, it requires the animations to have been already exported beforehan
 Using [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]]'s tool "Unity Assets Viewer":
 # <code>Open → FF9_Laucher</code> to setup the tool,
 # <code>Archive → Streaming Assets → p0data5</code> to open the archive which contains most of model animations,
+# You need also to disable the .Json conversion : <code>Options → Automatically Convert Animations → Don't Convert</code>
 # Select them (you can select a range by holding shift) and right-click to export them,
 # Move the animations that were exported from the folder <code>HadesWorkshopAssets/p0data5/assets/...</code> into the folder <code>StreamingAssets/assets/...</code>.
 
