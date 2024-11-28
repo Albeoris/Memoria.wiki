@@ -38,6 +38,24 @@ The keyboard shortcuts are:
 * <code>Shift + Scroll</code>: Change bone that the weapon is attached to
 * <code>Ctrl + Scroll</code>: Browse weapon models
 
+It's also possible to move the model selected (the main one or a weapon attached) by using these binds :
+
+<b>Position :</b>
+*<code>4</code> : Left
+*<code>6</code> : Right
+*<code>8</code> : Up
+*<code>2</code> : Down
+*<code>1</code> or <code>3</code> : Forward
+*<code>7</code> or <code>9</code> : Backward
+
+<b>Rotation :</b>
+*<code>Ctrl + 4</code> : Rotate on the Y Axis (+)
+*<code>Ctrl + 6</code> : Rotate on the Y Axis (-)
+*<code>Ctrl + 2</code> : Rotate on the X Axis (-)
+*<code>Ctrl + 8</code> : Rotate on the X Axis (+)
+*<code>Ctrl + 1</code> or <code>Ctrl + 3</code> : Rotate on the Z Axis (-)
+*<code>Ctrl + 7</code> or <code>Ctrl + 9</code> : Rotate on the Z Axis (+)
+
 
 The Model Viewer is the only way to see some of the dummied animations.
 You'll see that most enemy models have animations probably made for testing purpose.
