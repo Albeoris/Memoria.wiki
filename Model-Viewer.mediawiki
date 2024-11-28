@@ -40,6 +40,7 @@ The keyboard shortcuts are:
 
 It's also possible to move the model selected (the main one or a weapon attached) by using these binds :
 
+
 <b>Position :</b>
 *<code>4</code> : Left
 *<code>6</code> : Right
