@@ -15,6 +15,8 @@ Launcher
   - Options can be set to be active by default
   - Options can be automatically activated/deactivated based on other mod(s) active state. Those options will be hidden to the user.
   - Headers can be added in between options
+- Updated brazilian portuguese translation by @Felipefpl
+- Fixed Excalibur II time limit tooltips, thanks to @SimonAfek
 
 Backend
 -
