@@ -27,4 +27,4 @@ Bugfixes
 - Made sure to use the selected language when using [Export] Translation
 - Export the place titles correctly in the other languages
 - AI script variables GetAttackCommandId and GetAttackId now work correctly in functions other than counters (eg. in _Loop functions)
-- Fixed '==' being turned into '= =' in the `Memoria.ini` formulas (i.e. `SpeedStatFormula = CharacterIndex == CharacterId_Zidane ? 30 : 20` turning into `SpeedStatFormula = CharacterIndex = = CharacterId_Zidane ? 30 : 20`)
+- Fixed `==` being turned into `= =` in `Memoria.ini` formulas (i.e. `SpeedStatFormula = CharacterIndex == CharacterId_Zidane ? 30 : 20` turning into `SpeedStatFormula = CharacterIndex = = CharacterId_Zidane ? 30 : 20`)
