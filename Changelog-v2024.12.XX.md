@@ -20,14 +20,22 @@ Launcher
 
 Backend
 -
-- Made the voice acting system work more consistently across all languages
+- It is now possible to specify a condition in `Items.csv` for using the item
+- Items not marked as "Usable" cannot be used in battles anymore. This allows to have items that can be used out of battles only ("Consumable")
+- Min and Max in `NCalc` formulas can now be used with more than 2 arguments
+- Add the possibility to use icons in btl2d messages
 
 Bugfixes
 -
 - Fixed a hard-lock that could occur when using the PSX-Like command menu
-- Fixed some mod options deactivating while using the launcher
+- Fixed some mod options deactivating while using the launcher [#971](https://github.com/Albeoris/Memoria/issues/971)
 - The game window will no longer be resized when `Fullscreen` is selected
 - Made sure to use the selected language when using [Export] Translation
-- Export the place titles correctly in the other languages
-- AI script variables GetAttackCommandId and GetAttackId now work correctly in functions other than counters (eg. in _Loop functions)
-- Fixed `==` being turned into `= =` in `Memoria.ini` formulas (i.e. `SpeedStatFormula = CharacterIndex == CharacterId_Zidane ? 30 : 20` turning into `SpeedStatFormula = CharacterIndex = = CharacterId_Zidane ? 30 : 20`)
+- Export the place titles correctly in all languages
+- Made the voice acting system work more consistently across all languages [#977](https://github.com/Albeoris/Memoria/issues/977)
+- Fixed wrong summon casting titles when using some specific mods
+- AI script variables GetAttackCommandId and GetAttackId will now work correctly in functions other than counters (eg. in _Loop functions)
+- Fixed `==` being turned into `= =` in `Memoria.ini` formulas
+- Fix the continent names not being displayed properly in Japanese [#972](https://github.com/Albeoris/Memoria/issues/972)
+- Fix Lani's weapon being invisible in the Playable Character Pack mod, and similar situations
+- Very small fix on cmd_help.mes exported by [Export] Translation
