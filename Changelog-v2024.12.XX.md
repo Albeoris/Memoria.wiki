@@ -1,8 +1,8 @@
 Features
 -
+- Added ability to rebind the keys WASD, Pause and Help (via Memoria.ini)
 - Restored AntiAliasing option, only accessible via `Memoria.ini` (use at your own risk)
 - Reduced sensitivity of UI navigation with the analog stick
-- Added ability to rebind the keys WASD, Pause and Help (via Memoria.ini)
 
 
 Launcher
