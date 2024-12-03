@@ -1,0 +1,20 @@
+Features
+-
+- `Auto` resolution has been added
+- The game window will no longer be resized when `Fullscreen` is selected
+- Restored AntiAliasing option, only accessible via `Memoria.ini` (use at your own risk)
+- Reduced sensitivity of UI navigation with the analog stick
+- Added ability to rebind the keys WASD, Pause and Help (via Memoria.ini)
+- Made the voice acting system work more consistently across all languages
+- Improved Mod options functionality and display in the launcher
+  - Options can now have a preview displayed in the tooltip (maximum display dimensions: 550x300px)
+  - Options can be grouped. Only one option from the group can be active at the same time.
+  - Options can be set to be active by default
+  - Options can be automatically activated/deactivated based on other mod(s) active state. Those options will be hidden to the user.
+  - Headers can be added in between options
+
+
+Bugfixes
+-
+- Fixed a hard-lock that could occur when using the PSX-Like command menu
+- Fixed some mod options deactivating using the launcher
