@@ -22,7 +22,7 @@ Backend
 Bugfixes
 -
 - Fixed a hard-lock that could occur when using the PSX-Like command menu
-- Fixed some mod options deactivating using the launcher
+- Fixed some mod options deactivating while using the launcher
 - The game window will no longer be resized when `Fullscreen` is selected
 - Made sure to use the selected language when using [Export] Translation
 - Export the place titles correctly in the other languages
