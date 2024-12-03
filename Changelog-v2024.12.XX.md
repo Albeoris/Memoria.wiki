@@ -28,14 +28,14 @@ Backend
 Bugfixes
 -
 - Fixed a hard-lock that could occur when using the PSX-Like command menu
-- Fixed some mod options deactivating while using the launcher [#971](https://github.com/Albeoris/Memoria/issues/971)
+- Fixed mod options deactivating while using the launcher [#971](https://github.com/Albeoris/Memoria/issues/971)
 - The game window will no longer be resized when `Fullscreen` is selected
 - Made sure to use the selected language when using [Export] Translation
-- Export the place titles correctly in all languages
+- Correctly Export the place titles in all languages
+- Fix the continent names not being displayed properly in Japanese [#972](https://github.com/Albeoris/Memoria/issues/972)
 - Made the voice acting system work more consistently across all languages [#977](https://github.com/Albeoris/Memoria/issues/977)
 - Fixed wrong summon casting titles when using some specific mods
 - AI script variables GetAttackCommandId and GetAttackId will now work correctly in functions other than counters (eg. in _Loop functions)
 - Fixed `==` being turned into `= =` in `Memoria.ini` formulas
-- Fix the continent names not being displayed properly in Japanese [#972](https://github.com/Albeoris/Memoria/issues/972)
 - Fix Lani's weapon being invisible in the Playable Character Pack mod, and similar situations
 - Very small fix on cmd_help.mes exported by [Export] Translation
