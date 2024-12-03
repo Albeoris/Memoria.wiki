@@ -8,6 +8,7 @@ Features
 Launcher
 -
 - `Auto` resolution has been added
+- `Borderless Fullscreen` mode will now always use the current resolution of the selected display
 - Improved Mod options functionality and display in the launcher
   - Options can now have a preview displayed in the tooltip (maximum display dimensions: 550x300px)
   - Options can be grouped. Only one option from the group can be active at the same time.
