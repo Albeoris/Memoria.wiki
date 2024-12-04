@@ -7,7 +7,7 @@ In order to create a voice acting mod, one must do the followings:
 
 # Export the dialogs. This can be done with [[Hades Workshop|https://forums.qhimm.com/index.php?topic=14315.0]] (batch export texts) or by launching the game with the Memoria.ini option <code>[Export] Enabled=1 Text=1</code>.
 # For each line of dialog, export the voice acting as an OGG file.
-# Tidy OGG files in subfolders according to the following scheme: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/[ZONEID]/VA_[MESSAGEID].ogg</code>,
+# Tidy OGG files in subfolders according to the following scheme: <code>VoiceMod/StreamingAssets/Assets/Resources/Sounds/Voices/[LANG]/[ZONEID]/va_[MESSAGEID].ogg</code>,
 #:where <code>[LANG]</code> is the language code among US, UK, JP, GR, FR, IT, ES,
 #:where <code>[ZONEID]</code> is the number related to the dialog zone (in HW exported dialogs, it can be read in lines <code>#HW fileid</code>; in Memoria exported dialogs, it can be read as the first number after <code>$</code> in each dialog),
 #:and where <code>[MESSAGEID]</code> is the number identifying the message (in HW, it's the number indicated on the line <code>#HW newtext</code> above the message; in Memoria, it's the last number before the <code>=</code> sign).
@@ -20,6 +20,26 @@ In order to create a voice acting mod, one must do the followings:
 # Move this <code>VoiceMod</code> folder in the main directory of Final Fantasy IX and register it in <code>Memoria.ini</code> (<code>[Mod] FolderNames = "VoiceMod", ...</code>).
 
 When voice files are played in-game, Memoria generates <code>.akb.bytes</code> files next to them (in the subfolder of the mod folder), containing the Final Fantasy IX formatted AKB header. When sharing the mod, share the mod folder with only the <code>.akb.bytes</code> files for optimizing the hard drive space use and loading time (although I didn't see any noticeable frame drop because of isolated sound loads and conversions).
+
+==Alternate paths==
+Most dialogs will also have additional paths available which can be helpful to identify the actor in some cases
+# Some dialogs have an object id which will be appended at the end of the filename: <code>va_[MESSAGEID]_[OBECTID]</code>
+# Some dialogs have the name of the actor displayed at the top of the box: <code>va_[MESSAGEID]_[NAME]</code>
+Note that this will use the name defined by the user. If you plan to use this for any of the player characters it is highly advised to disable character renaming by adding the following in the <code>Memoria.ini</code> of your mod:
+<pre>
+[Hacks]
+Enabled = 1
+DisableNameChoice = 1
+</pre>
+
+==Festival of the hunt==
+During the festival of the hunt in Lindblum you will be able to voice each participant taking or holding the lead.
+# <code>va_[MESSAGEID]_taken_[N]</code> when a participant has taken the lead. N increments each time that same participant takes the lead. It goes back to 0 if the file with the number N is not found. If a different participant takes the lead the current playing file will be interrupted and the new participant file will start playing.
+# <code>va_[MESSAGEID]_held_[N]</code> when a participant is hold the lead. N increments each time that same participant holds the lead. It goes back to 0 if the file with the number N is not found. Note that this will happen every time that the player switches screen. While a message (taken or held) is currently playing, another from the same participant will not go off and N will not increment. 
+
+==Chocobo Hot & Cold==
+When playing Chocobo Hot & Cold minigame the message for getting points will have a number appended to the end starting at 0 and incrementing with each treasure found: <code>va_[MESSAGEID]_[N]</code>
+<br>The number is reset each time a new game of H&C is started.
 
 =In-World dialogs=
 They work exactly the same as above using the special <code>ZONEID = 68</code>.
