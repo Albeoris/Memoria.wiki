@@ -93,7 +93,7 @@ Here are the possible fields that can provide informations to the tool:
 <br>Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
 |-
 | PreviewFile
-| The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead
+| The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead. For Sub-mods this will displayed in the tooltip when hovering the option.
 |-
 | PreviewFileUrl
 | Direct URL to a remote preview file (typically a jpg/png) 
@@ -120,6 +120,56 @@ Here are the possible fields that can provide informations to the tool:
 </pre>
 In this example, the main mod folder is <code>MyMod</code> and the music sub-mod folder is <code>MyMod/MusicSubMod</code>.
 Sub-mod informations can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
+|-
+| Default
+| Sub-mod tagged with <code>Default</code> will be active by default when the mod gets activated for the first time
+|-
+| Group
+| The group the sub-mods belongs too
+<br>Only one sub-mod of a group can be active at the same time. If a sub-mod is tagged with <code>Default</code> (optional) it will be selected if no other sub-mods in the group are active, ensuring there is always one sub-mod in the group active.
+<pre>
+<Mod>
+	<Name>My Mod</Name>
+	<InstallationPath>MyMod</InstallationPath>
+	<SubMod>
+		<Name>Option A</Name>
+		<InstallationPath>OptionA</InstallationPath>
+		<Description>This is option A</Description>
+		<Group>MyGroup</Group>
+		<Default/>
+	</SubMod>
+	<SubMod>
+		<Name>Option B</Name>
+		<InstallationPath>OptionB</InstallationPath>
+		<Description>This is option B</Description>
+		<Group>MyGroup</Group>
+	</SubMod>
+</Mod>
+</pre>
+|-
+| ActivateWithMod
+| Activate sub-mod automatically when all the specified mods are active.
+<br>If any of the mods specified is inactive so will the sub-mod.
+<br>Sub-mods tagged in this fashion will be hidden from the user in the launcher
+<pre>
+	<SubMod>
+		<Name>Hidden option</Name>
+		<InstallationPath>HiddenOption</InstallationPath>
+		<ActivateWithMod>Other Mod A, Other Mod B</ActivateWithMod>
+	</SubMod>
+</pre>
+|-
+| ActivateWithoutMod
+| Activate sub-mod automatically when all the specified mods are inactive.
+<br>If any of the mods specified is active the sub-mod will be inactive.
+<br>Sub-mods tagged in this fashion will be hidden from the user in the launcher
+<pre>
+	<SubMod>
+		<Name>Hidden option</Name>
+		<InstallationPath>HiddenOption</InstallationPath>
+		<ActivateWithoutMod>Other Mod A, Other Mod B</ActivateWithoutMod>
+	</SubMod>
+</pre>
 |-
 | DownloadSize
 | The size of the file to download (taking the eventual compression into account)
@@ -149,6 +199,7 @@ Modders that have created a mod inside a [[Mod-folders|mod folder]] and have wri
 # Open Memoria's remote [[mod catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] and click on "Edit this file": it allows to open a pull request that modifies that catalog. Add a copy of your <code>ModDescription.xml</code>'s content inside the complete catalog and wait for one of the devs to check and validate your pull request.
 
 Since the Mod Manager fetches its catalog online, your mod will be available to other players as soon as the pull request is accepted.
+
 
 
 <div align="center">[[/Images/Guides/MemoriaModManager.png|200px]]
