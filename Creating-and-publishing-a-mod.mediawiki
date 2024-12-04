@@ -171,6 +171,23 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
 	</SubMod>
 </pre>
 |-
+| Header
+| Allows you to display a header in the mod manager mod options panel.
+<pre>
+<Mod>
+    ...
+    <Header>Header 1</Header>
+    <SubMod>...</SubMod>
+    <SubMod>...</SubMod>
+    <SubMod>...</SubMod>
+    <Header>Header 2</Header>
+    <SubMod>...</SubMod>
+    <SubMod>...</SubMod>
+    <SubMod>...</SubMod>
+    ...
+</Mod>
+</pre>
+|-
 | DownloadSize
 | The size of the file to download (taking the eventual compression into account)
 <br>'''Not yet implemented'''
