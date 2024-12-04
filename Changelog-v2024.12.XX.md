@@ -39,3 +39,4 @@ Bugfixes
 - Fixed `==` being turned into `= =` in `Memoria.ini` formulas
 - Fix Lani's weapon being invisible in the Playable Character Pack mod, and similar situations
 - Very small fix on cmd_help.mes exported by [Export] Translation
+- Fix a soft-lock in the Model Viewer when `ModelViewer.ini` is ill-formatted
