@@ -125,8 +125,8 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
 | Sub-mod tagged with <code>Default</code> will be active by default when the mod gets activated for the first time
 |-
 | Group
-| The group the sub-mods belongs too
-<br>Only one sub-mod of a group can be active at the same time. If a sub-mod is tagged with <code>Default</code> (optional) it will be selected if no other sub-mods in the group are active, ensuring there is always one sub-mod in the group active.
+| Only one sub-mod of a group can be active at the same time.
+<br>Additionally if a sub-mod is tagged with <code>Default</code> (optional) it will be selected if no other sub-mods in the group are active, ensuring there is always one sub-mod in the group active. Only one of the sub-mods of the group should have this tag. If none of the sub-mods of the group have this tag, it will be possible to deactivate all of them.
 <pre>
 <Mod>
 	<Name>My Mod</Name>
