@@ -93,7 +93,7 @@ Here are the possible fields that can provide informations to the tool:
 <br>Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
 |-
 | PreviewFile
-| The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead. For Sub-mods this will displayed in the tooltip when hovering the option.
+| The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead. For Sub-mods this will be displayed in the tooltip when hovering the option (max display size: 550x300px).
 |-
 | PreviewFileUrl
 | Direct URL to a remote preview file (typically a jpg/png) 
