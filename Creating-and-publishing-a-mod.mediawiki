@@ -35,7 +35,7 @@ A typical description file looks like this:
  	<PreviewFileUrl>https://www.example.com/image.png</PreviewFileUrl>
  </Mod>
 
-Attention: the character '&' is not valid and needs to be replaced by '&amp;', for example in mod download links
+Attention: the character '&' is not valid and needs to be replaced by '&amp;amp;', for example in mod download links
 
 The fields <code>Name</code> and <code>InstallationPath</code> are required while the others are optional, although some of them are strongly recommended.
 Here are the possible fields that can provide informations to the tool:
