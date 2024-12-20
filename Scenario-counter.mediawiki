@@ -179,255 +179,257 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 2500
 | Ice Cavern/Entrance (300)
-| 
+| Ice Cavern entered for the first time
 |-
 | 2505
 | Ice Cavern/Ice Path (301)
-| 
+| Regain movement inside Ice Cavern
 |-
 | 2510
 | Ice Cavern/Ice Path (307)
-| 
+| Dagger, Vivi and Steiner faint before Black Waltz 1
 |-
 | 2520
 | Ice Cavern/Waterfall (309)
-| 
+| Zidane enters frozen waterfall
 |-
 | 2525
 | Ice Cavern/Ice Path (307)
-| 
+| Zidane regroups with the party after defeatinng Black Waltz 1 and Sealion
 |-
 | 2530
 | Ice Cavern/Outside (312)
-| 
+| Dagger has decided on a false name
 |-
 | 2540
 | Ice Cavern/Outside (312)
-| 
+| Party leaves Ice Cavern to the World Map
 |-
 | 2600
 | Dali/Inn (352)
-| 
+| Zidane awakes hearing Dagger singing
 |-
 | 2610
 | Dali/Wpn. Shop (354)
-| 
+| Zidane and Dagger discuss how Dagger talks
 |-
 | 2640
 | Dali/Pub (355)
-| 
+| ATE "Queen Brahne's Steiner" ends
 |-
 | 2650
 | Dali/Inn (352)
-| 
+| Zidane and Dagger exit the inn room
 |-
 | 2660
 | Dali/Windmill (358)
-| 
+| Zidane and Dagger hear Zidane underground
 |-
 | 2680
 | Dali/Mayor’s House (353)
 <br>Dali/Windmill 1F (356)
-| 
+| Zidane opens the underground entrance cover
 |-
 | 2700
 | Dali/Entrance (404)
-| 
+| First entry to Dali underground
 |-
 | 2710
 | Dali/Underground (406)
-| 
+| Dagger pulls Zidane back after seeing the pattern on the barrels
 |-
 | 2730
 | Dali/Production Area (403)
-| 
+| Free and regroup with Vivi
 |-
 | 2740
 | Dali/Underground (400)
-| 
+| Zidane, Dagger and Vivi go hide inside the Black Mage machine
 |-
 | 2790
 | Dali/Underground (401)
-| 
+| Zidane, Dagger and Vivi get put into a barrel
 |-
 | 2800
 | Mountain/Summit (456)
-| 
+| Steiner asks when the Cargo Ship will arrive
 |-
 | 2805
 | Mountain/Base (455)
 <br>Mountain/Shack (457)
-| 
+| Morrid reaches the bottom of the steps
+<br>or Morrid enters his shack
 |-
 | 2810
 | Dali/Field (452)
 <br>Mountain/Shack (457)
-| 
+| Steiner sees cargo being moved out from undeground
+<br>or Steiner finds out the Cargo Ship has already arrived
 |-
 | 2840
 | Dali/Field (451)
-| 
+| Before Black Waltz 2 battle
 |-
 | 2900
 | Dali/Field (454)
-| 
+| The party climbs the ladder to board the Cargo Ship
 |-
 | 2910
 | Cargo Ship/Engine Room (504)
-| 
+| After Vivi sulks because the other mages won't talk
 |-
 | 2915
 | Cargo Ship/Deck (507)
-| 
+| Zidane climbs to the Cargo Ship deck
 |-
 | 2940
 | Cargo Ship/Deck (500)
-| 
+| Black Waltz 3 starts attacking
 |-
 | 2970
 | Cargo Ship/Deck (506)
-| 
+| Black Waltz 3 starts chasing the Cargo Ship
 |-
 | 2980
 | Cargo Ship/Bridge (503)
-| 
+| Before short World Map scene of the Cargo Ship
 |-
 | 2990
 | Cargo Ship/Bridge (503)
-| South Gate destroyed
+| South Gate destroyed, before entry to Lindblum
 |-
 | 3000
 | L. Castle/Airship Dock (614)
-| 
+| The party follow Minister Artania
 |-
 | 3050
 | L. Castle/Royal Chamber (600)
-| 
+| The party meets Cid as an oglop for the first time
 |-
 | 3100
 | Lindblum/The Doom Pub (571)
-| 
+| After talking to Freya at the pub
 |-
 | 3105
 | L. Castle/Hangar (607)
-| 
+| Cid tells Dagger about his affair
 |-
 | 3110
 | Lindblum/Inn (554)
-| 
+| Before second moogle tutorial
 |-
 | 3115
 | Lindblum/Hideout (565)
-| 
+| Zidane returns to the Tantalus hideout
 |-
 | 3118
 | Lindblum/Hideout (565)
 <br>L. Castle/Telescope (1365)
-| 
+| Zidane decides to go see Dagger
 |-
 | 3120
 | L. Castle/Guest Room (611)
-| 
+| Steiner runs off to find Dagger
 |-
 | 3125
 | L. Castle/Hallway (613)
-| 
+| Zidane hears Dagger singing from upstairs
 |-
 | 3130
 | L. Castle/Hallway (613)
-| 
+| The soldier refuses Zidane entry to the lift
 |-
 | 3140
 | L. Castle/Hallway (612)
-| 
+| Zidane disguises himself as a guard
 |-
 | 3155
 | L. Castle/Telescope (615)
-| 
+| Zidane asks Dagger on a date if he wins the hunting festival
 |-
 | 3160
 | Lindblum/Festival (575)
-| 
+| Monsters are released for the festival of the hunt
 |-
 | 3165
 | L. Castle/Guest Room (611)
-| 
+| After the party chooses their festival of the hunt rewards
 |-
 | 3170
 | Lindblum/Festival (575)
-| 
+| Steiner cheers for Vivi
 |-
 | 3175
 | Lindblum/T.D. Station (563)
-| 
+| Festival of the hunt timer begins
 |-
 | 3180
 | Lindblum (many)
-| 
+| End of the festival of the hunt
 |-
 | 3190
 | L. Castle/Royal Chamber (600)
-| 
+| Cid invites the party to eat while waiting for Dragon's Gate to open
 |-
 | 3700
 | L. Castle/Conf. Room (618)
-| 
+| The party awakes after Dagger leaves with Steiner
 |-
 | 3710
 | Gizamaluke/Entrance (701)
-| 
+| The party sees the defeated soldiers outside of Gizamaluke Grotto
 |-
 | 3720
 | Gizamaluke/Cavern (703)
-| 
+| After defeating the first Black Mages in Gizamaluke Grotto
 |-
 | 3730
 | Gizamaluke/Bell Room (705)
-| 
+| Immediately before entering the bell room
 |-
 | 3740
 | Gizamaluke/Sacred Room (707)
-| 
+| After defeating Gizamaluke
 |-
 | 3750
 | S. Gate/Bohden Gate (800)
-| 
+| The guards open Bohden Gate for Steiner
 |-
 | 3760
-| S. Gate/Bohden Gate (800)
-| 
+| S. Gate/Bohden Gate (801)
+| The guard leaves the ticket on the floor
 |-
 | 3800
 | Burmecia/Gate (750)
-| 
+| The party first enters Burmecia
 |-
 | 3820
 | Burmecia/Suburb (752)
-| 
+| Immediately before the forced battle with Black Mages
 |-
 | 3830
 | Burmecia/Residence (755)
-| 
+| The floor drops to form another path
 |-
 | 3840
 | Burmecia/Residence (757)
-| 
+| Soldier tells Zidane about the bell by the bed
 |-
 | 3850
 | Burmecia/Residence (757)
-| 
+| Zidane picks up the bell by the bed
 |-
 | 3860
 | Burmecia/Suburb (753)
-| 
+| Zidane unlocks the bell door
 |-
 | 3870
 | Burmecia/Pathway (758)
-| 
+| Freya wants to go the Palance after seeing the family on the steps
 |-
 | 3880
 | Burmecia/Uptown Area (760)
-| 
+| Zidane helps save the soldier from the collapsing statue
 |-
 | 3900
 | Burmecia/Palace (768)
@@ -435,163 +437,163 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 4150
 | S. Gate/Summit Station (812)
-| 
+| Regain control of Dagger at the station summit
 |-
 | 4160
 | S. Gate/Rest Stop (810)
-| 
+| Dagger and Steiner enter the rest stop
 |-
 | 4170
 | S. Gate/Rest Stop (810)
-| 
+| Dagger recognises the voice of Cinna / Marcus
 |-
 | 4180
 | S. Gate/Summit Station (809)
-| 
+| Cinna and Marcus enter the rest stop
 |-
 | 4190
 | S. Gate/Rest Stop (810)
-| 
+| Steiner is scolding Cinna and Marcus
 |-
 | 4200
 | S. Gate/Rest Stop (810)
-| 
+| Dagger talks to Cinna or Marcus
 |-
 | 4210
 | S. Gate/Rest Stop (810)
-| 
+| Steiner agrees to go with Dagger to Treno
 |-
 | 4220
 | S. Gate/Summit Station (809)
-| 
+| Marcus boards the train
 |-
 | 4230
 | S. Gate/Summit Station (809)
-| 
+| Speak to Cinna before boarding the train with Dagger
 |-
 | 4390
 | S. Gate/Treno Gate (807)
-| 
+| The guard lowers Treno gate for Dagger
 |-
 | 4400
 | Treno/Gate (908)
-| 
+| Gain control of Steiner in Treno
 |-
 | 4420
 | Treno/Knight’s House (904)
-| 
+| On entering the weapon shop / Knight's House
 |-
 | 4430
 | Treno/Auction Site (909)
-| 
+| ATE "Unexpected Visitor" ends
 |-
 | 4435
 | Treno/Auction Site (909)
-| 
+| Steiner finds Dagger in Treno
 |-
 | 4440
 | Treno/Pub (900)
-| 
+| Dagger tells Marcus she's not ready to go get the Supersoft
 |-
 | 4442
 | Treno/Pub (900)
-| 
+| Dagger tells Marcus she is ready to go get the Supersoft
 |-
 | 4445
 | Treno/Dock (916)
-| 
+| As Steiner tries to convince Dagger not to go with Marcus
 |-
 | 4450
 | Treno/Pub (900)
-| 
+| Marcus joins Dagger and Steiner to go see Dr Tot
 |-
 | 4455
 | Treno/Tot Residence (913)
-| 
+| Dagger sees Dr Tot on the steps up to Dr Tot's residence
 |-
 | 4460
 | Treno/Tot Residence (914)
-| 
+| Marcus opens the Supersoft chest
 |-
 | 4470
 | Treno/Tot Residence (914)
-| 
+| Dr Tot opens the hatch to Gargan Roo
 |-
 | 4500
 | Gargan Roo/Entrance (950)
-| 
+| First entry to Gargan Roo
 |-
 | 4510
 | Gargan Roo/Passage (951)
-| 
+| Pull the tunnel-connection sequence lever
 |-
 | 4515
 | Gargan Roo/Switch Pt. (953)
-| 
+| Dr Tot tells Dagger to pull the lever to call the gargant
 |-
 | 4520
 | Gargan Roo/Switch Pt. (953)
-| 
+| Pull the lever to call the gargant
 |-
 | 4530
 | Gargan Roo/Platform (952)
-| 
+| Push button to feed the gargant
 |-
 | 4600
 | A. Castle/Underground (1201)
-| 
+| Zorn and Thorn trap Dagger, Steiner and Marcus
 |-
 | 4650
 | Cleyra/Tree Roots (1000)
-| 
+| Zidane and party head into Cleyra Trunk
 |-
 | 4660
 | Cleyra/Tree Roots (1001)
-| 
+| Player regains control of Zidane inside Cleyra Trunk
 |-
 | 4700
 | Cleyra/Entrance (1051)
-| 
+| First entry to Cleyra settlement
 |-
 | 4720
 | Cleyra/Cathedral (1059)
-| 
+| Zidane talks to the Cathedral Oracles but is not allowed further
 |-
 | 4725
 | Cleyra/Town Area (1055)
-| 
+| Soldier asks for help with Antlion
 |-
 | 4727
 | Cleyra/Entrance (1051)
-| 
+| Soldier runs down to the Sandpit
 |-
 | 4730
 | Cleyra/Sandpit (1052)
-| 
+| After Puck has been freed from Antlion and runs off
 |-
 | 4800
 | Cleyra/Cathedral (1060)
-| 
+| Cleyra harp strings snap
 |-
 | 4860
 | Cleyra/Observation Poi (1107)
-| 
+| Regain control of Freya to head down to the bottom of Cleyra Trunk
 |-
 | 4888
 | Cleyra/Entrance (1101)
-| 
+| Freya joins with Zidane and Vivi (and Quina)
 |-
 | 4900
 | Cleyra/Bridge (1010)
-| 
+| Beatrix appears at the wooden bridge part way down Cleyra Trunk
 |-
 | 4910
 | Cleyra/Entrance (1101)
-| 
+| After first Black Mage battle during Cleyra invasion
 |-
 | 4980
 | Cleyra/Cathedral (1110)
-| 
+| Beatrix runs out of Cathedral
 |-
 | 4990
 | Red Rose/Bridge (1153)
@@ -599,76 +601,76 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 5000
 | Red Rose/Deck (1150)
-| 
+| Zidane and the party listen to Queen Brahne's plan
 |-
 | 5020
 | Red Rose/Bridge (1153)
-| 
+| Queen Brahne orders Beatrix to find the last jewel
 |-
 | 5030
 | A. Castle/Dungeon (1208)
-| 
+| Steiner and Marcus break free from the hanging cage
 |-
 | 5050
 | A. Castle/East Tower (1211)
-| 
+| Timer begins to find Dagger before Queen Brahne returns
 |-
 | 5070
 | A. Castle/Queen’s Cham (1206)
-| 
+| Zidane enters the Queen's Chambers looking for Dagger
 |-
 | 5075
 | A. Castle/Queen’s Cham (1206)
-| 
+| Zidane uses the candle lever to open the fireplace
 |-
 | 5080
 | A. Castle/Chapel (1205)
-| 
+| After defeating Zorn and Thorn
 |-
 | 5090
 | A. Castle/Chapel (1205)
-| 
+| Zidane and the party find Dagger
 |-
 | 5100
 | A. Castle/Chapel (1205)
-| 
+| Zidane picks Dagger up to escape
 |-
 | 5120
 | A. Castle/Queen’s Cham (1225)
-| 
+| After defeating Beatrix, immediately before battle with Bandersnatch
 |-
 | 5140
 | A. Castle/Staircase (1203)
-| 
+| Black Mages enter the staircase from the inaccessible door
 |-
 | 5160
 | A. Castle/Underground (1204)
-| 
+| On reaching the bottom of the staircase, after the Bandersnatch battle
 |-
 | 5200
 | A. Castle/Underground (1201)
 <br>A. Castle/Underground (1201)
-| 
+| The party escapes Alexandria to Gargan Roo
 |-
 | 5300
 | Gargan Roo/Tunnel (955)
-| 
+| Immediately before the party crashes in Gargan Roo
 |-
 | 5400
 | A. Castle/Event (1250)
-| 
+| Queen Brahne talks to Amarant and Lani
 |-
 | 5510
 | Pinnacle Rocks/Hole (1251)
-| 
+| After meeting Ramuh
 |-
 | 5580
 | Pinnacle Rocks/Path (1254)
-| 
+| After Ramuh's story mini-game
 |-
 | 5590
 | Pinnacle Rocks/Entry (1255)
-| 
+| Jumped off ledge before Lindblum
 |-
 | 5598
 | Pinnacle Rocks/Entry (1255)
@@ -676,27 +678,27 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 5600
 | Lindblum/Hunter’s Gate (1300)
-| 
+| Leave Vivi at the entrance
 |-
 | 5660
 | Lindblum/Square (1307)
-| 
+| Meet Minister Artania and get taken to see Cid
 |-
 | 5670
 | Lindblum/Town Walls (1315)
-| 
+| Cid gives Zidane gil to prepare for the Outer Continent
 |-
 | 5680
 | Lindblum/Square (1307)
-| 
+| Choose "Ready" to meet Cid and exit Lindblum
 |-
 | 5690
 | L. Castle/Dragon’s Gat (1352)
-| 
+| On entry to Dragon's Gate after Lindblum revisit
 |-
 | 5900
 | Fossil Roo/Entrance (1422)
-| 
+| On first entry to Fossil Roo
 |-
 | 5990
 | Fossil Roo/Exit (1425)
@@ -709,19 +711,19 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 6100
 | Conde Petie/Corridor (1501)
-| 
+| Permission from the dwarves to pass. Rally-ho!
 |-
 | 6110
 | Conde Petie/Shrine (1505)
-| 
+| Zidane talks to Vivi who runs off to talk to more dwarfs
 |-
 | 6130
 | Conde Petie/Corridor (1501)
-| 
+| The party decides to investigate the Southeast forest
 |-
 | 6170
 | Dead Forest/Grove (1463)
-| 
+| Zidane mentions the forest owls
 |-
 | 6207
 | Mage Village/Pond (1451)
@@ -731,144 +733,145 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | 6208
 | Mage Village/Pond (1451)
 <br>Mage Village/Pond (1451)
-| 
+| Run towards the cemetery and see Vivi run off
 |-
 | 6210
 | Mage Village/Inn (1454)
-| 
+| Regroup with Vivi and rest at the inn
 |-
 | 6212
 | Mage Village/Entrance (1450)
-| 
+| The party are ready to leave Mage Village
 |-
 | 6240
 | Conde Petie/Entrance (1500)
-| 
+| Zidane and Vivi talk about the dwarf blocking the exit on the other side
 |-
 | 6250
 | Conde Petie/Shrine (1505)
 <br>Conde Petie/Wpn. Stall (1503)
-| 
+| Gatekeeper tells Zidane to speak to His Holiness
+<br>or Watchman tells Zidane to speak to His Holiness
 |-
 | 6260
 | Conde Petie/Shrine (1505)
-| 
+| After getting married
 |-
 | 6270
 | Conde Petie/Exit (1504)
-| 
+| Reached the other side of Conde Petie
 |-
 | 6300
 | Mountain Path/Trail (1550)
-| 
+| Meet Eiko
 |-
 | 6305
 | Mountain Path/Roots (1554)
-| 
+| Zidane looks at the Iifa Tree
 |-
 | 6310
 | Mountain Path/Roots (1555)
-| 
+| After defeating Hilgigars
 |-
 | 6600
 | Mdn. Sari/Entrance (1600)
-| 
+| Eiko asks Zidane to follow
 |-
 | 6610
 | Mdn. Sari/Open Area (1601)
-| 
+| Eiko invites the party for stay for a meal
 |-
 | 6615
 | Mdn. Sari/Kitchen (1607)
-| 
+| Eiko starts cooking
 |-
 | 6620
 | Mdn. Sari/Path (1602)
-| 
+| Morrison takes Zidane to see the Eidolon Wall while Eiko cooks
 |-
 | 6622
 | Mdn. Sari/Entrance (1600)
-| 
+| Dagger joins Zidane to see the Eidolon Wall
 |-
 | 6625
 | Mdn. Sari/Eidolon Wall (1605)
-| 
+| Zidane leaves Dagger to study the Eidolon Wall
 |-
 | 6630
 | Mdn. Sari/Path (1602)
-| 
+| Mog lets Zidane into the dining room
 |-
 | 6640
 | Mdn. Sari/Resting Room (1606)
-| 
+| Zidane picks up the pot from the table
 |-
 | 6645
 | Mdn. Sari/Kitchen (1607)
-| 
+| Zidane takes the pot to Eiko
 |-
 | 6650
 | Mdn. Sari/Path (1602)
-| 
+|  Zidane and Vivi talk
 |-
 | 6690
 | Mdn. Sari/Entrance (1600)
-| 
+| The party leaves for the Iifa Tree
 |-
 | 6700
 | Iifa Tree/Outer Seal (1650)
-| 
+| Iifa Tree seal broken
 |-
 | 6710
 | Iifa Tree/Roots (1652)
-| 
+| Descent the Iifa Tree lift to go inside
 |-
 | 6720
 | Iifa Tree/Leaves (1754)
-| 
+| After battling on the leaf lift
 |-
 | 6730
 | Iifa Tree/Bottom (1755)
-| 
+| Regain control of Zidane at the bottom of the Iifa Tree after the leaf lift
 |-
 | 6740
 | Iifa Tree/Bottom (1756)
-| 
+| After defeating Soulcage
 |-
 | 6790
 | Iifa Tree/Outer Seal (1757)
-| 
+| Mist fades from over the world
 |-
 | 6795
 | Iifa Tree/Outer Seal (1757)
-| 
+| Regain control of Zidane, ready to go back with Eiko to Madain Sari
 |-
 | 6800
 | Mdn. Sari/Entrance (1600)
-| 
+| Eiko runs off into the village
 |-
 | 6810
 | Mdn. Sari/Secret Room (1608)
-| 
+| The party go to rescue Eiko from Lani
 |-
 | 6820
 | Mdn. Sari/Eidolon Wall (1605)
-| 
+| Amarant defeated
 |-
 | 6840
 | Mdn. Sari/Eidolon Wall (1605)
-| 
+| Regain control of Zidane after defeating Amarant
 |-
 | 6850
 | Mdn. Sari/Secret Room (1608)
-| 
+| Reclaimed Memory Earring
 |-
 | 6860
 | Mdn. Sari/Cove (1610)
-| 
+| Dagger faints on the little boat
 |-
 | 6870
 | Mdn. Sari/Resting Room (1606)
-| 
+| Dagger realises she has been in Madain Sari before
 |-
 | 6880
 | Mdn. Sari/Entrance (1600)
@@ -876,43 +879,43 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 6890
 | Mdn. Sari/Entrance (1600)
-| 
+| The party head to the Iifa Tree again
 |-
 | 6900
 | Iifa Tree/Outer Seal (1757)
-| 
+| See Kuja and the Silver Dragon
 |-
 | 6910
 | Iifa Tree/Silver Drago (1658)
-| 
+| Kuja arrives at the Iifa Tree
 |-
 | 6920
 | Iifa Tree/Tree Roots (1657)
-| 
+| Amarant takes Vivi and Eiko to the top of the tree
 |-
 | 6930
 | Iifa Tree/Tree Trunk (1654)
-| 
+| The party sees Kuja and prepares for battle
 |-
 | 6950
 | Brahne’s Fleet/Event (1661)
-| 
+| Queen Brahne's sea fleet arrives
 |-
 | 6955
 | Iifa Tree/Silver Drago (1658)
-| 
+| Kuja insults Queen Brahne from the Silver Dragon
 |-
 | 6960
 | Iifa Tree/Tree Trunk (1663)
-| 
+| Dagger runs to the bottom of the tree to summon
 |-
 | 6970
 | Brahne’s Fleet/Event (1662)
-| 
+| Queen Brahne summons Bahamut
 |-
 | 6980
 | Iifa Tree/Silver Drago (1658)
-| 
+| Kuja manipulates Bahamut
 |-
 | 6990
 | Iifa Tree/Seashore (1659)
@@ -925,154 +928,156 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 7020
 | Alexandria/Alley (1854)
-| 
+| Blank tells Vivi to enter the Ruby's theater
 |-
 | 7030
 | Alexandria/Mini-Theate (1864)
-| 
+| Blank's plan to distract Ruby with Vivi failed
 |-
 | 7040
 | A. Castle/Port (1819)
-| 
+| Dr Tot remembers when Dagger was found in the boat
 |-
 | 7060
 | A. Castle/Guardhouse (1803)
-| 
+| Eiko tells Dr Tot she is from Madain Sari
 |-
 | 7070
 | A. Castle/Hallway (1807)
-| 
+| Eiko is stuck and asks Baku to deliver her letter
 |-
 | 7100
 | Alexandria/Pub (1861)
-| 
+| Regain control of Zidane to go cheer on Dagger
 |-
 | 7200
 | Alexandria/Dock (1866)
-| 
+| Freya and Amarant join Zidane and Vivi
 |-
 | 7300
 | A. Castle/Courtyard (1816)
-| 
+| Baku interrupts Steiner and Beatrix
 |-
 | 7550
 | Treno/Walkway (1905)
-| 
+| Zidane has exited Dr Tot's residence
 |-
 | 7600
 | Treno/Card Stadium (1903)
-| 
+| Registered for the Tetra Master card tournament
 |-
 | 7650
 | Treno/Card Stadium (1903)
-| 
+| Won the first Tetra Master card tournament round
 |-
 | 7700
 | Treno/Card Stadium (1903)
-| 
+| Won the second Tetra Master card tournament round
 |-
 | 7750
 | Treno/Card Stadium (1903)
-| 
+| Won / lost the third Tetra Master card tournament round
 |-
 | 8000
 | Alexandria/Main Street (2054)
-| 
+| Kuja summons Bahamut to Alexandria
 |-
 | 8340
 | Alexandria/Main Street (2050)
-| 
+| Immediately before the final Mistodon battle as Steiner and Beatrix
 |-
 | 8400
 | A. Castle/Altar (2007)
-| 
+| Staircase rises for Dagger to summon Alexander
 |-
 | 8500
 | Hilda Garde 2/Deck (2000)
-| 
+| Eiko jumps from the Hilda Garde II
 |-
 | 8600
 | A. Castle/Hallway (1807)
-| 
+| Regain control of Zidane to find Dagger and Eiko
 |-
 | 8710
 | A. Castle/Altar (2006)
-| 
+| Immediately before the Invincible attacks Alexander
 |-
 | 8800
 | A. Castle/Altar (2007)
 <br>Invincible/Garland (2055)
 | Alexandria destroyed
+<br>Zidane has rescued Dagger
+<br>or Garland talks about souls and Kuja
 |-
 | 9000
 | Lindblum/Shopping Area (2105)
-| 
+| Blank goes to check on Zidane
 |-
 | 9025
 | L. Castle/Guest Room (2161)
-| 
+| Regain control of Zidane after waking up
 |-
 | 9050
 | L. Castle/Guest Room (2161)
-| 
+| Blank arrives to see Zidane
 |-
 | 9100
 | L. Castle/Royal Cham. (2150)
-| 
+| Cid arranges a meeting
 |-
 | 9150
 | L. Castle/Telescope (2172)
-| 
+| Dagger blames herself
 |-
 | 9200
 | L. Castle/Conf. Room (2169)
-| 
+| The party learns that the Black Mages are with Kuja
 |-
 | 9250
 | Palace/Dock (2211)
-| 
+| Kuja wants another Eidolon
 |-
 | 9300
 | L. Castle/Conf. Room (2169)
-| 
+| The party goes to check on Dagger's condition
 |-
 | 9310
 | L. Castle/Guest Room (2161)
-| 
+| The party find out Dagger is mute
 |-
 | 9320
 | L. Castle/Royal Cham. (2150)
-| 
+| Zidane sets out to find the potions to cure Cid
 |-
 | 9330
 | Lindblum/Square (2107)
 <br>Lindblum/Studio (2111)
 <br>Lindblum/Theater Ave. (2114)
-| 
+| Obtained all three potions
 |-
 | 9350
 | L. Castle/Royal Cham. (2150)
-| 
+| Cid is turned into a frog
 |-
 | 9370
 | L. Castle/Conf. Room (2169)
-| 
+| Blue Narciss is available to get to Mage Village
 |-
 | 9400
 | Blue Narciss/Bridge (2856)
-| 
+| Board the Blue Narciss for the first time
 |-
 | 9410
 | Mage Village/Entrance (1450)
-| 
+| The party see nobody at Mage Village
 |-
 | 9420
 | Mage Village/Cemetery (1452)
-| 
+| Black Mage tells Vivi how Kuja convinced the other mages to leave
 |-
 | 9430
 | Mage Village/Water Mil (1458)
-| 
+| Chocobo egg hatches
 |-
 | 9450
 | Mage Village/Entrance (1450)
@@ -1080,27 +1085,27 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 9510
 | Palace/Dungeon (2200)
-| 
+| The party is captured by Kuja
 |-
 | 9515
 | Palace/Dungeon (2202)
-| 
+| Cid and Zidane are released from their cell
 |-
 | 9520
 | Palace/Dungeon (2201)
-| 
+| Zidane is teleported by the mages to see Kuja
 |-
 | 9530
 | Palace/Dungeon (2200)
-| 
+| The last of the chosen party members is released from their cell
 |-
 | 9540
 | Palace/Dungeon (2201)
-| 
+| Zidane's chosen party members are teleported to Zidane
 |-
 | 9550
 | Palace/Sanctum (2209)
-| 
+| Kuja sends Zidane to get the Gulug Stone
 |-
 | 9600
 | Palace/Dock (2211)
@@ -1108,7 +1113,7 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 9605
 | Oeilvert/Bridge (2261)
-| 
+| Zidane tries to talk to the Black Mage steering the airship
 |-
 | 9615
 | World Map (Any)
@@ -1116,107 +1121,107 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 9700
 | Oeilvert/Outside (2250)
-| 
+| On first entry to Oeilvert
 |-
 | 9705
 | Oeilvert/Entrance (2251)
-| 
+| Large doors open
 |-
 | 9710
 | Oeilvert/Planetarium (2253)
-| 
+| Zidane activates the orb switch, turning it blue to red
 |-
 | 9715
 | Oeilvert/Planetarium (2253)
-| 
+| Planet hologram appears and speaks to Zidane
 |-
 | 9720
 | Oeilvert/Ship Display (2254)
-| 
+| Zidane activates ancient airship hologram
 |-
 | 9725
 | Oeilvert/Ship Display (2254)
-| 
+| Zidane activates war airship hologram
 |-
 | 9730
 | Oeilvert/Ship Display (2254)
-| 
+| Zidane activates Invincible prototype airship hologram
 |-
 | 9735
 | Oeilvert/Ship Display (2254)
-| 
+| Zidane activates Invincible airship hologram
 |-
 | 9740
 | Oeilvert/Display (2257)
-| 
+| Hologram activated showing city in Terra
 |-
 | 9745
 | Oeilvert/Narration (2258)
-| 
+| Faces in the wall speak to Zidane
 |-
 | 9750
 | Oeilvert/Star Display (2259)
-| 
+| Hologram appears of Terra and Gaia
 |-
 | 9760
 | Oeilvert/Tombstone (2260)
-| 
+| After defeating Ark
 |-
 | 9790
 | Oeilvert/Tombstone (2260)
-| 
+| After obtaining Gulug Stone
 |-
 | 9800
 | Palace/Dungeon (2200)
-| 
+| Kuja tells the imprisoned party members they have 10 minutes left
 |-
 | 9805
 | Palace/Dungeon (2202)
-| 
+| Cid decides to save the imprisoned party members
 |-
 | 9810
 | Palace/Dungeon (2201)
-| 
+| Regain control as Cid (frog)
 |-
 | 9812
 | Palace/Odyssey (2204)
-| 
+| Hedgehog Pie minigame begins
 |-
 | 9815
 | Palace/Odyssey (2205)
-| 
+| Cid has freed the imprisoned party members
 |-
 | 9820
 | Palace/Dungeon (2201)
-| 
+| Regain control of Desert Palace party
 |-
 | 9825
 | Palace/Lobby (2213)
-| 
+| Desert Palace area title displayed
 |-
 | 9830
 | Palace/Top Level (2222)
-| 
+| After defeating Valia Pira
 |-
 | 9835
 | Palace/Dock (2211)
-| 
+| Zidane gets back with the Gulug Stone
 |-
 | 9840
 | Palace/Hall (2207)
-| 
+| Kuja asks for Zidane to enter alone
 |-
 | 9845
 | Palace/Sanctum (2209)
-| 
+| Kuja asks Zidane to give him the Gulug Stone
 |-
 | 9850
 | Palace/Hall (2207)
-| 
+| The Desert Palace party members rejoin the others
 |-
 | 9860
 | Palace/Sanctum (2209)
-| 
+| Kuja escapes and the party set to pursue
 |-
 | 9890
 | Palace/Entrance (2212)
@@ -1228,35 +1233,35 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 9910
 | Blue Narciss/Bridge (2856)
-| 
+| The party leave the Blue Narciss to follow Kuja inside Esto Gaza
 |-
 | 9950
 | Esto Gaza/Altar (2301)
-| 
+| Gaza Priest tells the party Kuja entered Mount Gulug
 |-
 | 9990
 | Gulug/Room (2357)
-| 
+| The party finds Hilda
 |-
 | 10000
 | L. Castle/Royal Cham. (2150)
-| 
+| Cid is transformed back to a human
 |-
 | 10010
 | L. Castle/Guest Room (2161)
-| 
+| Zidane wakes in the guest room and it told Hilda has arranged a meeting
 |-
 | 10030
 | Lindblum/Theater Ave. (2114)
-| 
+| Baku's crew help look for Dagger
 |-
 | 10050
 | L. Castle/Hangar (2157)
-| 
+| Construction of the Hilda Garde III starts
 |-
 | 10100
 | L. Castle/Conf. Room (2169)
-| 
+| Zidane figures out where Dagger must be
 |-
 | 10400
 | A. Castle/Tomb (1800)
@@ -1267,57 +1272,57 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 10500
 | I. Castle/Entrance (2500)
-| Ipsen Castle entered
+| Ipsen's Castle entered and Amarant heads in alone
 |-
 | 10510
 | I. Castle/Hall (2502)
-| 
+| Ipsen's Castle area title displayed
 |-
 | 10520
 | I. Castle/Mural Room (2512)
-| 
+| The party arrive to find Amarant at the mural
 |-
 | 10530
 | I. Castle/Mural Room (2510)
-| 
+| Collected the four mirrors from the mural wall
 |-
 | 10540
 | I. Castle/Mural Room (2510)
-| 
+| Defeated Taharka
 |-
 | 10550
 | I. Castle/Small Room (2504)
-| 
+| The party activates a trap door
 |-
 | 10560
 | I. Castle/Hall (2502)
 <br>I. Castle/Hall (2502)
-| 
+| The party exits after collecting the mirrors
 |-
 | 10570
 | I. Castle/Entrance (2500)
-| 
+| Zidane goes back in alone to look for Amarant
 |-
 | 10575
 | I. Castle/Inverted Roo (2505)
-| 
+| Zidane hears Amarant
 |-
 | 10580
 | I. Castle/Inverted Roo (2505)
-| 
+| Amarant rejoins the party
 |-
 | 10590
 | I. Castle/Hall (2502)
 <br>I. Castle/Hall (2502)
-| 
+| Zidane and Amarant exit
 |-
 | 10595
 | I. Castle/Mural Room (2510)
-| 
+| The party try to figure out the meaning behind the mirrors
 |-
 | 10600
 | Hilda Garde 3/Bridge (2850)
-| Ipsen Castle done
+| Ipsen's Castle done
 |-
 | 10620
 | Water Shrine/Entrance (2551)
@@ -1333,7 +1338,7 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 10670
 | Earth Shrine/Entrance (2550)
-| 
+| Zidane and Quina enter Shrine
 |-
 | 10700
 | Hilda Garde 3/Deck (2853)
@@ -1346,93 +1351,93 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 10840
 | Terra/Path by the Pond (2603)
-| 
+| Mikoto runs onto the bridge
 |-
 | 10850
 | Terra/Bridge (2604)
-| 
+| Mikoto runs off the bridge
 |-
 | 10860
 | Terra/Treetop (2605)
-| 
+| Zidane loses sight of Mikoto
 |-
 | 10880
 | Terra/Tree base (2606)
-| 
+| Mikoto asks Zidane to follow to learn of his own heritage
 |-
 | 10890
 | Terra/Bridge (2607)
-| 
+| Mikoto stops on the bridge and tells Zidane to go on
 |-
 | 10900
 | Bran Bal/Entrance (2651)
-| 
+| Dagger faints after seeing the Invincible
 |-
 | 10902
 | Bran Bal/Pond (2653)
 <br>Bran Bal/Pond (2654)
-| 
+| Zidane sees more people like him, with tails
 |-
 | 10903
 | Bran Bal/Storage (2657)
-| 
+| Zidane finds a place for Dagger to recover
 |-
 | 10905
 | Bran Bal/Laboratory (2658)
 <br>Bran Bal/Meeting Hall (2656)
-| 
+| Mikoto tells Zidane about Garlands plan for the cycle of souls
 |-
 | 10910
 | Bran Bal/Storage (2657)
-| 
+| Eiko goes to find Zidane
 |-
 | 10915
 | Bran Bal/Meeting Hall (2656)
-| 
+| Eiko looks for Zidane in the Meeting Hall
 |-
 | 10920
 | Bran Bal/Pond (2653)
-| 
+| Eiko looks for Zidane in the town (right side)
 |-
 | 10925
 | Bran Bal/Gate (2652)
-| 
+| Eiko looks for Zidane at the Gate after looking in town
 |-
 | 10930
 | Pand./Gate (2700)
-| 
+| Zidane steps foot in Pandemonium
 |-
 | 10940
 | Pand./Path (2701)
-| 
+| Garland tells Zidane he wishes to make Gaia into Terra
 |-
 | 10950
 | Pand./Path (2701)
-| 
+| Zidane follows Garland across the platforms to the Observatory
 |-
 | 10960
 | Pand./Hall (2706)
-| 
+| Zidane comes to his senses and the party regroups
 |-
 | 10970
 | Pand./Bridge (2710)
-| 
+| Make it across the illuminated, timed bridge
 |-
 | 10980
 | Pand./Control Room (2711)
-| 
+| On first entry to the lift control room
 |-
 | 10985
 | Pand./Outer Path (2717)
-| 
+| Escaping Terra after the three consecutive boss battles, before the bridge
 |-
 | 10990
 | Pand./Exit (2719)
-| 
+| At the Pandemonium exit, where Dagger is waiting
 |-
 | 10995
 | Bran Bal/Hilltop (2660)
-| 
+| The party start to evacuate the Genomes
 |-
 | 11100
 | Invincible/Bridge (2750)
@@ -1443,75 +1448,75 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 | 11200
 | Invincible/Core (2753)
 <br>Red Rose/Bridge (2756)
-| 
+| About to enter Memoria, backed by the Alexandrian and Lindblum fleets
 |-
 | 11610
 | Memoria/Outside (2900)
-| 
+| Regain movement outside Memoria
 |-
 | 11615
 | Memoria/Outside (2900)
-| 
+| Go inside Memoria
 |-
 | 11620
 | Memoria/Outer Path (2904)
-| 
+| After defeating Maliris
 |-
 | 11630
 | Memoria/The Past (2905)
-| 
+| The party sees the memory of Alexandria getting destroyed
 |-
 | 11640
 | Memoria/Recollection (2907)
-| 
+| Zidane sees Dagger's memory of the storm where her mother died
 |-
 | 11645
 | Memoria/Recollection (2907)
-| 
+| Regain control of Zidane after Garland speaks to him
 |-
 | 11650
 | Memoria/Time Interval (2908)
-| 
+| After defeating Lich
 |-
 | 11660
 | Memoria/Time Interval (2908)
-| 
+| Regain control of Zidane after Garland speaks to him
 |-
 | 11670
 | Memoria/World Fusion (2912)
-| 
+| Garland tells Zidane he created the Iifa Tree to regulate the flow of souls
 |-
 | 11680
 | Memoria/Birth (2914)
-| 
+| Quina things they are under water
 |-
 | 11690
 | Memoria/Ocean (2915)
-| 
+| Zidane sees Gaia was one big ocean
 |-
 | 11700
 | Memoria/Ocean (2915)
-| 
+| After defeating Kraken
 |-
 | 11710
 | Memoria/Gaia’s Birth (2917)
-| 
+| Garland tells Zidane to continue up the ladder
 |-
 | 11720
 | Memoria/Stairs (2918)
-| 
+| On first entry to the stairs before space
 |-
 | 11730
 | Memoria/Gate to Space (2919)
-| 
+| Immediately before battle with Lich
 |-
 | 11740
 | Memoria/Gate to Space (2919)
-| 
+| After defeating Lich
 |-
 | 11750
 | Memoria/Emptiness (2920)
-| 
+| Zidane steps into space
 |-
 | 11760
 | Memoria/To the Origin (2921)
@@ -1519,13 +1524,13 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 11765
 | Crystal World (2922)
-| 
+| Regain control of Zidane after entering the Crystal World
 |-
 | 11770
 | Crystal World (2926)
-| 
+| After defeating Deathguise
 |-
 | 12000
 | Ending (many)
-| Kuja dies, end of the game
+| Kuja dies, Necron defeated, end of the game scenes
 |}
