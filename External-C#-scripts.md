@@ -678,7 +678,23 @@ namespace Memoria.MyMod
         BattleUnit caster = cmd.Caster;
         if (caster.IsUnderAnyStatus(BattleStatus.Heat))
         {
-          if (btl_stat.AlterStatus(caster, BattleStatusId.Death) == btl_stat.ALTER_SUCCESS)
+          if (caster.IsUnderAnyStatus(BattleStatus.EasyKill))
+          {
+            caster.CurrentHp = 0;
+            BattleVoice.TriggerOnStatusChange(caster, "Used", BattleStatusId.Heat);
+            btl_cmd.KillCommand(cmd);
+            if (caster.CurrentHp == 0 && !caster.IsPlayer) // Prevent dying animation for enemies
+            {
+              BattleEnemy enemy = caster.Enemy;
+              if (!enemy.AttackOnDeath)
+              {
+                btl_util.SetEnemyDieSound(caster, enemy.Data.et.die_snd_no);
+                caster.Data.die_seq = 3;
+              }
+            }
+            return true;
+          }
+          else if (btl_stat.AlterStatus(caster, BattleStatusId.Death) == btl_stat.ALTER_SUCCESS)
           {
             BattleVoice.TriggerOnStatusChange(caster, "Used", BattleStatusId.Heat);
             btl_cmd.KillCommand(cmd);
