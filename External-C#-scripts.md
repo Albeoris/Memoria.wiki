@@ -5,6 +5,7 @@
     1. [Ability effects (menu)](#Ability-effects-menu)
     2. [Status effects](#Status-effects)
     3. [Overloadable methods](#Overloadable-methods)
+4. [Examples](#Examples)
 
 # Introduction
 
@@ -818,3 +819,63 @@ namespace Memoria.MyMod
   }
 }
 ```
+
+# Examples
+
+## Items providing permanent stat bonus
+
+The strategy for this is to use "Memoria Dictionary" entries dedicated to stat bonus points, and apply the bonus themselves in a global supporting ability feature.
+
+```csharp
+using System;
+using System.Collections.Generic;
+using Memoria;
+using Memoria.Data;
+
+namespace Memoria.MyMod
+{
+  // An effect for items / spells that can be used out of battles:
+  // Items with effect "300" increase the Max HP of the target
+  // The bonus is specified by the item's Power
+
+  [FieldAbilityScript(300)]
+  public class MenuIncreaseHP : FieldAbilityScriptBase
+  {
+    public const Int32 DICT_ENTRY_ID = 500;
+
+    public override void Apply(FieldCalculator context)
+    {
+      // Don't allow to use it on KO / Stoned characters
+      if (context.Target.cur.hp != 0 && !FieldCalculator.CheckStatus(context.Target, BattleStatusConst.CannotHealInMenu))
+      {
+        if (!FF9StateSystem.EventState.gScriptDictionary.TryGetValue(DICT_ENTRY_ID, out Dictionary<Int32, Int32> dict))
+        {
+          dict = new Dictionary<Int32, Int32>();
+          FF9StateSystem.EventState.gScriptDictionary[DICT_ENTRY_ID] = dict;
+        }
+        Int32 characterIndex = (Int32)context.Target.Index;
+        if (!dict.TryGetValue(characterIndex, out Int32 currentBonus))
+          currentBonus = 0;
+
+        // There, Max HP bonus is stored in "FF9StateSystem.EventState.gScriptDictionary[500][characterIndex]"
+        // It can be accessed in NCalc formulas with "GetMemoriaDictionary(500, CharacterIndex)"
+        currentBonus += context.Action.Ref.Power;
+        dict[characterIndex] = currentBonus;
+
+        // Update the player's characteristics now, so the effect takes effect immediatly
+        ff9play.FF9Play_Update(context.Target);
+      }
+    }
+  }
+}
+```
+
+And the actual bonus is coded by these lines in [[AbilityFeatures.txt|Supporting-ability-features]]:
+```txt
+>SA GlobalLast+ Permanent HP Bonus
+Permanent
+[code=MaxHP] MaxHP + GetMemoriaDictionary(500, CharacterIndex) [/code]
+```
+Note that using ``GlobalLast+`` here makes the bonus apply after all the other bonuses, so the bonus given by items are not affected by supporting abilities like HP+20%. You can use ``Global+`` instead if you want that behaviour.
+
+Items that give a bonus in Max HP are the ones with effect 300 (as specified in the C# code) and give as much HP as their Power.
