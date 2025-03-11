@@ -300,6 +300,29 @@ See the [[Model Database spreadsheet|Database/ModelsAndAnimations.xls]] to have 
 '''Example''': see in <code>3DModel</code> above
 
 
+=CharacterSecondWeapon=
+
+<code>CharacterSecondWeapon BATTLEPARAMETERID BONEID MODE ...</code>
+
+Add a secondary weapon model to the character, or change an existing one (typically Zidane's secondary weapon, the Orichalcum).
+<code>BATTLEPARAMETERID</code> is the character's [[serial number|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Characters/CharacterSerialNumber.cs]].
+<code>MODE</code> and the following parameters can be either:
+* <code>NONE</code>: remove the secondary weapon if there was one,
+* <code>DEFAULT</code>: use the default secondary weapon, as part of the character's own 3D model,
+* <code>SAME_AS_MAIN</code>: use a duplicate of the character's main weapon,
+* <code>[GEO_WEP_MODEL]</code>: use a specific weapon model,
+* <code>[GEO_WEP_MODEL] [TEXTURE_PATH]</code>: use a specific weapon model with a custom texture,
+* <code>[MODEL_PATH]</code>: use a specific model by providing its complete asset path,
+* <code>[MODEL_PATH] [TEXTURE_PATH]</code>: use a specific model with a custom texture,
+* <code>FORMULA [NCALC_FORMULA]</code>: use a [[NCalc-formulas|NCalc formula]] that returns any of the options above (the texture path cannot be provided in that mode).
+
+'''Example''':
+<pre>CharacterSecondWeapon ZIDANE_DAGGER 6 NONE
+CharacterSecondWeapon ZIDANE_DAGGER 6 GEO_WEP_B1_013 CustomTextures/MageMasher2.png
+CharacterSecondWeapon ZIDANE_DAGGER 6 FORMULA "WeaponId == RegularItem_MageMasher ? 'GEO_WEP_B1_013' : 'NONE'"
+CharacterSecondWeapon 20 1 CustomModels/Club</pre>
+
+
 =PlayerBattleModel=
 
 This instruction is not used anymore, because player character battle model datas are now externalised in the file <code>StreamingAssets/Data/Characters/BattleParameters.csv</code>.
