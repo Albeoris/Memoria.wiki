@@ -135,7 +135,7 @@ The following fields can be modified once a battle is selected:
 |-
 | AfterEvent
 | Boolean (true/false)
-| When disabled, the reward screens are not displayed and no reward is given
+| When enabled, the reward screens are not displayed and no reward is given
 |-
 | FieldBGM
 | Boolean (true/false)
