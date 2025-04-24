@@ -52,9 +52,9 @@ Model Viewer
 - It is now possible to modify bones specifications (position, orientation, scale), only if the animation is paused.
 - It is now possible to modify the weapon scale when designing weapon attachments.
 - ``+`` and ``-`` button can be used to adjust the scale of the part selected.
-You can combine the ``shift``, ``alt`` and ``ctrl`` with these binds to specifically modify a scale coordinate (x, y or z)
+You can combine the ``shift``, ``alt`` and ``ctrl`` with these binds to specifically modify a scale coordinate (x, y or z).
 - The keypad ``5`` give more informations : every details about the weapon attachment on the current model (offset/pos/rot/scale) and also, each bones modified by your model (for export anim purpose).
-- Custom textures are now working correctly for weapons (main model named GEO_WEP)
+- Custom textures are now working correctly for weapons (main model named GEO_WEP).
 - When you change an attached weapon on the main model, these modified coordinates remain intact.
 - ``Shift + R`` reset now the main model.
 - Add a little QoL for the textures path inserted in the text box (when using ``T``) : no need to use the ``;`` separator anymore.
@@ -83,7 +83,7 @@ Bugfixes
 - Fix event script's ``RunAnimation`` not working properly with animation IDs higher than 32267.
 - Fix background trembling in the battle against Nove Dragon.
 - Fix an incorrect behaviour with permanent statuses in menus (which could lead with characters being permanently stoned in Alternate Fantasy for example).
-- Fix ``InitialATB`` formula used by ``AbilityFeatures.txt``
+- Fix ``InitialATB`` formula used by ``AbilityFeatures.txt``.
 - Fix a softlock when there are no more players present in combat.
 - Adjust the appearance speed of dialog: the speed is tweaked based on the first page of Ruby's first mognet letter appearing in ~14 seconds, which is the time it takes in the PSX version. It was a bit slower (~23 seconds) in the Steam version.
 - Restored a small moogle animation when reading mognet letters. It looks like it was a dummied sprite animation (even in the PSX version).
