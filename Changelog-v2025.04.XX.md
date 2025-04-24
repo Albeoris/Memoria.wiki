@@ -4,7 +4,7 @@ Features
   - Read FBX models in both ASCII and Binary formats.
   - Can be used to create new weapons, NPC, playable characters, enemies, battle backgrounds, accessories...
 ![402295935-893b3547-86d1-4f12-b797-b2281fdd2f3c](https://github.com/user-attachments/assets/32fdbde3-61df-482d-9cf1-ed848ad2e601)
-- The buttons X and O (Playstation layout) can be used for the "Confirm" and "Cancel" buttons respectively (as in the PSX western versions of the game) or the other way around (as in the Japanese version of the game).
+- The buttons ``X`` and ``O`` (Playstation layout) can be used for the "Confirm" and "Cancel" buttons respectively (as in the PSX western versions of the game) or the other way around (as in the Japanese version of the game).
 - Add a cheat option "Get all items" that gives 99 of each item (including the ones added by mods), accessible through the "Max gil" cheat.
 - Smoother text appearance of field dialogs.
 - Adjustments of the interface layout for a better display of translation mods and custom fonts.
@@ -45,11 +45,21 @@ Backend
 
 Model Viewer
 -
-- It is now possible to modify bones specifications (position, orientation, scale).
+- By pressing ``Shift + P``, you can control one of the following parts:
+  - The main model
+  - The weapon attached to the main model (if exist)
+  - The selected bone from the main model.
+- It is now possible to modify bones specifications (position, orientation, scale), only if the animation is paused.
 - It is now possible to modify the weapon scale when designing weapon attachments.
-- The ``Memoria.log`` gives more informations and can print the selection's current specifications with the keypad ``5``.
-- Custom weapon textures are now seen correctly in the Model Viewer.
-- to be completed
+- ``+`` and ``-`` button can be used to adjust the scale of the part selected.
+You can combine the ``shift``, ``alt`` and ``ctrl`` with these binds to specifically modify a scale coordinate (x, y or z)
+- The keypad ``5`` give more informations : every details about the weapon attachment on the current model (offset/pos/rot/scale) and also, each bones modified by your model (for export anim purpose).
+- Custom textures are now working correctly for weapons (main model named GEO_WEP)
+- When you change an attached weapon on the main model, these modified coordinates remain intact.
+- ``Shift + R`` reset now the main model.
+- Add a little QoL for the textures path inserted in the text box (when using ``T``) : no need to use the ``;`` separator anymore.
+- The Model Viewer saves every informations about the weapon attachment on your main model, as well as these coordinates.
+- Added a few safety checks to the ``ModelViewer.ini`` file, to avoid softlocks when opening the Model Viewer.
 
 Bugfixes
 -
