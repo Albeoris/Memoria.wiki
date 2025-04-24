@@ -48,7 +48,7 @@ Model Viewer
 - By pressing ``Shift + P``, you can control one of the following parts:
   - The main model
   - The weapon attached to the main model (if exist)
-  - The selected bone from the main model.
+  - The selected bone from the main model (based on weapon attachment's bone)
 - It is now possible to modify bones specifications (position, orientation, scale), only if the animation is paused.
 - It is now possible to modify the weapon scale when designing weapon attachments.
 - ``+`` and ``-`` button can be used to adjust the scale of the part selected.
