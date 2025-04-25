@@ -70,7 +70,7 @@ Bugfixes
 - [#572](https://github.com/Albeoris/Memoria/issues/572) and [#789](https://github.com/Albeoris/Memoria/issues/789): remove a 1px line surrounding the screen in non-windowed modes by **andy013**.
 - [#1006](https://github.com/Albeoris/Memoria/issues/1006): Jump Rope points now get to the next (vanilla) reward score when ``[Hacks] RopeJumpingIncrement`` is used, to avoid skipping these rewards by mistake.
 - [#1030](https://github.com/Albeoris/Memoria/issues/1030): A few specific dialogs are adapted to Voice Acting mods by waiting the voice sound to end before the cutscene continues (eg. during the play "I want to be your Canary" at the start of the game).
-- [#1029](https://github.com/Albeoris/Memoria/issues/1029): fix a soft-lock that could trigger against Nova Dragon in mode SFXRework = 0.
+- [#1029](https://github.com/Albeoris/Memoria/issues/1029): fix a soft-lock that could trigger against Nova Dragon in mode ``SFXRework = 0``.
 - [#1028](https://github.com/Albeoris/Memoria/issues/1028): all non-main characters should now be properly healed/cured by tents, healing springs and story heals, in any situation (the World Map tents when the Beatrix mod is not installed were the last missing situation).
 - Fix a bug with the NCalc function ``GetUnitProperty`` having a wrong behaviour when using it on a character that is not present in the battle: it now consistently returns ``0`` for any property type when the character isn't there.
 - Fix the controls during the Blank swordfight mini-game.
