@@ -91,4 +91,4 @@ Bugfixes
 - Fix a softlock when there are no more players present in combat.
 - Fix an issue when using a `WeaponModel` and `WeaponTextureFiles` on a monster, using a weapon model which is not a `GEO_WEP` one.
 - Adjust the appearance speed of dialog: the speed is tweaked based on the first page of Ruby's first mognet letter appearing in ~14 seconds, which is the time it takes in the PSX version. It was a bit slower (~23 seconds) in the Steam version.
-- Restored a small moogle animation when reading mognet letters. It looks like it was a dummied sprite animation (even in the PSX version).
+- Restore a small moogle animation when reading mognet letters. It looks like it was a dummied sprite animation (even in the PSX version).
