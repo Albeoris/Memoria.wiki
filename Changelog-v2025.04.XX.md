@@ -9,9 +9,11 @@ Features
 - Smoother text appearance of field dialogs.
 - Adjustments of the interface layout for a better display of translation mods and custom fonts.
 - Increase the character limit for naming player characters from 8 to 12 (eg. allowing to rename Amarant into "Salamander") and also allow using spaces in these names.
+- Black Jack terms are now translated when playing in non-english languages.
 - [#515](https://github.com/Albeoris/Memoria/issues/515): add a dual-language option. It is now possible to switch between two languages at any time when playing. The language switch is done by activating / de-activating the key ``Caps Lock``.
   - Alternatively, the secondary language can be displayed simultaneously in dialog boxes (which then tend to get rather big) and for some menus, such as item / ability names.
-- Black Jack terms are now translated when playing in non-english languages.
+
+![FF9DualLanguage](https://github.com/user-attachments/assets/5ca79b77-ced5-4ff3-93d6-52d27aef614d)
 
 Launcher
 -
