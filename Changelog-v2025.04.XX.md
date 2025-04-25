@@ -61,7 +61,7 @@ You can combine the ``shift``, ``alt`` and ``ctrl`` with these binds to specific
 - Add a little QoL for the textures path inserted in the text box (when using ``T``) : no need to use the ``;`` separator anymore.
 - The Model Viewer saves every informations about the weapon attachment on your main model, as well as these coordinates.
 - Added a few safety checks to the ``ModelViewer.ini`` file, to avoid softlocks when opening the Model Viewer.
-- Improve the load custom textures system for the main/weapon model, preventing some issues when not using a `GEO_WEP` model for the weapon.
+- Improve the custom texture loading system for the main/weapon model, preventing some issues when not using a `GEO_WEP` model for the weapon.
 
 Bugfixes
 -
