@@ -62,7 +62,7 @@ The last keyword will select all the enemies with the given name across all the 
 
 ==Attack selectors==
 
-As for enemies, enemy attacks can be selected either by their index (starting with <code>0</code>) or by their name using one of the keywords <code>Attack</code>, <code>AttackByName</code> or <code>AnyAttackByName</code>.
+Like enemies, enemy attacks can be selected either by their index (starting with <code>0</code>) or by their name using one of the keywords <code>Attack</code>, <code>AttackByName</code> or <code>AnyAttackByName</code>.
 The two first keywords can be used only if a battle was previously selected.
 The last keyword will select all the attacks with the given name across all the battles.
 
