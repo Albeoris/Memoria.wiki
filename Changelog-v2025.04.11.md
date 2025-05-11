@@ -44,6 +44,16 @@ Backend
 - ``SpeedBonus``, ``SpeedBase``, ``SpiritBonus``, etc... can now all be used in any of the stat growth formula (instead of ``SpeedBonus`` being only available in the ``SpeedStatFormula`` for example).
 - Item "shapes" (icon kind) and icon colours can now exceed 255, so there can be a greater variety of item icons.
 - Add a convenient way to make custom commands like "Item" that use a different pool of items (similar to what exists in FFX with "Item" and "Use").
+- Made the voice file path convention more robust to avoid ambiguity and conflicts. Convention is now as follow:
+  - Object id is preceded by _ID
+  - Page number is preceded by _P
+  - Choice number is preceded by _
+- Added AbilityRawId and AbilityCastingName to NCalc
+- Improved verbosity of log messages with line numbers for easier debugging of the BattleVoiceEffects.txt file
+- The ModelId can now be used instead of the ModelName for the speaking character.
+- Added moments to >Hitted effects: WhenDamaged, WhenHealed, WhenAbility, WhenDodged, WhenMissed
+-Fixed WhenGameOver and WhenDefeated not ignoring death status resulting in no line being played
+
 
 Model Viewer
 -
