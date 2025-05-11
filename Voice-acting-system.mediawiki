@@ -23,9 +23,8 @@ When voice files are played in-game, Memoria generates <code>.akb.bytes</code> f
 
 ==Alternate paths==
 Most dialogs will also have additional paths available which can be helpful to identify the actor in some cases
-# Some dialogs have an object id which will be appended at the end of the filename: <code>va_[MESSAGEID]_[OBECTID]</code>
-# Some dialogs have the name of the actor displayed at the top of the box: <code>va_[MESSAGEID]_[NAME]</code>
-Note that this will use the name defined by the user. If you plan to use this for any of the player characters it is highly advised to disable character renaming by adding the following in the <code>Memoria.ini</code> of your mod:
+# Some dialogs have an object id which will be appended at the end of the filename: <code>va_[MESSAGEID]_ID[OBECTID]</code>
+# Some dialogs have the name of the actor displayed at the top of the box: <code>va_[MESSAGEID]_[NAME]</code><br/>Note that this will use the name defined by the user. If you plan to use this for any of the player characters it is highly advised to disable character renaming by adding the following in the <code>Memoria.ini</code> of your mod:
 <pre>
 [Hacks]
 Enabled = 1
@@ -119,7 +118,11 @@ These two keywords are the outline of the situation in which an ambiant dialog i
 <br><code>WhenCover</code>: triggers when the first speaker covers an ally against an enemy attack
 |-
 | <code>>Hitted</code>
-| There is no different moment: the trigger is when the first speaker gets hitted by any attack or ability (at the same time as <code>WhenHitEffect</code>)
+| <code>WhenDamaged</code> : triggers when the first speaker takes damage (HP and/or MP)
+<br><code>WhenHealed</code> :  triggers when the first speaker is healed (HP and/or MP)
+<br><code>WhenAbility</code> : triggers when the first speaker is hit by another ability (i.e. steal, flee, shell, ...)
+<br><code>WhenDodged</code> : triggers when the first speaker dodged
+<br><code>WhenMissed</code> : triggers when the attack missed
 |-
 | <code>>StatusChange</code>
 | <code>WhenAdded</code>: triggers when the first speaker gets affected by a status ailment
