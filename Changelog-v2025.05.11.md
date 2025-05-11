@@ -53,7 +53,7 @@ Backend
   - Object id is preceded by ``_ID``.
   - Page number is preceded by ``_P``.
   - Choice number is preceded by ``_``.
-- Improve verbosity of log messages with line numbers for easier debugging of the BattleVoiceEffects.txt file
+- Improve verbosity of log messages with line numbers for easier debugging of the ``BattleVoiceEffects.txt`` file
 - The ModelId can now be used instead of the ModelName for the speaking character.
 - Add moments to >Hitted effects: ``WhenDamaged``, ``WhenHealed``, ``WhenAbility``, ``WhenDodged``, ``WhenMissed``.
 - Fix ``WhenGameOver`` and ``WhenDefeated`` not ignoring death status resulting in no line being played.
