@@ -26,14 +26,17 @@ Launcher
 
 Backend
 -
+- Update .NET Framework from 4.7.2 to 4.8.1.
 - Allow to use an ATB speed factor of 0, which can be useful for custom-made ATB systems in mods.
 - The arrow icons are always displayed in navigation tooltips instead of WASD (or other custom keys) when playing with the keyboard.
 - The stat bonuses given by supporting ability features are now be previewed in the "Equip" menu (it mainly concerns SA global features that are bound to pieces of equipments).
 - Increase the Magic Stone and AP limitations: they are not capped to 255 anymore.
-- Add NCalc functions to check if a character has learnt an ability, eg. ``CasterHasLearntAbility(BattleAbilityId_Holy)`` or ``CasterHasLearntSupport(0)``. The IDs for supporting abilities have to be provided as numbers there.
+- Add NCalc functions:
+  - Check if a character has learnt an ability, eg. ``CasterHasLearntAbility(BattleAbilityId_Holy)`` or ``CasterHasLearntSupport(0)``. The IDs for supporting abilities have to be provided as numbers there.
+  - Add ``AbilityRawId`` and ``AbilityCastingName`` for command-related formulas.
 - A couple of sprites in the Grey Atlas and Blue Atlas can now be splitted in two distinct sprites: one for battle interfaces and the other for the other interfaces. For example, one can provide a custom ``battle_panel_frame`` sprite in these atlas: it will then be used in battle in place of the sprite ``panel_frame``.
 - It is now possible to use the same animation file for different motion types (``MP_IDLE_NORMAL``, ``MP_IDLE_DYING``...).
-- It is now possible to provide a custom file ``StreamingAssets/Data/Items/ShopPatch.txt``, similar to ``ItemEquipPatch.txt``, that can be used to patch shops in a way that improves mod compatibilities.
+- It is now possible to provide a custom files ``StreamingAssets/Data/Items/ItemShopPatch.txt`` and ``ItemAbilityPatch.txt`` (same folder), similar to ``ItemEquipPatch.txt``, that can be used to patch shops and ability teaching in a way that improves mod compatibilities.
 - Add new text tags to allow rich text displays (such as animated texts) and fix usage subtleties that were previously implicitely required by existing tags (such as image / sprite tags requiring a space immediatly after them most of the time: that is no longer required). Also add a couple of optional options for existing tags, such as ``[SPRT]`` that can now be provided with an alpha parameter, to add transparency to sprites.
 - Improve the display of synthesis recipes with more than 2 ingredients and the list of abilities of equipments that teach more than 3 abilities.
 - Add a flexible text modding format, ``TextPatch.txt`` (somewhat similar to ``AbilityFeatures.txt``) that can be used to dynamically patch texts and dialogs.
@@ -44,15 +47,16 @@ Backend
 - ``SpeedBonus``, ``SpeedBase``, ``SpiritBonus``, etc... can now all be used in any of the stat growth formula (instead of ``SpeedBonus`` being only available in the ``SpeedStatFormula`` for example).
 - Item "shapes" (icon kind) and icon colours can now exceed 255, so there can be a greater variety of item icons.
 - Add a convenient way to make custom commands like "Item" that use a different pool of items (similar to what exists in FFX with "Item" and "Use").
-- Made the voice file path convention more robust to avoid ambiguity and conflicts. Convention is now as follow:
-  - Object id is preceded by _ID
-  - Page number is preceded by _P
-  - Choice number is preceded by _
-- Added AbilityRawId and AbilityCastingName to NCalc
-- Improved verbosity of log messages with line numbers for easier debugging of the BattleVoiceEffects.txt file
+- Tweak the way Throw-like commands are handled to allow using a different ability than "Throw (190)" and different SFX than the shape-throwing SFX.
+- Add methods ``AddCustomGlowEffect`` for custom glowing / colour filters in battles.
+- Make the voice file path convention more robust to avoid ambiguity and conflicts. Convention is now as follow:
+  - Object id is preceded by ``_ID``.
+  - Page number is preceded by ``_P``.
+  - Choice number is preceded by ``_``.
+- Improve verbosity of log messages with line numbers for easier debugging of the BattleVoiceEffects.txt file
 - The ModelId can now be used instead of the ModelName for the speaking character.
-- Added moments to >Hitted effects: WhenDamaged, WhenHealed, WhenAbility, WhenDodged, WhenMissed
--Fixed WhenGameOver and WhenDefeated not ignoring death status resulting in no line being played
+- Add moments to >Hitted effects: ``WhenDamaged``, ``WhenHealed``, ``WhenAbility``, ``WhenDodged``, ``WhenMissed``.
+- Fix ``WhenGameOver`` and ``WhenDefeated`` not ignoring death status resulting in no line being played.
 
 
 Model Viewer
@@ -100,5 +104,7 @@ Bugfixes
 - Fix ``InitialATB`` formula used by ``AbilityFeatures.txt``.
 - Fix a softlock when there are no more players present in combat.
 - Fix an issue when using a `WeaponModel` and `WeaponTextureFiles` on a monster, using a weapon model which is not a `GEO_WEP` one.
+- Fix ``IsDrain`` features sometimes not displaying the healing number.
+- Fix errors that prevented to launch the game when clicking "Play" from the launcher.
 - Adjust the appearance speed of dialog: the speed is tweaked based on the first page of Ruby's first mognet letter appearing in ~14 seconds, which is the time it takes in the PSX version. It was a bit slower (~23 seconds) in the Steam version.
 - Restore a small moogle animation when reading mognet letters. It looks like it was a dummied sprite animation (even in the PSX version).
