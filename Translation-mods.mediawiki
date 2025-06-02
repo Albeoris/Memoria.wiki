@@ -261,3 +261,14 @@ One could also wish to mod a couple of sprites in:
 although these are usually not translated even in the officially supported languages.
 Only the 4 atlases above are supported by the feature <code>[Export] Translation</code>.
 If you want to add translated sprites in <code>Chocograph Atlas</code> and so on, you'll need to write the <code>.tpsheet</code> manually for them (see [[Sprites-and-atlases|there]]).
+
+<br/>
+<b>NOTE</b>: Due to a bug, currently, the sprite <code>card_selection.png</code> of <code>QuadMist_Text_{Lang}</code> must be named without the <code>.png</code> specification and its Y position is reverted (it must be the position of the top of the sprite, in pixels, from the top of the picture, instead of its bottom position from the bottom of the picture).
+
+Example:
+<pre>
+: That line won't have any impact
+card_selection.png;0;2016;787;96;0;0;0;0;0;0;0;0;0;0
+: That line uses the "correct" sprite name and reverted the Y position: 384 = 2496 - 2016 - 96, where 2496 is the atlas's height
+card_selection;0;384;787;96;0;0;0;0;0;0;0;0;0;0
+</pre>
