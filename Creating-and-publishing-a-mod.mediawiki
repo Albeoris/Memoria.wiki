@@ -43,65 +43,87 @@ Here are the possible fields that can provide informations to the tool:
 |-
 ! Field
 ! Description
+! Apply to
 |-
 | Name
 | The name of the mod
 <br>'''Required'''
+| Mod
+<br>SubMod
 |-
 | InstallationPath
 | The name of the [[Mod-folders|mod folder]]
 <br>'''Required'''
+| Mod
+<br>SubMod
 |-
 | Author
 | The author(s) of the mod
 <br>'''Recommended'''
+| Mod
 |-
 | CurrentVersion
 | The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
 <br>'''Recommended'''
+| Mod
 |-
 | Category
 | The category of the mod
 <br>'''Recommended''', It is better to use existing categories: <code>Gameplay</code>, <code>Visual</code>, <code>Audio</code>, <code>Story</code>, <code>Translation</code> or <code>Various</code>
+| Mod
 |-
 | DownloadUrl
 | A download URL to the mod
 <br>'''Recommended'''<br>It has to be a permanent direct download link (most likely of a ZIP file) with no extra step. e.g. for dropbox, have 'dl=1' at the end. '&' is not valid and needs to be replaced by '&amp;'
+| Mod
 |-
 | ReleaseDateOriginal
 | The date at which ''the first version'' of the mod was released
 <br>Preferably in YYYY-MM-DD format
+| Mod
 |-
 | ReleaseDate
 | The date at which ''this version'' of the mod was released
 <br>Preferably in YYYY-MM-DD format
+| Mod
 |-
 | Description
 | A description of the mod that can be multi-lined
 <br>Make sure to [[escape special characters|https://docs.microsoft.com/dotnet/api/system.security.securityelement.escape]] with the equivalent valid XML codes
 <br>'''Recommended'''
+| Mod
+<br>SubMod
 |-
 | PatchNotes
 | A description of the changes in your latest version
+| Mod
 |-
 | Website
 | The URL of the mod's front page, typically giving more detailed information about it
 <br>'''Recommended'''
+| Mod
 |-
 | DownloadFormat
 | The expected format of the file downloaded
 <br>Archive Type: <code>Zip</code> (the default) also support, <code>Rar, Tar, GZ, BZip, 7z</code> or <code>SingleFileWithPath:{path}</code> where <code>{path}</code> is the asset path of the unique asset of the mod (eg. <code>SingleFileWithPath:FF9_Data/EmbeddedAsset/UI/Atlas/Face Atlas</code>)
+| Mod
 |-
 | PreviewFile
 | The relative path to a preview file (typically a jpg/png) inside the mod folder, to display as a header in the preview in Installed Mods. If absent, PreviewFileUrl with be used instead. For Sub-mods this will be displayed in the tooltip when hovering the option (max display size: 550x300px).
+| Mod
+<br>SubMod
 |-
 | PreviewFileUrl
 | Direct URL to a remote preview file (typically a jpg/png) 
 <br>If you upload your image to imgur, make sure it's permanent by being logged-in, right click on it, copy image link. e.g. https://i.imgur.com/yz2cgYv.jpeg
+| Mod
+<br>SubMod
 |-
 | IncompatibleWith
 | A list of mod names that are not compatible with your mod (separated by ',')
 <br>When both mods are active, they'll both display a red icon and the launcher will show a red cross on the mod manager
+| Mod
+<br>SubMod
 |-
 | SubMod
 | A list of optional features
@@ -119,10 +141,12 @@ Here are the possible fields that can provide informations to the tool:
 </Mod>
 </pre>
 In this example, the main mod folder is <code>MyMod</code> and the music sub-mod folder is <code>MyMod/MusicSubMod</code>.
-Sub-mod informations can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
+Sub-mod information can include a <code>Priority</code> field, specifying the priority of the sub-mod compared to the main mod's priority.
+| SubMod
 |-
 | Default
-| Sub-mod tagged with <code>Default</code> will be active by default when the mod gets activated for the first time
+| Sub-mod tagged with <code>Default</code> will be active by default when the mod gets activated for the first time. It is highly recommended to have one default sub-mod for each group (see below).
+| SubMod
 |-
 | Group
 | Only one sub-mod of a group can be active at the same time.
@@ -146,6 +170,7 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
 	</SubMod>
 </Mod>
 </pre>
+| SubMod
 |-
 | ActivateWithMod
 | Activate sub-mod automatically when all the specified mods are active.
@@ -158,6 +183,7 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
 		<ActivateWithMod>Other Mod A, Other Mod B</ActivateWithMod>
 	</SubMod>
 </pre>
+| SubMod
 |-
 | ActivateWithoutMod
 | Activate sub-mod automatically when all the specified mods are inactive.
@@ -170,6 +196,7 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
 		<ActivateWithoutMod>Other Mod A, Other Mod B</ActivateWithoutMod>
 	</SubMod>
 </pre>
+| SubMod
 |-
 | Header
 | Allows you to display a header in the mod manager mod options panel.
@@ -187,6 +214,7 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
     ...
 </Mod>
 </pre>
+| SubMod
 |-
 | DownloadSize
 | The size of the file to download (taking the eventual compression into account)
@@ -194,10 +222,6 @@ Sub-mod informations can include a <code>Priority</code> field, specifying the p
 |-
 | FullSize
 | The size of the mod folder once installed
-<br>'''Not yet implemented'''
-|-
-| HasPriorityOverMods
-| Mods that should be lower than your mod
 <br>'''Not yet implemented'''
 |-
 | CompatibilityNotes
