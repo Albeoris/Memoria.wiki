@@ -57,12 +57,19 @@ Here are the possible fields that can provide informations to the tool:
 | Mod
 <br>SubMod
 |-
+| Priority
+| '''For Mod''': This is used for the launcher auto-sort feature. It is better left out as the priority defined in the mod catalog take precedence.
+<br>'''For SubMod''': Specifying the priority of the sub-mod compared to the main mod's priority.
+<br>'''Optional'''
+| Mod
+<br>SubMod
+|-
 | Author
 | The author(s) of the mod
 <br>'''Recommended'''
 | Mod
 |-
-| CurrentVersion
+| Version
 | The current version of the mod, in the format <code>major.minor[.build[.revision]]</code>, eg. <code>1.2.0</code>
 <br>'''Recommended'''
 | Mod
