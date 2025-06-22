@@ -4,7 +4,7 @@ Features
 - Added `V-Sync` option, fixes frame pacing stutters (on by default)
 - Added `Auto` option for FPS (matches monitor refresh rate with V-Sync, unlimited otherwise)
 - Added new `WindowMode`: Borderless Window
-- Added new option WindowPosition in `Settings.ini` [#1063](https://github.com/Albeoris/Memoria/pull/1063)
+- Added new option `WindowPosition` in `Settings.ini` [#1063](https://github.com/Albeoris/Memoria/pull/1063)
 
 Launcher
 -
