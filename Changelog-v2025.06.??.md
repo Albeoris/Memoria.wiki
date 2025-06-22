@@ -29,7 +29,7 @@ Audio
 
 ![image](https://github.com/user-attachments/assets/76086982-9cef-4222-a3e9-1a250fe43b0b)
 - Redesign of the Sound View (`Ctrl + Alt + Shift + S`)
-- Audio Effect modding such as reverb (via Sound View)
+- Audio Effect modding such as reverb (via Sound View) [#1086](https://github.com/Albeoris/Memoria/pull/1086)
 - Reworked how voices are played with dialog choices for less accidental skipping
 
 Backend
