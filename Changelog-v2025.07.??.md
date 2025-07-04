@@ -52,6 +52,7 @@ Backend
   - `MaxGems`: The equipment can change the maximum gems of a character.
 - New NCalc parameters: `Accuracy`, `BattleBackgroundId`, `HasActivateFreeSA`, `HasBanishSA`, `HasHiddenSA`, `Gems` and `MaxGems`
 - New NCalc functions: `HasActivateFreeSA`, `HasBanishSA`, `HasHiddenSA`, `HasActivateFreeSA`
+- New function in btl_scrp : [149] to detect if unit can trance or not.
 - Better logging of errors in `AbilityFeatures.txt`
 
 Localization
