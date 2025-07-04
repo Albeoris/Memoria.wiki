@@ -37,6 +37,7 @@ Audio
 - Redesign of the Sound View (`Ctrl + Alt + Shift + S`)
 - Audio Effect modding such as reverb (via Sound View) [#1086](https://github.com/Albeoris/Memoria/pull/1086)
 - Reworked how voices are played with dialog choices for less accidental skipping
+- Use the right sound when sliding to `Change` or `Defend` command, using PSX menus in battle.
 
 Backend
 -
@@ -52,8 +53,21 @@ Backend
   - `MaxGems`: The equipment can change the maximum gems of a character.
 - New NCalc parameters: `Accuracy`, `BattleBackgroundId`, `HasActivateFreeSA`, `HasBanishSA`, `HasHiddenSA`, `Gems` and `MaxGems`
 - New NCalc functions: `HasActivateFreeSA`, `HasBanishSA`, `HasHiddenSA`, `HasActivateFreeSA`
-- New function in btl_scrp : [149] to detect if unit can trance or not.
+- New function in btl_scrp : function n°[149] to detect if unit can trance or not.
+- New Overload function : `OverloadOnBattleScriptStartScript`.
 - Better logging of errors in `AbilityFeatures.txt`
+
+Model Viewer
+-
+- Add a new element in the Model Viewer : `Floor`. It's now possible to show a BBG to see if your model is correctly aligned on the floor.
+![image](https://github.com/user-attachments/assets/e592acfa-d9f5-4888-9c49-da5262d4f566)
+You can show his model by using `Shift + C` and you can change his model by using `Ctrl + C` or `Alt + C` (wiki will be uptaded).
+- Like the main model, weapon or bones, you can control the `Floor` by using `Shift + P` and then, modifying his coordinates with the mouse or keyboard.
+- `Floor` informations are also saved in `ModelViewer.ini`.
+- Add a blue color for the background choices.
+- Add a new category for the new custom FBX model ([from Tirlititi's PR](https://github.com/Albeoris/Memoria/pull/991)).
+- Add a security for custom weapon, to prevent the Model Viewer to softlock (An error sound is played when it's the case + log messages)
+- Fixes/Improves some descriptions on the UI.
 
 Localization
 -
