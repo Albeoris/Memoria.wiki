@@ -51,6 +51,7 @@ Knowledge base
 
 Changelogs
 ---
+* (2025.07.04) [[Changelog|Changelog-v2025.07.04]]
 * (2025.05.12) [[Changelog|Changelog-v2025.05.12]]
 * (2024.12.04) [[Changelog|Changelog-v2024.12.04]]
 * (2024.11.17) [[Changelog|Changelog-v2024.11.17]]
