@@ -3,19 +3,21 @@ Features
 - Added Friendly and Ragtime only modes via `Ctrl + Shift + F4`
 - Added `V-Sync` option, fixes frame pacing stutters (on by default)
 - Added `Auto` option for FPS (matches monitor refresh rate with V-Sync, unlimited otherwise)
+- Added new option for text fading duration in dialog boxes
 - Added new `WindowMode`: Borderless Window
 - Added new option `WindowPosition` in `Settings.ini` [#1063](https://github.com/Albeoris/Memoria/pull/1063)
 
 Launcher
 -
 - Auto-sort now functional
-- Made update icon clickable
+- Made update icon clickable in the installed mod list
 - Keyboard navigation in mod list now possible
 - Added mod ordering via drag and drop
 - Improved feedback when a mod is extracting
 - Re-positioned mod options tool-tips to be less obstructive  
 - Clicking on a mod description or release notes opens a bigger window for easier reading
-- Changelog is no longer embedded but downloaded and generated from the github release page
+- Added slider for text fading duration in dialog boxes
+- Changelog is no longer embedded but downloaded and generated from the Github release page
 - Priority is taken into account when a new mod gets added
 - Fixed mod version check. Icon now only shows if the installed version is lesser
 - Added failsafe if images don't load
@@ -25,6 +27,8 @@ Launcher
 Audio
 -
 - New audio back-end: SaXAudio
+  - More performant than Soloud
+  - No pop/crackling with loops
 - Redesign of the Volume overlay (`Ctrl + Alt + Shift + M`)
 
 ![image](https://github.com/user-attachments/assets/76086982-9cef-4222-a3e9-1a250fe43b0b)
@@ -37,6 +41,16 @@ Backend
 - Items can give status effects without needing to code custom C# effects
 - Added battle voice scripting capabilities [#1060](https://github.com/Albeoris/Memoria/pull/1060)
 - Cleaner script variables
+- Equipment can affect Support Abilities (SA) [#1120](https://github.com/Albeoris/Memoria/pull/1120)
+  - `ActivateFreeSA`: Force the activation of a SA, for free (0 cost).
+  - `ActivateFreeSAByLvl`: Same as `ActivateFreeSA` but can precise the number of levels you want to activate (mostly for boosted).
+  - `BanishSA`: Disable a SA and the player can't activate it anymore.
+  - `BanishSAByLvl`: Disable the boosted versions of a SA, starting at the maximum level.
+  - `HiddenSA`: This one just "hide" the SA, not disabling it.
+  - `MaxGems`: The equipment can change the maximum gems of a character.
+- New NCalc parameters: `Accuracy`, `BattleBackgroundId`, `HasActivateFreeSA`, `HasBanishSA`, `HasHiddenSA`, `Gems` and `MaxGems`
+- New NCalc functions: `HasActivateFreeSA`, `HasBanishSA`, `HasHiddenSA`, `HasActivateFreeSA`
+- Better logging of errors in `AbilityFeatures.txt`
 
 Localization
 -
@@ -46,3 +60,9 @@ Localization
 Bugfixes
 -
 - Fixed achievements
+- Fixed AKB 1 file format crashing the game with Soloud (e.g. [Mod Variation soundtrack FFIX](https://www.nexusmods.com/finalfantasy9/mods/41) mod)
+- Fixed wrong audio sfx played for change and defend with PSX-like battle HUD
+- Fix long fading with high fps
+- Fixed choice voice log showing the wrong text
+- Fixed first dialog choice input not making a sound
+- Fix monitor not selected properly in the launcher with some languages
