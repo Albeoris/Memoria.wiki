@@ -16,6 +16,7 @@ Launcher
 - Improved feedback when a mod is extracting
 - Re-positioned mod options tool-tips to be less obstructive  
 - Clicking on a mod description or release notes opens a bigger window for easier reading
+  - A direct download link will be available at the bottom of this window
 - Added slider for text fading duration in dialog boxes
 - Changelog is no longer embedded but downloaded and generated from the Github release page
 - Priority is taken into account when a new mod gets added
@@ -23,6 +24,7 @@ Launcher
 - Added failsafe if images don't load
 - More robust start of the game process
 - Added secret button for updating catalog priorities (only intended for maintainers)
+- Downgraded from .Net Framework 4.8.1 to 4.8 for extended backward support (up to Windows 7 SP1+)
 
 Audio
 -
