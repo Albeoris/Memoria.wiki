@@ -4,424 +4,424 @@
 
 '''Numerical ID	| Name ID	| Icon'''
 
-1   	| cursor_hand_choice	| [[/Images/Icon Atlas/cursor_hand_choice.png]]<br/>
-2   	| cursor_hand_here	| [[/Images/Icon Atlas/cursor_hand_here.png]]<br/>
-17  	| arrow_left	| [[/Images/Icon Atlas/arrow_left.png]]<br/>
-18  	| arrow_right	| [[/Images/Icon Atlas/arrow_right.png]]<br/>
-19  	| arrow_up	| [[/Images/Icon Atlas/arrow_up.png]]<br/>
-20  	| arrow_down	| [[/Images/Icon Atlas/arrow_down.png]]<br/>
-27  	| help_mog_dialog	| [[/Images/Icon Atlas/help_mog_dialog.png]]<br/>
-28  	| help_mog_hand_1	| [[/Images/Icon Atlas/help_mog_hand_1.png]]<br/>
-29  	| help_mog_hand_2	| [[/Images/Icon Atlas/help_mog_hand_2.png]]<br/>
-92  	| item00_00	| [[/Images/Icon Atlas/item00_00.png]]<br/>
-93  	| item01_00	| [[/Images/Icon Atlas/item01_00.png]]<br/>
-94  	| item02_00	| [[/Images/Icon Atlas/item02_00.png]]<br/>
-95  	| item03_00	| [[/Images/Icon Atlas/item03_00.png]]<br/>
-96  	| item04_00	| [[/Images/Icon Atlas/item04_00.png]]<br/>
-97  	| item05_00	| [[/Images/Icon Atlas/item05_00.png]]<br/>
-98  	| item06_00	| [[/Images/Icon Atlas/item06_00.png]]<br/>
-99  	| item07_00	| [[/Images/Icon Atlas/item07_00.png]]<br/>
-100 	| item08_00	| [[/Images/Icon Atlas/item08_00.png]]<br/>
-101 	| item09_00	| [[/Images/Icon Atlas/item09_00.png]]<br/>
-102 	| item10_00	| [[/Images/Icon Atlas/item10_00.png]]<br/>
-103 	| item11_00	| [[/Images/Icon Atlas/item11_00.png]]<br/>
-104 	| item12_00	| [[/Images/Icon Atlas/item12_00.png]]<br/>
-105 	| item13_01	| [[/Images/Icon Atlas/item13_01.png]]<br/>
-106 	| item14_02	| [[/Images/Icon Atlas/item14_02.png]]<br/>
-107 	| item15_01	| [[/Images/Icon Atlas/item15_01.png]]<br/>
-108 	| item16_01	| [[/Images/Icon Atlas/item16_01.png]]<br/>
-109 	| item17_01	| [[/Images/Icon Atlas/item17_01.png]]<br/>
-110 	| item18_00	| [[/Images/Icon Atlas/item18_00.png]]<br/>
-111 	| item19_02	| [[/Images/Icon Atlas/item19_02.png]]<br/>
-112 	| item20_01	| [[/Images/Icon Atlas/item20_01.png]]<br/>
-113 	| item21_00	| [[/Images/Icon Atlas/item21_00.png]]<br/>
-114 	| item22_02	| [[/Images/Icon Atlas/item22_02.png]]<br/>
-115 	| item23_00	| [[/Images/Icon Atlas/item23_00.png]]<br/>
-116 	| item24_00	| [[/Images/Icon Atlas/item24_00.png]]<br/>
-117 	| item25_03	| [[/Images/Icon Atlas/item25_03.png]]<br/>
-118 	| item26_09	| [[/Images/Icon Atlas/item26_09.png]]<br/>
-119 	| item27_01	| [[/Images/Icon Atlas/item27_01.png]]<br/>
-120 	| item28_03	| [[/Images/Icon Atlas/item28_03.png]]<br/>
-121 	| item29_01	| [[/Images/Icon Atlas/item29_01.png]]<br/>
-122 	| item30_00	| [[/Images/Icon Atlas/item30_00.png]]<br/>
-123 	| item31_08	| [[/Images/Icon Atlas/item31_08.png]]<br/>
-124 	| item32_02	| [[/Images/Icon Atlas/item32_02.png]]<br/>
-125 	| item33_01	| [[/Images/Icon Atlas/item33_01.png]]<br/>
-126 	| item34_02	| [[/Images/Icon Atlas/item34_02.png]]<br/>
-127 	| item35_03	| [[/Images/Icon Atlas/item35_03.png]]<br/>
-131 	| icon_status_22	| [[/Images/Icon Atlas/icon_status_22.png]]<br/>
-132 	| icon_status_23	| [[/Images/Icon Atlas/icon_status_23.png]]<br/>
-133 	| icon_status_11	| [[/Images/Icon Atlas/icon_status_11.png]]<br/>
-134 	| icon_status_00	| [[/Images/Icon Atlas/icon_status_00.png]]<br/>
-135 	| icon_status_01	| [[/Images/Icon Atlas/icon_status_01.png]]<br/>
-136 	| icon_status_02	| [[/Images/Icon Atlas/icon_status_02.png]]<br/>
-137 	| icon_status_03	| [[/Images/Icon Atlas/icon_status_03.png]]<br/>
-138 	| icon_status_04	| [[/Images/Icon Atlas/icon_status_04.png]]<br/>
-139 	| icon_status_05	| [[/Images/Icon Atlas/icon_status_05.png]]<br/>
-140 	| icon_status_06	| [[/Images/Icon Atlas/icon_status_06.png]]<br/>
-141 	| icon_status_07	| [[/Images/Icon Atlas/icon_status_07.png]]<br/>
-142 	| icon_status_08	| [[/Images/Icon Atlas/icon_status_08.png]]<br/>
-143 	| icon_status_09	| [[/Images/Icon Atlas/icon_status_09.png]]<br/>
-144 	| icon_status_10	| [[/Images/Icon Atlas/icon_status_10.png]]<br/>
-145 	| icon_status_12	| [[/Images/Icon Atlas/icon_status_12.png]]<br/>
-146 	| icon_status_13	| [[/Images/Icon Atlas/icon_status_13.png]]<br/>
-147 	| icon_status_14	| [[/Images/Icon Atlas/icon_status_14.png]]<br/>
-148 	| icon_status_15	| [[/Images/Icon Atlas/icon_status_15.png]]<br/>
-149 	| icon_status_16	| [[/Images/Icon Atlas/icon_status_16.png]]<br/>
-150 	| icon_status_17	| [[/Images/Icon Atlas/icon_status_17.png]]<br/>
-151 	| icon_status_18	| [[/Images/Icon Atlas/icon_status_18.png]]<br/>
-152 	| icon_status_19	| [[/Images/Icon Atlas/icon_status_19.png]]<br/>
-153 	| icon_status_20	| [[/Images/Icon Atlas/icon_status_20.png]]<br/>
-154 	| icon_status_21	| [[/Images/Icon Atlas/icon_status_21.png]]<br/>
-155 	| icon_status_04_es	| [[/Images/Icon Atlas/icon_status_04_es.png]]<br/>
-180 	| text_lv_us_uk_jp_gr_it	| [[/Images/Icon Atlas/text_lv_us_uk_jp_gr_it.png]]<br/>
-188 	| ability_stone	| [[/Images/Icon Atlas/ability_stone.png]]<br/>
-189 	| skill_stone_on	| [[/Images/Icon Atlas/skill_stone_on.png]]<br/>
-190 	| ability_stone_null	| [[/Images/Icon Atlas/ability_stone_null.png]]<br/>
-191 	| skill_stone_null	| [[/Images/Icon Atlas/skill_stone_null.png]]<br/>
-192 	| ap_bar_complete_star	| [[/Images/Icon Atlas/ap_bar_complete_star.png]]<br/>
-193 	| skill_stone_gem	| [[/Images/Icon Atlas/skill_stone_gem.png]]<br/>
-194 	| skill_stone_gem_00	| [[/Images/Icon Atlas/skill_stone_gem_00.png]]<br/>
-195 	| skill_stone_gem_01	| [[/Images/Icon Atlas/skill_stone_gem_01.png]]<br/>
-196 	| skill_stone_gem_02	| [[/Images/Icon Atlas/skill_stone_gem_02.png]]<br/>
-197 	| skill_stone_gem_03	| [[/Images/Icon Atlas/skill_stone_gem_03.png]]<br/>
-198 	| skill_stone_gem_04	| [[/Images/Icon Atlas/skill_stone_gem_04.png]]<br/>
-199 	| skill_stone_gem_05	| [[/Images/Icon Atlas/skill_stone_gem_05.png]]<br/>
-200 	| skill_stone_gem_06	| [[/Images/Icon Atlas/skill_stone_gem_06.png]]<br/>
-244 	| skill_stone_off	| [[/Images/Icon Atlas/skill_stone_off.png]]<br/>
-245 	| config_arrow	| [[/Images/Icon Atlas/config_arrow.png]]<br/>
-246 	| balloon_beach_act	| [[/Images/Icon Atlas/balloon_beach_act.png]]<br/>
-247 	| balloon_exclamation_act	| [[/Images/Icon Atlas/balloon_exclamation_act.png]]<br/>
-248 	| balloon_question_act	| [[/Images/Icon Atlas/balloon_question_act.png]]<br/>
-249 	| balloon_card_act	| [[/Images/Icon Atlas/balloon_card_act.png]]<br/>
-250 	| virtual_map	| [[/Images/Icon Atlas/virtual_map.png]]<br/>
-254 	| ap_bar_full	| [[/Images/Icon Atlas/ap_bar_full.png]]<br/>
-255 	| ap_bar_half	| [[/Images/Icon Atlas/ap_bar_half.png]]<br/>
-256 	| balloon_beach	| [[/Images/Icon Atlas/balloon_beach.png]]<br/>
-257 	| balloon_exclamation	| [[/Images/Icon Atlas/balloon_exclamation.png]]<br/>
-258 	| balloon_question	| [[/Images/Icon Atlas/balloon_question.png]]<br/>
-259 	| balloon_card	| [[/Images/Icon Atlas/balloon_card.png]]<br/>
-260 	| icon_action	| [[/Images/Icon Atlas/icon_action.png]]<br/>
-261 	| icon_back	| [[/Images/Icon Atlas/icon_back.png]]<br/>
-262 	| icon_analog	| [[/Images/Icon Atlas/icon_analog.png]]<br/>
-263 	| virtual_up	| [[/Images/Icon Atlas/virtual_up.png]]<br/>
-264 	| virtual_down	| [[/Images/Icon Atlas/virtual_down.png]]<br/>
-265 	| virtual_left	| [[/Images/Icon Atlas/virtual_left.png]]<br/>
-266 	| virtual_right	| [[/Images/Icon Atlas/virtual_right.png]]<br/>
-267 	| icon_left	| [[/Images/Icon Atlas/icon_left.png]]<br/>
-268 	| icon_up	| [[/Images/Icon Atlas/icon_up.png]]<br/>
-269 	| icon_right	| [[/Images/Icon Atlas/icon_right.png]]<br/>
-270 	| icon_down	| [[/Images/Icon Atlas/icon_down.png]]<br/>
-271 	| icon_x	| [[/Images/Icon Atlas/icon_x.png]]<br/>
-272 	| icon_y	| [[/Images/Icon Atlas/icon_y.png]]<br/>
-273 	| icon_b	| [[/Images/Icon Atlas/icon_b.png]]<br/>
-274 	| icon_a	| [[/Images/Icon Atlas/icon_a.png]]<br/>
-275 	| icon_minus	| [[/Images/Icon Atlas/icon_minus.png]]<br/>
-276 	| icon_plus	| [[/Images/Icon Atlas/icon_plus.png]]<br/>
-277 	| icon_racing_01	| [[/Images/Icon Atlas/icon_racing_01.png]]<br/>
-278 	| icon_racing_02	| [[/Images/Icon Atlas/icon_racing_02.png]]<br/>
-279 	| icon_help	| [[/Images/Icon Atlas/icon_help.png]]<br/>
-280 	| virtual_aside	| [[/Images/Icon Atlas/virtual_aside.png]]<br/>
-281 	| icon_world_map	| [[/Images/Icon Atlas/icon_world_map.png]]<br/>
-282 	| icon_world_mog	| [[/Images/Icon Atlas/icon_world_mog.png]]<br/>
-283 	| icon_world_map	| [[/Images/Icon Atlas/icon_world_map.png]]<br/>
-284 	| icon_cam_rotate	| [[/Images/Icon Atlas/icon_cam_rotate.png]]<br/>
-285 	| icon_cam_perspective	| [[/Images/Icon Atlas/icon_cam_perspective.png]]<br/>
-286 	| icon_world_dismount	| [[/Images/Icon Atlas/icon_world_dismount.png]]<br/>
-287 	| icon_cam_align	| [[/Images/Icon Atlas/icon_cam_align.png]]<br/>
-288 	| icon_menu_jp	| [[/Images/Icon Atlas/icon_menu_jp.png]]<br/>
-289 	| icon_menu_us	| [[/Images/Icon Atlas/icon_menu_us.png]]<br/>
-290 	| icon_menu_fr	| [[/Images/Icon Atlas/icon_menu_fr.png]]<br/>
-291 	| icon_menu_es	| [[/Images/Icon Atlas/icon_menu_es.png]]<br/>
-292 	| icon_menu_gr	| [[/Images/Icon Atlas/icon_menu_gr.png]]<br/>
-293 	| icon_menu_it	| [[/Images/Icon Atlas/icon_menu_it.png]]<br/>
-294 	| icon_menu_uk	| [[/Images/Icon Atlas/icon_menu_uk.png]]<br/>
-295 	| icon_deck_jp	| [[/Images/Icon Atlas/icon_deck_jp.png]]<br/>
-296 	| icon_deck_us	| [[/Images/Icon Atlas/icon_deck_us.png]]<br/>
-297 	| icon_deck_fr	| [[/Images/Icon Atlas/icon_deck_fr.png]]<br/>
-298 	| icon_deck_es	| [[/Images/Icon Atlas/icon_deck_es.png]]<br/>
-299 	| icon_deck_gr	| [[/Images/Icon Atlas/icon_deck_gr.png]]<br/>
-300 	| icon_deck_it	| [[/Images/Icon Atlas/icon_deck_it.png]]<br/>
-301 	| icon_deck_uk	| [[/Images/Icon Atlas/icon_deck_uk.png]]<br/>
-302 	| icon_battle_run	| [[/Images/Icon Atlas/icon_battle_run.png]]<br/>
-303 	| icon_battle_all	| [[/Images/Icon Atlas/icon_battle_all.png]]<br/>
-304 	| icon_pause	| [[/Images/Icon Atlas/icon_pause.png]]<br/>
-305 	| icon_bubble_question	| [[/Images/Icon Atlas/icon_bubble_question.png]]<br/>
-306 	| text_touch_us_uk_fr_gr_it_es	| [[/Images/Icon Atlas/text_touch_us_uk_fr_gr_it_es.png]]<br/>
-307 	| text_touchconfirm_us_uk_fr_gr_it_es	| [[/Images/Icon Atlas/text_touchconfirm_us_uk_fr_gr_it_es.png]]<br/>
-308 	| text_touchscreen_us_uk_fr_gr_it_es	| [[/Images/Icon Atlas/text_touchscreen_us_uk_fr_gr_it_es.png]]<br/>
-309 	| text_characterpanel_us_uk_fr_gr_it_es	| [[/Images/Icon Atlas/text_characterpanel_us_uk_fr_gr_it_es.png]]<br/>
-310 	| icon_bubble_card	| [[/Images/Icon Atlas/icon_bubble_card.png]]<br/>
-311 	| icon_chocobo_dig	| [[/Images/Icon Atlas/icon_chocobo_dig.png]]<br/>
-312 	| icon_bubble_question	| [[/Images/Icon Atlas/icon_bubble_question.png]]<br/>
-313 	| icon_ate_us_uk_jp	| [[/Images/Icon Atlas/icon_ate_us_uk_jp.png]]<br/>
-314 	| icon_ate_es_fr	| [[/Images/Icon Atlas/icon_ate_es_fr.png]]<br/>
-315 	| icon_ate_gr_it	| [[/Images/Icon Atlas/icon_ate_gr_it.png]]<br/>
-316 	| text_touch_jp	| [[/Images/Icon Atlas/text_touch_jp.png]]<br/>
-317 	| text_touch_us_uk	| [[/Images/Icon Atlas/text_touch_us_uk.png]]<br/>
-318 	| text_touch_fr	| [[/Images/Icon Atlas/text_touch_fr.png]]<br/>
-319 	| text_touch_es	| [[/Images/Icon Atlas/text_touch_es.png]]<br/>
-320 	| text_touch_gr	| [[/Images/Icon Atlas/text_touch_gr.png]]<br/>
-321 	| text_touch_it	| [[/Images/Icon Atlas/text_touch_it.png]]<br/>
-322 	| text_touchconfirm_jp	| [[/Images/Icon Atlas/text_touchconfirm_jp.png]]<br/>
-323 	| text_touchconfirm_us_uk	| [[/Images/Icon Atlas/text_touchconfirm_us_uk.png]]<br/>
-324 	| text_touchconfirm_fr	| [[/Images/Icon Atlas/text_touchconfirm_fr.png]]<br/>
-325 	| text_touchconfirm_es	| [[/Images/Icon Atlas/text_touchconfirm_es.png]]<br/>
-326 	| text_touchconfirm_gr	| [[/Images/Icon Atlas/text_touchconfirm_gr.png]]<br/>
-327 	| text_touchconfirm_it	| [[/Images/Icon Atlas/text_touchconfirm_it.png]]<br/>
-328 	| text_touchscreen_jp	| [[/Images/Icon Atlas/text_touchscreen_jp.png]]<br/>
-329 	| text_touchscreen_us_uk	| [[/Images/Icon Atlas/text_touchscreen_us_uk.png]]<br/>
-330 	| text_touchscreen_fr	| [[/Images/Icon Atlas/text_touchscreen_fr.png]]<br/>
-331 	| text_touchscreen_es	| [[/Images/Icon Atlas/text_touchscreen_es.png]]<br/>
-332 	| text_touchscreen_gr	| [[/Images/Icon Atlas/text_touchscreen_gr.png]]<br/>
-333 	| text_touchscreen_it	| [[/Images/Icon Atlas/text_touchscreen_it.png]]<br/>
-334 	| text_characterpanel_jp	| [[/Images/Icon Atlas/text_characterpanel_jp.png]]<br/>
-335 	| text_characterpanel_us_uk	| [[/Images/Icon Atlas/text_characterpanel_us_uk.png]]<br/>
-336 	| text_characterpanel_fr	| [[/Images/Icon Atlas/text_characterpanel_fr.png]]<br/>
-337 	| text_characterpanel_es	| [[/Images/Icon Atlas/text_characterpanel_es.png]]<br/>
-338 	| text_characterpanel_gr	| [[/Images/Icon Atlas/text_characterpanel_gr.png]]<br/>
-339 	| text_characterpanel_it	| [[/Images/Icon Atlas/text_characterpanel_it.png]]<br/>
-340 	| icon_ate_us_uk_jp	| [[/Images/Icon Atlas/icon_ate_us_uk_jp.png]]<br/>
-341 	| icon_ate_es_fr	| [[/Images/Icon Atlas/icon_ate_es_fr.png]]<br/>
-342 	| icon_ate_gr_it	| [[/Images/Icon Atlas/icon_ate_gr_it.png]]<br/>
-343 	| icon_beach	| [[/Images/Icon Atlas/icon_beach.png]]<br/>
-350 	| icon_ff	| [[/Images/Icon Atlas/icon_ff.png]]<br/>
-351 	| icon_battle	| [[/Images/Icon Atlas/icon_battle.png]]<br/>
-352 	| icon_9999	| [[/Images/Icon Atlas/icon_9999.png]]<br/>
-353 	| icon_encounter	| [[/Images/Icon Atlas/icon_encounter.png]]<br/>
-354 	| icon_gil	| [[/Images/Icon Atlas/icon_gil.png]]<br/>
-355 	| icon_masterskill	| [[/Images/Icon Atlas/icon_masterskill.png]]<br/>
-360 	| icon_bubble	| [[/Images/Icon Atlas/icon_bubble.png]]<br/>
-361 	| icon_card	| [[/Images/Icon Atlas/icon_card.png]]<br/>
-362 	| icon_new_exclamation	| [[/Images/Icon Atlas/icon_new_exclamation.png]]<br/>
-363 	| icon_new_text	| [[/Images/Icon Atlas/icon_new_text.png]]<br/>
-364 	| icon_time	| [[/Images/Icon Atlas/icon_time.png]]<br/>
-450 	| item00_15	| [[/Images/Icon Atlas/item00_15.png]]<br/>
-451 	| item01_15	| [[/Images/Icon Atlas/item01_15.png]]<br/>
-452 	| item02_15	| [[/Images/Icon Atlas/item02_15.png]]<br/>
-453 	| item03_15	| [[/Images/Icon Atlas/item03_15.png]]<br/>
-454 	| item04_15	| [[/Images/Icon Atlas/item04_15.png]]<br/>
-455 	| item05_15	| [[/Images/Icon Atlas/item05_15.png]]<br/>
-456 	| item06_15	| [[/Images/Icon Atlas/item06_15.png]]<br/>
-457 	| item07_15	| [[/Images/Icon Atlas/item07_15.png]]<br/>
-458 	| item08_15	| [[/Images/Icon Atlas/item08_15.png]]<br/>
-459 	| item09_15	| [[/Images/Icon Atlas/item09_15.png]]<br/>
-460 	| item10_15	| [[/Images/Icon Atlas/item10_15.png]]<br/>
-461 	| item11_15	| [[/Images/Icon Atlas/item11_15.png]]<br/>
-462 	| item12_15	| [[/Images/Icon Atlas/item12_15.png]]<br/>
-463 	| item13_15	| [[/Images/Icon Atlas/item13_15.png]]<br/>
-464 	| item14_15	| [[/Images/Icon Atlas/item14_15.png]]<br/>
-465 	| item15_15	| [[/Images/Icon Atlas/item15_15.png]]<br/>
-466 	| item16_15	| [[/Images/Icon Atlas/item16_15.png]]<br/>
-467 	| item17_15	| [[/Images/Icon Atlas/item17_15.png]]<br/>
-468 	| item18_15	| [[/Images/Icon Atlas/item18_15.png]]<br/>
-469 	| item19_15	| [[/Images/Icon Atlas/item19_15.png]]<br/>
-470 	| item20_15	| [[/Images/Icon Atlas/item20_15.png]]<br/>
-471 	| item21_15	| [[/Images/Icon Atlas/item21_15.png]]<br/>
-472 	| item22_15	| [[/Images/Icon Atlas/item22_15.png]]<br/>
-473 	| item23_15	| [[/Images/Icon Atlas/item23_15.png]]<br/>
-474 	| item24_15	| [[/Images/Icon Atlas/item24_15.png]]<br/>
-475 	| item25_15	| [[/Images/Icon Atlas/item25_15.png]]<br/>
-476 	| item26_15	| [[/Images/Icon Atlas/item26_15.png]]<br/>
-477 	| item27_15	| [[/Images/Icon Atlas/item27_15.png]]<br/>
-478 	| item28_15	| [[/Images/Icon Atlas/item28_15.png]]<br/>
-479 	| item29_15	| [[/Images/Icon Atlas/item29_15.png]]<br/>
-480 	| item30_15	| [[/Images/Icon Atlas/item30_15.png]]<br/>
-481 	| item31_15	| [[/Images/Icon Atlas/item31_15.png]]<br/>
-482 	| item32_15	| [[/Images/Icon Atlas/item32_15.png]]<br/>
-483 	| item33_15	| [[/Images/Icon Atlas/item33_15.png]]<br/>
-484 	| item34_15	| [[/Images/Icon Atlas/item34_15.png]]<br/>
-485 	| item35_15	| [[/Images/Icon Atlas/item35_15.png]]<br/>
-512 	| item01_06	| [[/Images/Icon Atlas/item01_06.png]]<br/>
-513 	| item01_12	| [[/Images/Icon Atlas/item01_12.png]]<br/>
-514 	| item03_03	| [[/Images/Icon Atlas/item03_03.png]]<br/>
-515 	| item03_05	| [[/Images/Icon Atlas/item03_05.png]]<br/>
-516 	| item03_09	| [[/Images/Icon Atlas/item03_09.png]]<br/>
-517 	| item03_11	| [[/Images/Icon Atlas/item03_11.png]]<br/>
-518 	| item03_13	| [[/Images/Icon Atlas/item03_13.png]]<br/>
-519 	| item04_03	| [[/Images/Icon Atlas/item04_03.png]]<br/>
-520 	| item05_03	| [[/Images/Icon Atlas/item05_03.png]]<br/>
-521 	| item05_05	| [[/Images/Icon Atlas/item05_05.png]]<br/>
-522 	| item05_06	| [[/Images/Icon Atlas/item05_06.png]]<br/>
-523 	| item05_12	| [[/Images/Icon Atlas/item05_12.png]]<br/>
-524 	| item06_03	| [[/Images/Icon Atlas/item06_03.png]]<br/>
-525 	| item06_06	| [[/Images/Icon Atlas/item06_06.png]]<br/>
-526 	| item06_13	| [[/Images/Icon Atlas/item06_13.png]]<br/>
-527 	| item08_03	| [[/Images/Icon Atlas/item08_03.png]]<br/>
-528 	| item08_04	| [[/Images/Icon Atlas/item08_04.png]]<br/>
-529 	| item08_12	| [[/Images/Icon Atlas/item08_12.png]]<br/>
-530 	| item09_02	| [[/Images/Icon Atlas/item09_02.png]]<br/>
-531 	| item09_03	| [[/Images/Icon Atlas/item09_03.png]]<br/>
-532 	| item09_07	| [[/Images/Icon Atlas/item09_07.png]]<br/>
-533 	| item10_02	| [[/Images/Icon Atlas/item10_02.png]]<br/>
-534 	| item10_05	| [[/Images/Icon Atlas/item10_05.png]]<br/>
-535 	| item10_09	| [[/Images/Icon Atlas/item10_09.png]]<br/>
-536 	| item10_11	| [[/Images/Icon Atlas/item10_11.png]]<br/>
-537 	| item11_02	| [[/Images/Icon Atlas/item11_02.png]]<br/>
-538 	| item11_04	| [[/Images/Icon Atlas/item11_04.png]]<br/>
-539 	| item13_02	| [[/Images/Icon Atlas/item13_02.png]]<br/>
-540 	| item13_03	| [[/Images/Icon Atlas/item13_03.png]]<br/>
-541 	| item13_07	| [[/Images/Icon Atlas/item13_07.png]]<br/>
-542 	| item13_14	| [[/Images/Icon Atlas/item13_14.png]]<br/>
-543 	| item14_08	| [[/Images/Icon Atlas/item14_08.png]]<br/>
-544 	| item14_09	| [[/Images/Icon Atlas/item14_09.png]]<br/>
-545 	| item14_11	| [[/Images/Icon Atlas/item14_11.png]]<br/>
-546 	| item15_02	| [[/Images/Icon Atlas/item15_02.png]]<br/>
-547 	| item15_04	| [[/Images/Icon Atlas/item15_04.png]]<br/>
-548 	| item15_07	| [[/Images/Icon Atlas/item15_07.png]]<br/>
-549 	| item15_08	| [[/Images/Icon Atlas/item15_08.png]]<br/>
-550 	| item15_09	| [[/Images/Icon Atlas/item15_09.png]]<br/>
-551 	| item15_12	| [[/Images/Icon Atlas/item15_12.png]]<br/>
-552 	| item16_03	| [[/Images/Icon Atlas/item16_03.png]]<br/>
-553 	| item16_08	| [[/Images/Icon Atlas/item16_08.png]]<br/>
-554 	| item16_09	| [[/Images/Icon Atlas/item16_09.png]]<br/>
-555 	| item16_12	| [[/Images/Icon Atlas/item16_12.png]]<br/>
-556 	| item17_02	| [[/Images/Icon Atlas/item17_02.png]]<br/>
-557 	| item17_03	| [[/Images/Icon Atlas/item17_03.png]]<br/>
-558 	| item17_08	| [[/Images/Icon Atlas/item17_08.png]]<br/>
-559 	| item17_14	| [[/Images/Icon Atlas/item17_14.png]]<br/>
-560 	| item18_06	| [[/Images/Icon Atlas/item18_06.png]]<br/>
-561 	| item18_08	| [[/Images/Icon Atlas/item18_08.png]]<br/>
-562 	| item18_09	| [[/Images/Icon Atlas/item18_09.png]]<br/>
-563 	| item18_10	| [[/Images/Icon Atlas/item18_10.png]]<br/>
-564 	| item18_11	| [[/Images/Icon Atlas/item18_11.png]]<br/>
-565 	| item18_14	| [[/Images/Icon Atlas/item18_14.png]]<br/>
-566 	| item19_03	| [[/Images/Icon Atlas/item19_03.png]]<br/>
-567 	| item19_06	| [[/Images/Icon Atlas/item19_06.png]]<br/>
-568 	| item19_08	| [[/Images/Icon Atlas/item19_08.png]]<br/>
-569 	| item19_11	| [[/Images/Icon Atlas/item19_11.png]]<br/>
-570 	| item19_12	| [[/Images/Icon Atlas/item19_12.png]]<br/>
-571 	| item20_02	| [[/Images/Icon Atlas/item20_02.png]]<br/>
-572 	| item20_03	| [[/Images/Icon Atlas/item20_03.png]]<br/>
-573 	| item20_06	| [[/Images/Icon Atlas/item20_06.png]]<br/>
-574 	| item20_10	| [[/Images/Icon Atlas/item20_10.png]]<br/>
-575 	| item20_11	| [[/Images/Icon Atlas/item20_11.png]]<br/>
-576 	| item20_14	| [[/Images/Icon Atlas/item20_14.png]]<br/>
-577 	| item21_01	| [[/Images/Icon Atlas/item21_01.png]]<br/>
-578 	| item21_02	| [[/Images/Icon Atlas/item21_02.png]]<br/>
-579 	| item21_03	| [[/Images/Icon Atlas/item21_03.png]]<br/>
-580 	| item21_04	| [[/Images/Icon Atlas/item21_04.png]]<br/>
-581 	| item21_05	| [[/Images/Icon Atlas/item21_05.png]]<br/>
-582 	| item21_06	| [[/Images/Icon Atlas/item21_06.png]]<br/>
-583 	| item21_07	| [[/Images/Icon Atlas/item21_07.png]]<br/>
-584 	| item21_08	| [[/Images/Icon Atlas/item21_08.png]]<br/>
-585 	| item21_10	| [[/Images/Icon Atlas/item21_10.png]]<br/>
-586 	| item21_12	| [[/Images/Icon Atlas/item21_12.png]]<br/>
-587 	| item21_13	| [[/Images/Icon Atlas/item21_13.png]]<br/>
-588 	| item21_14	| [[/Images/Icon Atlas/item21_14.png]]<br/>
-589 	| item22_06	| [[/Images/Icon Atlas/item22_06.png]]<br/>
-590 	| item22_08	| [[/Images/Icon Atlas/item22_08.png]]<br/>
-591 	| item22_09	| [[/Images/Icon Atlas/item22_09.png]]<br/>
-592 	| item23_03	| [[/Images/Icon Atlas/item23_03.png]]<br/>
-593 	| item23_05	| [[/Images/Icon Atlas/item23_05.png]]<br/>
-594 	| item23_06	| [[/Images/Icon Atlas/item23_06.png]]<br/>
-595 	| item23_07	| [[/Images/Icon Atlas/item23_07.png]]<br/>
-596 	| item23_09	| [[/Images/Icon Atlas/item23_09.png]]<br/>
-597 	| item23_10	| [[/Images/Icon Atlas/item23_10.png]]<br/>
-598 	| item24_02	| [[/Images/Icon Atlas/item24_02.png]]<br/>
-599 	| item24_03	| [[/Images/Icon Atlas/item24_03.png]]<br/>
-600 	| item24_04	| [[/Images/Icon Atlas/item24_04.png]]<br/>
-601 	| item24_06	| [[/Images/Icon Atlas/item24_06.png]]<br/>
-602 	| item24_08	| [[/Images/Icon Atlas/item24_08.png]]<br/>
-603 	| item24_10	| [[/Images/Icon Atlas/item24_10.png]]<br/>
-604 	| item24_11	| [[/Images/Icon Atlas/item24_11.png]]<br/>
-605 	| item25_09	| [[/Images/Icon Atlas/item25_09.png]]<br/>
-606 	| item27_09	| [[/Images/Icon Atlas/item27_09.png]]<br/>
-607 	| item28_08	| [[/Images/Icon Atlas/item28_08.png]]<br/>
-608 	| item29_02	| [[/Images/Icon Atlas/item29_02.png]]<br/>
-609 	| item29_03	| [[/Images/Icon Atlas/item29_03.png]]<br/>
-610 	| item29_04	| [[/Images/Icon Atlas/item29_04.png]]<br/>
-611 	| item29_08	| [[/Images/Icon Atlas/item29_08.png]]<br/>
-612 	| item29_10	| [[/Images/Icon Atlas/item29_10.png]]<br/>
-613 	| item29_12	| [[/Images/Icon Atlas/item29_12.png]]<br/>
-614 	| item29_14	| [[/Images/Icon Atlas/item29_14.png]]<br/>
-615 	| item31_09	| [[/Images/Icon Atlas/item31_09.png]]<br/>
-616 	| item31_14	| [[/Images/Icon Atlas/item31_14.png]]<br/>
-617 	| item32_03	| [[/Images/Icon Atlas/item32_03.png]]<br/>
-618 	| item33_02	| [[/Images/Icon Atlas/item33_02.png]]<br/>
-619 	| item33_03	| [[/Images/Icon Atlas/item33_03.png]]<br/>
-620 	| item33_04	| [[/Images/Icon Atlas/item33_04.png]]<br/>
-621 	| item33_05	| [[/Images/Icon Atlas/item33_05.png]]<br/>
-622 	| item33_11	| [[/Images/Icon Atlas/item33_11.png]]<br/>
-623 	| item33_14	| [[/Images/Icon Atlas/item33_14.png]]<br/>
-624 	| item35_12	| [[/Images/Icon Atlas/item35_12.png]]<br/>
-625 	| icon_equip_0	| [[/Images/Icon Atlas/icon_equip_0.png]]<br/>
-626 	| icon_equip_1	| [[/Images/Icon Atlas/icon_equip_1.png]]<br/>
-627 	| icon_equip_2	| [[/Images/Icon Atlas/icon_equip_2.png]]<br/>
-628 	| icon_equip_3	| [[/Images/Icon Atlas/icon_equip_3.png]]<br/>
-629 	| icon_equip_4	| [[/Images/Icon Atlas/icon_equip_4.png]]<br/>
-630 	| keyboard_button_enter	| [[/Images/Icon Atlas/keyboard_button_enter.png]]<br/>
-631 	| keyboard_button_esc	| [[/Images/Icon Atlas/keyboard_button_esc.png]]<br/>
-632 	| keyboard_button_arrow_up	| [[/Images/Icon Atlas/keyboard_button_arrow_up.png]]<br/>
-633 	| keyboard_button_arrow_left	| [[/Images/Icon Atlas/keyboard_button_arrow_left.png]]<br/>
-634 	| keyboard_button_arrow_right	| [[/Images/Icon Atlas/keyboard_button_arrow_right.png]]<br/>
-635 	| keyboard_button_arrow_down	| [[/Images/Icon Atlas/keyboard_button_arrow_down.png]]<br/>
-636 	| text_lv_es	| [[/Images/Icon Atlas/text_lv_es.png]]<br/>
-637 	| text_lv_fr	| [[/Images/Icon Atlas/text_lv_fr.png]]<br/>
-638 	| joystick_start	| [[/Images/Icon Atlas/joystick_start.png]]<br/>
-639 	| joystick_l2	| [[/Images/Icon Atlas/joystick_l2.png]]<br/>
-640 	| joystick_r2	| [[/Images/Icon Atlas/joystick_r2.png]]<br/>
-641 	| joystick_button_y	| [[/Images/Icon Atlas/joystick_button_y.png]]<br/>
-642 	| joystick_button_x	| [[/Images/Icon Atlas/joystick_button_x.png]]<br/>
-643 	| joystick_button_a	| [[/Images/Icon Atlas/joystick_button_a.png]]<br/>
-644 	| joystick_button_b	| [[/Images/Icon Atlas/joystick_button_b.png]]<br/>
-645 	| joystick_analog_r	| [[/Images/Icon Atlas/joystick_analog_r.png]]<br/>
-646 	| joystick_select	| [[/Images/Icon Atlas/joystick_select.png]]<br/>
-647 	| joystick_l1	| [[/Images/Icon Atlas/joystick_l1.png]]<br/>
-648 	| joystick_r1	| [[/Images/Icon Atlas/joystick_r1.png]]<br/>
-649 	| keyboard_button	| [[/Images/Icon Atlas/keyboard_button.png]]<br/>
-650 	| keyboard_button_backspace	| [[/Images/Icon Atlas/keyboard_button_backspace.png]]<br/>
-651 	| keyboard_button_backspace_fr_gr_it	| [[/Images/Icon Atlas/keyboard_button_backspace_fr_gr_it.png]]<br/>
-652 	| keyboard_button_enter_fr_gr	| [[/Images/Icon Atlas/keyboard_button_enter_fr_gr.png]]<br/>
-653 	| keyboard_button_enter_it	| [[/Images/Icon Atlas/keyboard_button_enter_it.png]]<br/>
-654 	| keyboard_button_num	| [[/Images/Icon Atlas/keyboard_button_num.png]]<br/>
-655 	| ps_dpad	| [[/Images/Icon Atlas/ps_dpad.png]]<br/>
-656 	| ps_dpad_down	| [[/Images/Icon Atlas/ps_dpad_down.png]]<br/>
-657 	| ps_dpad_left	| [[/Images/Icon Atlas/ps_dpad_left.png]]<br/>
-658 	| ps_dpad_right	| [[/Images/Icon Atlas/ps_dpad_right.png]]<br/>
-659 	| ps_dpad_up	| [[/Images/Icon Atlas/ps_dpad_up.png]]<br/>
-700 	| shop_icon_part_0	| [[/Images/Icon Atlas/shop_icon_part_0.png]]<br/>
-701 	| shop_icon_part_1	| [[/Images/Icon Atlas/shop_icon_part_1.png]]<br/>
-702 	| shop_icon_part_2	| [[/Images/Icon Atlas/shop_icon_part_2.png]]<br/>
-703 	| shop_icon_part_3	| [[/Images/Icon Atlas/shop_icon_part_3.png]]<br/>
-704 	| shop_icon_part_4	| [[/Images/Icon Atlas/shop_icon_part_4.png]]<br/>
-710 	| status_arrow	| [[/Images/Icon Atlas/status_arrow.png]]<br/>
-720 	| text_hp_es	| [[/Images/Icon Atlas/text_hp_es.png]]<br/>
-721 	| text_hp_us_uk_jp_fr_gr_it	| [[/Images/Icon Atlas/text_hp_us_uk_jp_fr_gr_it.png]]<br/>
-722 	| text_mp_es	| [[/Images/Icon Atlas/text_mp_es.png]]<br/>
-723 	| text_mp_us_uk_jp_fr_gr_it	| [[/Images/Icon Atlas/text_mp_us_uk_jp_fr_gr_it.png]]<br/>
-724 	| text_sp_us_uk_jp_es_fr_gr_it	| [[/Images/Icon Atlas/text_sp_us_uk_jp_es_fr_gr_it.png]]
+1   	| cursor_hand_choice	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/cursor_hand_choice.png]]<br/>
+2   	| cursor_hand_here	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/cursor_hand_here.png]]<br/>
+17  	| arrow_left	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/arrow_left.png]]<br/>
+18  	| arrow_right	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/arrow_right.png]]<br/>
+19  	| arrow_up	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/arrow_up.png]]<br/>
+20  	| arrow_down	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/arrow_down.png]]<br/>
+27  	| help_mog_dialog	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/help_mog_dialog.png]]<br/>
+28  	| help_mog_hand_1	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/help_mog_hand_1.png]]<br/>
+29  	| help_mog_hand_2	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/help_mog_hand_2.png]]<br/>
+92  	| item00_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item00_00.png]]<br/>
+93  	| item01_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item01_00.png]]<br/>
+94  	| item02_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item02_00.png]]<br/>
+95  	| item03_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_00.png]]<br/>
+96  	| item04_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item04_00.png]]<br/>
+97  	| item05_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item05_00.png]]<br/>
+98  	| item06_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item06_00.png]]<br/>
+99  	| item07_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item07_00.png]]<br/>
+100 	| item08_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item08_00.png]]<br/>
+101 	| item09_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item09_00.png]]<br/>
+102 	| item10_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item10_00.png]]<br/>
+103 	| item11_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item11_00.png]]<br/>
+104 	| item12_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item12_00.png]]<br/>
+105 	| item13_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item13_01.png]]<br/>
+106 	| item14_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item14_02.png]]<br/>
+107 	| item15_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_01.png]]<br/>
+108 	| item16_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_01.png]]<br/>
+109 	| item17_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_01.png]]<br/>
+110 	| item18_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_00.png]]<br/>
+111 	| item19_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_02.png]]<br/>
+112 	| item20_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_01.png]]<br/>
+113 	| item21_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_00.png]]<br/>
+114 	| item22_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item22_02.png]]<br/>
+115 	| item23_00	| [[Missing sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_00.png]]<br/>
+116 	| item24_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_00.png]]<br/>
+117 	| item25_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item25_03.png]]<br/>
+118 	| item26_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item26_09.png]]<br/>
+119 	| item27_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item27_01.png]]<br/>
+120 	| item28_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item28_03.png]]<br/>
+121 	| item29_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_01.png]]<br/>
+122 	| item30_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item30_00.png]]<br/>
+123 	| item31_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item31_08.png]]<br/>
+124 	| item32_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item32_02.png]]<br/>
+125 	| item33_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_01.png]]<br/>
+126 	| item34_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item34_02.png]]<br/>
+127 	| item35_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item35_03.png]]<br/>
+131 	| icon_status_22	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_22.png]]<br/>
+132 	| icon_status_23	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_23.png]]<br/>
+133 	| icon_status_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_11.png]]<br/>
+134 	| icon_status_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_00.png]]<br/>
+135 	| icon_status_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_01.png]]<br/>
+136 	| icon_status_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_02.png]]<br/>
+137 	| icon_status_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_03.png]]<br/>
+138 	| icon_status_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_04.png]]<br/>
+139 	| icon_status_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_05.png]]<br/>
+140 	| icon_status_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_06.png]]<br/>
+141 	| icon_status_07	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_07.png]]<br/>
+142 	| icon_status_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_08.png]]<br/>
+143 	| icon_status_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_09.png]]<br/>
+144 	| icon_status_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_10.png]]<br/>
+145 	| icon_status_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_12.png]]<br/>
+146 	| icon_status_13	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_13.png]]<br/>
+147 	| icon_status_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_14.png]]<br/>
+148 	| icon_status_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_15.png]]<br/>
+149 	| icon_status_16	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_16.png]]<br/>
+150 	| icon_status_17	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_17.png]]<br/>
+151 	| icon_status_18	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_18.png]]<br/>
+152 	| icon_status_19	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_19.png]]<br/>
+153 	| icon_status_20	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_20.png]]<br/>
+154 	| icon_status_21	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_21.png]]<br/>
+155 	| icon_status_04_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_04_es.png]]<br/>
+180 	| text_lv_us_uk_jp_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_lv_us_uk_jp_gr_it.png]]<br/>
+188 	| ability_stone	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ability_stone.png]]<br/>
+189 	| skill_stone_on	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_on.png]]<br/>
+190 	| ability_stone_null	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ability_stone_null.png]]<br/>
+191 	| skill_stone_null	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_null.png]]<br/>
+192 	| ap_bar_complete_star	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ap_bar_complete_star.png]]<br/>
+193 	| skill_stone_gem	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem.png]]<br/>
+194 	| skill_stone_gem_00	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_00.png]]<br/>
+195 	| skill_stone_gem_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_01.png]]<br/>
+196 	| skill_stone_gem_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_02.png]]<br/>
+197 	| skill_stone_gem_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_03.png]]<br/>
+198 	| skill_stone_gem_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_04.png]]<br/>
+199 	| skill_stone_gem_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_05.png]]<br/>
+200 	| skill_stone_gem_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_gem_06.png]]<br/>
+244 	| skill_stone_off	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/skill_stone_off.png]]<br/>
+245 	| config_arrow	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/config_arrow.png]]<br/>
+246 	| balloon_beach_act	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_beach_act.png]]<br/>
+247 	| balloon_exclamation_act	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_exclamation_act.png]]<br/>
+248 	| balloon_question_act	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_question_act.png]]<br/>
+249 	| balloon_card_act	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_card_act.png]]<br/>
+250 	| virtual_map	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/virtual_map.png]]<br/>
+254 	| ap_bar_full	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ap_bar_full.png]]<br/>
+255 	| ap_bar_half	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ap_bar_half.png]]<br/>
+256 	| balloon_beach	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_beach.png]]<br/>
+257 	| balloon_exclamation	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_exclamation.png]]<br/>
+258 	| balloon_question	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_question.png]]<br/>
+259 	| balloon_card	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/balloon_card.png]]<br/>
+260 	| icon_action	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_action.png]]<br/>
+261 	| icon_back	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_back.png]]<br/>
+262 	| icon_analog	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_analog.png]]<br/>
+263 	| virtual_up	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/virtual_up.png]]<br/>
+264 	| virtual_down	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/virtual_down.png]]<br/>
+265 	| virtual_left	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/virtual_left.png]]<br/>
+266 	| virtual_right	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/virtual_right.png]]<br/>
+267 	| icon_left	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_left.png]]<br/>
+268 	| icon_up	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_up.png]]<br/>
+269 	| icon_right	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_right.png]]<br/>
+270 	| icon_down	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_down.png]]<br/>
+271 	| icon_x	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_x.png]]<br/>
+272 	| icon_y	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_y.png]]<br/>
+273 	| icon_b	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_b.png]]<br/>
+274 	| icon_a	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_a.png]]<br/>
+275 	| icon_minus	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_minus.png]]<br/>
+276 	| icon_plus	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_plus.png]]<br/>
+277 	| icon_racing_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_racing_01.png]]<br/>
+278 	| icon_racing_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_racing_02.png]]<br/>
+279 	| icon_help	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_help.png]]<br/>
+280 	| virtual_aside	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/virtual_aside.png]]<br/>
+281 	| icon_world_map	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_world_map.png]]<br/>
+282 	| icon_world_mog	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_world_mog.png]]<br/>
+283 	| icon_world_map	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_world_map.png]]<br/>
+284 	| icon_cam_rotate	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_cam_rotate.png]]<br/>
+285 	| icon_cam_perspective	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_cam_perspective.png]]<br/>
+286 	| icon_world_dismount	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_world_dismount.png]]<br/>
+287 	| icon_cam_align	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_cam_align.png]]<br/>
+288 	| icon_menu_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_jp.png]]<br/>
+289 	| icon_menu_us	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_us.png]]<br/>
+290 	| icon_menu_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_fr.png]]<br/>
+291 	| icon_menu_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_es.png]]<br/>
+292 	| icon_menu_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_gr.png]]<br/>
+293 	| icon_menu_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_it.png]]<br/>
+294 	| icon_menu_uk	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_menu_uk.png]]<br/>
+295 	| icon_deck_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_jp.png]]<br/>
+296 	| icon_deck_us	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_us.png]]<br/>
+297 	| icon_deck_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_fr.png]]<br/>
+298 	| icon_deck_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_es.png]]<br/>
+299 	| icon_deck_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_gr.png]]<br/>
+300 	| icon_deck_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_it.png]]<br/>
+301 	| icon_deck_uk	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_deck_uk.png]]<br/>
+302 	| icon_battle_run	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_battle_run.png]]<br/>
+303 	| icon_battle_all	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_battle_all.png]]<br/>
+304 	| icon_pause	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_pause.png]]<br/>
+305 	| icon_bubble_question	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_bubble_question.png]]<br/>
+306 	| text_touch_us_uk_fr_gr_it_es	| [[Missing sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_us_uk_fr_gr_it_es.png]]<br/>
+307 	| text_touchconfirm_us_uk_fr_gr_it_es	| [[Missing sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_us_uk_fr_gr_it_es.png]]<br/>
+308 	| text_touchscreen_us_uk_fr_gr_it_es	| [[Missing sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_us_uk_fr_gr_it_es.png]]<br/>
+309 	| text_characterpanel_us_uk_fr_gr_it_es	| [[Missing sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_us_uk_fr_gr_it_es.png]]<br/>
+310 	| icon_bubble_card	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_bubble_card.png]]<br/>
+311 	| icon_chocobo_dig	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_chocobo_dig.png]]<br/>
+312 	| icon_bubble_question	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_bubble_question.png]]<br/>
+313 	| icon_ate_us_uk_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_us_uk_jp.png]]<br/>
+314 	| icon_ate_es_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_es_fr.png]]<br/>
+315 	| icon_ate_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_gr_it.png]]<br/>
+316 	| text_touch_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_jp.png]]<br/>
+317 	| text_touch_us_uk	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_us_uk.png]]<br/>
+318 	| text_touch_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_fr.png]]<br/>
+319 	| text_touch_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_es.png]]<br/>
+320 	| text_touch_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_gr.png]]<br/>
+321 	| text_touch_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touch_it.png]]<br/>
+322 	| text_touchconfirm_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_jp.png]]<br/>
+323 	| text_touchconfirm_us_uk	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_us_uk.png]]<br/>
+324 	| text_touchconfirm_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_fr.png]]<br/>
+325 	| text_touchconfirm_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_es.png]]<br/>
+326 	| text_touchconfirm_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_gr.png]]<br/>
+327 	| text_touchconfirm_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchconfirm_it.png]]<br/>
+328 	| text_touchscreen_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_jp.png]]<br/>
+329 	| text_touchscreen_us_uk	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_us_uk.png]]<br/>
+330 	| text_touchscreen_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_fr.png]]<br/>
+331 	| text_touchscreen_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_es.png]]<br/>
+332 	| text_touchscreen_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_gr.png]]<br/>
+333 	| text_touchscreen_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_it.png]]<br/>
+334 	| text_characterpanel_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_jp.png]]<br/>
+335 	| text_characterpanel_us_uk	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_us_uk.png]]<br/>
+336 	| text_characterpanel_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_fr.png]]<br/>
+337 	| text_characterpanel_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_es.png]]<br/>
+338 	| text_characterpanel_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_gr.png]]<br/>
+339 	| text_characterpanel_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_it.png]]<br/>
+340 	| icon_ate_us_uk_jp	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_us_uk_jp.png]]<br/>
+341 	| icon_ate_es_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_es_fr.png]]<br/>
+342 	| icon_ate_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_gr_it.png]]<br/>
+343 	| icon_beach	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_beach.png]]<br/>
+350 	| icon_ff	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ff.png]]<br/>
+351 	| icon_battle	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_battle.png]]<br/>
+352 	| icon_9999	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_9999.png]]<br/>
+353 	| icon_encounter	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_encounter.png]]<br/>
+354 	| icon_gil	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_gil.png]]<br/>
+355 	| icon_masterskill	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_masterskill.png]]<br/>
+360 	| icon_bubble	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_bubble.png]]<br/>
+361 	| icon_card	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_card.png]]<br/>
+362 	| icon_new_exclamation	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_new_exclamation.png]]<br/>
+363 	| icon_new_text	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_new_text.png]]<br/>
+364 	| icon_time	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_time.png]]<br/>
+450 	| item00_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item00_15.png]]<br/>
+451 	| item01_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item01_15.png]]<br/>
+452 	| item02_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item02_15.png]]<br/>
+453 	| item03_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_15.png]]<br/>
+454 	| item04_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item04_15.png]]<br/>
+455 	| item05_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item05_15.png]]<br/>
+456 	| item06_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item06_15.png]]<br/>
+457 	| item07_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item07_15.png]]<br/>
+458 	| item08_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item08_15.png]]<br/>
+459 	| item09_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item09_15.png]]<br/>
+460 	| item10_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item10_15.png]]<br/>
+461 	| item11_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item11_15.png]]<br/>
+462 	| item12_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item12_15.png]]<br/>
+463 	| item13_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item13_15.png]]<br/>
+464 	| item14_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item14_15.png]]<br/>
+465 	| item15_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_15.png]]<br/>
+466 	| item16_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_15.png]]<br/>
+467 	| item17_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_15.png]]<br/>
+468 	| item18_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_15.png]]<br/>
+469 	| item19_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_15.png]]<br/>
+470 	| item20_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_15.png]]<br/>
+471 	| item21_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_15.png]]<br/>
+472 	| item22_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item22_15.png]]<br/>
+473 	| item23_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_15.png]]<br/>
+474 	| item24_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_15.png]]<br/>
+475 	| item25_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item25_15.png]]<br/>
+476 	| item26_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item26_15.png]]<br/>
+477 	| item27_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item27_15.png]]<br/>
+478 	| item28_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item28_15.png]]<br/>
+479 	| item29_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_15.png]]<br/>
+480 	| item30_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item30_15.png]]<br/>
+481 	| item31_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item31_15.png]]<br/>
+482 	| item32_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item32_15.png]]<br/>
+483 	| item33_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_15.png]]<br/>
+484 	| item34_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item34_15.png]]<br/>
+485 	| item35_15	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item35_15.png]]<br/>
+512 	| item01_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item01_06.png]]<br/>
+513 	| item01_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item01_12.png]]<br/>
+514 	| item03_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_03.png]]<br/>
+515 	| item03_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_05.png]]<br/>
+516 	| item03_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_09.png]]<br/>
+517 	| item03_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_11.png]]<br/>
+518 	| item03_13	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item03_13.png]]<br/>
+519 	| item04_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item04_03.png]]<br/>
+520 	| item05_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item05_03.png]]<br/>
+521 	| item05_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item05_05.png]]<br/>
+522 	| item05_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item05_06.png]]<br/>
+523 	| item05_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item05_12.png]]<br/>
+524 	| item06_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item06_03.png]]<br/>
+525 	| item06_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item06_06.png]]<br/>
+526 	| item06_13	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item06_13.png]]<br/>
+527 	| item08_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item08_03.png]]<br/>
+528 	| item08_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item08_04.png]]<br/>
+529 	| item08_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item08_12.png]]<br/>
+530 	| item09_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item09_02.png]]<br/>
+531 	| item09_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item09_03.png]]<br/>
+532 	| item09_07	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item09_07.png]]<br/>
+533 	| item10_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item10_02.png]]<br/>
+534 	| item10_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item10_05.png]]<br/>
+535 	| item10_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item10_09.png]]<br/>
+536 	| item10_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item10_11.png]]<br/>
+537 	| item11_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item11_02.png]]<br/>
+538 	| item11_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item11_04.png]]<br/>
+539 	| item13_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item13_02.png]]<br/>
+540 	| item13_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item13_03.png]]<br/>
+541 	| item13_07	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item13_07.png]]<br/>
+542 	| item13_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item13_14.png]]<br/>
+543 	| item14_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item14_08.png]]<br/>
+544 	| item14_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item14_09.png]]<br/>
+545 	| item14_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item14_11.png]]<br/>
+546 	| item15_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_02.png]]<br/>
+547 	| item15_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_04.png]]<br/>
+548 	| item15_07	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_07.png]]<br/>
+549 	| item15_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_08.png]]<br/>
+550 	| item15_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_09.png]]<br/>
+551 	| item15_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_12.png]]<br/>
+552 	| item16_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_03.png]]<br/>
+553 	| item16_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_08.png]]<br/>
+554 	| item16_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_09.png]]<br/>
+555 	| item16_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_12.png]]<br/>
+556 	| item17_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_02.png]]<br/>
+557 	| item17_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_03.png]]<br/>
+558 	| item17_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_08.png]]<br/>
+559 	| item17_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_14.png]]<br/>
+560 	| item18_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_06.png]]<br/>
+561 	| item18_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_08.png]]<br/>
+562 	| item18_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_09.png]]<br/>
+563 	| item18_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_10.png]]<br/>
+564 	| item18_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_11.png]]<br/>
+565 	| item18_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_14.png]]<br/>
+566 	| item19_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_03.png]]<br/>
+567 	| item19_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_06.png]]<br/>
+568 	| item19_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_08.png]]<br/>
+569 	| item19_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_11.png]]<br/>
+570 	| item19_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_12.png]]<br/>
+571 	| item20_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_02.png]]<br/>
+572 	| item20_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_03.png]]<br/>
+573 	| item20_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_06.png]]<br/>
+574 	| item20_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_10.png]]<br/>
+575 	| item20_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_11.png]]<br/>
+576 	| item20_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_14.png]]<br/>
+577 	| item21_01	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_01.png]]<br/>
+578 	| item21_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_02.png]]<br/>
+579 	| item21_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_03.png]]<br/>
+580 	| item21_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_04.png]]<br/>
+581 	| item21_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_05.png]]<br/>
+582 	| item21_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_06.png]]<br/>
+583 	| item21_07	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_07.png]]<br/>
+584 	| item21_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_08.png]]<br/>
+585 	| item21_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_10.png]]<br/>
+586 	| item21_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_12.png]]<br/>
+587 	| item21_13	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_13.png]]<br/>
+588 	| item21_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item21_14.png]]<br/>
+589 	| item22_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item22_06.png]]<br/>
+590 	| item22_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item22_08.png]]<br/>
+591 	| item22_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item22_09.png]]<br/>
+592 	| item23_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_03.png]]<br/>
+593 	| item23_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_05.png]]<br/>
+594 	| item23_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_06.png]]<br/>
+595 	| item23_07	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_07.png]]<br/>
+596 	| item23_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_09.png]]<br/>
+597 	| item23_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item23_10.png]]<br/>
+598 	| item24_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_02.png]]<br/>
+599 	| item24_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_03.png]]<br/>
+600 	| item24_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_04.png]]<br/>
+601 	| item24_06	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_06.png]]<br/>
+602 	| item24_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_08.png]]<br/>
+603 	| item24_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_10.png]]<br/>
+604 	| item24_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item24_11.png]]<br/>
+605 	| item25_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item25_09.png]]<br/>
+606 	| item27_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item27_09.png]]<br/>
+607 	| item28_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item28_08.png]]<br/>
+608 	| item29_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_02.png]]<br/>
+609 	| item29_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_03.png]]<br/>
+610 	| item29_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_04.png]]<br/>
+611 	| item29_08	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_08.png]]<br/>
+612 	| item29_10	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_10.png]]<br/>
+613 	| item29_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_12.png]]<br/>
+614 	| item29_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item29_14.png]]<br/>
+615 	| item31_09	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item31_09.png]]<br/>
+616 	| item31_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item31_14.png]]<br/>
+617 	| item32_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item32_03.png]]<br/>
+618 	| item33_02	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_02.png]]<br/>
+619 	| item33_03	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_03.png]]<br/>
+620 	| item33_04	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_04.png]]<br/>
+621 	| item33_05	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_05.png]]<br/>
+622 	| item33_11	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_11.png]]<br/>
+623 	| item33_14	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item33_14.png]]<br/>
+624 	| item35_12	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item35_12.png]]<br/>
+625 	| icon_equip_0	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_equip_0.png]]<br/>
+626 	| icon_equip_1	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_equip_1.png]]<br/>
+627 	| icon_equip_2	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_equip_2.png]]<br/>
+628 	| icon_equip_3	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_equip_3.png]]<br/>
+629 	| icon_equip_4	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_equip_4.png]]<br/>
+630 	| keyboard_button_enter	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_enter.png]]<br/>
+631 	| keyboard_button_esc	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_esc.png]]<br/>
+632 	| keyboard_button_arrow_up	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_arrow_up.png]]<br/>
+633 	| keyboard_button_arrow_left	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_arrow_left.png]]<br/>
+634 	| keyboard_button_arrow_right	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_arrow_right.png]]<br/>
+635 	| keyboard_button_arrow_down	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_arrow_down.png]]<br/>
+636 	| text_lv_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_lv_es.png]]<br/>
+637 	| text_lv_fr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_lv_fr.png]]<br/>
+638 	| joystick_start	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_start.png]]<br/>
+639 	| joystick_l2	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_l2.png]]<br/>
+640 	| joystick_r2	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_r2.png]]<br/>
+641 	| joystick_button_y	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_button_y.png]]<br/>
+642 	| joystick_button_x	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_button_x.png]]<br/>
+643 	| joystick_button_a	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_button_a.png]]<br/>
+644 	| joystick_button_b	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_button_b.png]]<br/>
+645 	| joystick_analog_r	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_analog_r.png]]<br/>
+646 	| joystick_select	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_select.png]]<br/>
+647 	| joystick_l1	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_l1.png]]<br/>
+648 	| joystick_r1	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/joystick_r1.png]]<br/>
+649 	| keyboard_button	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button.png]]<br/>
+650 	| keyboard_button_backspace	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_backspace.png]]<br/>
+651 	| keyboard_button_backspace_fr_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_backspace_fr_gr_it.png]]<br/>
+652 	| keyboard_button_enter_fr_gr	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_enter_fr_gr.png]]<br/>
+653 	| keyboard_button_enter_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_enter_it.png]]<br/>
+654 	| keyboard_button_num	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/keyboard_button_num.png]]<br/>
+655 	| ps_dpad	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ps_dpad.png]]<br/>
+656 	| ps_dpad_down	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ps_dpad_down.png]]<br/>
+657 	| ps_dpad_left	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ps_dpad_left.png]]<br/>
+658 	| ps_dpad_right	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ps_dpad_right.png]]<br/>
+659 	| ps_dpad_up	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/ps_dpad_up.png]]<br/>
+700 	| shop_icon_part_0	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/shop_icon_part_0.png]]<br/>
+701 	| shop_icon_part_1	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/shop_icon_part_1.png]]<br/>
+702 	| shop_icon_part_2	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/shop_icon_part_2.png]]<br/>
+703 	| shop_icon_part_3	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/shop_icon_part_3.png]]<br/>
+704 	| shop_icon_part_4	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/shop_icon_part_4.png]]<br/>
+710 	| status_arrow	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/status_arrow.png]]<br/>
+720 	| text_hp_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_hp_es.png]]<br/>
+721 	| text_hp_us_uk_jp_fr_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_hp_us_uk_jp_fr_gr_it.png]]<br/>
+722 	| text_mp_es	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_mp_es.png]]<br/>
+723 	| text_mp_us_uk_jp_fr_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_mp_us_uk_jp_fr_gr_it.png]]<br/>
+724 	| text_sp_us_uk_jp_es_fr_gr_it	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_sp_us_uk_jp_es_fr_gr_it.png]]
 
 ==Debuff Icons==
 
 '''Status	| Status ID	| Icon name ID	| Icon numerical ID	| Icon'''
 
-Slow	| 20	| icon_status_05	| 139	| [[/Images/Icon Atlas/icon_status_05.png]]<br/>
-Freeze	| 25	| icon_status_06	| 140	| [[/Images/Icon Atlas/icon_status_06.png]]<br/>
-Heat	| 24	| icon_status_07	| 141	| [[/Images/Icon Atlas/icon_status_07.png]]<br/>
-Mini	| 28	| icon_status_08	| 142	| [[/Images/Icon Atlas/icon_status_08.png]]<br/>
-Sleep	| 17	| icon_status_09	| 143	| [[/Images/Icon Atlas/icon_status_09.png]]<br/>
-Poison	| 16	| icon_status_10	| 144	| [[/Images/Icon Atlas/icon_status_10.png]]<br/>
-Stop	| 12	| icon_status_12	| 145	| [[/Images/Icon Atlas/icon_status_12.png]]<br/>
-Berserk	| 11	| icon_status_13	| 146	| [[/Images/Icon Atlas/icon_status_13.png]]<br/>
-Confuse	| 10	| icon_status_14	| 147	| [[/Images/Icon Atlas/icon_status_14.png]]<br/>
-Zombie	| 6	| icon_status_15	| 148	| [[/Images/Icon Atlas/icon_status_15.png]]<br/>
-Trouble	| 5	| icon_status_16	| 149	| [[/Images/Icon Atlas/icon_status_16.png]]<br/>
-Blind	| 4	| icon_status_17	| 150	| [[/Images/Icon Atlas/icon_status_17.png]]<br/>
-Silence	| 3	| icon_status_18	| 151	| [[/Images/Icon Atlas/icon_status_18.png]]<br/>
-Virus	| 2	| icon_status_19	| 152	| [[/Images/Icon Atlas/icon_status_19.png]]<br/>
-Venom	| 1	| icon_status_20	| 153	| [[/Images/Icon Atlas/icon_status_20.png]]<br/>
-Petrify	| 0	| icon_status_21	| 154	| [[/Images/Icon Atlas/icon_status_21.png]]
+Slow	| 20	| icon_status_05	| 139	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_05.png]]<br/>
+Freeze	| 25	| icon_status_06	| 140	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_06.png]]<br/>
+Heat	| 24	| icon_status_07	| 141	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_07.png]]<br/>
+Mini	| 28	| icon_status_08	| 142	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_08.png]]<br/>
+Sleep	| 17	| icon_status_09	| 143	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_09.png]]<br/>
+Poison	| 16	| icon_status_10	| 144	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_10.png]]<br/>
+Stop	| 12	| icon_status_12	| 145	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_12.png]]<br/>
+Berserk	| 11	| icon_status_13	| 146	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_13.png]]<br/>
+Confuse	| 10	| icon_status_14	| 147	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_14.png]]<br/>
+Zombie	| 6	| icon_status_15	| 148	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_15.png]]<br/>
+Trouble	| 5	| icon_status_16	| 149	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_16.png]]<br/>
+Blind	| 4	| icon_status_17	| 150	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_17.png]]<br/>
+Silence	| 3	| icon_status_18	| 151	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_18.png]]<br/>
+Virus	| 2	| icon_status_19	| 152	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_19.png]]<br/>
+Venom	| 1	| icon_status_20	| 153	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_20.png]]<br/>
+Petrify	| 0	| icon_status_21	| 154	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_21.png]]
 
 ==Buff Icons==
 
 '''Status	| Status ID	| Icon name ID	| Icon numerical ID	| Icon'''
 
-AutoLife	| 13	| icon_status_22	| 131	| [[/Images/Icon Atlas/icon_status_22.png]]<br/>
-Reflect	| 29	| icon_status_23	| 132	| [[/Images/Icon Atlas/icon_status_23.png]]<br/>
-Vanish	| 26	| icon_status_11	| 133	| [[/Images/Icon Atlas/icon_status_11.png]]<br/>
-Protect	| 23	| icon_status_00	| 134	| [[/Images/Icon Atlas/icon_status_00.png]]<br/>
-Shell	| 22	| icon_status_01	| 135	| [[/Images/Icon Atlas/icon_status_01.png]]<br/>
-Float	| 21	| icon_status_02	| 136	| [[/Images/Icon Atlas/icon_status_02.png]]<br/>
-Haste	| 19	| icon_status_03	| 137	| [[/Images/Icon Atlas/icon_status_03.png]]<br/>
-Regen	| 18	| icon_status_04	| 138	| [[/Images/Icon Atlas/icon_status_04.png]]
+AutoLife	| 13	| icon_status_22	| 131	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_22.png]]<br/>
+Reflect	| 29	| icon_status_23	| 132	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_23.png]]<br/>
+Vanish	| 26	| icon_status_11	| 133	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_11.png]]<br/>
+Protect	| 23	| icon_status_00	| 134	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_00.png]]<br/>
+Shell	| 22	| icon_status_01	| 135	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_01.png]]<br/>
+Float	| 21	| icon_status_02	| 136	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_02.png]]<br/>
+Haste	| 19	| icon_status_03	| 137	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_03.png]]<br/>
+Regen	| 18	| icon_status_04	| 138	| [[Link to sprite|https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_04.png]]
