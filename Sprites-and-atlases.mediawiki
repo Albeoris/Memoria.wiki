@@ -11,7 +11,7 @@ TPSHEET files can also define new sprites that don't exist in the vanilla atlas 
 When an atlas texture is provided without a TPSHEET file, it should contain the sprites of all the original atlas at their original locations.
 
 TPSHEET files must be placed next to their related atlas with the same filename as them but with the extension <code>.tpsheet</code>.
-For example, <code>{ModFolder}/EmbeddedAsset/UI/Atlas/Icon Atlas.tpsheet</code> is the TPSHEET describing what the mod does to the Icon Atlas sprites.
+For example, <code>{ModFolder}/FF9_Data/EmbeddedAsset/UI/Atlas/Icon Atlas.tpsheet</code> is the TPSHEET describing what the mod does to the Icon Atlas sprites.
 
 They are text files that should look like that:
 <pre>
