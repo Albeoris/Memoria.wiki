@@ -223,7 +223,7 @@ This variable is known as <code>General_ScenarioCounter</code> in event scripts 
 |-
 | 2660
 | Dali/Windmill (358)
-| Zidane and Dagger hear Zidane underground
+| Zidane and Dagger hear Vivi underground
 |-
 | 2680
 | Dali/Mayor’s House (353)
