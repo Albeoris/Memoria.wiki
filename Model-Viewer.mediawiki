@@ -37,6 +37,7 @@ The keyboard shortcuts are:
 * <code>Shift + P</code>: Control the weapon's rotation and position with mouse
 * <code>Shift + Scroll</code>: Change bone that the weapon is attached to
 * <code>Ctrl + Scroll</code>: Browse weapon models
+* <code>Shift + C</code>: Display battlemap fields
 
 It's also possible to move the model selected (the main one or a weapon attached) by using these binds :
 
