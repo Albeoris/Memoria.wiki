@@ -719,4 +719,59 @@
 | icon_ate_us_uk_jp
 | [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_us_uk_jp.png]]
 |-
+| 341
+| icon_ate_es_fr
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_es_fr.png]]
+|-
+| 342
+| icon_ate_gr_it
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_gr_it.png]]
+|-
+| 343
+| icon_beach
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_beach.png]]
+|-
+| 350
+| icon_ff
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ff.png]]
+|-
+| 351
+| icon_battle
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_battle.png]]
+|-
+| 352
+| icon_9999
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_9999.png]]
+|-
+| 353
+| icon_encounter
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_encounter.png]]
+|-
+| 354
+| icon_gil
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_gil.png]]
+|-
+| 355
+| icon_masterskill
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_masterskill.png]]
+|-
+| 360
+| icon_bubble
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_bubble.png]]
+|-
+| 361
+| icon_card
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_card.png]]
+|-
+| 362
+| icon_new_exclamation
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_new_exclamation.png]]
+|-
+| 363
+| icon_new_text
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_new_text.png]]
+|-
+| 364
+| icon_time
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_time.png]]
 |}
