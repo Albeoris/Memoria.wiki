@@ -2,6 +2,11 @@
 
 '''Note:''' the icons are not displayed on this page anymore, for rendering problems that appeared with a Github update.
 
+Pages with icons can be found there:<br/>
+[[Icon Sprites Part 1]]<br/>
+[[Icon Sprites Part 2]]<br/>
+[[Icon Sprites Part 3]]
+
 {| class="wikitable"
 |-
 ! Numerical ID
