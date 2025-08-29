@@ -675,4 +675,48 @@
 | text_touchscreen_us_uk
 | [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_us_uk.png]]
 |-
-
+| 330
+| text_touchscreen_fr
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_fr.png]]
+|-
+| 331
+| text_touchscreen_es
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_es.png]]
+|-
+| 332
+| text_touchscreen_gr
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_gr.png]]
+|-
+| 333
+| text_touchscreen_it
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_touchscreen_it.png]]
+|-
+| 334
+| text_characterpanel_jp
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_jp.png]]
+|-
+| 335
+| text_characterpanel_us_uk
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_us_uk.png]]
+|-
+| 336
+| text_characterpanel_fr
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_fr.png]]
+|-
+| 337
+| text_characterpanel_es
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_es.png]]
+|-
+| 338
+| text_characterpanel_gr
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_gr.png]]
+|-
+| 339
+| text_characterpanel_it
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/text_characterpanel_it.png]]
+|-
+| 340
+| icon_ate_us_uk_jp
+| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_ate_us_uk_jp.png]]
+|-
+|}
