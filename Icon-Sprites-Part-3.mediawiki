@@ -104,6 +104,7 @@
 | 154
 | [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/icon_status_21.png]]
 |}
+
 ==Buff Icons==
 
 {| class="wikitable"
