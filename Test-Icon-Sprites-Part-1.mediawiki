@@ -839,24 +839,4 @@
 | item15_15
 | [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item15_15.png]]
 |-
-| 466
-| item16_15
-| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item16_15.png]]
-|-
-| 467
-| item17_15
-| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item17_15.png]]
-|-
-| 468
-| item18_15
-| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item18_15.png]]
-|-
-| 469
-| item19_15
-| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item19_15.png]]
-|-
-| 470
-| item20_15
-| [[https://github.com/Albeoris/Memoria/wiki/Images/Icon Atlas/item20_15.png]]
-|-
 |}
