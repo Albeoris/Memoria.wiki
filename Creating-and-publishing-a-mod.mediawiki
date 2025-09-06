@@ -14,11 +14,11 @@ Installed mods are each in a folder inside the Final Fantasy IX folder. Typicall
 ** An optional file that contains settings that will overwrite the value in \Final Fantasy IX\Memoria.ini
 
 
-The CONTENT of the mod folder (without the folder itself) can be packaged in a zip/rar/7z/tar and added to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] for automatic download and installation.
+The CONTENT of the mod folder (without the folder itself) can be packaged in a zip/rar/7z/tar and added to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/mod-catalog/MemoriaCatalog.xml]] for automatic download and installation.
 
 ==Mod description==
 
-<code>ModDescription.xml</code> (in the root of the mod folder) contains the information of a mod (name, version, incompatibilities...). This is the information displayed in "Installed Mods", This is better if the content corresponds to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]], which is what's displayed in the "Catalog" tab. If the mod is only downloadable through the catalog, and ModDescription.xml is missing from your mod, the mod manager will create one from [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] upon downloading it.
+<code>ModDescription.xml</code> (in the root of the mod folder) contains the information of a mod (name, version, incompatibilities...). This is the information displayed in "Installed Mods", This is better if the content corresponds to the [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/mod-catalog/MemoriaCatalog.xml]], which is what's displayed in the "Catalog" tab. If the mod is only downloadable through the catalog, and ModDescription.xml is missing from your mod, the mod manager will create one from [[Mod Catalog|https://github.com/Albeoris/Memoria/blob/mod-catalog/MemoriaCatalog.xml]] upon downloading it.
 
 A typical description file looks like this:
 
@@ -244,7 +244,7 @@ Modders that have created a mod inside a [[Mod-folders|mod folder]] and have wri
 
 # Pack the mod folder inside a archive (various tools can do that: [[Windows's embedded zipper|https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5]], [[WinRAR|https://www.win-rar.com/download.html]], [[7zip|https://www.7-zip.org/download.html]], etc...). The root of the archive should either contain your mod folder or be that mod folder itself directly. Note currently we support compression formats Zip, Rar, Tar, Bzip, Gzip, 7-Zip.
 # Upload your mod somewhere online such that it has a static public download link (eg. with [[Dropbox|https://www.dropbox.com]], [[Mediafire|https://www.mediafire.com/]], etc...). Note that the website "Nexus Mods" doesn't provide such static links and is not supported yet as a valid download source. Moddb links are supported and should look like this <code>https://www.moddb.com/downloads/start/123456/</code>
-# Open Memoria's remote [[mod catalog|https://github.com/Albeoris/Memoria/blob/main/Memoria.Launcher/Catalogs/MemoriaCatalog.xml]] and click on "Edit this file": it allows to open a pull request that modifies that catalog. Add a copy of your <code>ModDescription.xml</code>'s content inside the complete catalog and wait for one of the devs to check and validate your pull request.
+# Open Memoria's remote [[mod catalog|https://github.com/Albeoris/Memoria/blob/mod-catalog/MemoriaCatalog.xml]] and click on "Edit this file": it allows to open a pull request that modifies that catalog. Add a copy of your <code>ModDescription.xml</code>'s content inside the complete catalog and wait for one of the devs to check and validate your pull request.
 
 Since the Mod Manager fetches its catalog online, your mod will be available to other players as soon as the pull request is accepted.
 
