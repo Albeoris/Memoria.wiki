@@ -17,6 +17,7 @@ Features
 - Allow features ``BonusItemX`` for command and ability features, to change the items dropped by enemies through ability features
 - Allow the use of NCalc conditions to select battles more precisely in ``BattlePatch.txt`` ([#1502](https://github.com/Albeoris/Memoria/pull/1502))
 - Add possibility to use screen coordinates for ``.sfxmodel`` sprites and independant XY scaling
+- Add multiple event script functions: ``ChangeElementalAffinity``, ``TotalBattleCount``, ``TotalEscapeCount``, ``GetLanguageId``, ``CategoryKillCount``, ``ModelKillCount``, ``AbilityUsageCount`` and ambiant light utilities
 
 Launcher
 -
