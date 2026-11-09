@@ -12,10 +12,10 @@ Features
   - Allow CSV files in mods to provide only specific fields (eg. using ``#! AppendMode: Comment;Id;MP`` in ``Actions.csv`` allows to only change the MP cost of a spell)
 - Add flexibility to event script playable character / field character relations, which greatly eases the use of custom playable characters in cutscenes
 - Add a couple of informations that a modded Scan can display about the enemies (their stats and the items they can drop)
-- Add an usage possibility for the text opcode ``[TEXT=X,T0,T1,T2,...]`` (#1502)
+- Add an usage possibility for the text opcode ``[TEXT=X,T0,T1,T2,...]`` ([#1502](https://github.com/Albeoris/Memoria/pull/1502))
 - Add a few NCalc utilities for cards
 - Allow features ``BonusItemX`` for command and ability features, to change the items dropped by enemies through ability features
-- Allow the use of NCalc conditions to select battles more precisely in ``BattlePatch.txt`` (#1502)
+- Allow the use of NCalc conditions to select battles more precisely in ``BattlePatch.txt`` ([#1502](https://github.com/Albeoris/Memoria/pull/1502))
 - Add possibility to use screen coordinates for ``.sfxmodel`` sprites and independant XY scaling
 
 Launcher
@@ -38,13 +38,13 @@ Backend
 - Introduce OSX and Linux patchers to install Memoria more easily on non-Windows systems
 - Introduce Canary versionning: the development version of Memoria is now built at each commit
 - Improve GOG version support
-- Allow voice mods to select which dialogs should always wait for the voice sound to end through ``VoiceActingHoldDialog`` lines in ``DictionaryPatch.txt`` (#1398)
+- Allow voice mods to select which dialogs should always wait for the voice sound to end through ``VoiceActingHoldDialog`` lines in ``DictionaryPatch.txt`` ([#1398](https://github.com/Albeoris/Memoria/pull/1398))
 - Allow more flexible voice acting for the Festival of the Hunt commentaries
 - Improve gamepad polling behaviour
 - Retrieve LiveSplit's current split on game resume when enabling a speedrun configuration
 - Limit memory leaks caused by custom textures
-- Allow setting up parameters tied to custom 3D models through ``3DModelParameter`` lines in ``DictionaryPatch.txt`` (#1502)
-- Allow to run a specific battle and other mods from command line (#1540)
+- Allow setting up parameters tied to custom 3D models through ``3DModelParameter`` lines in ``DictionaryPatch.txt`` ([#1502](https://github.com/Albeoris/Memoria/pull/1502))
+- Allow to run a specific battle and other mods from command line ([#1540](https://github.com/Albeoris/Memoria/pull/1540))
 - Decompilation of the ``FF9SpecialEffectPlugin`` into C#
 - Add an experimental shortcut ``Alt+F3`` to reload the field's database on-the-fly
 
@@ -58,8 +58,8 @@ Localization
 -
 - Allow to specify a custom ``MovieAudioPathFMV060`` in ``Localization.txt`` (or ``LocalizationPatch.txt``) to determine whether the Japanese (``Sounds02/Movie_/FMV059B``) or English (``Sounds02/Movie_/FMV059C``) song should be played for Melodies of Life, or a custom song
 - More text files in mods can be incomplete in order to provide specific texts (and improve mod compatibility)
-- Allow the EXP caption to be localised in the status menu and the battle result window (#1341)
-- Fix a few bugs with the display of texts in japanese (#1265)
+- Allow the EXP caption to be localised in the status menu and the battle result window ([#1341](https://github.com/Albeoris/Memoria/issues/1341))
+- Fix a few bugs with the display of texts in japanese ([#1265](https://github.com/Albeoris/Memoria/issues/1265))
 
 Bugfixes
 -
@@ -78,8 +78,8 @@ Bugfixes
 - Fix a couple of text universal IDs, which made translations not fit in some places when using dual language modes
 - Fix a bug in which trying to play the game in x86 mode would only ever show a black screen
 - Fix the ``.seq`` instruction ``ShiftWorld``, which has a visual impact when using Summon SFX against the party in mods
-- Fix wrong resolution values passed to FF9.exe on Wine (#1422)
-- Fix crash when launcher UI fonts are installed system-wide (#1327)
+- Fix wrong resolution values passed to FF9.exe on Wine ([#1422](https://github.com/Albeoris/Memoria/issues/1422))
+- Fix crash when launcher UI fonts are installed system-wide ([#1327](https://github.com/Albeoris/Memoria/issues/1327))
 - Fix a softlock with Lich's Death Cutter in the mode ``SFXRework = 0``
 - Fix Auto-Potion triggering when a character absorbs an element or is otherwise healed by an enemy attack
 - Fix the option "No" to be selected by default to answer "Discard card?" when the "Auto" button is disabled
