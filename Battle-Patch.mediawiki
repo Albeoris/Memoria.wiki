@@ -228,33 +228,41 @@ The following fields can be modified after one or several enemies are selected:
 | 4x Integer
 | The 4 item steal rates (256 means 100%; the default rates are <code>WinItemRates: 256 64 16 1</code>)
 |-
+| WinCard
+| Integer (card ID)
+| The enemy's card drop
+|-
+| WinCardRate
+| Integer
+| The enemy's card drop rate (256 means 100%)
+|-
 | GuardElement
-| Bit flags (element)
-| The enemy's elemental immunities (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+| [[Element|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| The enemy's elemental immunities as a comma-separated list (eg. <code>Fire, Cold, Wind</code>)
 |-
 | AbsorbElement
-| Bit flags (element)
-| The enemy's elemental absorptions (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+| [[Element|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| The enemy's elemental absorptions as a comma-separated list (eg. <code>Wind, Earth, 1000</code>)
 |-
 | HalfElement
-| Bit flags (element)
-| The enemy's elemental resistances (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+| [[Element|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| The enemy's elemental resistances as a comma-separated list (eg. <code>Aqua, Holy, Darkness</code>)
 |-
 | WeakElement
-| Bit flags (element)
-| The enemy's elemental weaknesses (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+| [[Element|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| The enemy's elemental weaknesses as a comma-separated list (eg. <code>Thunder</code>)
 |-
 | BonusElement
-| Bit flags (element)
-| The enemy's elemental boosts (eg. <code>1</code> for Fire or <code>3</code> for both Fire and Ice)
+| [[Element|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EffectElement.cs]]
+| The enemy's elemental boosts as a comma-separated list (eg. <code>0, 1, 2</code> for Fire, Cold and Thunder)
 |-
 | Level
 | Integer
 | The enemy's level (max is 255)
 |-
 | Category
-| [[Bit flags (category)|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]]
-| The enemy's category (eg. <code>3</code> for both Humanoid and Beast)
+| [[Enemy Category|https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Data/Battle/EnemyCategory.cs]]
+| The enemy's category as a comma-separated list (eg. <code>Dragon, Devil</code>)
 |-
 | HitRate
 | Integer
@@ -278,31 +286,23 @@ The following fields can be modified after one or several enemies are selected:
 |-
 | PhysicalDefence
 | Integer
-| The enemy's defence (max is 255)
+| The enemy's defence
 |-
 | PhysicalEvade
 | Integer
-| The enemy's evade (max is 255)
+| The enemy's evade
 |-
 | MagicalDefence
 | Integer
-| The enemy's magic defence (max is 255)
+| The enemy's magic defence
 |-
 | MagicalEvade
 | Integer
-| The enemy's magic evade (max is 255)
+| The enemy's magic evade
 |-
 | BlueMagic
 | Integer (spell ID)
 | The Blue magic learned when eating the enemy
-|-
-| WinCard
-| Integer (card ID)
-| The enemy's card drop
-|-
-| WinCardRate
-| Integer
-| The enemy's card drop rate (256 means 100%)
 |-
 | OutOfReach
 | Boolean (true/false)
@@ -329,6 +329,18 @@ The following fields can be modified after one or several enemies are selected:
 | The bone to which the weapon model is attached
 <br>The default weapon attachments when the enemy uses a player character model are:
 <br>19 (Zidane), 17 (Vivi), 15 (Dagger), 16 (Steiner), 6 (Freya), 14 (Quina), 15 (Eiko), 16 (Amarant), 14 (Blank), 16 (Beatrix)
+|-
+| WeaponSize
+| Decimal
+| The scaling factor of the attached weapon
+|-
+| WeaponOffsetPos
+| 3x Decimal
+| Offset coordinates added to the weapon's position with respect to the attachment point
+|-
+| WeaponOffsetRot
+| 3x Decimal
+| Offset Euler rotation coordinates added to the weapon's orientation with respect to the attachment's orientation
 |-
 | TranceGlowingColor
 | 3x Integer
