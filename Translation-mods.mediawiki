@@ -9,9 +9,9 @@ Translation requires modifying 2 kinds of files:
 
 It is possible to provide a translation mod in two slightly different formats: using the <code>[Import]</code> feature of Memoria or using a [[Mod-folders|mod folder]].
 
-Currently, most translation mods use the former format, relying on the <code>[Import]</code> feature, but the goal is to have all mods provided as mod folders: that latter format allows more compatibility with other mods and to be downloaded and installed automatically using Memoria's Mod Manager.
+Currently, some translation mods use the former format, relying on the <code>[Import]</code> feature, but the goal is to have all mods provided as mod folders: that latter format allows more compatibility with other mods and to be downloaded and installed automatically using Memoria's Mod Manager.
 
-Except for the section "Creating a translation mod folder from an existing translation", this page refers to file formats and paths for mod folders.
+Except for the section "Convert a translation mod folder from the legacy format", this page refers to file formats and paths for mod folders.
 
 =Base language=
 
@@ -41,7 +41,7 @@ This option serves 2 purposes:
 * it can convert an already existing translation mod that uses the <code>[Import]</code> feature of Memoria into a mod using a mod folder,
 * it can generate the canvas for making a translation mod.
 
-In order to convert an already existing translation mod, you just need to:
+In order to convert a translation mod folder from the legacy format, you just need to:
 # Enable that mod thanks to the <code>[Import]</code> feature of Memoria (most likely, the mod requires <code>Text</code> and <code>Graphics</code> to be activated in that section).
 # On the title screen in-game, select the language of the mod.
 # Exit the game, activate the export of <code>Translation</code> (keep the <code>[Import]</code> part activated as well) and restart the game.
@@ -54,7 +54,7 @@ Note that the files will be generated according to the other mods you have activ
 Concerning text files, they are generated twice in two different formats: the files in the sub-directory <code>ExportedTranslation{Lang}/HadesWorshop/</code> don't require any translation as they are duplicates of text files found elsewhere as well (mostly as <code>.mes</code>).
 The text files in that sub-directory can be used:
 * to read the entries in a more convenient way than their counterparts in <code>.mes</code> format, as each entry is clearly separated from others,
-* possibly, the tool Hades Workshop will be able to import them in the future, which will make the preview of complex texts much easier, especially concerning text opcodes.
+* to import them in the tool Hades Workshop, which makes the preview of complex texts much easier, especially concerning text opcodes.
 
 =The different textual files=
 
